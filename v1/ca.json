@@ -1,0 +1,237 @@
+{
+  "schemaVersion": 1,
+  "id": "CA",
+  "version": 2,
+  "lastReviewed": "2026-12-29",
+  "label": "Canada",
+  "description": "GST 5%, HST 13%, 14% and 15%, and GST with Quebec's QST, zero-rated and exempt. Provincial sales tax (PST) is not included. January to December financial year.",
+  "settings": {
+    "currencyCode": "CAD",
+    "currencyName": "Canadian Dollar",
+    "numberLocale": "en-CA",
+    "dateFormat": "yyyy-MM-dd",
+    "financialYearEnd": "12-31",
+    "taxIdLabel": "GST/HST No."
+  },
+  "documents": {
+    "taxInvoiceTitle": "Invoice",
+    "taxCreditNoteTitle": "Credit Note",
+    "itemCodeLabel": null,
+    "regionLabel": "Province",
+    "amountInWords": {
+      "one": "Dollar",
+      "many": "Dollars",
+      "hundredth": "Cent",
+      "hundredths": "Cents",
+      "grouping": "western"
+    }
+  },
+  "accountRenames": {
+    "1600": "GST/HST credits receivable",
+    "2340": "GST/HST payable",
+    "6365": "Non-creditable GST/HST expense"
+  },
+  "accounts": [],
+  "taxRates": [
+    {
+      "name": "GST 5%",
+      "rate": 5,
+      "tag": "standard"
+    },
+    {
+      "name": "HST 13%",
+      "rate": 13,
+      "tag": "other"
+    },
+    {
+      "name": "HST 14%",
+      "rate": 14,
+      "tag": "other"
+    },
+    {
+      "name": "HST 15%",
+      "rate": 15,
+      "tag": "other"
+    },
+    {
+      "name": "GST + QST 14.975%",
+      "rate": 14.975,
+      "tag": "other"
+    },
+    {
+      "name": "GST/HST Zero-rated",
+      "rate": 0,
+      "tag": "zero"
+    },
+    {
+      "name": "GST/HST Exempt",
+      "rate": 0,
+      "tag": "exempt"
+    }
+  ],
+  "businessTypes": [
+    {
+      "id": "proprietorship",
+      "label": "Sole proprietorship",
+      "chart": "proprietorship"
+    },
+    {
+      "id": "partnership",
+      "label": "Partnership",
+      "chart": "partnership"
+    },
+    {
+      "id": "llp",
+      "label": "Limited liability partnership (LLP)",
+      "chart": "partnership",
+      "description": "Contribution, current and drawings accounts for two partners; rename them or add more partners in the chart of accounts.",
+      "accountRenames": {
+        "3100": "Partner A - contribution",
+        "3101": "Partner B - contribution"
+      }
+    },
+    {
+      "id": "company",
+      "label": "Corporation (Inc. / Ltd. / Corp.)",
+      "chart": "company"
+    }
+  ],
+  "payroll": {
+    "ratesFrom": "January 2027",
+    "note": "For provinces other than Quebec. Income tax depends on each person's TD1 forms, so enter it in the run. The yearly limits of CPP and EI are shared over the pay periods of the year.",
+    "components": [
+      {
+        "id": "basic",
+        "name": "Regular pay",
+        "kind": "earning",
+        "calculation": "fixed",
+        "isBasic": true,
+        "expenseAccount": "Wages and salaries",
+        "about": "The fixed pay each employee has. The other rules follow it."
+      },
+      {
+        "id": "ca-income-tax",
+        "name": "Income tax",
+        "kind": "deduction",
+        "calculation": "variable",
+        "payableAccount": "Payroll deductions payable (CRA)",
+        "about": "Federal and provincial, typed into each run."
+      },
+      {
+        "id": "ca-cpp-employee",
+        "name": "CPP",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "year",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 0
+            },
+            {
+              "from": 3500,
+              "percent": 5.75
+            },
+            {
+              "from": 76700,
+              "percent": 4
+            },
+            {
+              "from": 87400,
+              "percent": 0
+            }
+          ]
+        },
+        "payableAccount": "Payroll deductions payable (CRA)",
+        "about": "5.75% from 3,500 to 76,700 a year, then 4% up to 87,400."
+      },
+      {
+        "id": "ca-cpp-employer",
+        "name": "CPP (employer)",
+        "kind": "employer_contribution",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "year",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 0
+            },
+            {
+              "from": 3500,
+              "percent": 5.75
+            },
+            {
+              "from": 76700,
+              "percent": 4
+            },
+            {
+              "from": 87400,
+              "percent": 0
+            }
+          ]
+        },
+        "expenseAccount": "Pension/retirement contributions",
+        "payableAccount": "Payroll deductions payable (CRA)",
+        "about": "The same as the employee pays."
+      },
+      {
+        "id": "ca-ei-employee",
+        "name": "EI",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "year",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 1.64
+            },
+            {
+              "from": 70800,
+              "percent": 0
+            }
+          ]
+        },
+        "payableAccount": "Payroll deductions payable (CRA)",
+        "about": "1.64% of wages, up to 70,800 a year."
+      },
+      {
+        "id": "ca-ei-employer",
+        "name": "EI (employer)",
+        "kind": "employer_contribution",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "year",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 2.296
+            },
+            {
+              "from": 70800,
+              "percent": 0
+            }
+          ]
+        },
+        "expenseAccount": "Employer payroll taxes",
+        "payableAccount": "Payroll deductions payable (CRA)",
+        "about": "1.4 times what the employee pays."
+      }
+    ],
+    "leaveTypes": [
+      {
+        "name": "Vacation",
+        "code": "VAC",
+        "daysAYear": 10,
+        "isMonthly": true,
+        "about": "Two weeks a year; more after some years, by province."
+      }
+    ]
+  }
+}

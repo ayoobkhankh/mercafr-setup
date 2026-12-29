@@ -1,0 +1,208 @@
+{
+  "schemaVersion": 1,
+  "id": "AE",
+  "version": 2,
+  "lastReviewed": "2026-12-29",
+  "label": "United Arab Emirates",
+  "description": "VAT 5% standard, zero-rated and exempt; corporate tax payable. January to December financial year.",
+  "settings": {
+    "currencyCode": "AED",
+    "currencyName": "UAE Dirham",
+    "numberLocale": "en-AE",
+    "dateFormat": "dd/MM/yyyy",
+    "financialYearEnd": "12-31",
+    "taxIdLabel": "TRN"
+  },
+  "documents": {
+    "taxInvoiceTitle": "Tax Invoice",
+    "taxCreditNoteTitle": "Tax Credit Note",
+    "itemCodeLabel": null,
+    "regionLabel": "Emirate",
+    "amountInWords": {
+      "one": "Dirham",
+      "many": "Dirhams",
+      "hundredth": "Fils",
+      "hundredths": "Fils",
+      "grouping": "western"
+    }
+  },
+  "accountRenames": {
+    "1600": "Input VAT recoverable",
+    "2340": "Output VAT payable",
+    "6365": "Non-recoverable VAT expense",
+    "2350": "Corporate tax payable",
+    "6900": "Corporate tax expense"
+  },
+  "accounts": [
+    {
+      "code": "2135",
+      "name": "End of service benefits provision",
+      "nature": "Liabilities",
+      "group": "Non-current liabilities",
+      "subGroup": "Provisions"
+    },
+    {
+      "code": "6125",
+      "name": "End of service benefits expense",
+      "nature": "Expenses",
+      "group": "Operating expenses",
+      "subGroup": "Salaries and employee benefits"
+    }
+  ],
+  "taxRates": [
+    {
+      "name": "VAT 5%",
+      "rate": 5,
+      "tag": "standard"
+    },
+    {
+      "name": "VAT Zero-rated",
+      "rate": 0,
+      "tag": "zero"
+    },
+    {
+      "name": "VAT Exempt",
+      "rate": 0,
+      "tag": "exempt"
+    }
+  ],
+  "businessTypes": [
+    {
+      "id": "proprietorship",
+      "label": "Sole establishment",
+      "chart": "proprietorship"
+    },
+    {
+      "id": "partnership",
+      "label": "Civil company / partnership",
+      "chart": "partnership"
+    },
+    {
+      "id": "company",
+      "label": "Limited liability company (LLC)",
+      "chart": "company"
+    },
+    {
+      "id": "free-zone",
+      "label": "Free zone company (FZE / FZCO / FZ-LLC)",
+      "chart": "company"
+    }
+  ],
+  "payroll": {
+    "ratesFrom": "January 2026",
+    "note": "Pension is only for Emirati employees: put it on their salary, not on a structure for everyone. The rates are for those first insured from 31 October 2023; those insured before pay 5%, and the employer 12.5%.",
+    "components": [
+      {
+        "id": "basic",
+        "name": "Basic",
+        "kind": "earning",
+        "calculation": "fixed",
+        "isBasic": true,
+        "expenseAccount": "Wages and salaries",
+        "about": "The fixed pay each employee has. The other rules follow it."
+      },
+      {
+        "id": "housing",
+        "name": "Housing allowance",
+        "kind": "earning",
+        "calculation": "fixed",
+        "expenseAccount": "Wages and salaries",
+        "about": "A fixed amount for each employee."
+      },
+      {
+        "id": "transport",
+        "name": "Transport allowance",
+        "kind": "earning",
+        "calculation": "fixed",
+        "expenseAccount": "Wages and salaries",
+        "about": "A fixed amount for each employee."
+      },
+      {
+        "id": "ae-pension-employee",
+        "name": "Pension (Emirati employee)",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 11
+            },
+            {
+              "from": 70000,
+              "percent": 0
+            }
+          ]
+        },
+        "payableAccount": "Pension contributions payable",
+        "about": "11% of the contribution salary, up to AED 70,000 a month."
+      },
+      {
+        "id": "ae-pension-employer",
+        "name": "Pension (employer, Emirati)",
+        "kind": "employer_contribution",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 15
+            },
+            {
+              "from": 70000,
+              "percent": 0
+            }
+          ]
+        },
+        "expenseAccount": "Pension/retirement contributions",
+        "payableAccount": "Pension contributions payable",
+        "about": "15% of the contribution salary, up to AED 70,000 a month."
+      },
+      {
+        "id": "ae-iloe",
+        "name": "Unemployment insurance",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "basic",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 0,
+              "amount": 5
+            },
+            {
+              "from": 16000,
+              "percent": 0,
+              "amount": 10
+            }
+          ]
+        },
+        "payableAccount": "Unemployment insurance payable",
+        "about": "AED 5 a month with a basic up to 16,000, AED 10 above it. Leave it out when the employee pays it themselves."
+      }
+    ],
+    "leaveTypes": [
+      {
+        "name": "Annual leave",
+        "code": "AL",
+        "daysAYear": 30,
+        "isMonthly": true,
+        "about": "30 calendar days a year after one year of service."
+      },
+      {
+        "name": "Sick leave",
+        "code": "SL",
+        "daysAYear": 15,
+        "isMonthly": false,
+        "about": "15 days with full pay; half pay after that.",
+        "carryLimit": 0
+      }
+    ]
+  }
+}

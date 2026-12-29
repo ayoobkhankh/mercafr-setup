@@ -1,0 +1,142 @@
+{
+  "schemaVersion": 1,
+  "id": "NL",
+  "version": 2,
+  "lastReviewed": "2026-12-29",
+  "label": "Netherlands",
+  "description": "VAT (btw) 21% standard, 9% reduced, zero-rated and exempt. January to December financial year.",
+  "settings": {
+    "currencyCode": "EUR",
+    "currencyName": "Euro",
+    "numberLocale": "en-IE",
+    "dateFormat": "dd-MM-yyyy",
+    "financialYearEnd": "12-31",
+    "taxIdLabel": "Btw-id"
+  },
+  "documents": {
+    "taxInvoiceTitle": "Invoice",
+    "taxCreditNoteTitle": "Credit Note",
+    "itemCodeLabel": null,
+    "regionLabel": "Province",
+    "amountInWords": {
+      "one": "Euro",
+      "many": "Euros",
+      "hundredth": "Cent",
+      "hundredths": "Cents",
+      "grouping": "western"
+    }
+  },
+  "accountRenames": {
+    "1600": "Input VAT recoverable",
+    "2340": "Output VAT payable",
+    "6365": "Non-recoverable VAT expense"
+  },
+  "accounts": [],
+  "taxRates": [
+    {
+      "name": "VAT 21%",
+      "rate": 21,
+      "tag": "standard"
+    },
+    {
+      "name": "VAT 9%",
+      "rate": 9,
+      "tag": "reduced"
+    },
+    {
+      "name": "VAT Zero-rated",
+      "rate": 0,
+      "tag": "zero"
+    },
+    {
+      "name": "VAT Exempt",
+      "rate": 0,
+      "tag": "exempt"
+    }
+  ],
+  "businessTypes": [
+    {
+      "id": "proprietorship",
+      "label": "Sole proprietorship (Eenmanszaak)",
+      "chart": "proprietorship"
+    },
+    {
+      "id": "partnership",
+      "label": "General partnership (VOF)",
+      "chart": "partnership"
+    },
+    {
+      "id": "cv",
+      "label": "Limited partnership (CV)",
+      "chart": "partnership",
+      "description": "Capital, current and drawings accounts for one general and one limited partner; add more partners in the chart of accounts.",
+      "accountRenames": {
+        "3100": "Managing partner - capital",
+        "3101": "Limited partner - capital",
+        "3120": "Managing partner - current account",
+        "3121": "Limited partner - current account",
+        "3125": "Managing partner - drawings",
+        "3126": "Limited partner - drawings"
+      }
+    },
+    {
+      "id": "company",
+      "label": "Private limited company (BV)",
+      "chart": "company"
+    },
+    {
+      "id": "nv",
+      "label": "Public limited company (NV)",
+      "chart": "company"
+    }
+  ],
+  "payroll": {
+    "ratesFrom": "",
+    "note": "Social contributions here depend on the collective agreement, the contract and the size of the company, so enter the figures of your payroll office in the run, or add them as rules of your own.",
+    "components": [
+      {
+        "id": "basic",
+        "name": "Basic salary",
+        "kind": "earning",
+        "calculation": "fixed",
+        "isBasic": true,
+        "expenseAccount": "Wages and salaries",
+        "about": "The fixed pay each employee has. The other rules follow it."
+      },
+      {
+        "id": "nl-social-employee",
+        "name": "Social contributions",
+        "kind": "deduction",
+        "calculation": "variable",
+        "payableAccount": "Social security payable",
+        "about": "Typed into each run."
+      },
+      {
+        "id": "nl-social-employer",
+        "name": "Social contributions (employer)",
+        "kind": "employer_contribution",
+        "calculation": "variable",
+        "expenseAccount": "Employer payroll taxes",
+        "payableAccount": "Social security payable",
+        "about": "Typed into each run."
+      },
+      {
+        "id": "nl-wage-tax",
+        "name": "Income tax withheld",
+        "kind": "deduction",
+        "calculation": "variable",
+        "payableAccount": "Wage tax payable",
+        "about": "Typed into each run."
+      }
+    ],
+    "leaveTypes": [
+      {
+        "name": "Annual leave",
+        "code": "AL",
+        "daysAYear": 20,
+        "isMonthly": true,
+        "about": "Four times the days worked in a week."
+      }
+    ]
+  }
+}

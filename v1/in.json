@@ -1,0 +1,317 @@
+{
+  "schemaVersion": 1,
+  "id": "IN",
+  "version": 2,
+  "lastReviewed": "2026-12-29",
+  "label": "India",
+  "description": "GST at the rates in force from 22 September 2025 (5%, 18%, 40%, nil/exempt) as one tax each; CGST/SGST/IGST split is not modelled yet. April to March financial year.",
+  "settings": {
+    "currencyCode": "INR",
+    "currencyName": "Indian Rupees",
+    "numberLocale": "en-IN",
+    "dateFormat": "dd-MM-yyyy",
+    "financialYearEnd": "03-31",
+    "taxIdLabel": "GSTIN"
+  },
+  "documents": {
+    "taxInvoiceTitle": "Tax Invoice",
+    "taxCreditNoteTitle": "Credit Note",
+    "itemCodeLabel": "HSN/SAC",
+    "regionLabel": "State",
+    "amountInWords": {
+      "one": "Rupee",
+      "many": "Rupees",
+      "hundredth": "Paisa",
+      "hundredths": "Paise",
+      "grouping": "indian"
+    }
+  },
+  "accountRenames": {
+    "1600": "Input GST receivable",
+    "2340": "Output GST payable",
+    "6365": "Non-creditable GST expense",
+    "2495": "TDS payable"
+  },
+  "accounts": [
+    {
+      "code": "1601",
+      "name": "TDS receivable",
+      "nature": "Assets",
+      "group": "Current assets",
+      "subGroup": "Tax receivables"
+    },
+    {
+      "code": "2346",
+      "name": "Provident fund payable",
+      "nature": "Liabilities",
+      "group": "Current liabilities",
+      "subGroup": "Employee benefits"
+    },
+    {
+      "code": "2347",
+      "name": "ESI payable",
+      "nature": "Liabilities",
+      "group": "Current liabilities",
+      "subGroup": "Employee benefits"
+    },
+    {
+      "code": "2348",
+      "name": "Professional tax payable",
+      "nature": "Liabilities",
+      "group": "Current liabilities",
+      "subGroup": "Tax payables"
+    }
+  ],
+  "taxRates": [
+    {
+      "name": "GST 18%",
+      "rate": 18,
+      "tag": "standard"
+    },
+    {
+      "name": "GST 5%",
+      "rate": 5,
+      "tag": "reduced"
+    },
+    {
+      "name": "GST 40%",
+      "rate": 40,
+      "tag": "high"
+    },
+    {
+      "name": "GST Nil/Exempt",
+      "rate": 0,
+      "tag": "exempt"
+    }
+  ],
+  "businessTypes": [
+    {
+      "id": "proprietorship",
+      "label": "Sole proprietorship",
+      "chart": "proprietorship"
+    },
+    {
+      "id": "partnership",
+      "label": "Partnership firm",
+      "chart": "partnership"
+    },
+    {
+      "id": "llp",
+      "label": "Limited liability partnership (LLP)",
+      "chart": "partnership",
+      "description": "Contribution, current and drawings accounts for two partners; rename them or add more partners in the chart of accounts.",
+      "accountRenames": {
+        "3100": "Partner A - contribution",
+        "3101": "Partner B - contribution"
+      }
+    },
+    {
+      "id": "company",
+      "label": "Private limited company (Pvt Ltd)",
+      "chart": "company"
+    },
+    {
+      "id": "opc",
+      "label": "One person company (OPC)",
+      "chart": "company",
+      "description": "Share capital held by one person, reserves, retained earnings and dividends."
+    },
+    {
+      "id": "public-company",
+      "label": "Public limited company (Ltd)",
+      "chart": "company"
+    },
+    {
+      "id": "huf",
+      "label": "Hindu undivided family (HUF)",
+      "chart": "proprietorship",
+      "description": "Family capital, drawings and accumulated profit.",
+      "accountRenames": {
+        "3100": "HUF capital",
+        "3120": "HUF drawings"
+      }
+    }
+  ],
+  "payroll": {
+    "ratesFrom": "April 2026",
+    "note": "Provident fund follows the ceiling of 25,000 in force from 17 September 2026. Income tax is the new regime for people below 60 with no other income, one twelfth of the year at a time: check it before the last months of the year. Professional tax is different in each state, so add it as a deduction by bands.",
+    "components": [
+      {
+        "id": "basic",
+        "name": "Basic",
+        "kind": "earning",
+        "calculation": "fixed",
+        "isBasic": true,
+        "expenseAccount": "Wages and salaries",
+        "about": "The fixed pay each employee has. The other rules follow it."
+      },
+      {
+        "id": "hra",
+        "name": "House rent allowance",
+        "kind": "earning",
+        "calculation": "fixed",
+        "expenseAccount": "Wages and salaries",
+        "about": "A percent of basic or a fixed amount."
+      },
+      {
+        "id": "in-epf-employee",
+        "name": "Provident fund",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "basic",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 12
+            },
+            {
+              "from": 25000,
+              "percent": 0
+            }
+          ],
+          "rounding": "nearest"
+        },
+        "payableAccount": "Provident fund payable",
+        "about": "12% of basic and dearness allowance, up to 25,000 a month."
+      },
+      {
+        "id": "in-epf-employer",
+        "name": "Provident fund (employer)",
+        "kind": "employer_contribution",
+        "calculation": "bands",
+        "rules": {
+          "base": "basic",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 12
+            },
+            {
+              "from": 25000,
+              "percent": 0
+            }
+          ],
+          "rounding": "nearest"
+        },
+        "expenseAccount": "Pension/retirement contributions",
+        "payableAccount": "Provident fund payable",
+        "about": "12% of basic and dearness allowance, up to 25,000 a month."
+      },
+      {
+        "id": "in-esi-employee",
+        "name": "ESI",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 0.75
+            }
+          ],
+          "rounding": "up",
+          "payUpTo": 21000
+        },
+        "payableAccount": "ESI payable",
+        "about": "0.75% of gross for those who earn up to 21,000 a month."
+      },
+      {
+        "id": "in-esi-employer",
+        "name": "ESI (employer)",
+        "kind": "employer_contribution",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 3.25
+            }
+          ],
+          "rounding": "up",
+          "payUpTo": 21000
+        },
+        "expenseAccount": "Employer payroll taxes",
+        "payableAccount": "ESI payable",
+        "about": "3.25% of gross for those who earn up to 21,000 a month."
+      },
+      {
+        "id": "in-income-tax",
+        "name": "Income tax (TDS)",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "taxable",
+          "per": "year",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 0
+            },
+            {
+              "from": 475000,
+              "percent": 5.2
+            },
+            {
+              "from": 875000,
+              "percent": 10.4
+            },
+            {
+              "from": 1275000,
+              "percent": 15.6
+            },
+            {
+              "from": 1675000,
+              "percent": 20.8
+            },
+            {
+              "from": 2075000,
+              "percent": 26
+            },
+            {
+              "from": 2475000,
+              "percent": 31.2
+            }
+          ],
+          "payOver": 1275000,
+          "softStart": true,
+          "rounding": "nearest"
+        },
+        "payableAccount": "TDS on salaries payable",
+        "about": "New regime: nothing up to 12.75 lakh a year with the standard deduction, then 5% to 30% with 4% cess."
+      }
+    ],
+    "leaveTypes": [
+      {
+        "name": "Earned leave",
+        "code": "EL",
+        "daysAYear": 15,
+        "isMonthly": true,
+        "about": "One day for every 20 days worked.",
+        "carryLimit": 30
+      },
+      {
+        "name": "Casual leave",
+        "code": "CL",
+        "daysAYear": 12,
+        "isMonthly": true,
+        "about": "Usual in most states; it does not carry over.",
+        "carryLimit": 0
+      },
+      {
+        "name": "Sick leave",
+        "code": "SL",
+        "daysAYear": 12,
+        "isMonthly": true,
+        "about": "Usual in most states.",
+        "carryLimit": 0
+      }
+    ]
+  }
+}

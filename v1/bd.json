@@ -1,0 +1,145 @@
+{
+  "schemaVersion": 1,
+  "id": "BD",
+  "version": 2,
+  "lastReviewed": "2026-12-29",
+  "label": "Bangladesh",
+  "description": "VAT 15% standard, zero-rated and exempt. July to June financial year. Reduced rates have no input credit: add the ones you use under Masters → Taxes.",
+  "settings": {
+    "currencyCode": "BDT",
+    "currencyName": "Bangladeshi Taka",
+    "numberLocale": "en-IN",
+    "dateFormat": "dd/MM/yyyy",
+    "financialYearEnd": "06-30",
+    "taxIdLabel": "BIN"
+  },
+  "documents": {
+    "taxInvoiceTitle": "Tax Invoice",
+    "taxCreditNoteTitle": "Credit Note",
+    "itemCodeLabel": null,
+    "regionLabel": "Division",
+    "amountInWords": {
+      "one": "Taka",
+      "many": "Taka",
+      "hundredth": "Poisha",
+      "hundredths": "Poisha",
+      "grouping": "indian"
+    }
+  },
+  "accountRenames": {
+    "1600": "Input VAT recoverable",
+    "2340": "Output VAT payable",
+    "6365": "Non-recoverable VAT expense"
+  },
+  "accounts": [],
+  "taxRates": [
+    {
+      "name": "VAT 15%",
+      "rate": 15,
+      "tag": "standard"
+    },
+    {
+      "name": "VAT Zero-rated",
+      "rate": 0,
+      "tag": "zero"
+    },
+    {
+      "name": "VAT Exempt",
+      "rate": 0,
+      "tag": "exempt"
+    }
+  ],
+  "businessTypes": [
+    {
+      "id": "proprietorship",
+      "label": "Sole proprietorship",
+      "chart": "proprietorship"
+    },
+    {
+      "id": "partnership",
+      "label": "Partnership firm",
+      "chart": "partnership"
+    },
+    {
+      "id": "opc",
+      "label": "One person company (OPC)",
+      "chart": "company",
+      "description": "Share capital held by one person, reserves, retained earnings and dividends."
+    },
+    {
+      "id": "company",
+      "label": "Private limited company (Ltd)",
+      "chart": "company"
+    },
+    {
+      "id": "public-company",
+      "label": "Public limited company (PLC)",
+      "chart": "company"
+    }
+  ],
+  "payroll": {
+    "ratesFrom": "",
+    "note": "There is no social insurance every employer pays. Income tax depends on each person, so enter it in the run.",
+    "components": [
+      {
+        "id": "basic",
+        "name": "Basic",
+        "kind": "earning",
+        "calculation": "fixed",
+        "isBasic": true,
+        "expenseAccount": "Wages and salaries",
+        "about": "The fixed pay each employee has. The other rules follow it."
+      },
+      {
+        "id": "house-rent",
+        "name": "House rent allowance",
+        "kind": "earning",
+        "calculation": "fixed",
+        "expenseAccount": "Wages and salaries",
+        "about": "A fixed amount for each employee."
+      },
+      {
+        "id": "medical",
+        "name": "Medical allowance",
+        "kind": "earning",
+        "calculation": "fixed",
+        "expenseAccount": "Wages and salaries",
+        "about": "A fixed amount for each employee."
+      },
+      {
+        "id": "bd-income-tax",
+        "name": "Income tax on salary",
+        "kind": "deduction",
+        "calculation": "variable",
+        "payableAccount": "Income tax on salaries payable",
+        "about": "Typed into each run."
+      }
+    ],
+    "leaveTypes": [
+      {
+        "name": "Annual leave",
+        "code": "AL",
+        "daysAYear": 15,
+        "isMonthly": true,
+        "about": "One day for every 18 days worked.",
+        "carryLimit": 40
+      },
+      {
+        "name": "Casual leave",
+        "code": "CL",
+        "daysAYear": 10,
+        "isMonthly": false,
+        "about": "10 days a year.",
+        "carryLimit": 0
+      },
+      {
+        "name": "Sick leave",
+        "code": "SL",
+        "daysAYear": 14,
+        "isMonthly": false,
+        "about": "14 days a year.",
+        "carryLimit": 0
+      }
+    ]
+  }
+}

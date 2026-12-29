@@ -1,0 +1,177 @@
+{
+  "schemaVersion": 1,
+  "countries": [
+    {
+      "id": "AU",
+      "label": "Australia",
+      "currencyCode": "AUD",
+      "currencyName": "Australian Dollar"
+    },
+    {
+      "id": "BH",
+      "label": "Bahrain",
+      "currencyCode": "BHD",
+      "currencyName": "Bahraini Dinar"
+    },
+    {
+      "id": "BD",
+      "label": "Bangladesh",
+      "currencyCode": "BDT",
+      "currencyName": "Bangladeshi Taka"
+    },
+    {
+      "id": "CA",
+      "label": "Canada",
+      "currencyCode": "CAD",
+      "currencyName": "Canadian Dollar"
+    },
+    {
+      "id": "FR",
+      "label": "France",
+      "currencyCode": "EUR",
+      "currencyName": "Euro"
+    },
+    {
+      "id": "DE",
+      "label": "Germany",
+      "currencyCode": "EUR",
+      "currencyName": "Euro"
+    },
+    {
+      "id": "IN",
+      "label": "India",
+      "currencyCode": "INR",
+      "currencyName": "Indian Rupees"
+    },
+    {
+      "id": "IE",
+      "label": "Ireland",
+      "currencyCode": "EUR",
+      "currencyName": "Euro"
+    },
+    {
+      "id": "IT",
+      "label": "Italy",
+      "currencyCode": "EUR",
+      "currencyName": "Euro"
+    },
+    {
+      "id": "KE",
+      "label": "Kenya",
+      "currencyCode": "KES",
+      "currencyName": "Kenyan Shilling"
+    },
+    {
+      "id": "KW",
+      "label": "Kuwait",
+      "currencyCode": "KWD",
+      "currencyName": "Kuwaiti Dinar"
+    },
+    {
+      "id": "MY",
+      "label": "Malaysia",
+      "currencyCode": "MYR",
+      "currencyName": "Malaysian Ringgit"
+    },
+    {
+      "id": "NP",
+      "label": "Nepal",
+      "currencyCode": "NPR",
+      "currencyName": "Nepalese Rupee"
+    },
+    {
+      "id": "NL",
+      "label": "Netherlands",
+      "currencyCode": "EUR",
+      "currencyName": "Euro"
+    },
+    {
+      "id": "NZ",
+      "label": "New Zealand",
+      "currencyCode": "NZD",
+      "currencyName": "New Zealand Dollar"
+    },
+    {
+      "id": "NG",
+      "label": "Nigeria",
+      "currencyCode": "NGN",
+      "currencyName": "Nigerian Naira"
+    },
+    {
+      "id": "OM",
+      "label": "Oman",
+      "currencyCode": "OMR",
+      "currencyName": "Omani Rial"
+    },
+    {
+      "id": "PK",
+      "label": "Pakistan",
+      "currencyCode": "PKR",
+      "currencyName": "Pakistani Rupee"
+    },
+    {
+      "id": "QA",
+      "label": "Qatar",
+      "currencyCode": "QAR",
+      "currencyName": "Qatari Riyal"
+    },
+    {
+      "id": "SA",
+      "label": "Saudi Arabia",
+      "currencyCode": "SAR",
+      "currencyName": "Saudi Riyal"
+    },
+    {
+      "id": "SG",
+      "label": "Singapore",
+      "currencyCode": "SGD",
+      "currencyName": "Singapore Dollar"
+    },
+    {
+      "id": "ZA",
+      "label": "South Africa",
+      "currencyCode": "ZAR",
+      "currencyName": "South African Rand"
+    },
+    {
+      "id": "ES",
+      "label": "Spain",
+      "currencyCode": "EUR",
+      "currencyName": "Euro"
+    },
+    {
+      "id": "LK",
+      "label": "Sri Lanka",
+      "currencyCode": "LKR",
+      "currencyName": "Sri Lankan Rupee"
+    },
+    {
+      "id": "AE",
+      "label": "United Arab Emirates",
+      "currencyCode": "AED",
+      "currencyName": "UAE Dirham"
+    },
+    {
+      "id": "GB",
+      "label": "United Kingdom",
+      "currencyCode": "GBP",
+      "currencyName": "British Pound"
+    },
+    {
+      "id": "US",
+      "label": "United States",
+      "currencyCode": "USD",
+      "currencyName": "US Dollar"
+    }
+  ],
+  "languages": [
+    {
+      "id": "de",
+      "label": "Deutsch"
+    },
+    {
+      "id": "es",
+      "label": "Español"
+    }
+  ]
+}

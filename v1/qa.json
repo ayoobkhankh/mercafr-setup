@@ -1,0 +1,134 @@
+{
+  "schemaVersion": 1,
+  "id": "QA",
+  "version": 2,
+  "lastReviewed": "2026-12-29",
+  "label": "Qatar",
+  "description": "No VAT yet, so no taxes are added. January to December financial year.",
+  "settings": {
+    "currencyCode": "QAR",
+    "currencyName": "Qatari Riyal",
+    "numberLocale": "en-US",
+    "dateFormat": "dd/MM/yyyy",
+    "financialYearEnd": "12-31",
+    "taxIdLabel": "Tax ID"
+  },
+  "documents": {
+    "taxInvoiceTitle": "Invoice",
+    "taxCreditNoteTitle": "Credit Note",
+    "itemCodeLabel": null,
+    "regionLabel": "Municipality",
+    "amountInWords": {
+      "one": "Riyal",
+      "many": "Riyals",
+      "hundredth": "Dirham",
+      "hundredths": "Dirhams",
+      "grouping": "western"
+    }
+  },
+  "accountRenames": {},
+  "accounts": [],
+  "taxRates": [],
+  "businessTypes": [
+    {
+      "id": "proprietorship",
+      "label": "Sole proprietorship",
+      "chart": "proprietorship"
+    },
+    {
+      "id": "partnership",
+      "label": "General partnership",
+      "chart": "partnership"
+    },
+    {
+      "id": "company",
+      "label": "Limited liability company (WLL)",
+      "chart": "company"
+    }
+  ],
+  "payroll": {
+    "ratesFrom": "January 2026",
+    "note": "Pension is only for Qatari employees: put it on their salary, not on a structure for everyone.",
+    "components": [
+      {
+        "id": "basic",
+        "name": "Basic",
+        "kind": "earning",
+        "calculation": "fixed",
+        "isBasic": true,
+        "expenseAccount": "Wages and salaries",
+        "about": "The fixed pay each employee has. The other rules follow it."
+      },
+      {
+        "id": "housing",
+        "name": "Housing allowance",
+        "kind": "earning",
+        "calculation": "fixed",
+        "expenseAccount": "Wages and salaries",
+        "about": "A fixed amount for each employee."
+      },
+      {
+        "id": "transport",
+        "name": "Transport allowance",
+        "kind": "earning",
+        "calculation": "fixed",
+        "expenseAccount": "Wages and salaries",
+        "about": "A fixed amount for each employee."
+      },
+      {
+        "id": "qa-pension-employee",
+        "name": "Pension (Qatari employee)",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 7
+            }
+          ]
+        },
+        "payableAccount": "Pension contributions payable",
+        "about": "7% of basic, social and housing allowance."
+      },
+      {
+        "id": "qa-pension-employer",
+        "name": "Pension (employer, Qatari)",
+        "kind": "employer_contribution",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 14
+            }
+          ]
+        },
+        "expenseAccount": "Pension/retirement contributions",
+        "payableAccount": "Pension contributions payable",
+        "about": "14% of basic, social and housing allowance."
+      }
+    ],
+    "leaveTypes": [
+      {
+        "name": "Annual leave",
+        "code": "AL",
+        "daysAYear": 21,
+        "isMonthly": true,
+        "about": "Three weeks a year; four after five years of service."
+      },
+      {
+        "name": "Sick leave",
+        "code": "SL",
+        "daysAYear": 14,
+        "isMonthly": false,
+        "about": "Two weeks with full pay; half pay after that.",
+        "carryLimit": 0
+      }
+    ]
+  }
+}

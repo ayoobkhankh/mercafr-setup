@@ -1,0 +1,208 @@
+{
+  "schemaVersion": 1,
+  "id": "NG",
+  "version": 2,
+  "lastReviewed": "2026-12-29",
+  "label": "Nigeria",
+  "description": "VAT 7.5% standard, zero-rated and exempt. January to December financial year.",
+  "settings": {
+    "currencyCode": "NGN",
+    "currencyName": "Nigerian Naira",
+    "numberLocale": "en-NG",
+    "dateFormat": "dd/MM/yyyy",
+    "financialYearEnd": "12-31",
+    "taxIdLabel": "TIN"
+  },
+  "documents": {
+    "taxInvoiceTitle": "Tax Invoice",
+    "taxCreditNoteTitle": "Credit Note",
+    "itemCodeLabel": null,
+    "regionLabel": "State",
+    "amountInWords": {
+      "one": "Naira",
+      "many": "Naira",
+      "hundredth": "Kobo",
+      "hundredths": "Kobo",
+      "grouping": "western"
+    }
+  },
+  "accountRenames": {
+    "1600": "Input VAT recoverable",
+    "2340": "Output VAT payable",
+    "6365": "Non-recoverable VAT expense"
+  },
+  "accounts": [],
+  "taxRates": [
+    {
+      "name": "VAT 7.5%",
+      "rate": 7.5,
+      "tag": "standard"
+    },
+    {
+      "name": "VAT Zero-rated",
+      "rate": 0,
+      "tag": "zero"
+    },
+    {
+      "name": "VAT Exempt",
+      "rate": 0,
+      "tag": "exempt"
+    }
+  ],
+  "businessTypes": [
+    {
+      "id": "proprietorship",
+      "label": "Business name (sole proprietor)",
+      "chart": "proprietorship"
+    },
+    {
+      "id": "partnership",
+      "label": "Partnership",
+      "chart": "partnership"
+    },
+    {
+      "id": "llp",
+      "label": "Limited liability partnership (LLP)",
+      "chart": "partnership",
+      "description": "Contribution, current and drawings accounts for two partners; rename them or add more partners in the chart of accounts.",
+      "accountRenames": {
+        "3100": "Partner A - contribution",
+        "3101": "Partner B - contribution"
+      }
+    },
+    {
+      "id": "company",
+      "label": "Private limited company (Ltd)",
+      "chart": "company"
+    },
+    {
+      "id": "public-company",
+      "label": "Public limited company (PLC)",
+      "chart": "company"
+    }
+  ],
+  "payroll": {
+    "ratesFrom": "January 2026",
+    "note": "Rent relief (20% of rent, up to 500,000 a year) depends on each person, so lower the tax in the run for those who claim it. Pension is on basic, housing and transport.",
+    "components": [
+      {
+        "id": "basic",
+        "name": "Basic salary",
+        "kind": "earning",
+        "calculation": "fixed",
+        "isBasic": true,
+        "expenseAccount": "Wages and salaries",
+        "about": "The fixed pay each employee has. The other rules follow it."
+      },
+      {
+        "id": "housing",
+        "name": "Housing allowance",
+        "kind": "earning",
+        "calculation": "fixed",
+        "expenseAccount": "Wages and salaries",
+        "about": "A fixed amount for each employee."
+      },
+      {
+        "id": "transport",
+        "name": "Transport allowance",
+        "kind": "earning",
+        "calculation": "fixed",
+        "expenseAccount": "Wages and salaries",
+        "about": "A fixed amount for each employee."
+      },
+      {
+        "id": "ng-pension-employee",
+        "name": "Pension",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 8
+            }
+          ]
+        },
+        "payableAccount": "Pension payable",
+        "about": "8% of basic, housing and transport.",
+        "outsideTax": true
+      },
+      {
+        "id": "ng-pension-employer",
+        "name": "Pension (employer)",
+        "kind": "employer_contribution",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 10
+            }
+          ]
+        },
+        "expenseAccount": "Pension/retirement contributions",
+        "payableAccount": "Pension payable",
+        "about": "10% of basic, housing and transport."
+      },
+      {
+        "id": "ng-paye",
+        "name": "PAYE",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "taxable",
+          "per": "year",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 0
+            },
+            {
+              "from": 800000,
+              "percent": 15
+            },
+            {
+              "from": 3000000,
+              "percent": 18
+            },
+            {
+              "from": 12000000,
+              "percent": 21
+            },
+            {
+              "from": 25000000,
+              "percent": 23
+            },
+            {
+              "from": 50000000,
+              "percent": 25
+            }
+          ]
+        },
+        "payableAccount": "PAYE payable",
+        "about": "Nothing up to 800,000 a year, then 15% to 25%."
+      }
+    ],
+    "leaveTypes": [
+      {
+        "name": "Annual leave",
+        "code": "AL",
+        "daysAYear": 6,
+        "isMonthly": false,
+        "about": "Six working days a year; many contracts give more."
+      },
+      {
+        "name": "Sick leave",
+        "code": "SL",
+        "daysAYear": 12,
+        "isMonthly": false,
+        "about": "Up to 12 days a year.",
+        "carryLimit": 0
+      }
+    ]
+  }
+}

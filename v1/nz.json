@@ -1,0 +1,205 @@
+{
+  "schemaVersion": 1,
+  "id": "NZ",
+  "version": 2,
+  "lastReviewed": "2026-12-29",
+  "label": "New Zealand",
+  "description": "GST 15%, zero-rated and exempt. April to March financial year.",
+  "settings": {
+    "currencyCode": "NZD",
+    "currencyName": "New Zealand Dollar",
+    "numberLocale": "en-NZ",
+    "dateFormat": "dd/MM/yyyy",
+    "financialYearEnd": "03-31",
+    "taxIdLabel": "GST No."
+  },
+  "documents": {
+    "taxInvoiceTitle": "Tax Invoice",
+    "taxCreditNoteTitle": "Credit Note",
+    "itemCodeLabel": null,
+    "regionLabel": "Region",
+    "amountInWords": {
+      "one": "Dollar",
+      "many": "Dollars",
+      "hundredth": "Cent",
+      "hundredths": "Cents",
+      "grouping": "western"
+    }
+  },
+  "accountRenames": {
+    "1600": "GST receivable",
+    "2340": "GST payable",
+    "6365": "Non-claimable GST expense"
+  },
+  "accounts": [],
+  "taxRates": [
+    {
+      "name": "GST 15%",
+      "rate": 15,
+      "tag": "standard"
+    },
+    {
+      "name": "GST Zero-rated",
+      "rate": 0,
+      "tag": "zero"
+    },
+    {
+      "name": "GST Exempt",
+      "rate": 0,
+      "tag": "exempt"
+    }
+  ],
+  "businessTypes": [
+    {
+      "id": "proprietorship",
+      "label": "Sole trader",
+      "chart": "proprietorship"
+    },
+    {
+      "id": "partnership",
+      "label": "Partnership",
+      "chart": "partnership"
+    },
+    {
+      "id": "trust",
+      "label": "Trust",
+      "chart": "proprietorship",
+      "description": "Settled sum, distributions to beneficiaries and undistributed income.",
+      "accountRenames": {
+        "3100": "Settled sum",
+        "3120": "Distributions to beneficiaries",
+        "3130": "Undistributed income / prior years"
+      }
+    },
+    {
+      "id": "company",
+      "label": "Limited liability company (Ltd)",
+      "chart": "company"
+    }
+  ],
+  "payroll": {
+    "ratesFrom": "April 2026",
+    "note": "For tax code M. The tax credits of codes ME and ST, student loans and the tax on the employer's KiwiSaver contribution are not included.",
+    "components": [
+      {
+        "id": "basic",
+        "name": "Ordinary pay",
+        "kind": "earning",
+        "calculation": "fixed",
+        "isBasic": true,
+        "expenseAccount": "Wages and salaries",
+        "about": "The fixed pay each employee has. The other rules follow it."
+      },
+      {
+        "id": "nz-paye",
+        "name": "PAYE",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "taxable",
+          "per": "year",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 10.5
+            },
+            {
+              "from": 15600,
+              "percent": 17.5
+            },
+            {
+              "from": 53500,
+              "percent": 30
+            },
+            {
+              "from": 78100,
+              "percent": 33
+            },
+            {
+              "from": 180000,
+              "percent": 39
+            }
+          ]
+        },
+        "payableAccount": "PAYE and KiwiSaver payable",
+        "about": "10.5% to 39%, for tax code M."
+      },
+      {
+        "id": "nz-acc",
+        "name": "ACC earners' levy",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "year",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 1.75
+            },
+            {
+              "from": 156641,
+              "percent": 0
+            }
+          ]
+        },
+        "payableAccount": "PAYE and KiwiSaver payable",
+        "about": "1.75% of pay, up to 156,641 a year."
+      },
+      {
+        "id": "nz-kiwisaver-employee",
+        "name": "KiwiSaver",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 3.5
+            }
+          ]
+        },
+        "payableAccount": "PAYE and KiwiSaver payable",
+        "about": "3.5% of pay, for members."
+      },
+      {
+        "id": "nz-kiwisaver-employer",
+        "name": "KiwiSaver (employer)",
+        "kind": "employer_contribution",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 3.5
+            }
+          ]
+        },
+        "expenseAccount": "Pension/retirement contributions",
+        "payableAccount": "PAYE and KiwiSaver payable",
+        "about": "3.5% of pay, for members."
+      }
+    ],
+    "leaveTypes": [
+      {
+        "name": "Annual holidays",
+        "code": "AL",
+        "daysAYear": 20,
+        "isMonthly": false,
+        "about": "Four weeks a year."
+      },
+      {
+        "name": "Sick leave",
+        "code": "SL",
+        "daysAYear": 10,
+        "isMonthly": false,
+        "about": "Ten days a year; up to 20 in all.",
+        "carryLimit": 10
+      }
+    ]
+  }
+}

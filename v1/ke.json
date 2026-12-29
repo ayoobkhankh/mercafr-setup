@@ -1,0 +1,267 @@
+{
+  "schemaVersion": 1,
+  "id": "KE",
+  "version": 2,
+  "lastReviewed": "2026-12-29",
+  "label": "Kenya",
+  "description": "VAT 16% standard, 8% on fuel, zero-rated and exempt. January to December financial year. eTIMS invoicing is not included yet.",
+  "settings": {
+    "currencyCode": "KES",
+    "currencyName": "Kenyan Shilling",
+    "numberLocale": "en-KE",
+    "dateFormat": "dd/MM/yyyy",
+    "financialYearEnd": "12-31",
+    "taxIdLabel": "KRA PIN"
+  },
+  "documents": {
+    "taxInvoiceTitle": "Tax Invoice",
+    "taxCreditNoteTitle": "Credit Note",
+    "itemCodeLabel": null,
+    "regionLabel": "County",
+    "amountInWords": {
+      "one": "Shilling",
+      "many": "Shillings",
+      "hundredth": "Cent",
+      "hundredths": "Cents",
+      "grouping": "western"
+    }
+  },
+  "accountRenames": {
+    "1600": "Input VAT recoverable",
+    "2340": "Output VAT payable",
+    "6365": "Non-recoverable VAT expense"
+  },
+  "accounts": [],
+  "taxRates": [
+    {
+      "name": "VAT 16%",
+      "rate": 16,
+      "tag": "standard"
+    },
+    {
+      "name": "VAT 8%",
+      "rate": 8,
+      "tag": "reduced"
+    },
+    {
+      "name": "VAT Zero-rated",
+      "rate": 0,
+      "tag": "zero"
+    },
+    {
+      "name": "VAT Exempt",
+      "rate": 0,
+      "tag": "exempt"
+    }
+  ],
+  "businessTypes": [
+    {
+      "id": "proprietorship",
+      "label": "Sole proprietorship",
+      "chart": "proprietorship"
+    },
+    {
+      "id": "partnership",
+      "label": "Partnership",
+      "chart": "partnership"
+    },
+    {
+      "id": "llp",
+      "label": "Limited liability partnership (LLP)",
+      "chart": "partnership",
+      "description": "Contribution, current and drawings accounts for two partners; rename them or add more partners in the chart of accounts.",
+      "accountRenames": {
+        "3100": "Partner A - contribution",
+        "3101": "Partner B - contribution"
+      }
+    },
+    {
+      "id": "company",
+      "label": "Private limited company (Ltd)",
+      "chart": "company"
+    },
+    {
+      "id": "public-company",
+      "label": "Public limited company (PLC)",
+      "chart": "company"
+    }
+  ],
+  "payroll": {
+    "ratesFrom": "February 2026",
+    "note": "The relief is the personal relief of KES 2,400 a month. Insurance and mortgage reliefs are not included.",
+    "components": [
+      {
+        "id": "basic",
+        "name": "Basic salary",
+        "kind": "earning",
+        "calculation": "fixed",
+        "isBasic": true,
+        "expenseAccount": "Wages and salaries",
+        "about": "The fixed pay each employee has. The other rules follow it."
+      },
+      {
+        "id": "house",
+        "name": "House allowance",
+        "kind": "earning",
+        "calculation": "fixed",
+        "expenseAccount": "Wages and salaries",
+        "about": "A fixed amount for each employee."
+      },
+      {
+        "id": "ke-nssf-employee",
+        "name": "NSSF",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 6
+            },
+            {
+              "from": 108000,
+              "percent": 0
+            }
+          ]
+        },
+        "payableAccount": "NSSF payable",
+        "about": "6% of pay, up to KES 108,000 a month.",
+        "outsideTax": true
+      },
+      {
+        "id": "ke-nssf-employer",
+        "name": "NSSF (employer)",
+        "kind": "employer_contribution",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 6
+            },
+            {
+              "from": 108000,
+              "percent": 0
+            }
+          ]
+        },
+        "expenseAccount": "Pension/retirement contributions",
+        "payableAccount": "NSSF payable",
+        "about": "6% of pay, up to KES 108,000 a month."
+      },
+      {
+        "id": "ke-shif",
+        "name": "SHIF",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 2.75
+            }
+          ]
+        },
+        "payableAccount": "SHIF and housing levy payable",
+        "about": "2.75% of gross.",
+        "outsideTax": true
+      },
+      {
+        "id": "ke-housing-employee",
+        "name": "Affordable housing levy",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 1.5
+            }
+          ]
+        },
+        "payableAccount": "SHIF and housing levy payable",
+        "about": "1.5% of gross.",
+        "outsideTax": true
+      },
+      {
+        "id": "ke-housing-employer",
+        "name": "Affordable housing levy (employer)",
+        "kind": "employer_contribution",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 1.5
+            }
+          ]
+        },
+        "expenseAccount": "Employer payroll taxes",
+        "payableAccount": "SHIF and housing levy payable",
+        "about": "1.5% of gross."
+      },
+      {
+        "id": "ke-paye",
+        "name": "PAYE",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "taxable",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 10
+            },
+            {
+              "from": 24000,
+              "percent": 25
+            },
+            {
+              "from": 32333,
+              "percent": 30
+            },
+            {
+              "from": 500000,
+              "percent": 32.5
+            },
+            {
+              "from": 800000,
+              "percent": 35
+            }
+          ],
+          "relief": 2400
+        },
+        "payableAccount": "PAYE payable",
+        "about": "10% to 35% of what is left after NSSF, SHIF and the levy, less KES 2,400 a month."
+      }
+    ],
+    "leaveTypes": [
+      {
+        "name": "Annual leave",
+        "code": "AL",
+        "daysAYear": 21,
+        "isMonthly": true,
+        "about": "21 working days a year."
+      },
+      {
+        "name": "Sick leave",
+        "code": "SL",
+        "daysAYear": 7,
+        "isMonthly": false,
+        "about": "Seven days with full pay; half pay after that.",
+        "carryLimit": 0
+      }
+    ]
+  }
+}

@@ -1,0 +1,155 @@
+{
+  "schemaVersion": 1,
+  "id": "FR",
+  "version": 2,
+  "lastReviewed": "2026-12-29",
+  "label": "France",
+  "description": "VAT (TVA) 20% standard, 10%, 5.5% and 2.1% reduced, zero-rated and exempt. January to December financial year.",
+  "settings": {
+    "currencyCode": "EUR",
+    "currencyName": "Euro",
+    "numberLocale": "en-IE",
+    "dateFormat": "dd/MM/yyyy",
+    "financialYearEnd": "12-31",
+    "taxIdLabel": "N° TVA"
+  },
+  "documents": {
+    "taxInvoiceTitle": "Invoice",
+    "taxCreditNoteTitle": "Credit Note",
+    "itemCodeLabel": null,
+    "regionLabel": "Region",
+    "amountInWords": {
+      "one": "Euro",
+      "many": "Euros",
+      "hundredth": "Cent",
+      "hundredths": "Cents",
+      "grouping": "western"
+    }
+  },
+  "accountRenames": {
+    "1600": "Input VAT recoverable",
+    "2340": "Output VAT payable",
+    "6365": "Non-recoverable VAT expense"
+  },
+  "accounts": [],
+  "taxRates": [
+    {
+      "name": "VAT 20%",
+      "rate": 20,
+      "tag": "standard"
+    },
+    {
+      "name": "VAT 10%",
+      "rate": 10,
+      "tag": "reduced"
+    },
+    {
+      "name": "VAT 5.5%",
+      "rate": 5.5,
+      "tag": "reduced"
+    },
+    {
+      "name": "VAT 2.1%",
+      "rate": 2.1,
+      "tag": "reduced"
+    },
+    {
+      "name": "VAT Zero-rated",
+      "rate": 0,
+      "tag": "zero"
+    },
+    {
+      "name": "VAT Exempt",
+      "rate": 0,
+      "tag": "exempt"
+    }
+  ],
+  "businessTypes": [
+    {
+      "id": "proprietorship",
+      "label": "Sole proprietorship (EI)",
+      "chart": "proprietorship"
+    },
+    {
+      "id": "partnership",
+      "label": "General partnership (SNC)",
+      "chart": "partnership"
+    },
+    {
+      "id": "company",
+      "label": "Limited company (SARL)",
+      "chart": "company"
+    },
+    {
+      "id": "eurl",
+      "label": "One-person limited company (EURL)",
+      "chart": "company",
+      "description": "Share capital held by one person, reserves, retained earnings and dividends."
+    },
+    {
+      "id": "sas",
+      "label": "Simplified joint stock company (SAS)",
+      "chart": "company"
+    },
+    {
+      "id": "sasu",
+      "label": "One-person simplified company (SASU)",
+      "chart": "company",
+      "description": "Share capital held by one person, reserves, retained earnings and dividends."
+    },
+    {
+      "id": "sa",
+      "label": "Public limited company (SA)",
+      "chart": "company"
+    }
+  ],
+  "payroll": {
+    "ratesFrom": "",
+    "note": "Social contributions here depend on the collective agreement, the contract and the size of the company, so enter the figures of your payroll office in the run, or add them as rules of your own.",
+    "components": [
+      {
+        "id": "basic",
+        "name": "Basic salary",
+        "kind": "earning",
+        "calculation": "fixed",
+        "isBasic": true,
+        "expenseAccount": "Wages and salaries",
+        "about": "The fixed pay each employee has. The other rules follow it."
+      },
+      {
+        "id": "fr-social-employee",
+        "name": "Social contributions",
+        "kind": "deduction",
+        "calculation": "variable",
+        "payableAccount": "Social security payable",
+        "about": "Typed into each run."
+      },
+      {
+        "id": "fr-social-employer",
+        "name": "Social contributions (employer)",
+        "kind": "employer_contribution",
+        "calculation": "variable",
+        "expenseAccount": "Employer payroll taxes",
+        "payableAccount": "Social security payable",
+        "about": "Typed into each run."
+      },
+      {
+        "id": "fr-wage-tax",
+        "name": "Income tax withheld",
+        "kind": "deduction",
+        "calculation": "variable",
+        "payableAccount": "Wage tax payable",
+        "about": "Typed into each run."
+      }
+    ],
+    "leaveTypes": [
+      {
+        "name": "Paid leave",
+        "code": "AL",
+        "daysAYear": 25,
+        "isMonthly": true,
+        "about": "Five weeks a year."
+      }
+    ]
+  }
+}

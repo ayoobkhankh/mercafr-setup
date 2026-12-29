@@ -1,0 +1,197 @@
+{
+  "schemaVersion": 1,
+  "id": "SA",
+  "version": 2,
+  "lastReviewed": "2026-12-29",
+  "label": "Saudi Arabia",
+  "description": "VAT 15% standard, zero-rated and exempt; zakat and income tax payable. January to December financial year. E-invoicing (Fatoora) is not included yet.",
+  "settings": {
+    "currencyCode": "SAR",
+    "currencyName": "Saudi Riyal",
+    "numberLocale": "en-US",
+    "dateFormat": "dd/MM/yyyy",
+    "financialYearEnd": "12-31",
+    "taxIdLabel": "VAT No."
+  },
+  "documents": {
+    "taxInvoiceTitle": "Tax Invoice",
+    "taxCreditNoteTitle": "Credit Note",
+    "itemCodeLabel": null,
+    "regionLabel": "Region",
+    "amountInWords": {
+      "one": "Riyal",
+      "many": "Riyals",
+      "hundredth": "Halala",
+      "hundredths": "Halalas",
+      "grouping": "western"
+    }
+  },
+  "accountRenames": {
+    "1600": "Input VAT recoverable",
+    "2340": "Output VAT payable",
+    "6365": "Non-recoverable VAT expense",
+    "2350": "Zakat and income tax payable",
+    "6900": "Zakat and income tax expense"
+  },
+  "accounts": [],
+  "taxRates": [
+    {
+      "name": "VAT 15%",
+      "rate": 15,
+      "tag": "standard"
+    },
+    {
+      "name": "VAT Zero-rated",
+      "rate": 0,
+      "tag": "zero"
+    },
+    {
+      "name": "VAT Exempt",
+      "rate": 0,
+      "tag": "exempt"
+    }
+  ],
+  "businessTypes": [
+    {
+      "id": "proprietorship",
+      "label": "Sole establishment",
+      "chart": "proprietorship"
+    },
+    {
+      "id": "partnership",
+      "label": "General partnership",
+      "chart": "partnership"
+    },
+    {
+      "id": "company",
+      "label": "Limited liability company (LLC)",
+      "chart": "company"
+    },
+    {
+      "id": "simplified-joint-stock",
+      "label": "Simplified joint stock company (SJSC)",
+      "chart": "company"
+    },
+    {
+      "id": "joint-stock",
+      "label": "Joint stock company (JSC)",
+      "chart": "company"
+    }
+  ],
+  "payroll": {
+    "ratesFrom": "January 2026",
+    "note": "The first two rules are for Saudi employees and the third for everyone else, so put them on separate salary structures. Those first insured from 3 July 2024 pay more, and the rate goes up each July: 10.75% and 12.75% until June 2027.",
+    "components": [
+      {
+        "id": "basic",
+        "name": "Basic",
+        "kind": "earning",
+        "calculation": "fixed",
+        "isBasic": true,
+        "expenseAccount": "Wages and salaries",
+        "about": "The fixed pay each employee has. The other rules follow it."
+      },
+      {
+        "id": "housing",
+        "name": "Housing allowance",
+        "kind": "earning",
+        "calculation": "fixed",
+        "expenseAccount": "Wages and salaries",
+        "about": "Counts for social insurance together with basic."
+      },
+      {
+        "id": "transport",
+        "name": "Transport allowance",
+        "kind": "earning",
+        "calculation": "fixed",
+        "expenseAccount": "Wages and salaries",
+        "about": "A fixed amount for each employee."
+      },
+      {
+        "id": "sa-gosi-employee",
+        "name": "GOSI (Saudi employee)",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 9.75
+            },
+            {
+              "from": 45000,
+              "percent": 0
+            }
+          ]
+        },
+        "payableAccount": "GOSI payable",
+        "about": "9.75% of basic and housing, up to SAR 45,000 a month. With other allowances in the gross, lower the amount in the run."
+      },
+      {
+        "id": "sa-gosi-employer",
+        "name": "GOSI (employer, Saudi)",
+        "kind": "employer_contribution",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 11.75
+            },
+            {
+              "from": 45000,
+              "percent": 0
+            }
+          ]
+        },
+        "expenseAccount": "Pension/retirement contributions",
+        "payableAccount": "GOSI payable",
+        "about": "11.75% of basic and housing, up to SAR 45,000 a month."
+      },
+      {
+        "id": "sa-gosi-hazard",
+        "name": "GOSI occupational hazards (non-Saudi)",
+        "kind": "employer_contribution",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 2
+            },
+            {
+              "from": 45000,
+              "percent": 0
+            }
+          ]
+        },
+        "expenseAccount": "Employer payroll taxes",
+        "payableAccount": "GOSI payable",
+        "about": "2% of basic and housing, up to SAR 45,000 a month."
+      }
+    ],
+    "leaveTypes": [
+      {
+        "name": "Annual leave",
+        "code": "AL",
+        "daysAYear": 21,
+        "isMonthly": true,
+        "about": "21 days a year; 30 after five years of service."
+      },
+      {
+        "name": "Sick leave",
+        "code": "SL",
+        "daysAYear": 30,
+        "isMonthly": false,
+        "about": "30 days with full pay; less after that.",
+        "carryLimit": 0
+      }
+    ]
+  }
+}

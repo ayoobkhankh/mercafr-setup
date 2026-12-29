@@ -1,0 +1,156 @@
+{
+  "schemaVersion": 1,
+  "id": "KW",
+  "version": 1,
+  "lastReviewed": "2026-12-29",
+  "label": "Kuwait",
+  "description": "No VAT yet, so no taxes are added. January to December financial year.",
+  "settings": {
+    "currencyCode": "KWD",
+    "currencyName": "Kuwaiti Dinar",
+    "numberLocale": "en-US",
+    "dateFormat": "dd/MM/yyyy",
+    "financialYearEnd": "12-31",
+    "taxIdLabel": "Licence No."
+  },
+  "documents": {
+    "taxInvoiceTitle": "Invoice",
+    "taxCreditNoteTitle": "Credit Note",
+    "itemCodeLabel": null,
+    "regionLabel": "Governorate",
+    "amountInWords": {
+      "one": "Dinar",
+      "many": "Dinars",
+      "hundredth": "Fils",
+      "hundredths": "Fils",
+      "grouping": "western"
+    }
+  },
+  "accountRenames": {},
+  "accounts": [],
+  "taxRates": [],
+  "businessTypes": [
+    {
+      "id": "proprietorship",
+      "label": "Sole proprietorship",
+      "chart": "proprietorship"
+    },
+    {
+      "id": "partnership",
+      "label": "General partnership",
+      "chart": "partnership"
+    },
+    {
+      "id": "single-person",
+      "label": "Single person company (SPC)",
+      "chart": "company"
+    },
+    {
+      "id": "company",
+      "label": "Limited liability company (WLL)",
+      "chart": "company"
+    },
+    {
+      "id": "joint-stock",
+      "label": "Closed joint stock company (KSCC)",
+      "chart": "company"
+    }
+  ],
+  "payroll": {
+    "ratesFrom": "January 2026",
+    "note": "Social security is only for Kuwaiti employees: put it on their salary, not on a structure for everyone. Other employees get an end of service indemnity, which no fund collects.",
+    "components": [
+      {
+        "id": "basic",
+        "name": "Basic",
+        "kind": "earning",
+        "calculation": "fixed",
+        "isBasic": true,
+        "expenseAccount": "Wages and salaries",
+        "about": "The fixed pay each employee has. The other rules follow it."
+      },
+      {
+        "id": "housing",
+        "name": "Housing allowance",
+        "kind": "earning",
+        "calculation": "fixed",
+        "expenseAccount": "Wages and salaries",
+        "about": "A fixed amount for each employee."
+      },
+      {
+        "id": "transport",
+        "name": "Transport allowance",
+        "kind": "earning",
+        "calculation": "fixed",
+        "expenseAccount": "Wages and salaries",
+        "about": "A fixed amount for each employee."
+      },
+      {
+        "id": "kw-pifss-employee",
+        "name": "Social security (Kuwaiti employee)",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 10.5
+            },
+            {
+              "from": 1500,
+              "percent": 8
+            },
+            {
+              "from": 2750,
+              "percent": 0
+            }
+          ]
+        },
+        "payableAccount": "Social security payable",
+        "about": "8% up to KWD 2,750 a month, and 2.5% more on the first KWD 1,500."
+      },
+      {
+        "id": "kw-pifss-employer",
+        "name": "Social security (employer, Kuwaiti)",
+        "kind": "employer_contribution",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 11.5
+            },
+            {
+              "from": 2750,
+              "percent": 0
+            }
+          ]
+        },
+        "expenseAccount": "Pension/retirement contributions",
+        "payableAccount": "Social security payable",
+        "about": "11.5% up to KWD 2,750 a month."
+      }
+    ],
+    "leaveTypes": [
+      {
+        "name": "Annual leave",
+        "code": "AL",
+        "daysAYear": 30,
+        "isMonthly": true,
+        "about": "30 days a year after six months of service."
+      },
+      {
+        "name": "Sick leave",
+        "code": "SL",
+        "daysAYear": 15,
+        "isMonthly": false,
+        "about": "15 days with full pay; less after that.",
+        "carryLimit": 0
+      }
+    ]
+  }
+}

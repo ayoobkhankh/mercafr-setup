@@ -1,0 +1,251 @@
+{
+  "schemaVersion": 1,
+  "id": "GB",
+  "version": 2,
+  "lastReviewed": "2026-12-29",
+  "label": "United Kingdom",
+  "description": "VAT 20% standard, 5% reduced, zero-rated and exempt. April to March financial year.",
+  "settings": {
+    "currencyCode": "GBP",
+    "currencyName": "British Pound",
+    "numberLocale": "en-GB",
+    "dateFormat": "dd/MM/yyyy",
+    "financialYearEnd": "03-31",
+    "taxIdLabel": "VAT No."
+  },
+  "documents": {
+    "taxInvoiceTitle": "VAT Invoice",
+    "taxCreditNoteTitle": "Credit Note",
+    "itemCodeLabel": null,
+    "regionLabel": "County",
+    "amountInWords": {
+      "one": "Pound",
+      "many": "Pounds",
+      "hundredth": "Penny",
+      "hundredths": "Pence",
+      "grouping": "western"
+    }
+  },
+  "accountRenames": {
+    "1600": "Input VAT recoverable",
+    "2340": "Output VAT payable",
+    "6365": "Non-recoverable VAT expense",
+    "2350": "Corporation tax payable",
+    "6900": "Corporation tax expense"
+  },
+  "accounts": [],
+  "taxRates": [
+    {
+      "name": "VAT 20%",
+      "rate": 20,
+      "tag": "standard"
+    },
+    {
+      "name": "VAT 5%",
+      "rate": 5,
+      "tag": "reduced"
+    },
+    {
+      "name": "VAT Zero-rated",
+      "rate": 0,
+      "tag": "zero"
+    },
+    {
+      "name": "VAT Exempt",
+      "rate": 0,
+      "tag": "exempt"
+    }
+  ],
+  "businessTypes": [
+    {
+      "id": "proprietorship",
+      "label": "Sole trader",
+      "chart": "proprietorship"
+    },
+    {
+      "id": "partnership",
+      "label": "Partnership",
+      "chart": "partnership"
+    },
+    {
+      "id": "llp",
+      "label": "Limited liability partnership (LLP)",
+      "chart": "partnership",
+      "description": "Contribution, current and drawings accounts for two partners; rename them or add more partners in the chart of accounts.",
+      "accountRenames": {
+        "3100": "Partner A - contribution",
+        "3101": "Partner B - contribution"
+      }
+    },
+    {
+      "id": "company",
+      "label": "Private limited company (Ltd)",
+      "chart": "company"
+    },
+    {
+      "id": "public-company",
+      "label": "Public limited company (PLC)",
+      "chart": "company"
+    }
+  ],
+  "payroll": {
+    "ratesFrom": "April 2026",
+    "note": "For tax code 1257L on a week 1/month 1 basis and National Insurance category A: each pay is worked out on its own, not from the start of the tax year. Workplace pension is on qualifying earnings. Other tax codes, student loans and statutory pay are not included, and nothing is reported to HMRC.",
+    "components": [
+      {
+        "id": "basic",
+        "name": "Basic pay",
+        "kind": "earning",
+        "calculation": "fixed",
+        "isBasic": true,
+        "expenseAccount": "Wages and salaries",
+        "about": "The fixed pay each employee has. The other rules follow it."
+      },
+      {
+        "id": "gb-paye",
+        "name": "Income tax (PAYE)",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "taxable",
+          "per": "year",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 0
+            },
+            {
+              "from": 12570,
+              "percent": 20
+            },
+            {
+              "from": 50270,
+              "percent": 40
+            },
+            {
+              "from": 100000,
+              "percent": 60
+            },
+            {
+              "from": 125140,
+              "percent": 45
+            }
+          ]
+        },
+        "payableAccount": "PAYE and National Insurance payable",
+        "about": "Tax code 1257L: 20%, 40% and 45%, with the allowance going away from 100,000 a year."
+      },
+      {
+        "id": "gb-ni-employee",
+        "name": "National Insurance",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "year",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 0
+            },
+            {
+              "from": 12570,
+              "percent": 8
+            },
+            {
+              "from": 50270,
+              "percent": 2
+            }
+          ]
+        },
+        "payableAccount": "PAYE and National Insurance payable",
+        "about": "8% from 12,570 to 50,270 a year, 2% above."
+      },
+      {
+        "id": "gb-ni-employer",
+        "name": "National Insurance (employer)",
+        "kind": "employer_contribution",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "year",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 0
+            },
+            {
+              "from": 5000,
+              "percent": 15
+            }
+          ]
+        },
+        "expenseAccount": "Employer payroll taxes",
+        "payableAccount": "PAYE and National Insurance payable",
+        "about": "15% above 5,000 a year."
+      },
+      {
+        "id": "gb-pension-employee",
+        "name": "Workplace pension",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "year",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 0
+            },
+            {
+              "from": 6240,
+              "percent": 5
+            },
+            {
+              "from": 50270,
+              "percent": 0
+            }
+          ]
+        },
+        "payableAccount": "Workplace pension payable",
+        "about": "5% of earnings from 6,240 to 50,270 a year."
+      },
+      {
+        "id": "gb-pension-employer",
+        "name": "Workplace pension (employer)",
+        "kind": "employer_contribution",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "year",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 0
+            },
+            {
+              "from": 6240,
+              "percent": 3
+            },
+            {
+              "from": 50270,
+              "percent": 0
+            }
+          ]
+        },
+        "expenseAccount": "Pension/retirement contributions",
+        "payableAccount": "Workplace pension payable",
+        "about": "3% of earnings from 6,240 to 50,270 a year."
+      }
+    ],
+    "leaveTypes": [
+      {
+        "name": "Holiday",
+        "code": "HOL",
+        "daysAYear": 28,
+        "isMonthly": true,
+        "about": "5.6 weeks a year for a five-day week, bank holidays included."
+      }
+    ]
+  }
+}

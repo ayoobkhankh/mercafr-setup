@@ -1,0 +1,315 @@
+{
+  "schemaVersion": 1,
+  "id": "DE",
+  "version": 2,
+  "lastReviewed": "2026-12-29",
+  "label": "Germany",
+  "description": "VAT (USt) 19% standard, 7% reduced, zero-rated and exempt. January to December financial year.",
+  "settings": {
+    "currencyCode": "EUR",
+    "currencyName": "Euro",
+    "numberLocale": "en-IE",
+    "dateFormat": "dd.MM.yyyy",
+    "financialYearEnd": "12-31",
+    "taxIdLabel": "USt-IdNr."
+  },
+  "documents": {
+    "taxInvoiceTitle": "Invoice",
+    "taxCreditNoteTitle": "Credit Note",
+    "itemCodeLabel": null,
+    "regionLabel": "State",
+    "amountInWords": {
+      "one": "Euro",
+      "many": "Euros",
+      "hundredth": "Cent",
+      "hundredths": "Cents",
+      "grouping": "western"
+    }
+  },
+  "accountRenames": {
+    "1600": "Input VAT recoverable",
+    "2340": "Output VAT payable",
+    "6365": "Non-recoverable VAT expense"
+  },
+  "accounts": [],
+  "taxRates": [
+    {
+      "name": "VAT 19%",
+      "rate": 19,
+      "tag": "standard"
+    },
+    {
+      "name": "VAT 7%",
+      "rate": 7,
+      "tag": "reduced"
+    },
+    {
+      "name": "VAT Zero-rated",
+      "rate": 0,
+      "tag": "zero"
+    },
+    {
+      "name": "VAT Exempt",
+      "rate": 0,
+      "tag": "exempt"
+    }
+  ],
+  "businessTypes": [
+    {
+      "id": "proprietorship",
+      "label": "Sole proprietorship (Einzelunternehmen)",
+      "chart": "proprietorship"
+    },
+    {
+      "id": "partnership",
+      "label": "Civil law partnership (GbR)",
+      "chart": "partnership"
+    },
+    {
+      "id": "ohg",
+      "label": "General partnership (OHG)",
+      "chart": "partnership"
+    },
+    {
+      "id": "kg",
+      "label": "Limited partnership (KG)",
+      "chart": "partnership",
+      "description": "Capital, current and drawings accounts for one general and one limited partner; add more partners in the chart of accounts.",
+      "accountRenames": {
+        "3100": "Komplementär - capital",
+        "3101": "Kommanditist - capital",
+        "3120": "Komplementär - current account",
+        "3121": "Kommanditist - current account",
+        "3125": "Komplementär - drawings",
+        "3126": "Kommanditist - drawings"
+      }
+    },
+    {
+      "id": "company",
+      "label": "Limited company (GmbH)",
+      "chart": "company"
+    },
+    {
+      "id": "ug",
+      "label": "Entrepreneurial company (UG)",
+      "chart": "company"
+    },
+    {
+      "id": "ag",
+      "label": "Stock corporation (AG)",
+      "chart": "company"
+    }
+  ],
+  "payroll": {
+    "ratesFrom": "January 2027",
+    "note": "Wage tax, solidarity surcharge and church tax depend on each person's tax class, so enter them in the run. Change the health insurance to the rate of each person's fund. Long-term care is for a parent of one child: others pay more or less. Accident insurance and the pay-in for sick pay (U1, U2) are not included.",
+    "components": [
+      {
+        "id": "basic",
+        "name": "Basic salary",
+        "kind": "earning",
+        "calculation": "fixed",
+        "isBasic": true,
+        "expenseAccount": "Wages and salaries",
+        "about": "The fixed pay each employee has. The other rules follow it."
+      },
+      {
+        "id": "de-wage-tax",
+        "name": "Wage tax",
+        "kind": "deduction",
+        "calculation": "variable",
+        "payableAccount": "Wage tax payable",
+        "about": "Wage tax with solidarity surcharge and church tax, typed into each run."
+      },
+      {
+        "id": "de-pension-employee",
+        "name": "Pension insurance",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 9.3
+            },
+            {
+              "from": 8850,
+              "percent": 0
+            }
+          ]
+        },
+        "payableAccount": "Social security payable",
+        "about": "9.3% of gross, up to EUR 8,850 a month."
+      },
+      {
+        "id": "de-pension-employer",
+        "name": "Pension insurance (employer)",
+        "kind": "employer_contribution",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 9.3
+            },
+            {
+              "from": 8850,
+              "percent": 0
+            }
+          ]
+        },
+        "expenseAccount": "Pension/retirement contributions",
+        "payableAccount": "Social security payable",
+        "about": "9.3% of gross, up to EUR 8,850 a month."
+      },
+      {
+        "id": "de-unemployment-employee",
+        "name": "Unemployment insurance",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 1.3
+            },
+            {
+              "from": 8850,
+              "percent": 0
+            }
+          ]
+        },
+        "payableAccount": "Social security payable",
+        "about": "1.3% of gross, up to EUR 8,850 a month."
+      },
+      {
+        "id": "de-unemployment-employer",
+        "name": "Unemployment insurance (employer)",
+        "kind": "employer_contribution",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 1.3
+            },
+            {
+              "from": 8850,
+              "percent": 0
+            }
+          ]
+        },
+        "expenseAccount": "Employer payroll taxes",
+        "payableAccount": "Social security payable",
+        "about": "1.3% of gross, up to EUR 8,850 a month."
+      },
+      {
+        "id": "de-health-employee",
+        "name": "Health insurance",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 8.75
+            },
+            {
+              "from": 6375,
+              "percent": 0
+            }
+          ]
+        },
+        "payableAccount": "Social security payable",
+        "about": "7.3% and half the average extra rate of 2.9%, up to EUR 6,375 a month."
+      },
+      {
+        "id": "de-health-employer",
+        "name": "Health insurance (employer)",
+        "kind": "employer_contribution",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 8.75
+            },
+            {
+              "from": 6375,
+              "percent": 0
+            }
+          ]
+        },
+        "expenseAccount": "Employer payroll taxes",
+        "payableAccount": "Social security payable",
+        "about": "The same as the employee pays."
+      },
+      {
+        "id": "de-care-employee",
+        "name": "Long-term care insurance",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 1.8
+            },
+            {
+              "from": 6375,
+              "percent": 0
+            }
+          ]
+        },
+        "payableAccount": "Social security payable",
+        "about": "1.8% of gross, up to EUR 6,375 a month; 2.4% without children."
+      },
+      {
+        "id": "de-care-employer",
+        "name": "Long-term care insurance (employer)",
+        "kind": "employer_contribution",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 1.8
+            },
+            {
+              "from": 6375,
+              "percent": 0
+            }
+          ]
+        },
+        "expenseAccount": "Employer payroll taxes",
+        "payableAccount": "Social security payable",
+        "about": "1.8% of gross, up to EUR 6,375 a month."
+      }
+    ],
+    "leaveTypes": [
+      {
+        "name": "Annual leave",
+        "code": "AL",
+        "daysAYear": 20,
+        "isMonthly": true,
+        "about": "20 days for a five-day week."
+      }
+    ]
+  }
+}

@@ -1,0 +1,234 @@
+{
+  "schemaVersion": 1,
+  "id": "ZA",
+  "version": 2,
+  "lastReviewed": "2026-12-29",
+  "label": "South Africa",
+  "description": "VAT 15% standard, zero-rated and exempt. January to December financial year: change it in Settings if yours ends in another month.",
+  "settings": {
+    "currencyCode": "ZAR",
+    "currencyName": "South African Rand",
+    "numberLocale": "en-US",
+    "dateFormat": "yyyy/MM/dd",
+    "financialYearEnd": "12-31",
+    "taxIdLabel": "VAT No."
+  },
+  "documents": {
+    "taxInvoiceTitle": "Tax Invoice",
+    "taxCreditNoteTitle": "Credit Note",
+    "itemCodeLabel": null,
+    "regionLabel": "Province",
+    "amountInWords": {
+      "one": "Rand",
+      "many": "Rand",
+      "hundredth": "Cent",
+      "hundredths": "Cents",
+      "grouping": "western"
+    }
+  },
+  "accountRenames": {
+    "1600": "Input VAT recoverable",
+    "2340": "Output VAT payable",
+    "6365": "Non-recoverable VAT expense"
+  },
+  "accounts": [],
+  "taxRates": [
+    {
+      "name": "VAT 15%",
+      "rate": 15,
+      "tag": "standard"
+    },
+    {
+      "name": "VAT Zero-rated",
+      "rate": 0,
+      "tag": "zero"
+    },
+    {
+      "name": "VAT Exempt",
+      "rate": 0,
+      "tag": "exempt"
+    }
+  ],
+  "businessTypes": [
+    {
+      "id": "proprietorship",
+      "label": "Sole proprietorship",
+      "chart": "proprietorship"
+    },
+    {
+      "id": "partnership",
+      "label": "Partnership",
+      "chart": "partnership"
+    },
+    {
+      "id": "trust",
+      "label": "Trust",
+      "chart": "proprietorship",
+      "description": "Settled sum, distributions to beneficiaries and undistributed income.",
+      "accountRenames": {
+        "3100": "Settled sum",
+        "3120": "Distributions to beneficiaries",
+        "3130": "Undistributed income / prior years"
+      }
+    },
+    {
+      "id": "cc",
+      "label": "Close corporation (CC)",
+      "chart": "company",
+      "description": "Members' interest, retained earnings and distributions, for corporations registered before 2011.",
+      "accountRenames": {
+        "3100": "Members' interest",
+        "3145": "Distributions to members",
+        "2352": "Distributions payable"
+      }
+    },
+    {
+      "id": "company",
+      "label": "Private company ((Pty) Ltd)",
+      "chart": "company"
+    },
+    {
+      "id": "public-company",
+      "label": "Public company (Ltd)",
+      "chart": "company"
+    }
+  ],
+  "payroll": {
+    "ratesFrom": "March 2026",
+    "note": "The tax is for people below 65 without medical scheme credits. The skills levy is only for employers who pay more than R500,000 a year.",
+    "components": [
+      {
+        "id": "basic",
+        "name": "Basic salary",
+        "kind": "earning",
+        "calculation": "fixed",
+        "isBasic": true,
+        "expenseAccount": "Wages and salaries",
+        "about": "The fixed pay each employee has. The other rules follow it."
+      },
+      {
+        "id": "za-paye",
+        "name": "PAYE",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "taxable",
+          "per": "year",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 18
+            },
+            {
+              "from": 245100,
+              "percent": 26
+            },
+            {
+              "from": 383100,
+              "percent": 31
+            },
+            {
+              "from": 530200,
+              "percent": 36
+            },
+            {
+              "from": 695800,
+              "percent": 39
+            },
+            {
+              "from": 887000,
+              "percent": 41
+            },
+            {
+              "from": 1878600,
+              "percent": 45
+            }
+          ],
+          "relief": 17820
+        },
+        "payableAccount": "PAYE, UIF and SDL payable",
+        "about": "18% to 45% for the 2026/27 year, less the primary rebate of R17,820."
+      },
+      {
+        "id": "za-uif-employee",
+        "name": "UIF",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 1
+            },
+            {
+              "from": 17712,
+              "percent": 0
+            }
+          ]
+        },
+        "payableAccount": "PAYE, UIF and SDL payable",
+        "about": "1% of pay, up to R17,712 a month."
+      },
+      {
+        "id": "za-uif-employer",
+        "name": "UIF (employer)",
+        "kind": "employer_contribution",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 1
+            },
+            {
+              "from": 17712,
+              "percent": 0
+            }
+          ]
+        },
+        "expenseAccount": "Employer payroll taxes",
+        "payableAccount": "PAYE, UIF and SDL payable",
+        "about": "1% of pay, up to R17,712 a month."
+      },
+      {
+        "id": "za-sdl",
+        "name": "Skills development levy",
+        "kind": "employer_contribution",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 1
+            }
+          ]
+        },
+        "expenseAccount": "Employer payroll taxes",
+        "payableAccount": "PAYE, UIF and SDL payable",
+        "about": "1% of pay."
+      }
+    ],
+    "leaveTypes": [
+      {
+        "name": "Annual leave",
+        "code": "AL",
+        "daysAYear": 15,
+        "isMonthly": true,
+        "about": "15 working days (21 days in a row) a year."
+      },
+      {
+        "name": "Sick leave",
+        "code": "SL",
+        "daysAYear": 10,
+        "isMonthly": false,
+        "about": "30 days in three years for a five-day week."
+      }
+    ]
+  }
+}

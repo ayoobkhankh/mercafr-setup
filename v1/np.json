@@ -1,0 +1,188 @@
+{
+  "schemaVersion": 1,
+  "id": "NP",
+  "version": 1,
+  "lastReviewed": "2026-12-29",
+  "label": "Nepal",
+  "description": "VAT 13% standard, zero-rated and exempt. The financial year ends with Ashadh, here 16 July; change it in Settings when it ends a day earlier or later.",
+  "settings": {
+    "currencyCode": "NPR",
+    "currencyName": "Nepalese Rupee",
+    "numberLocale": "en-IN",
+    "dateFormat": "dd/MM/yyyy",
+    "financialYearEnd": "07-16",
+    "taxIdLabel": "PAN"
+  },
+  "documents": {
+    "taxInvoiceTitle": "Tax Invoice",
+    "taxCreditNoteTitle": "Tax Credit Note",
+    "itemCodeLabel": null,
+    "regionLabel": "Province",
+    "amountInWords": {
+      "one": "Rupee",
+      "many": "Rupees",
+      "hundredth": "Paisa",
+      "hundredths": "Paisa",
+      "grouping": "indian"
+    }
+  },
+  "accountRenames": {
+    "1600": "Input VAT recoverable",
+    "2340": "Output VAT payable",
+    "6365": "Non-recoverable VAT expense"
+  },
+  "accounts": [],
+  "taxRates": [
+    {
+      "name": "VAT 13%",
+      "rate": 13,
+      "tag": "standard"
+    },
+    {
+      "name": "VAT Zero-rated",
+      "rate": 0,
+      "tag": "zero"
+    },
+    {
+      "name": "VAT Exempt",
+      "rate": 0,
+      "tag": "exempt"
+    }
+  ],
+  "businessTypes": [
+    {
+      "id": "proprietorship",
+      "label": "Private firm (sole proprietorship)",
+      "chart": "proprietorship"
+    },
+    {
+      "id": "partnership",
+      "label": "Partnership firm",
+      "chart": "partnership"
+    },
+    {
+      "id": "company",
+      "label": "Private limited company (Pvt. Ltd.)",
+      "chart": "company"
+    },
+    {
+      "id": "public-company",
+      "label": "Public limited company (Ltd.)",
+      "chart": "company"
+    }
+  ],
+  "payroll": {
+    "ratesFrom": "July 2026",
+    "note": "For members of the Social Security Fund, who do not pay the 1% social security tax. What the employer pays into the fund is also income and a deduction up to a limit, which is left out here.",
+    "components": [
+      {
+        "id": "basic",
+        "name": "Basic",
+        "kind": "earning",
+        "calculation": "fixed",
+        "isBasic": true,
+        "expenseAccount": "Wages and salaries",
+        "about": "The fixed pay each employee has. The other rules follow it."
+      },
+      {
+        "id": "allowance",
+        "name": "Allowance",
+        "kind": "earning",
+        "calculation": "fixed",
+        "expenseAccount": "Wages and salaries",
+        "about": "A fixed amount for each employee."
+      },
+      {
+        "id": "np-ssf-employee",
+        "name": "Social Security Fund",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "basic",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 11
+            }
+          ]
+        },
+        "payableAccount": "Social Security Fund payable",
+        "about": "11% of basic.",
+        "outsideTax": true
+      },
+      {
+        "id": "np-ssf-employer",
+        "name": "Social Security Fund (employer)",
+        "kind": "employer_contribution",
+        "calculation": "bands",
+        "rules": {
+          "base": "basic",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 20
+            }
+          ]
+        },
+        "expenseAccount": "Pension/retirement contributions",
+        "payableAccount": "Social Security Fund payable",
+        "about": "20% of basic."
+      },
+      {
+        "id": "np-income-tax",
+        "name": "Income tax on salary",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "taxable",
+          "per": "year",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 0
+            },
+            {
+              "from": 1000000,
+              "percent": 10
+            },
+            {
+              "from": 1500000,
+              "percent": 20
+            },
+            {
+              "from": 2500000,
+              "percent": 27
+            },
+            {
+              "from": 4000000,
+              "percent": 29
+            }
+          ],
+          "rounding": "nearest"
+        },
+        "payableAccount": "Income tax on salaries payable",
+        "about": "The slabs of 2083/84: nothing up to 10 lakh a year, then 10%, 20%, 27% and 29%."
+      }
+    ],
+    "leaveTypes": [
+      {
+        "name": "Home leave",
+        "code": "HL",
+        "daysAYear": 18,
+        "isMonthly": true,
+        "about": "One day for every 20 days worked.",
+        "carryLimit": 90
+      },
+      {
+        "name": "Sick leave",
+        "code": "SL",
+        "daysAYear": 12,
+        "isMonthly": true,
+        "about": "12 days a year with full pay.",
+        "carryLimit": 45
+      }
+    ]
+  }
+}

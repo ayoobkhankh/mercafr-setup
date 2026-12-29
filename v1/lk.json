@@ -1,0 +1,210 @@
+{
+  "schemaVersion": 1,
+  "id": "LK",
+  "version": 1,
+  "lastReviewed": "2026-12-29",
+  "label": "Sri Lanka",
+  "description": "VAT 18% standard, zero-rated and exempt. April to March financial year. The social security levy (SSCL, 2.5%) is on turnover: add it under Masters → Taxes when you show it on invoices.",
+  "settings": {
+    "currencyCode": "LKR",
+    "currencyName": "Sri Lankan Rupee",
+    "numberLocale": "en-US",
+    "dateFormat": "dd/MM/yyyy",
+    "financialYearEnd": "03-31",
+    "taxIdLabel": "TIN"
+  },
+  "documents": {
+    "taxInvoiceTitle": "Tax Invoice",
+    "taxCreditNoteTitle": "Tax Credit Note",
+    "itemCodeLabel": null,
+    "regionLabel": "Province",
+    "amountInWords": {
+      "one": "Rupee",
+      "many": "Rupees",
+      "hundredth": "Cent",
+      "hundredths": "Cents",
+      "grouping": "western"
+    }
+  },
+  "accountRenames": {
+    "1600": "Input VAT recoverable",
+    "2340": "Output VAT payable",
+    "6365": "Non-recoverable VAT expense"
+  },
+  "accounts": [],
+  "taxRates": [
+    {
+      "name": "VAT 18%",
+      "rate": 18,
+      "tag": "standard"
+    },
+    {
+      "name": "VAT Zero-rated",
+      "rate": 0,
+      "tag": "zero"
+    },
+    {
+      "name": "VAT Exempt",
+      "rate": 0,
+      "tag": "exempt"
+    }
+  ],
+  "businessTypes": [
+    {
+      "id": "proprietorship",
+      "label": "Sole proprietorship",
+      "chart": "proprietorship"
+    },
+    {
+      "id": "partnership",
+      "label": "Partnership",
+      "chart": "partnership"
+    },
+    {
+      "id": "company",
+      "label": "Private limited company ((Pvt) Ltd)",
+      "chart": "company"
+    },
+    {
+      "id": "public-company",
+      "label": "Public limited company (PLC)",
+      "chart": "company"
+    }
+  ],
+  "payroll": {
+    "ratesFrom": "April 2025",
+    "note": "The tax is for people who have given their employer a declaration. Bonuses are taxed by another table.",
+    "components": [
+      {
+        "id": "basic",
+        "name": "Basic",
+        "kind": "earning",
+        "calculation": "fixed",
+        "isBasic": true,
+        "expenseAccount": "Wages and salaries",
+        "about": "The fixed pay each employee has. The other rules follow it."
+      },
+      {
+        "id": "allowance",
+        "name": "Allowance",
+        "kind": "earning",
+        "calculation": "fixed",
+        "expenseAccount": "Wages and salaries",
+        "about": "A fixed amount for each employee."
+      },
+      {
+        "id": "lk-epf-employee",
+        "name": "EPF",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 8
+            }
+          ]
+        },
+        "payableAccount": "EPF payable",
+        "about": "8% of total earnings."
+      },
+      {
+        "id": "lk-epf-employer",
+        "name": "EPF (employer)",
+        "kind": "employer_contribution",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 12
+            }
+          ]
+        },
+        "expenseAccount": "Pension/retirement contributions",
+        "payableAccount": "EPF payable",
+        "about": "12% of total earnings."
+      },
+      {
+        "id": "lk-etf-employer",
+        "name": "ETF (employer)",
+        "kind": "employer_contribution",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 3
+            }
+          ]
+        },
+        "expenseAccount": "Pension/retirement contributions",
+        "payableAccount": "ETF payable",
+        "about": "3% of total earnings."
+      },
+      {
+        "id": "lk-apit",
+        "name": "Income tax (APIT)",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "taxable",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 0
+            },
+            {
+              "from": 150000,
+              "percent": 6
+            },
+            {
+              "from": 233333.33,
+              "percent": 18
+            },
+            {
+              "from": 275000,
+              "percent": 24
+            },
+            {
+              "from": 316666.67,
+              "percent": 30
+            },
+            {
+              "from": 358333.33,
+              "percent": 36
+            }
+          ],
+          "rounding": "nearest"
+        },
+        "payableAccount": "APIT payable",
+        "about": "Nothing up to 150,000 a month, then 6%, 18%, 24%, 30% and 36%."
+      }
+    ],
+    "leaveTypes": [
+      {
+        "name": "Annual leave",
+        "code": "AL",
+        "daysAYear": 14,
+        "isMonthly": true,
+        "about": "14 days a year.",
+        "carryLimit": 0
+      },
+      {
+        "name": "Casual leave",
+        "code": "CL",
+        "daysAYear": 7,
+        "isMonthly": true,
+        "about": "7 days a year.",
+        "carryLimit": 0
+      }
+    ]
+  }
+}

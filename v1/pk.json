@@ -1,0 +1,235 @@
+{
+  "schemaVersion": 1,
+  "id": "PK",
+  "version": 2,
+  "lastReviewed": "2026-12-29",
+  "label": "Pakistan",
+  "description": "Sales tax on goods 18%, on services 16% and 15% by province, zero-rated and exempt. July to June financial year.",
+  "settings": {
+    "currencyCode": "PKR",
+    "currencyName": "Pakistani Rupee",
+    "numberLocale": "en-IN",
+    "dateFormat": "dd/MM/yyyy",
+    "financialYearEnd": "06-30",
+    "taxIdLabel": "STRN"
+  },
+  "documents": {
+    "taxInvoiceTitle": "Sales Tax Invoice",
+    "taxCreditNoteTitle": "Credit Note",
+    "itemCodeLabel": null,
+    "regionLabel": "Province",
+    "amountInWords": {
+      "one": "Rupee",
+      "many": "Rupees",
+      "hundredth": "Paisa",
+      "hundredths": "Paisa",
+      "grouping": "indian"
+    }
+  },
+  "accountRenames": {
+    "1600": "Input sales tax recoverable",
+    "2340": "Output sales tax payable",
+    "6365": "Non-recoverable sales tax expense"
+  },
+  "accounts": [],
+  "taxRates": [
+    {
+      "name": "Sales tax 18%",
+      "rate": 18,
+      "tag": "standard"
+    },
+    {
+      "name": "Services tax 16%",
+      "rate": 16,
+      "tag": "reduced"
+    },
+    {
+      "name": "Services tax 15%",
+      "rate": 15,
+      "tag": "reduced"
+    },
+    {
+      "name": "Sales tax Zero-rated",
+      "rate": 0,
+      "tag": "zero"
+    },
+    {
+      "name": "Sales tax Exempt",
+      "rate": 0,
+      "tag": "exempt"
+    }
+  ],
+  "businessTypes": [
+    {
+      "id": "proprietorship",
+      "label": "Sole proprietorship",
+      "chart": "proprietorship"
+    },
+    {
+      "id": "partnership",
+      "label": "Partnership firm (AOP)",
+      "chart": "partnership"
+    },
+    {
+      "id": "llp",
+      "label": "Limited liability partnership (LLP)",
+      "chart": "partnership",
+      "description": "Contribution, current and drawings accounts for two partners; rename them or add more partners in the chart of accounts.",
+      "accountRenames": {
+        "3100": "Partner A - contribution",
+        "3101": "Partner B - contribution"
+      }
+    },
+    {
+      "id": "single-member",
+      "label": "Single member company (SMC-Pvt Ltd)",
+      "chart": "company",
+      "description": "Share capital held by one person, reserves, retained earnings and dividends."
+    },
+    {
+      "id": "company",
+      "label": "Private limited company (Pvt Ltd)",
+      "chart": "company"
+    },
+    {
+      "id": "public-company",
+      "label": "Public limited company (Ltd)",
+      "chart": "company"
+    }
+  ],
+  "payroll": {
+    "ratesFrom": "July 2026",
+    "note": "Old age benefits follow the minimum wage, here the federal 40,700 a month; change the amounts for a province with another one. Provincial social security is not included.",
+    "components": [
+      {
+        "id": "basic",
+        "name": "Basic",
+        "kind": "earning",
+        "calculation": "fixed",
+        "isBasic": true,
+        "expenseAccount": "Wages and salaries",
+        "about": "The fixed pay each employee has. The other rules follow it."
+      },
+      {
+        "id": "house-rent",
+        "name": "House rent allowance",
+        "kind": "earning",
+        "calculation": "fixed",
+        "expenseAccount": "Wages and salaries",
+        "about": "A fixed amount for each employee."
+      },
+      {
+        "id": "pk-eobi-employee",
+        "name": "EOBI",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 0,
+              "amount": 407
+            }
+          ]
+        },
+        "payableAccount": "EOBI payable",
+        "about": "1% of the minimum wage: 407 a month."
+      },
+      {
+        "id": "pk-eobi-employer",
+        "name": "EOBI (employer)",
+        "kind": "employer_contribution",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 0,
+              "amount": 2035
+            }
+          ]
+        },
+        "expenseAccount": "Pension/retirement contributions",
+        "payableAccount": "EOBI payable",
+        "about": "5% of the minimum wage: 2,035 a month."
+      },
+      {
+        "id": "pk-income-tax",
+        "name": "Income tax on salary",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "taxable",
+          "per": "year",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 0
+            },
+            {
+              "from": 600000,
+              "percent": 1
+            },
+            {
+              "from": 1200000,
+              "percent": 11
+            },
+            {
+              "from": 2200000,
+              "percent": 20
+            },
+            {
+              "from": 3200000,
+              "percent": 25
+            },
+            {
+              "from": 4100000,
+              "percent": 29
+            },
+            {
+              "from": 5600000,
+              "percent": 32
+            },
+            {
+              "from": 7000000,
+              "percent": 35
+            }
+          ],
+          "rounding": "nearest"
+        },
+        "payableAccount": "Income tax on salaries payable",
+        "about": "The salaried slabs of 2026-27: nothing up to 600,000 a year, then 1% to 35%."
+      }
+    ],
+    "leaveTypes": [
+      {
+        "name": "Annual leave",
+        "code": "AL",
+        "daysAYear": 14,
+        "isMonthly": true,
+        "about": "14 days a year after one year of service.",
+        "carryLimit": 14
+      },
+      {
+        "name": "Casual leave",
+        "code": "CL",
+        "daysAYear": 10,
+        "isMonthly": false,
+        "about": "10 days a year with full pay.",
+        "carryLimit": 0
+      },
+      {
+        "name": "Sick leave",
+        "code": "SL",
+        "daysAYear": 16,
+        "isMonthly": false,
+        "about": "16 days a year with half pay in most provinces.",
+        "carryLimit": 0
+      }
+    ]
+  }
+}

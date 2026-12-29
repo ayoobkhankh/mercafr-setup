@@ -1,0 +1,228 @@
+{
+  "schemaVersion": 1,
+  "id": "OM",
+  "version": 1,
+  "lastReviewed": "2026-12-29",
+  "label": "Oman",
+  "description": "VAT 5% standard, zero-rated and exempt. January to December financial year.",
+  "settings": {
+    "currencyCode": "OMR",
+    "currencyName": "Omani Rial",
+    "numberLocale": "en-US",
+    "dateFormat": "dd/MM/yyyy",
+    "financialYearEnd": "12-31",
+    "taxIdLabel": "VATIN"
+  },
+  "documents": {
+    "taxInvoiceTitle": "Tax Invoice",
+    "taxCreditNoteTitle": "Tax Credit Note",
+    "itemCodeLabel": null,
+    "regionLabel": "Governorate",
+    "amountInWords": {
+      "one": "Rial",
+      "many": "Rials",
+      "hundredth": "Baisa",
+      "hundredths": "Baisa",
+      "grouping": "western"
+    }
+  },
+  "accountRenames": {
+    "1600": "Input VAT recoverable",
+    "2340": "Output VAT payable",
+    "6365": "Non-recoverable VAT expense"
+  },
+  "accounts": [],
+  "taxRates": [
+    {
+      "name": "VAT 5%",
+      "rate": 5,
+      "tag": "standard"
+    },
+    {
+      "name": "VAT Zero-rated",
+      "rate": 0,
+      "tag": "zero"
+    },
+    {
+      "name": "VAT Exempt",
+      "rate": 0,
+      "tag": "exempt"
+    }
+  ],
+  "businessTypes": [
+    {
+      "id": "proprietorship",
+      "label": "Sole proprietorship",
+      "chart": "proprietorship"
+    },
+    {
+      "id": "partnership",
+      "label": "General partnership",
+      "chart": "partnership"
+    },
+    {
+      "id": "single-person",
+      "label": "Single person company (SPC)",
+      "chart": "company"
+    },
+    {
+      "id": "company",
+      "label": "Limited liability company (LLC)",
+      "chart": "company"
+    },
+    {
+      "id": "joint-stock",
+      "label": "Closed joint stock company (SAOC)",
+      "chart": "company"
+    }
+  ],
+  "payroll": {
+    "ratesFrom": "July 2026",
+    "note": "The pension and job security rules are for Omani employees; the third employer rule is for everyone else, so put them on separate salary structures.",
+    "components": [
+      {
+        "id": "basic",
+        "name": "Basic",
+        "kind": "earning",
+        "calculation": "fixed",
+        "isBasic": true,
+        "expenseAccount": "Wages and salaries",
+        "about": "The fixed pay each employee has. The other rules follow it."
+      },
+      {
+        "id": "housing",
+        "name": "Housing allowance",
+        "kind": "earning",
+        "calculation": "fixed",
+        "expenseAccount": "Wages and salaries",
+        "about": "A fixed amount for each employee."
+      },
+      {
+        "id": "transport",
+        "name": "Transport allowance",
+        "kind": "earning",
+        "calculation": "fixed",
+        "expenseAccount": "Wages and salaries",
+        "about": "A fixed amount for each employee."
+      },
+      {
+        "id": "om-spf-employee",
+        "name": "Social protection (Omani employee)",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 7.5
+            },
+            {
+              "from": 3000,
+              "percent": 0
+            }
+          ]
+        },
+        "payableAccount": "Social protection payable",
+        "about": "7.5% of gross, up to OMR 3,000 a month."
+      },
+      {
+        "id": "om-job-employee",
+        "name": "Job security (Omani employee)",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 0.5
+            }
+          ]
+        },
+        "payableAccount": "Social protection payable",
+        "about": "0.5% of gross."
+      },
+      {
+        "id": "om-spf-employer",
+        "name": "Social protection (employer, Omani)",
+        "kind": "employer_contribution",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 12
+            },
+            {
+              "from": 3000,
+              "percent": 0
+            }
+          ]
+        },
+        "expenseAccount": "Pension/retirement contributions",
+        "payableAccount": "Social protection payable",
+        "about": "11% pension and 1% work injury, up to OMR 3,000 a month."
+      },
+      {
+        "id": "om-leave-employer",
+        "name": "Job security and leave (employer, Omani)",
+        "kind": "employer_contribution",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 2.5
+            }
+          ]
+        },
+        "expenseAccount": "Employer payroll taxes",
+        "payableAccount": "Social protection payable",
+        "about": "0.5% job security, 1% maternity and 1% sick leave."
+      },
+      {
+        "id": "om-other-employer",
+        "name": "Social protection (employer, not Omani)",
+        "kind": "employer_contribution",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 3
+            }
+          ]
+        },
+        "expenseAccount": "Employer payroll taxes",
+        "payableAccount": "Social protection payable",
+        "about": "1% work injury, 1% maternity and 1% sick leave."
+      }
+    ],
+    "leaveTypes": [
+      {
+        "name": "Annual leave",
+        "code": "AL",
+        "daysAYear": 30,
+        "isMonthly": true,
+        "about": "30 days a year after six months of service."
+      },
+      {
+        "name": "Sick leave",
+        "code": "SL",
+        "daysAYear": 21,
+        "isMonthly": false,
+        "about": "21 days with full pay; less after that.",
+        "carryLimit": 0
+      }
+    ]
+  }
+}

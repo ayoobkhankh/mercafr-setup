@@ -1,0 +1,199 @@
+{
+  "schemaVersion": 1,
+  "id": "SG",
+  "version": 2,
+  "lastReviewed": "2026-12-29",
+  "label": "Singapore",
+  "description": "GST 9%, zero-rated and exempt. January to December financial year.",
+  "settings": {
+    "currencyCode": "SGD",
+    "currencyName": "Singapore Dollar",
+    "numberLocale": "en-SG",
+    "dateFormat": "dd/MM/yyyy",
+    "financialYearEnd": "12-31",
+    "taxIdLabel": "GST Reg. No."
+  },
+  "documents": {
+    "taxInvoiceTitle": "Tax Invoice",
+    "taxCreditNoteTitle": "Credit Note",
+    "itemCodeLabel": null,
+    "regionLabel": "District",
+    "amountInWords": {
+      "one": "Dollar",
+      "many": "Dollars",
+      "hundredth": "Cent",
+      "hundredths": "Cents",
+      "grouping": "western"
+    }
+  },
+  "accountRenames": {
+    "1600": "Input GST recoverable",
+    "2340": "Output GST payable",
+    "6365": "Non-claimable GST expense"
+  },
+  "accounts": [],
+  "taxRates": [
+    {
+      "name": "GST 9%",
+      "rate": 9,
+      "tag": "standard"
+    },
+    {
+      "name": "GST Zero-rated",
+      "rate": 0,
+      "tag": "zero"
+    },
+    {
+      "name": "GST Exempt",
+      "rate": 0,
+      "tag": "exempt"
+    }
+  ],
+  "businessTypes": [
+    {
+      "id": "proprietorship",
+      "label": "Sole proprietorship",
+      "chart": "proprietorship"
+    },
+    {
+      "id": "partnership",
+      "label": "Partnership",
+      "chart": "partnership"
+    },
+    {
+      "id": "llp",
+      "label": "Limited liability partnership (LLP)",
+      "chart": "partnership",
+      "description": "Contribution, current and drawings accounts for two partners; rename them or add more partners in the chart of accounts.",
+      "accountRenames": {
+        "3100": "Partner A - contribution",
+        "3101": "Partner B - contribution"
+      }
+    },
+    {
+      "id": "company",
+      "label": "Private limited company (Pte Ltd)",
+      "chart": "company"
+    },
+    {
+      "id": "public-company",
+      "label": "Public limited company (Ltd)",
+      "chart": "company"
+    }
+  ],
+  "payroll": {
+    "ratesFrom": "January 2026",
+    "note": "For citizens and permanent residents from their third year who are 55 or younger; older people have lower rates, and foreigners none. Bonuses have a yearly limit of their own.",
+    "components": [
+      {
+        "id": "basic",
+        "name": "Basic",
+        "kind": "earning",
+        "calculation": "fixed",
+        "isBasic": true,
+        "expenseAccount": "Wages and salaries",
+        "about": "The fixed pay each employee has. The other rules follow it."
+      },
+      {
+        "id": "allowance",
+        "name": "Allowance",
+        "kind": "earning",
+        "calculation": "fixed",
+        "expenseAccount": "Wages and salaries",
+        "about": "A fixed amount for each employee."
+      },
+      {
+        "id": "sg-cpf-employee",
+        "name": "CPF",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 20
+            },
+            {
+              "from": 8000,
+              "percent": 0
+            }
+          ]
+        },
+        "payableAccount": "CPF payable",
+        "about": "20% of ordinary wages, up to SGD 8,000 a month."
+      },
+      {
+        "id": "sg-cpf-employer",
+        "name": "CPF (employer)",
+        "kind": "employer_contribution",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 17
+            },
+            {
+              "from": 8000,
+              "percent": 0
+            }
+          ]
+        },
+        "expenseAccount": "Pension/retirement contributions",
+        "payableAccount": "CPF payable",
+        "about": "17% of ordinary wages, up to SGD 8,000 a month."
+      },
+      {
+        "id": "sg-sdl",
+        "name": "Skills Development Levy",
+        "kind": "employer_contribution",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 0,
+              "amount": 2
+            },
+            {
+              "from": 800,
+              "percent": 0.25,
+              "amount": 2
+            },
+            {
+              "from": 4500,
+              "percent": 0,
+              "amount": 2
+            }
+          ]
+        },
+        "expenseAccount": "Employer payroll taxes",
+        "payableAccount": "CPF payable",
+        "about": "0.25% of wages: at least SGD 2 and at most SGD 11.25 a month."
+      }
+    ],
+    "leaveTypes": [
+      {
+        "name": "Annual leave",
+        "code": "AL",
+        "daysAYear": 7,
+        "isMonthly": true,
+        "about": "7 days in the first year, one more each year up to 14."
+      },
+      {
+        "name": "Sick leave",
+        "code": "SL",
+        "daysAYear": 14,
+        "isMonthly": false,
+        "about": "14 days a year without a hospital stay.",
+        "carryLimit": 0
+      }
+    ]
+  }
+}

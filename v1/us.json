@@ -1,0 +1,228 @@
+{
+  "schemaVersion": 1,
+  "id": "US",
+  "version": 2,
+  "lastReviewed": "2026-12-29",
+  "label": "United States",
+  "description": "No taxes are added, because sales tax depends on the state and city: add yours under Masters → Taxes. January to December financial year.",
+  "settings": {
+    "currencyCode": "USD",
+    "currencyName": "US Dollar",
+    "numberLocale": "en-US",
+    "dateFormat": "MM/dd/yyyy",
+    "financialYearEnd": "12-31",
+    "taxIdLabel": "EIN"
+  },
+  "documents": {
+    "taxInvoiceTitle": "Invoice",
+    "taxCreditNoteTitle": "Credit Memo",
+    "itemCodeLabel": null,
+    "regionLabel": "State",
+    "amountInWords": {
+      "one": "Dollar",
+      "many": "Dollars",
+      "hundredth": "Cent",
+      "hundredths": "Cents",
+      "grouping": "western"
+    }
+  },
+  "accountRenames": {
+    "2340": "Sales tax payable"
+  },
+  "accounts": [],
+  "taxRates": [],
+  "businessTypes": [
+    {
+      "id": "proprietorship",
+      "label": "Sole proprietorship",
+      "chart": "proprietorship"
+    },
+    {
+      "id": "partnership",
+      "label": "General partnership",
+      "chart": "partnership"
+    },
+    {
+      "id": "single-member-llc",
+      "label": "Single-member LLC",
+      "chart": "proprietorship",
+      "description": "One member: capital, distributions and accumulated profit.",
+      "accountRenames": {
+        "3100": "Member's capital",
+        "3120": "Member's distributions"
+      }
+    },
+    {
+      "id": "llc",
+      "label": "Limited liability company (LLC)",
+      "chart": "partnership",
+      "description": "Capital, undistributed profit and distributions for two members; rename them or add more members in the chart of accounts.",
+      "accountRenames": {
+        "3100": "Member A - capital",
+        "3101": "Member B - capital",
+        "3120": "Member A - current account",
+        "3121": "Member B - current account",
+        "3125": "Member A - distributions",
+        "3126": "Member B - distributions"
+      }
+    },
+    {
+      "id": "llp",
+      "label": "Limited liability partnership (LLP)",
+      "chart": "partnership",
+      "description": "Contribution, current and drawings accounts for two partners; rename them or add more partners in the chart of accounts.",
+      "accountRenames": {
+        "3100": "Partner A - contribution",
+        "3101": "Partner B - contribution"
+      }
+    },
+    {
+      "id": "company",
+      "label": "C corporation (Inc.)",
+      "chart": "company",
+      "description": "Common stock, additional paid-in capital, retained earnings and dividends.",
+      "accountRenames": {
+        "3100": "Common stock",
+        "3110": "Additional paid-in capital"
+      }
+    },
+    {
+      "id": "s-corporation",
+      "label": "S corporation (Inc.)",
+      "chart": "company",
+      "description": "Common stock, additional paid-in capital, retained earnings and shareholder distributions.",
+      "accountRenames": {
+        "3100": "Common stock",
+        "3110": "Additional paid-in capital",
+        "3145": "Shareholder distributions",
+        "2352": "Distributions payable"
+      }
+    }
+  ],
+  "payroll": {
+    "ratesFrom": "January 2027",
+    "note": "Federal and state income tax depend on each person's Form W-4 and state, so enter them in the run. Federal and state unemployment tax are not included. The yearly limit of Social Security is shared over the pay periods of the year.",
+    "components": [
+      {
+        "id": "basic",
+        "name": "Regular pay",
+        "kind": "earning",
+        "calculation": "fixed",
+        "isBasic": true,
+        "expenseAccount": "Wages and salaries",
+        "about": "The fixed pay each employee has. The other rules follow it."
+      },
+      {
+        "id": "us-federal-tax",
+        "name": "Federal income tax",
+        "kind": "deduction",
+        "calculation": "variable",
+        "payableAccount": "Federal payroll taxes payable",
+        "about": "Typed into each run."
+      },
+      {
+        "id": "us-state-tax",
+        "name": "State income tax",
+        "kind": "deduction",
+        "calculation": "variable",
+        "payableAccount": "State payroll taxes payable",
+        "about": "Typed into each run."
+      },
+      {
+        "id": "us-ss-employee",
+        "name": "Social Security",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "year",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 6.2
+            },
+            {
+              "from": 192300,
+              "percent": 0
+            }
+          ]
+        },
+        "payableAccount": "Federal payroll taxes payable",
+        "about": "6.2% of wages, up to 192,300 a year in 2027."
+      },
+      {
+        "id": "us-ss-employer",
+        "name": "Social Security (employer)",
+        "kind": "employer_contribution",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "year",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 6.2
+            },
+            {
+              "from": 192300,
+              "percent": 0
+            }
+          ]
+        },
+        "expenseAccount": "Employer payroll taxes",
+        "payableAccount": "Federal payroll taxes payable",
+        "about": "6.2% of wages, up to 192,300 a year in 2027."
+      },
+      {
+        "id": "us-medicare-employee",
+        "name": "Medicare",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "year",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 1.45
+            },
+            {
+              "from": 200000,
+              "percent": 2.35
+            }
+          ]
+        },
+        "payableAccount": "Federal payroll taxes payable",
+        "about": "1.45% of wages, and 0.9% more above 200,000 a year."
+      },
+      {
+        "id": "us-medicare-employer",
+        "name": "Medicare (employer)",
+        "kind": "employer_contribution",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 1.45
+            }
+          ]
+        },
+        "expenseAccount": "Employer payroll taxes",
+        "payableAccount": "Federal payroll taxes payable",
+        "about": "1.45% of wages."
+      }
+    ],
+    "leaveTypes": [
+      {
+        "name": "Paid time off",
+        "code": "PTO",
+        "daysAYear": 10,
+        "isMonthly": true,
+        "about": "The law sets none; ten days is usual in the first years."
+      }
+    ]
+  }
+}

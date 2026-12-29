@@ -1,0 +1,193 @@
+{
+  "schemaVersion": 1,
+  "id": "AU",
+  "version": 2,
+  "lastReviewed": "2026-12-29",
+  "label": "Australia",
+  "description": "GST 10%, GST-free and input-taxed supplies. July to June financial year.",
+  "settings": {
+    "currencyCode": "AUD",
+    "currencyName": "Australian Dollar",
+    "numberLocale": "en-AU",
+    "dateFormat": "dd/MM/yyyy",
+    "financialYearEnd": "06-30",
+    "taxIdLabel": "ABN"
+  },
+  "documents": {
+    "taxInvoiceTitle": "Tax Invoice",
+    "taxCreditNoteTitle": "Adjustment Note",
+    "itemCodeLabel": null,
+    "regionLabel": "State",
+    "amountInWords": {
+      "one": "Dollar",
+      "many": "Dollars",
+      "hundredth": "Cent",
+      "hundredths": "Cents",
+      "grouping": "western"
+    }
+  },
+  "accountRenames": {
+    "1600": "GST credits receivable",
+    "2340": "GST payable",
+    "6365": "Non-creditable GST expense"
+  },
+  "accounts": [],
+  "taxRates": [
+    {
+      "name": "GST 10%",
+      "rate": 10,
+      "tag": "standard"
+    },
+    {
+      "name": "GST-free",
+      "rate": 0,
+      "tag": "zero"
+    },
+    {
+      "name": "Input-taxed",
+      "rate": 0,
+      "tag": "exempt"
+    }
+  ],
+  "businessTypes": [
+    {
+      "id": "proprietorship",
+      "label": "Sole trader",
+      "chart": "proprietorship"
+    },
+    {
+      "id": "partnership",
+      "label": "Partnership",
+      "chart": "partnership"
+    },
+    {
+      "id": "trust",
+      "label": "Trust",
+      "chart": "proprietorship",
+      "description": "Settled sum, distributions to beneficiaries and undistributed income.",
+      "accountRenames": {
+        "3100": "Settled sum",
+        "3120": "Distributions to beneficiaries",
+        "3130": "Undistributed income / prior years"
+      }
+    },
+    {
+      "id": "company",
+      "label": "Private company (Pty Ltd)",
+      "chart": "company"
+    },
+    {
+      "id": "public-company",
+      "label": "Public company (Ltd)",
+      "chart": "company"
+    }
+  ],
+  "payroll": {
+    "ratesFrom": "July 2026",
+    "note": "The tax is for residents who claim the tax-free threshold, worked out for the year; the ATO's own tables can differ by a few dollars. Study loans and the low-income levy reduction are not included.",
+    "components": [
+      {
+        "id": "basic",
+        "name": "Ordinary pay",
+        "kind": "earning",
+        "calculation": "fixed",
+        "isBasic": true,
+        "expenseAccount": "Wages and salaries",
+        "about": "The fixed pay each employee has. The other rules follow it."
+      },
+      {
+        "id": "au-payg",
+        "name": "PAYG withholding",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "taxable",
+          "per": "year",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 0
+            },
+            {
+              "from": 18200,
+              "percent": 15
+            },
+            {
+              "from": 45000,
+              "percent": 30
+            },
+            {
+              "from": 135000,
+              "percent": 37
+            },
+            {
+              "from": 190000,
+              "percent": 45
+            }
+          ],
+          "rounding": "nearest"
+        },
+        "payableAccount": "PAYG withholding payable",
+        "about": "Resident rates of 2026-27: 15%, 30%, 37% and 45% above 18,200 a year."
+      },
+      {
+        "id": "au-medicare",
+        "name": "Medicare levy",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 2
+            }
+          ],
+          "rounding": "nearest"
+        },
+        "payableAccount": "PAYG withholding payable",
+        "about": "2% of pay. Take it off for people with a low income."
+      },
+      {
+        "id": "au-super",
+        "name": "Superannuation guarantee",
+        "kind": "employer_contribution",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "year",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 12
+            },
+            {
+              "from": 270830,
+              "percent": 0
+            }
+          ]
+        },
+        "expenseAccount": "Pension/retirement contributions",
+        "payableAccount": "Superannuation payable",
+        "about": "12% of ordinary time earnings, up to 270,830 a year."
+      }
+    ],
+    "leaveTypes": [
+      {
+        "name": "Annual leave",
+        "code": "AL",
+        "daysAYear": 20,
+        "isMonthly": true,
+        "about": "Four weeks a year."
+      },
+      {
+        "name": "Personal leave",
+        "code": "PL",
+        "daysAYear": 10,
+        "isMonthly": true,
+        "about": "Ten days a year for sickness and care."
+      }
+    ]
+  }
+}

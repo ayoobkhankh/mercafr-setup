@@ -1,0 +1,296 @@
+{
+  "schemaVersion": 1,
+  "id": "MY",
+  "version": 2,
+  "lastReviewed": "2026-12-29",
+  "label": "Malaysia",
+  "description": "Sales tax 10% and 5%, service tax 8% and 6%, on sales only: tax paid on purchases is part of their cost. January to December financial year.",
+  "settings": {
+    "currencyCode": "MYR",
+    "currencyName": "Malaysian Ringgit",
+    "numberLocale": "en-MY",
+    "dateFormat": "dd/MM/yyyy",
+    "financialYearEnd": "12-31",
+    "taxIdLabel": "SST No."
+  },
+  "documents": {
+    "taxInvoiceTitle": "Invoice",
+    "taxCreditNoteTitle": "Credit Note",
+    "itemCodeLabel": null,
+    "regionLabel": "State",
+    "amountInWords": {
+      "one": "Ringgit",
+      "many": "Ringgit",
+      "hundredth": "Sen",
+      "hundredths": "Sen",
+      "grouping": "western"
+    }
+  },
+  "accountRenames": {
+    "2340": "SST payable"
+  },
+  "accounts": [],
+  "taxRates": [
+    {
+      "name": "Service tax 8%",
+      "rate": 8,
+      "tag": "standard",
+      "salesOnly": true
+    },
+    {
+      "name": "Service tax 6%",
+      "rate": 6,
+      "tag": "reduced",
+      "salesOnly": true
+    },
+    {
+      "name": "Sales tax 10%",
+      "rate": 10,
+      "tag": "other",
+      "salesOnly": true
+    },
+    {
+      "name": "Sales tax 5%",
+      "rate": 5,
+      "tag": "other",
+      "salesOnly": true
+    },
+    {
+      "name": "SST Exempt",
+      "rate": 0,
+      "tag": "exempt",
+      "salesOnly": true
+    }
+  ],
+  "businessTypes": [
+    {
+      "id": "proprietorship",
+      "label": "Sole proprietorship (Enterprise)",
+      "chart": "proprietorship"
+    },
+    {
+      "id": "partnership",
+      "label": "Partnership",
+      "chart": "partnership"
+    },
+    {
+      "id": "llp",
+      "label": "Limited liability partnership (PLT)",
+      "chart": "partnership",
+      "description": "Contribution, current and drawings accounts for two partners; rename them or add more partners in the chart of accounts.",
+      "accountRenames": {
+        "3100": "Partner A - contribution",
+        "3101": "Partner B - contribution"
+      }
+    },
+    {
+      "id": "company",
+      "label": "Private limited company (Sdn Bhd)",
+      "chart": "company"
+    },
+    {
+      "id": "public-company",
+      "label": "Public limited company (Bhd)",
+      "chart": "company"
+    }
+  ],
+  "payroll": {
+    "ratesFrom": "June 2026",
+    "note": "The funds publish tables that go up in steps, so an amount can differ by a few sen. For Malaysians below 60; foreigners pay 2% to the EPF. Income tax (PCB) depends on each person, so enter it in the run.",
+    "components": [
+      {
+        "id": "basic",
+        "name": "Basic",
+        "kind": "earning",
+        "calculation": "fixed",
+        "isBasic": true,
+        "expenseAccount": "Wages and salaries",
+        "about": "The fixed pay each employee has. The other rules follow it."
+      },
+      {
+        "id": "allowance",
+        "name": "Allowance",
+        "kind": "earning",
+        "calculation": "fixed",
+        "expenseAccount": "Wages and salaries",
+        "about": "A fixed amount for each employee."
+      },
+      {
+        "id": "my-epf-employee",
+        "name": "EPF",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 11
+            }
+          ],
+          "rounding": "up"
+        },
+        "payableAccount": "EPF payable",
+        "about": "11% of wages."
+      },
+      {
+        "id": "my-epf-employer",
+        "name": "EPF (employer)",
+        "kind": "employer_contribution",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 13
+            }
+          ],
+          "rounding": "up",
+          "payUpTo": 5000
+        },
+        "expenseAccount": "Pension/retirement contributions",
+        "payableAccount": "EPF payable",
+        "about": "13% for those who earn up to MYR 5,000 a month."
+      },
+      {
+        "id": "my-epf-employer-high",
+        "name": "EPF (employer, above 5,000)",
+        "kind": "employer_contribution",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 12
+            }
+          ],
+          "rounding": "up",
+          "payOver": 5000
+        },
+        "expenseAccount": "Pension/retirement contributions",
+        "payableAccount": "EPF payable",
+        "about": "12% for those who earn more than MYR 5,000 a month."
+      },
+      {
+        "id": "my-socso-employee",
+        "name": "SOCSO",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 0.5
+            },
+            {
+              "from": 6000,
+              "percent": 0
+            }
+          ]
+        },
+        "payableAccount": "SOCSO payable",
+        "about": "0.5% of wages, up to MYR 6,000 a month."
+      },
+      {
+        "id": "my-socso-employer",
+        "name": "SOCSO (employer)",
+        "kind": "employer_contribution",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 1.75
+            },
+            {
+              "from": 6000,
+              "percent": 0
+            }
+          ]
+        },
+        "expenseAccount": "Employer payroll taxes",
+        "payableAccount": "SOCSO payable",
+        "about": "1.75% of wages, up to MYR 6,000 a month."
+      },
+      {
+        "id": "my-eis-employee",
+        "name": "Employment insurance",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 0.2
+            },
+            {
+              "from": 6000,
+              "percent": 0
+            }
+          ]
+        },
+        "payableAccount": "SOCSO payable",
+        "about": "0.2% of wages, up to MYR 6,000 a month."
+      },
+      {
+        "id": "my-eis-employer",
+        "name": "Employment insurance (employer)",
+        "kind": "employer_contribution",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 0.2
+            },
+            {
+              "from": 6000,
+              "percent": 0
+            }
+          ]
+        },
+        "expenseAccount": "Employer payroll taxes",
+        "payableAccount": "SOCSO payable",
+        "about": "0.2% of wages, up to MYR 6,000 a month."
+      },
+      {
+        "id": "my-pcb",
+        "name": "Income tax (PCB)",
+        "kind": "deduction",
+        "calculation": "variable",
+        "payableAccount": "PCB payable",
+        "about": "Typed into each run."
+      }
+    ],
+    "leaveTypes": [
+      {
+        "name": "Annual leave",
+        "code": "AL",
+        "daysAYear": 8,
+        "isMonthly": true,
+        "about": "8 days in the first two years, 12 up to five years, then 16."
+      },
+      {
+        "name": "Sick leave",
+        "code": "SL",
+        "daysAYear": 14,
+        "isMonthly": false,
+        "about": "14 days in the first two years, 18 up to five years, then 22.",
+        "carryLimit": 0
+      }
+    ]
+  }
+}
