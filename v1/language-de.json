@@ -4140,7 +4140,16 @@
   "1 year": "1 Jahr",
   "1 month": "1 Monat",
   "This pays more than you owe. Not applied yet: {list}. Open the bill to apply it first.": "Damit zahlen Sie mehr, als Sie schulden. Noch nicht zugeordnet: {list}. Öffnen Sie die Rechnung, um es zuerst zuzuordnen.",
-  "This supplier's debit notes and payments that aren't set off against a bill yet, on the first of their bills": "Belastungsanzeigen und Zahlungen dieses Lieferanten, die noch keiner Rechnung zugeordnet sind, bei seiner ersten Rechnung"
+  "This supplier's debit notes and payments that aren't set off against a bill yet, on the first of their bills": "Belastungsanzeigen und Zahlungen dieses Lieferanten, die noch keiner Rechnung zugeordnet sind, bei seiner ersten Rechnung",
+  "Clay": "Ton",
+  "Clay Dark": "Ton dunkel",
+  "Sand": "Sand",
+  "Sand Dark": "Sand dunkel",
+  "Sage": "Salbei",
+  "Sage Dark": "Salbei dunkel",
+  "Slate": "Schiefer",
+  "Slate Dark": "Schiefer dunkel",
+  "Rosé Pine Dark": "Rosé Pine dunkel"
  },
  "guides": {
   "bank": "Der Abgleich mit dem Kontoauszug beweist, dass in Ihren Büchern nichts fehlt und nichts doppelt ist.\n\n## Den Auszug importieren\n\n1. Laden Sie ihn bei Ihrer Bank als CSV oder Excel herunter.\n2. Wählen Sie unter [Auszüge importieren](#reconcile-bank) das Bankkonto und die Datei. Der letzte Tag und der Endsaldo werden aus der Datei gelesen, wenn sie eine Saldospalte hat; vergleichen Sie sie mit dem Auszug, oder tragen Sie sie ein.\n3. Der Import gelingt nur, wenn die Zeilen zusammen diesen Saldo ergeben.\n\n### Zeilen direkt von der Bank\n\nUnter **⋯** verbindet **Bankanbindung** einen Dienst, der SimpleFIN spricht. Sie melden sich dort an, verbinden dort Ihre Bank und fügen hier das Setup-Token ein, das Sie bekommen. Dann wählen Sie, welches Konto zu welchem Bankkonto gehört, und **Von der Bank abrufen** holt alles bis gestern. Die App kann die Zeilen nur lesen, kein Geld bewegen. Nicht jede Bank und jedes Land ist so erreichbar; eine Auszugsdatei geht immer.\n\n## Die Zeilen zuordnen\n\nUnter [Abstimmen](#bank-reconciliation) braucht jede Bankzeile ihre Buchung in Ihren Büchern.\n\n- **Automatisch zuordnen** verbindet die Zeilen, deren Betrag und Datum passen.\n- Für eine Zeile, die nicht in Ihren Büchern steht, wählen Sie **Rechnung bezahlen** oder **Neue Buchung**; gebucht und zugeordnet wird in einem Schritt.\n- **Letzte Zuordnung aufheben** gibt die Zeile zurück, wenn eine Zuordnung falsch war. Ältere stehen unter **Zugeordnet**: Rechtsklick, dann **Zuordnung aufheben**. Eine für die Zeile gebuchte Buchung bleibt in Ihren Büchern.\n- **Regeln** füllen Zeilen aus, die jeden Monat wiederkommen, etwa Miete und Bankgebühren, nach den Wörtern darin.\n\n## Ein Konto in einer anderen Währung\n\n[Bankkonten](#bank-accounts), die Übersicht und das Bankbuch zeigen, was darauf ist, in seiner eigenen Währung, damit Sie es mit der Bank vergleichen können. Im Bankbuch wechselt **Anzeigen in** zur Währung Ihrer Bücher.\n\n## Die Differenz\n\nDie Bankabstimmung in den [Berichten](#reports) erklärt den Unterschied zwischen dem Saldo der Bank und Ihrem: noch nicht eingelöste Schecks und Einzahlungen, die unterwegs sind. Einen alten Posten darauf sollten Sie sich ansehen.\n",
