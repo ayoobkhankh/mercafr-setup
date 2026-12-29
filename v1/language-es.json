@@ -4176,7 +4176,14 @@
   "Assets bought": "Activos comprados",
   "Assets sold": "Activos vendidos",
   "Balance brought forward": "Saldo anterior",
-  "Change in {name}": "Variación de {name}"
+  "Change in {name}": "Variación de {name}",
+  "FY {years}": "Ejercicio {years}",
+  "Own salary": "Salario propio",
+  "System": "Sistema",
+  "Has no salary on that date": "No tiene salario en esa fecha",
+  "Does not have this component": "No tiene este componente",
+  "Payroll is posted up to {date}": "La nómina está contabilizada hasta el {date}",
+  "Already has a later salary, from {date}": "Ya tiene un salario posterior, desde el {date}"
  },
  "guides": {
   "bank": "Conciliar el extracto del banco demuestra que en sus libros no falta nada y que nada está dos veces.\n\n## Importar el extracto\n\n1. Descárguelo de su banco en CSV o Excel.\n2. En [Importar extractos](#reconcile-bank), elija la cuenta bancaria y el archivo. El último día y el saldo final se leen del archivo cuando tiene una columna de saldo; compárelos con el extracto, o escríbalos.\n3. La importación solo funciona si las líneas suman ese saldo.\n\n### Líneas directas del banco\n\nEn **⋯**, **Conexión bancaria** conecta un servicio que habla SimpleFIN. Usted se registra allí, conecta allí su banco y pega el código de configuración que le dan. Después elige qué cuenta corresponde a cada cuenta bancaria, y **Obtener del banco** trae todo hasta ayer. La aplicación solo puede leer las líneas, no mover dinero. No todos los bancos o países están disponibles así; un archivo de extracto siempre funciona.\n\n## Conciliar las líneas\n\nEn [Conciliar](#bank-reconciliation), cada línea del banco necesita su asiento en sus libros.\n\n- **Conciliación automática** une las líneas cuyo importe y fecha coinciden.\n- Para una línea que no está en sus libros, elija **Pagar factura** o **Nuevo asiento**, y se contabiliza y se concilia en un solo paso.\n- **Deshacer la última conciliación** devuelve la línea cuando la conciliación era incorrecta. Las anteriores están en **Conciliado**: clic derecho y **Desconciliar**. Un asiento contabilizado para la línea se queda en sus libros.\n- **Reglas** rellenan las líneas que vuelven cada mes, como el alquiler y las comisiones, según las palabras que contienen.\n\n## Una cuenta en otra moneda\n\n[Cuentas bancarias](#bank-accounts), el panel y el Libro de bancos muestran lo que hay en ella en su propia moneda, para que pueda compararlo con el banco. En el Libro de bancos, **Mostrar en** cambia a la moneda de sus libros.\n\n## La diferencia\n\nLa conciliación bancaria de los [Informes](#reports) explica la diferencia entre el saldo del banco y el suyo: cheques aún no cobrados e ingresos en camino. Conviene revisar cualquier partida antigua que aparezca en ella.\n",
