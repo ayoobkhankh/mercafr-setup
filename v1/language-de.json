@@ -1250,7 +1250,7 @@
   "Paid": "Bezahlt",
   "Paid ({paidCount})": "Bezahlt ({paidCount})",
   "Paid days": "Bezahlte Tage",
-  "Paid from": "Bezahlt von",
+  "Paid from": "Bezahlt über",
   "Paid from *": "Bezahlt von *",
   "Paid leave": "Bez. Urlaub",
   "Paid on": "Bezahlt am",
@@ -2872,7 +2872,7 @@
   "Preview receipt": "Quittungsvorschau",
   "Preview voucher": "Belegvorschau",
   "Receipt no.": "Quittung Nr.",
-  "Received by": "Empfangen von",
+  "Received by": "Empfangen durch",
   "Transfer voucher": "Umbuchungsbeleg",
   "Voucher no.": "Beleg Nr.",
   "API key removed": "API-Schlüssel entfernt",
@@ -4249,7 +4249,10 @@
   "Cancelled|document": "Storniert",
   "Paid|document": "Bezahlt",
   "Overdue|document": "Überfällig",
-  "Posted|document": "Gebucht"
+  "Posted|document": "Gebucht",
+  "Receipt|paper": "Quittung",
+  "Order no.|sales": "Auftragsnr.",
+  "From|party": "Von"
  },
  "messages": {
   " (and {1} more rows)": " (und {1} weitere Zeilen)",

@@ -4249,7 +4249,10 @@
   "Cancelled|document": "Anulada",
   "Paid|document": "Pagada",
   "Overdue|document": "Vencida",
-  "Posted|document": "Contabilizada"
+  "Posted|document": "Contabilizada",
+  "Receipt|paper": "Recibo",
+  "Order no.|sales": "N.º de pedido",
+  "From|party": "De"
  },
  "messages": {
   " (and {1} more rows)": " (y {1} filas más)",
