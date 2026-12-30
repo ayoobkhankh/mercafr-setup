@@ -7,7 +7,6 @@
   " Pick a bank line to match it by hand.": " Elija una línea del banco para conciliarla a mano.",
   " The closest gross the percents allow is {gross}.": " El bruto más cercano que permiten los porcentajes es {gross}.",
   " per asset": " por activo",
-  " · by {user}": " · por {user}",
   " · corrects ": " · corrige ",
   " · {onAccount} on account": " · {onAccount} a cuenta",
   " · {value} more than the line": " · {value} más que la línea",
@@ -1189,7 +1188,6 @@
   "Open items": "Partidas abiertas",
   "Open list": "Abrir lista",
   "Open {documentPlural}": "Abiertas: {documentPlural}",
-  "Open {originalFilename}": "Abrir {originalFilename}",
   "Opened in your PDF app. Print it from there.": "Abierto en su aplicación de PDF. Imprímalo desde allí.",
   "Opening": "Inicio",
   "Opening Balances": "Saldos iniciales",
@@ -2009,7 +2007,6 @@
   "· Difference {value}": "· Diferencia {value}",
   "· Entered": "· Ingresado",
   "· Selected": "· Elegido",
-  "· from {accountName}": "· de {accountName}",
   "Adjustment Note": "Nota de ajuste",
   "Amount in words": "Importe en letras",
   "Authorized signature": "Firma autorizada",
@@ -4224,7 +4221,9 @@
   "Order no.|sales": "N.º de pedido",
   "From|party": "De",
   "Asset from {name}": "Activo de {name}",
-  "Prepayment to {name}": "Gasto anticipado a {name}"
+  "Prepayment to {name}": "Gasto anticipado a {name}",
+  "Size": "Tamaño",
+  "Added": "Añadido"
  },
  "messages": {
   " (and {1} more rows)": " (y {1} filas más)",

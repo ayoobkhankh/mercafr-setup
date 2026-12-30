@@ -7,7 +7,6 @@
   " Pick a bank line to match it by hand.": " Wählen Sie eine Bankzeile, um sie von Hand zuzuordnen.",
   " The closest gross the percents allow is {gross}.": " Der nächstliegende Bruttobetrag, den die Prozentsätze erlauben, ist {gross}.",
   " per asset": " je Anlagegut",
-  " · by {user}": " · von {user}",
   " · corrects ": " · korrigiert ",
   " · {onAccount} on account": " · {onAccount} als Anzahlung",
   " · {value} more than the line": " · {value} mehr als die Zeile",
@@ -1189,7 +1188,6 @@
   "Open items": "Offene Posten",
   "Open list": "Liste öffnen",
   "Open {documentPlural}": "Offene {documentPlural}",
-  "Open {originalFilename}": "{originalFilename} öffnen",
   "Opened in your PDF app. Print it from there.": "In Ihrer PDF-App geöffnet. Drucken Sie von dort.",
   "Opening": "Anfang",
   "Opening Balances": "Eröffnungssalden",
@@ -2009,7 +2007,6 @@
   "· Difference {value}": "· Differenz {value}",
   "· Entered": "· Eingegeben",
   "· Selected": "· Ausgewählt",
-  "· from {accountName}": "· von {accountName}",
   "Adjustment Note": "Berichtigungsbeleg",
   "Amount in words": "Betrag in Worten",
   "Authorized signature": "Unterschrift",
@@ -4224,7 +4221,9 @@
   "Order no.|sales": "Auftragsnr.",
   "From|party": "Von",
   "Asset from {name}": "Anlagegut von {name}",
-  "Prepayment to {name}": "Vorauszahlung an {name}"
+  "Prepayment to {name}": "Vorauszahlung an {name}",
+  "Size": "Größe",
+  "Added": "Hinzugefügt"
  },
  "messages": {
   " (and {1} more rows)": " (und {1} weitere Zeilen)",
