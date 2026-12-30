@@ -4228,7 +4228,8 @@
   "{number} from {target}": "{number} de {target}",
   "{number} to {target}": "{number} a {target}",
   "· Exchange gain {amount}": "· Ganancia por tipo de cambio {amount}",
-  "· Exchange loss {amount}": "· Pérdida por tipo de cambio {amount}"
+  "· Exchange loss {amount}": "· Pérdida por tipo de cambio {amount}",
+  "Approved": "Aprobado"
  },
  "messages": {
   " (and {1} more rows)": " (y {1} filas más)",

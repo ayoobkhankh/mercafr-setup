@@ -4228,7 +4228,8 @@
   "{number} from {target}": "{number} von {target}",
   "{number} to {target}": "{number} auf {target}",
   "· Exchange gain {amount}": "· Kursgewinn {amount}",
-  "· Exchange loss {amount}": "· Kursverlust {amount}"
+  "· Exchange loss {amount}": "· Kursverlust {amount}",
+  "Approved": "Freigegeben"
  },
  "messages": {
   " (and {1} more rows)": " (und {1} weitere Zeilen)",
