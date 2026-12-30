@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "id": "IE",
-  "version": 2,
-  "lastReviewed": "2026-12-29",
+  "version": 3,
+  "lastReviewed": "2026-12-30",
   "label": "Ireland",
   "description": "VAT 23% standard, 13.5% and 9% reduced, zero-rated and exempt. January to December financial year.",
   "settings": {
@@ -89,8 +89,8 @@
     }
   ],
   "payroll": {
-    "ratesFrom": "October 2026",
-    "note": "Income tax depends on each person's Revenue notification, so enter it in the run. PRSI is class A; the lower employer rate for small earnings is not included.",
+    "ratesFrom": "January 2027",
+    "note": "Income tax depends on each person's Revenue notification, so enter it in the run. PRSI is class A and goes up by 0.15% in October 2027; the lower employer rate for small earnings is not included.",
     "components": [
       {
         "id": "basic",
@@ -165,7 +165,7 @@
               "percent": 2
             },
             {
-              "from": 28700,
+              "from": 30300,
               "percent": 3
             },
             {

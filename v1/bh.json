@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "id": "BH",
-  "version": 1,
-  "lastReviewed": "2026-12-29",
+  "version": 2,
+  "lastReviewed": "2026-12-30",
   "label": "Bahrain",
   "description": "VAT 10% standard, zero-rated and exempt. January to December financial year.",
   "settings": {
@@ -72,8 +72,8 @@
     }
   ],
   "payroll": {
-    "ratesFrom": "January 2026",
-    "note": "Bahraini and other employees have different rates, so put them on separate salary structures. The pension share of the employer goes up by one percent each January until 2028. The monthly end of service contribution is 4.2% in the first three years and 8.4% after them.",
+    "ratesFrom": "January 2027",
+    "note": "Bahraini and other employees have different rates, so put them on separate salary structures. The pension share of the employer goes up by one percent once more, in January 2028. The monthly end of service contribution is 4.2% in the first three years and 8.4% after them.",
     "components": [
       {
         "id": "basic",
@@ -133,7 +133,7 @@
           "bands": [
             {
               "from": 0,
-              "percent": 18
+              "percent": 19
             },
             {
               "from": 4000,
@@ -143,7 +143,7 @@
         },
         "expenseAccount": "Pension/retirement contributions",
         "payableAccount": "Social insurance payable",
-        "about": "18% of the insured wage in 2026, up to BHD 4,000 a month."
+        "about": "19% of the insured wage in 2027, up to BHD 4,000 a month."
       },
       {
         "id": "bh-sio-employee-other",
