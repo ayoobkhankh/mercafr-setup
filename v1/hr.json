@@ -1,0 +1,628 @@
+{
+  "schemaVersion": 1,
+  "id": "HR",
+  "version": 1,
+  "lastReviewed": "2026-12-30",
+  "label": "Croatia",
+  "description": "VAT (PDV) 25% standard, 13% and 5% reduced, 0% and exempt. eRačun and fiscalisation are not included yet.",
+  "settings": {
+    "currencyCode": "EUR",
+    "currencyName": "Euro",
+    "numberLocale": "hr-HR",
+    "currencyStyle": "symbol",
+    "dateFormat": "dd.MM.yyyy",
+    "financialYearEnd": "12-31",
+    "taxIdLabel": "OIB",
+    "salesTaxName": "PDV",
+    "paperSize": "a4",
+    "weeklyOff": [
+      0,
+      6
+    ]
+  },
+  "labels": {
+    "phoneCode": "+385",
+    "registration": "MBS",
+    "accountNumber": "IBAN",
+    "regions": [
+      "Bjelovarsko-bilogorska",
+      "Brodsko-posavska",
+      "Dubrovačko-neretvanska",
+      "Grad Zagreb",
+      "Istarska",
+      "Karlovačka",
+      "Koprivničko-križevačka",
+      "Krapinsko-zagorska",
+      "Ličko-senjska",
+      "Međimurska",
+      "Osječko-baranjska",
+      "Požeško-slavonska",
+      "Primorsko-goranska",
+      "Šibensko-kninska",
+      "Sisačko-moslavačka",
+      "Splitsko-dalmatinska",
+      "Varaždinska",
+      "Virovitičko-podravska",
+      "Vukovarsko-srijemska",
+      "Zadarska",
+      "Zagrebačka"
+    ]
+  },
+  "documents": {
+    "taxInvoiceTitle": "Invoice",
+    "taxCreditNoteTitle": "Credit Note",
+    "itemCodeLabel": null,
+    "regionLabel": "County",
+    "amountInWords": {
+      "one": "Euro",
+      "many": "Euros",
+      "hundredth": "Cent",
+      "hundredths": "Cents",
+      "grouping": "western"
+    }
+  },
+  "accountRenames": {
+    "1600": "Input VAT (PDV) recoverable",
+    "2340": "Output VAT (PDV) payable",
+    "6365": "Non-recoverable VAT (PDV) expense"
+  },
+  "accounts": [
+    {
+      "code": "3151",
+      "name": "Legal reserves (Zakonske rezerve)",
+      "nature": "Equity",
+      "group": "Equity",
+      "subGroup": "Reserves",
+      "onlyFor": [
+        "company"
+      ]
+    },
+    {
+      "code": "1545",
+      "name": "KEKS Pay, Aircash and other wallets",
+      "nature": "Assets",
+      "group": "Current assets",
+      "subGroup": "Cash and cash equivalents"
+    },
+    {
+      "code": "2135",
+      "name": "Holiday pay provision",
+      "nature": "Liabilities",
+      "group": "Non-current liabilities",
+      "subGroup": "Provisions"
+    },
+    {
+      "code": "6125",
+      "name": "Holiday pay expense",
+      "nature": "Expenses",
+      "group": "Operating expenses",
+      "subGroup": "Salaries and employee benefits"
+    }
+  ],
+  "accountNumbers": [
+    {
+      "id": "hr",
+      "label": "Kontni plan za poduzetnike",
+      "digits": 4,
+      "numbers": {
+        "Accounts Payable": "220",
+        "Accounts Receivable": "120",
+        "Accrued expenses": "224",
+        "Accumulated amortisation - Software": "019",
+        "Accumulated depreciation - Buildings": "029",
+        "Accumulated depreciation - Computer equipment": "039",
+        "Accumulated depreciation - Furniture and fittings": "039",
+        "Accumulated depreciation - Leasehold improvements": "029",
+        "Accumulated depreciation - Machinery and equipment": "039",
+        "Accumulated depreciation - Motor vehicles": "039",
+        "Accumulated depreciation - Moulds, dies and tools": "039",
+        "Accumulated depreciation - Office equipment": "039",
+        "Accumulated depreciation - ROU asset": "029",
+        "Accumulated depreciation - Rental equipment": "039",
+        "Accumulated general fund": "940",
+        "Advances for coming events": "190",
+        "Advances for projects": "190",
+        "Advances to airlines and hotels": "190",
+        "Advances to drivers": "130",
+        "Advances to subcontractors": "190",
+        "Advertising": "415",
+        "Amortisation - Software": "430",
+        "App store and payment fees": "415",
+        "Assets held for sale": "030",
+        "Bad debts expense": "481",
+        "Bank charges": "465",
+        "Booking site commission": "415",
+        "Building insurance": "464",
+        "Buildings": "023",
+        "Cash at bank": "100",
+        "Cash on hand": "102",
+        "Cleaning and security": "412",
+        "Cleaning materials and supplies": "400",
+        "Client money held": "100",
+        "Closing inventory (for cost of sales)": "710",
+        "Commission to stylists and trainers": "415",
+        "Computer consumables/peripherals": "401",
+        "Computer equipment": "031",
+        "Consumables and loose tools": "404",
+        "Contract labour (non-direct)": "416",
+        "Cost of goods sold": "710",
+        "Credit card payable": "239",
+        "Current portion of long-term loan": "252",
+        "Current year income/(loss)": "950",
+        "Current year profit/(loss)": "950",
+        "Current year surplus/(deficit)": "950",
+        "Customer deposits / unearned revenue": "225",
+        "Customer entertainment": "418",
+        "Customers' security deposits": "225",
+        "Customs and import duties": "710",
+        "Cybersecurity": "416",
+        "Deferred income - non-current": "295",
+        "Deferred tax asset": "081",
+        "Deferred tax liability": "260",
+        "Delivery / shipping income": "751",
+        "Delivery and distribution (outbound)": "410",
+        "Delivery app commission": "415",
+        "Deposits paid (utilities/rent etc.)": "074",
+        "Depreciation - Buildings": "431",
+        "Depreciation - Computer equipment": "431",
+        "Depreciation - Factory": "431",
+        "Depreciation - Furniture and fittings": "431",
+        "Depreciation - Leasehold improvements": "431",
+        "Depreciation - Machinery and equipment": "431",
+        "Depreciation - Motor vehicles": "431",
+        "Depreciation - Office equipment": "431",
+        "Depreciation - ROU asset": "431",
+        "Depreciation - Rental equipment": "431",
+        "Designated funds": "924",
+        "Digital marketing": "415",
+        "Direct labour": "420",
+        "Discounts given": "760",
+        "Distributions payable to beneficiaries": "239",
+        "Distributions to beneficiaries": "940",
+        "Dividends and refunds to members": "940",
+        "Dividends declared": "940",
+        "Dividends payable": "239",
+        "Dividends payable to members": "239",
+        "Donations": "786",
+        "Drivers' allowances and trip expenses": "460",
+        "Drivers' wages": "420",
+        "Education and welfare fund": "924",
+        "Employee benefits": "461",
+        "Employee leave payable": "230",
+        "Employee/owner advances receivable": "130",
+        "Employer payroll taxes": "423",
+        "Endowment fund": "924",
+        "Evaporation and dip losses": "483",
+        "Events and trade shows": "415",
+        "Expired medicines": "483",
+        "Export incentives and duty refunds": "786",
+        "Facility insurance": "464",
+        "Factory power and fuel": "406",
+        "Factory rent": "414",
+        "Factory repairs and maintenance": "412",
+        "Factory supervision and indirect labour": "420",
+        "Farm labour": "420",
+        "Foreign exchange gain/(loss)": "772",
+        "Founding capital": "900",
+        "Freight and carriage inwards": "710",
+        "Fuel": "406",
+        "Fundraising costs": "415",
+        "Fundraising income": "785",
+        "Further contributions": "900",
+        "Gain/(loss) on disposal of assets": "781",
+        "General reserve": "924",
+        "Goodwill": "013",
+        "Grants and donations given": "466",
+        "Grants received": "786",
+        "Grants received in advance": "225",
+        "Head office account": "239",
+        "Head office charges": "416",
+        "Hire of tools and equipment": "414",
+        "Hired vehicles": "414",
+        "Holiday pay expense": "461",
+        "Holiday pay provision": "280",
+        "Hosting and cloud services": "416",
+        "IT support and maintenance": "412",
+        "Impairment - PPE/intangibles": "441",
+        "Impairment - receivables": "445",
+        "Import duty and clearing advances": "190",
+        "Income tax expense": "803",
+        "Income tax payable": "243",
+        "Input tax receivable": "140",
+        "Insurance - general": "464",
+        "Intangible assets - Software": "012",
+        "Interest expense": "473",
+        "Interest income - bank": "771",
+        "Interest income - other": "771",
+        "Interest payable": "232",
+        "Interest receivable": "128",
+        "Internet and telephone": "410",
+        "Inventory - Finished goods": "630",
+        "Inventory - Goods for resale": "660",
+        "Inventory - Materials and supplies": "310",
+        "Inventory - Raw materials": "310",
+        "Inventory - Stores and spare parts": "310",
+        "Inventory adjustments / shrinkage": "483",
+        "Inventory write-down / obsolescence": "446",
+        "Investment property": "023",
+        "Job work charges": "411",
+        "KEKS Pay, Aircash and other wallets": "1009",
+        "Kitchen gas and fuel": "406",
+        "Kitchen gas and supplies": "400",
+        "Kitchen wastage and staff meals": "483",
+        "Land": "020",
+        "Laundry and linen": "412",
+        "Laundry and towels": "412",
+        "Lease liability - current": "253",
+        "Lease liability - non-current": "253",
+        "Leasehold improvements": "023",
+        "Legal reserves (Zakonske rezerve)": "920",
+        "Letting agents' fees": "415",
+        "Licences and permits": "467",
+        "Loan fees and charges": "473",
+        "Loan receivable - long term": "065",
+        "Long-term deposits": "074",
+        "Long-term investments": "064",
+        "Long-term loan": "252",
+        "Machinery and equipment": "030",
+        "Marketing materials and printing": "415",
+        "Marketplace fees": "415",
+        "Materials at site": "310",
+        "Materials with job workers": "310",
+        "Meals and entertainment": "418",
+        "Members' entrance fees": "910",
+        "Members' share capital": "900",
+        "Membership fees": "785",
+        "Merchant/processing fees": "465",
+        "Motor vehicle expenses": "406",
+        "Motor vehicles": "032",
+        "Moulds, dies and tools": "030",
+        "Non-creditable tax expense": "467",
+        "Office equipment": "031",
+        "Office furniture and fittings": "031",
+        "Office supplies": "401",
+        "Opening inventory (for cost of sales)": "710",
+        "Other comprehensive income": "930",
+        "Other income - Government grants": "786",
+        "Other income - Insurance recoveries": "785",
+        "Other income - Rebates": "785",
+        "Other income - Rental income": "756",
+        "Other non-current assets": "065",
+        "Other payables": "239",
+        "Other receivables": "128",
+        "Other taxes payable": "249",
+        "Other taxes receivable": "149",
+        "Output tax payable": "240",
+        "Owner's capital": "900",
+        "Owner's drawings": "900",
+        "Owner's income tax paid": "900",
+        "Packaging (direct)": "710",
+        "Parking and tolls": "406",
+        "Partner A - capital": "900",
+        "Partner A - current account": "239",
+        "Partner A - drawings": "900",
+        "Partner B - capital": "900",
+        "Partner B - current account": "239",
+        "Partner B - drawings": "900",
+        "Payable to head office": "239",
+        "Payment processor clearing (Stripe/PayPal etc.)": "1009",
+        "Payroll taxes payable": "242",
+        "Pension/retirement contributions": "423",
+        "Petty cash": "102",
+        "Plant and equipment hire": "414",
+        "Postage and courier": "410",
+        "Premiums held for insurers": "100",
+        "Prepaid expenses": "190",
+        "Printing and stationery": "401",
+        "Product development": "402",
+        "Products used in treatments": "400",
+        "Professional fees - accounting": "416",
+        "Professional fees - consulting": "416",
+        "Professional fees - legal": "416",
+        "Professional indemnity insurance": "464",
+        "Profits sent to head office": "940",
+        "Promotions and samples": "415",
+        "Property rates / municipal charges": "467",
+        "Property repairs and maintenance": "412",
+        "Property taxes and ground rent": "467",
+        "Prototyping and testing": "402",
+        "Provisions - current": "285",
+        "Provisions - non-current": "285",
+        "Pump maintenance and calibration": "412",
+        "Purchase returns and allowances": "710",
+        "Purchases - inventory/stock": "710",
+        "R&D contractors": "402",
+        "R&D tools and materials": "402",
+        "Raw materials consumed": "400",
+        "Recruitment expenses": "416",
+        "Related party loan payable": "239",
+        "Rent - office/shop": "414",
+        "Rental equipment": "030",
+        "Repairs and maintenance": "412",
+        "Repairs of machines and equipment": "412",
+        "Repairs of rental equipment": "412",
+        "Research expenses": "402",
+        "Restricted funds": "924",
+        "Retained earnings": "940",
+        "Retained earnings / prior years": "940",
+        "Retained surplus": "940",
+        "Returns handling": "410",
+        "Right-of-use asset - Premises": "023",
+        "Room supplies and amenities": "400",
+        "Royalties and licence fees on production": "468",
+        "Sales - Commissions / fees": "751",
+        "Sales - Products": "760",
+        "Sales - Services": "751",
+        "Sales commissions": "415",
+        "Sales returns and allowances": "760",
+        "Sales software / CRM": "416",
+        "Scrap and by-product sales": "760",
+        "Security deposits": "074",
+        "Share capital": "900",
+        "Share premium": "910",
+        "Shift cash differences": "489",
+        "Shipping to customers": "410",
+        "Short-term investments": "114",
+        "Short-term loan": "215",
+        "Site staff wages": "420",
+        "Site transport and fuel": "406",
+        "Site wages": "420",
+        "Small tools and equipment (expensed)": "404",
+        "Software subscriptions": "416",
+        "Staff training and development": "461",
+        "Staff transport and accommodation": "460",
+        "Staff welfare": "462",
+        "Statutory reserve fund": "920",
+        "Student deposits": "225",
+        "Sub-agents' commission": "415",
+        "Subcontractors / job costs": "411",
+        "Subscriptions and memberships": "466",
+        "Sundry expenses": "489",
+        "Suspense / clearing (credit)": "128",
+        "Suspense / clearing (debit)": "128",
+        "Takeaway packaging and disposables": "710",
+        "Teaching materials": "400",
+        "Tenants' deposits": "225",
+        "Tender deposits and bid bonds": "074",
+        "Till differences": "489",
+        "Tips and service charge payable to staff": "230",
+        "Tips payable to staff": "230",
+        "Tolls and road permits": "406",
+        "Travel and accommodation": "460",
+        "Trust capital": "900",
+        "Trust reserves": "924",
+        "Tyres": "406",
+        "Undeposited funds": "1009",
+        "Undistributed income": "940",
+        "Undistributed profit / prior years": "940",
+        "Unrealised gain/(loss) on investments": "776",
+        "Utilities - electricity": "406",
+        "Utilities - gas": "406",
+        "Utilities - water": "406",
+        "Utilities of common areas": "406",
+        "Van running costs": "406",
+        "Vehicle insurance and licences": "464",
+        "Vehicle repairs and servicing": "412",
+        "Venue hire": "414",
+        "Visiting doctors' fees": "416",
+        "Wages and salaries": "420",
+        "Wages payable": "230",
+        "Warehouse handling and labour": "416",
+        "Warehouse rent and storage": "414",
+        "Waste disposal": "412",
+        "Website hosting and domains": "416",
+        "Withholding payable (contractors)": "241",
+        "Work in progress": "600"
+      }
+    }
+  ],
+  "taxRates": [
+    {
+      "name": "PDV 25%",
+      "rate": 25,
+      "tag": "standard"
+    },
+    {
+      "name": "PDV 13%",
+      "rate": 13,
+      "tag": "reduced"
+    },
+    {
+      "name": "PDV 5%",
+      "rate": 5,
+      "tag": "reduced"
+    },
+    {
+      "name": "PDV 0%",
+      "rate": 0,
+      "tag": "zero"
+    },
+    {
+      "name": "PDV Exempt",
+      "rate": 0,
+      "tag": "exempt"
+    }
+  ],
+  "legalForms": [
+    {
+      "id": "proprietorship",
+      "label": "Craft or sole trader (Obrt)",
+      "chart": "proprietorship"
+    },
+    {
+      "id": "partnership",
+      "label": "General partnership (j.t.d.)",
+      "chart": "partnership"
+    },
+    {
+      "id": "kd",
+      "label": "Limited partnership (k.d.)",
+      "chart": "partnership"
+    },
+    {
+      "id": "company",
+      "label": "Limited liability company (d.o.o.)",
+      "chart": "company"
+    },
+    {
+      "id": "jdoo",
+      "label": "Simple limited liability company (j.d.o.o.)",
+      "chart": "company"
+    },
+    {
+      "id": "dd",
+      "label": "Joint stock company (d.d.)",
+      "chart": "company"
+    },
+    {
+      "id": "cooperative",
+      "label": "Cooperative (Zadruga)",
+      "chart": "cooperative"
+    },
+    {
+      "id": "nonprofit",
+      "label": "Association or foundation (Udruga / Zaklada)",
+      "chart": "nonprofit"
+    },
+    {
+      "id": "branch",
+      "label": "Branch of a foreign company (Podružnica)",
+      "chart": "branch"
+    }
+  ],
+  "payroll": {
+    "ratesFrom": "January 2027",
+    "note": "The tax rates are set by each town: here 20% and 30%. Zagreb and others have higher ones, so change them to yours. The allowance is the basic one of EUR 600; children and dependants raise it. Employees below 30 pay less, so lower the tax in the run.",
+    "leaveTypes": [
+      {
+        "name": "Annual leave",
+        "code": "AL",
+        "daysAYear": 20,
+        "isMonthly": true,
+        "about": "At least four weeks a year."
+      }
+    ],
+    "components": [
+      {
+        "id": "basic",
+        "name": "Basic salary",
+        "kind": "earning",
+        "calculation": "fixed",
+        "isBasic": true,
+        "expenseAccount": "Wages and salaries",
+        "about": "The fixed pay each employee has. The other rules follow it."
+      },
+      {
+        "id": "allowance",
+        "name": "Allowances",
+        "kind": "earning",
+        "calculation": "fixed",
+        "expenseAccount": "Wages and salaries",
+        "about": "A fixed amount for each employee, taxed as pay. Book untaxed payments, such as meals up to the limit, as expenses."
+      },
+      {
+        "id": "hr-pension-1",
+        "name": "Pension, first pillar",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 0
+            },
+            {
+              "from": 300,
+              "percent": 15
+            },
+            {
+              "from": 700,
+              "percent": 22.5
+            },
+            {
+              "from": 1300,
+              "percent": 15
+            },
+            {
+              "from": 12996,
+              "percent": 0
+            }
+          ]
+        },
+        "payableAccount": "Pension payable",
+        "about": "15% of gross, up to EUR 12,996 a month, less the relief for pay below EUR 1,300.",
+        "outsideTax": true
+      },
+      {
+        "id": "hr-pension-2",
+        "name": "Pension, second pillar",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 5
+            },
+            {
+              "from": 12996,
+              "percent": 0
+            }
+          ]
+        },
+        "payableAccount": "Pension payable",
+        "about": "5% of gross, up to EUR 12,996 a month.",
+        "outsideTax": true
+      },
+      {
+        "id": "hr-tax",
+        "name": "Income tax",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "taxable",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 0
+            },
+            {
+              "from": 600,
+              "percent": 20
+            },
+            {
+              "from": 5600,
+              "percent": 30
+            }
+          ]
+        },
+        "payableAccount": "Wage tax payable",
+        "about": "20% after EUR 600 a month and 30% on what is above EUR 5,000 of that."
+      },
+      {
+        "id": "hr-health",
+        "name": "Health insurance (employer)",
+        "kind": "employer_contribution",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 16.5
+            }
+          ]
+        },
+        "expenseAccount": "Employer payroll taxes",
+        "payableAccount": "Health insurance payable",
+        "about": "16.5% of gross."
+      }
+    ]
+  }
+}

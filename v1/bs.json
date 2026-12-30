@@ -1,0 +1,210 @@
+{
+  "schemaVersion": 1,
+  "id": "BS",
+  "version": 1,
+  "lastReviewed": "2026-12-30",
+  "label": "Bahamas",
+  "description": "VAT 10% standard, 5% on some food and medical goods, zero-rated and exempt. The business licence fee is not included.",
+  "settings": {
+    "currencyCode": "BSD",
+    "currencyName": "Bahamian Dollar",
+    "numberLocale": "en-BS",
+    "currencyStyle": "symbol",
+    "dateFormat": "dd/MM/yyyy",
+    "financialYearEnd": "12-31",
+    "taxIdLabel": "TIN",
+    "salesTaxName": "VAT",
+    "paperSize": "letter",
+    "weeklyOff": [
+      0,
+      6
+    ]
+  },
+  "labels": {
+    "phoneCode": "+1",
+    "registration": "Business licence No.",
+    "regions": [
+      "Abaco",
+      "Acklins",
+      "Andros",
+      "Berry Islands",
+      "Bimini",
+      "Cat Island",
+      "Crooked Island",
+      "Eleuthera",
+      "Exuma",
+      "Grand Bahama",
+      "Inagua",
+      "Long Island",
+      "Mayaguana",
+      "New Providence",
+      "Ragged Island",
+      "Rum Cay",
+      "San Salvador"
+    ]
+  },
+  "documents": {
+    "taxInvoiceTitle": "Tax Invoice",
+    "taxCreditNoteTitle": "Credit Note",
+    "itemCodeLabel": null,
+    "regionLabel": "Island",
+    "amountInWords": {
+      "one": "Dollar",
+      "many": "Dollars",
+      "hundredth": "Cent",
+      "hundredths": "Cents",
+      "grouping": "western"
+    }
+  },
+  "accountRenames": {
+    "1600": "Input VAT recoverable",
+    "2340": "Output VAT payable",
+    "6365": "Non-recoverable VAT expense"
+  },
+  "accounts": [],
+  "taxRates": [
+    {
+      "name": "VAT 10%",
+      "rate": 10,
+      "tag": "standard"
+    },
+    {
+      "name": "VAT 5%",
+      "rate": 5,
+      "tag": "reduced"
+    },
+    {
+      "name": "VAT Zero-rated",
+      "rate": 0,
+      "tag": "zero"
+    },
+    {
+      "name": "VAT Exempt",
+      "rate": 0,
+      "tag": "exempt"
+    }
+  ],
+  "legalForms": [
+    {
+      "id": "proprietorship",
+      "label": "Sole proprietorship",
+      "chart": "proprietorship"
+    },
+    {
+      "id": "partnership",
+      "label": "Partnership",
+      "chart": "partnership"
+    },
+    {
+      "id": "company",
+      "label": "Company limited by shares (Ltd)",
+      "chart": "company"
+    },
+    {
+      "id": "ibc",
+      "label": "International business company (IBC)",
+      "chart": "company"
+    },
+    {
+      "id": "cooperative",
+      "label": "Co-operative society or credit union",
+      "chart": "cooperative"
+    },
+    {
+      "id": "nonprofit",
+      "label": "Non-profit organisation",
+      "chart": "nonprofit"
+    },
+    {
+      "id": "trust",
+      "label": "Trust",
+      "chart": "trust",
+      "description": "Settled sum, distributions to beneficiaries and undistributed income.",
+      "accountRenames": {
+        "3100": "Settled sum"
+      }
+    },
+    {
+      "id": "branch",
+      "label": "Foreign company",
+      "chart": "branch"
+    }
+  ],
+  "payroll": {
+    "ratesFrom": "July 2026",
+    "note": "There is no income tax. The ceiling of the NIB (BSD 830 a week) goes up every second July.",
+    "leaveTypes": [
+      {
+        "name": "Annual leave",
+        "code": "AL",
+        "daysAYear": 14,
+        "isMonthly": true,
+        "about": "Two weeks a year, three after seven years."
+      }
+    ],
+    "components": [
+      {
+        "id": "basic",
+        "name": "Basic salary",
+        "kind": "earning",
+        "calculation": "fixed",
+        "isBasic": true,
+        "expenseAccount": "Wages and salaries",
+        "about": "The fixed pay each employee has. The other rules follow it."
+      },
+      {
+        "id": "allowance",
+        "name": "Allowances and gratuity",
+        "kind": "earning",
+        "calculation": "fixed",
+        "expenseAccount": "Wages and salaries",
+        "about": "A fixed amount for each employee."
+      },
+      {
+        "id": "bs-nib-employee",
+        "name": "National insurance (NIB)",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "year",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 4.65
+            },
+            {
+              "from": 43160,
+              "percent": 0
+            }
+          ]
+        },
+        "payableAccount": "NIB payable",
+        "about": "4.65% of gross, up to BSD 830 a week."
+      },
+      {
+        "id": "bs-nib-employer",
+        "name": "National insurance (NIB) (employer)",
+        "kind": "employer_contribution",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "year",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 6.65
+            },
+            {
+              "from": 43160,
+              "percent": 0
+            }
+          ]
+        },
+        "expenseAccount": "Pension/retirement contributions",
+        "payableAccount": "NIB payable",
+        "about": "6.65% of gross, up to BSD 830 a week."
+      }
+    ]
+  }
+}

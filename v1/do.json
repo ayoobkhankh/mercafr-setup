@@ -1,0 +1,375 @@
+{
+  "schemaVersion": 1,
+  "id": "DO",
+  "version": 1,
+  "lastReviewed": "2026-12-30",
+  "label": "Dominican Republic",
+  "description": "ITBIS 18% standard, 16% on some foods, 0% on exports and exempt. The legal tip of 10%, NCF numbers and e-CF invoicing are not included yet.",
+  "settings": {
+    "currencyCode": "DOP",
+    "currencyName": "Dominican Peso",
+    "numberLocale": "es-DO",
+    "currencyStyle": "symbol",
+    "dateFormat": "dd/MM/yyyy",
+    "financialYearEnd": "12-31",
+    "taxIdLabel": "RNC",
+    "salesTaxName": "ITBIS",
+    "paperSize": "letter",
+    "weeklyOff": [
+      0,
+      6
+    ]
+  },
+  "labels": {
+    "phoneCode": "+1",
+    "registration": "Registro mercantil",
+    "accountNumber": "IBAN / account No.",
+    "regions": [
+      "Azua",
+      "Bahoruco",
+      "Barahona",
+      "Dajabón",
+      "Distrito Nacional",
+      "Duarte",
+      "El Seibo",
+      "Elías Piña",
+      "Espaillat",
+      "Hato Mayor",
+      "Hermanas Mirabal",
+      "Independencia",
+      "La Altagracia",
+      "La Romana",
+      "La Vega",
+      "María Trinidad Sánchez",
+      "Monseñor Nouel",
+      "Monte Cristi",
+      "Monte Plata",
+      "Pedernales",
+      "Peravia",
+      "Puerto Plata",
+      "Samaná",
+      "San Cristóbal",
+      "San José de Ocoa",
+      "San Juan",
+      "San Pedro de Macorís",
+      "Sánchez Ramírez",
+      "Santiago",
+      "Santiago Rodríguez",
+      "Santo Domingo",
+      "Valverde"
+    ]
+  },
+  "documents": {
+    "taxInvoiceTitle": "Tax Credit Invoice",
+    "taxCreditNoteTitle": "Credit Note",
+    "itemCodeLabel": null,
+    "regionLabel": "Province",
+    "amountInWords": {
+      "one": "Peso",
+      "many": "Pesos",
+      "hundredth": "Centavo",
+      "hundredths": "Centavos",
+      "grouping": "western"
+    }
+  },
+  "accountRenames": {
+    "1600": "Input ITBIS recoverable",
+    "2340": "Output ITBIS payable",
+    "6365": "Non-recoverable ITBIS expense"
+  },
+  "accounts": [
+    {
+      "code": "3151",
+      "name": "Legal reserve (Reserva legal)",
+      "nature": "Equity",
+      "group": "Equity",
+      "subGroup": "Reserves",
+      "onlyFor": [
+        "company"
+      ]
+    },
+    {
+      "code": "2135",
+      "name": "Christmas salary and severance provision",
+      "nature": "Liabilities",
+      "group": "Non-current liabilities",
+      "subGroup": "Provisions"
+    },
+    {
+      "code": "6125",
+      "name": "Christmas salary and severance expense",
+      "nature": "Expenses",
+      "group": "Operating expenses",
+      "subGroup": "Salaries and employee benefits"
+    }
+  ],
+  "taxRates": [
+    {
+      "name": "ITBIS 18%",
+      "rate": 18,
+      "tag": "standard"
+    },
+    {
+      "name": "ITBIS 16%",
+      "rate": 16,
+      "tag": "reduced"
+    },
+    {
+      "name": "ITBIS 0%",
+      "rate": 0,
+      "tag": "zero"
+    },
+    {
+      "name": "ITBIS Exempt",
+      "rate": 0,
+      "tag": "exempt"
+    }
+  ],
+  "legalForms": [
+    {
+      "id": "proprietorship",
+      "label": "Individual with a business (Persona física)",
+      "chart": "proprietorship"
+    },
+    {
+      "id": "eirl",
+      "label": "Individual limited enterprise (E.I.R.L.)",
+      "chart": "proprietorship"
+    },
+    {
+      "id": "partnership",
+      "label": "General partnership (Sociedad en nombre colectivo)",
+      "chart": "partnership"
+    },
+    {
+      "id": "company",
+      "label": "Limited liability company (S.R.L.)",
+      "chart": "company"
+    },
+    {
+      "id": "sas",
+      "label": "Simplified corporation (S.A.S.)",
+      "chart": "company"
+    },
+    {
+      "id": "sa",
+      "label": "Corporation (S.A.)",
+      "chart": "company"
+    },
+    {
+      "id": "cooperative",
+      "label": "Cooperative (Cooperativa)",
+      "chart": "cooperative"
+    },
+    {
+      "id": "nonprofit",
+      "label": "Association or foundation (Asociación / Fundación)",
+      "chart": "nonprofit"
+    },
+    {
+      "id": "branch",
+      "label": "Branch of a foreign company (Sucursal)",
+      "chart": "branch"
+    }
+  ],
+  "payroll": {
+    "ratesFrom": "January 2027",
+    "note": "The ceilings are those from February 2026 (minimum wage of DOP 23,223 for the TSS) and change with it. The work risk insurance is 1.1% to 1.3% by the risk: here 1.2%. The Christmas salary is free of tax.",
+    "leaveTypes": [
+      {
+        "name": "Annual leave",
+        "code": "AL",
+        "daysAYear": 14,
+        "isMonthly": true,
+        "about": "14 working days a year, 18 after five years."
+      }
+    ],
+    "components": [
+      {
+        "id": "basic",
+        "name": "Basic salary",
+        "kind": "earning",
+        "calculation": "fixed",
+        "isBasic": true,
+        "expenseAccount": "Wages and salaries",
+        "about": "The fixed pay each employee has. The other rules follow it."
+      },
+      {
+        "id": "allowance",
+        "name": "Allowances",
+        "kind": "earning",
+        "calculation": "fixed",
+        "expenseAccount": "Wages and salaries",
+        "about": "A fixed amount for each employee."
+      },
+      {
+        "id": "do-afp-employee",
+        "name": "Pension (AFP)",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 2.87
+            },
+            {
+              "from": 464460,
+              "percent": 0
+            }
+          ]
+        },
+        "payableAccount": "TSS payable",
+        "about": "2.87% of gross, up to DOP 464,460 a month.",
+        "outsideTax": true
+      },
+      {
+        "id": "do-sfs-employee",
+        "name": "Family health insurance (SFS)",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 3.04
+            },
+            {
+              "from": 232230,
+              "percent": 0
+            }
+          ]
+        },
+        "payableAccount": "TSS payable",
+        "about": "3.04% of gross, up to DOP 232,230 a month.",
+        "outsideTax": true
+      },
+      {
+        "id": "do-isr",
+        "name": "Income tax (ISR)",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "taxable",
+          "per": "year",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 0
+            },
+            {
+              "from": 480000,
+              "percent": 15
+            },
+            {
+              "from": 685000,
+              "percent": 20
+            },
+            {
+              "from": 910000,
+              "percent": 25
+            },
+            {
+              "from": 4800000,
+              "percent": 27
+            }
+          ]
+        },
+        "payableAccount": "Wage tax payable",
+        "about": "Nothing up to DOP 480,000 a year after AFP and SFS, then 15% to 27%."
+      },
+      {
+        "id": "do-afp-employer",
+        "name": "Pension (AFP) (employer)",
+        "kind": "employer_contribution",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 7.1
+            },
+            {
+              "from": 464460,
+              "percent": 0
+            }
+          ]
+        },
+        "expenseAccount": "Pension/retirement contributions",
+        "payableAccount": "TSS payable",
+        "about": "7.1% of gross, up to DOP 464,460 a month."
+      },
+      {
+        "id": "do-sfs-employer",
+        "name": "Family health insurance (SFS) (employer)",
+        "kind": "employer_contribution",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 7.09
+            },
+            {
+              "from": 232230,
+              "percent": 0
+            }
+          ]
+        },
+        "expenseAccount": "Employer payroll taxes",
+        "payableAccount": "TSS payable",
+        "about": "7.09% of gross, up to DOP 232,230 a month."
+      },
+      {
+        "id": "do-srl",
+        "name": "Work risk insurance (SRL) (employer)",
+        "kind": "employer_contribution",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 1.2
+            },
+            {
+              "from": 92892,
+              "percent": 0
+            }
+          ]
+        },
+        "expenseAccount": "Employer payroll taxes",
+        "payableAccount": "TSS payable",
+        "about": "1.2% of gross, up to DOP 92,892 a month."
+      },
+      {
+        "id": "do-infotep",
+        "name": "Training institute (INFOTEP) (employer)",
+        "kind": "employer_contribution",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 1
+            }
+          ]
+        },
+        "expenseAccount": "Employer payroll taxes",
+        "payableAccount": "INFOTEP payable",
+        "about": "1% of gross."
+      }
+    ]
+  }
+}

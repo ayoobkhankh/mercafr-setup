@@ -1,0 +1,295 @@
+{
+  "schemaVersion": 1,
+  "id": "AO",
+  "version": 1,
+  "lastReviewed": "2026-12-30",
+  "label": "Angola",
+  "description": "VAT (IVA) 14% standard, 7% on hotels and restaurants, 5% on basic food, zero-rated exports and exempt. Certified invoicing (SAF-T AO) is not included.",
+  "settings": {
+    "currencyCode": "AOA",
+    "currencyName": "Angolan Kwanza",
+    "numberLocale": "pt-AO",
+    "currencyStyle": "symbol",
+    "dateFormat": "dd/MM/yyyy",
+    "financialYearEnd": "12-31",
+    "taxIdLabel": "NIF",
+    "salesTaxName": "IVA",
+    "paperSize": "a4",
+    "weeklyOff": [
+      0,
+      6
+    ]
+  },
+  "labels": {
+    "phoneCode": "+244",
+    "registration": "Commercial register No.",
+    "accountNumber": "IBAN",
+    "regions": [
+      "Bengo",
+      "Benguela",
+      "Bié",
+      "Cabinda",
+      "Cuando",
+      "Cuanza Norte",
+      "Cuanza Sul",
+      "Cubango",
+      "Cunene",
+      "Huambo",
+      "Huíla",
+      "Icolo e Bengo",
+      "Luanda",
+      "Lunda Norte",
+      "Lunda Sul",
+      "Malanje",
+      "Moxico",
+      "Moxico Leste",
+      "Namibe",
+      "Uíge",
+      "Zaire"
+    ]
+  },
+  "documents": {
+    "taxInvoiceTitle": "Invoice",
+    "taxCreditNoteTitle": "Credit Note",
+    "itemCodeLabel": null,
+    "regionLabel": "Province",
+    "amountInWords": {
+      "one": "Kwanza",
+      "many": "Kwanzas",
+      "hundredth": "Cêntimo",
+      "hundredths": "Cêntimos",
+      "grouping": "western"
+    }
+  },
+  "accountRenames": {
+    "1600": "Input IVA recoverable",
+    "2340": "Output IVA payable",
+    "6365": "Non-recoverable IVA expense"
+  },
+  "accounts": [
+    {
+      "code": "3151",
+      "name": "Legal reserve (Reserva legal)",
+      "nature": "Equity",
+      "group": "Equity",
+      "subGroup": "Reserves",
+      "onlyFor": [
+        "company"
+      ]
+    },
+    {
+      "code": "1545",
+      "name": "Multicaixa Express, Unitel Money and other wallets",
+      "nature": "Assets",
+      "group": "Current assets",
+      "subGroup": "Cash and cash equivalents"
+    }
+  ],
+  "taxRates": [
+    {
+      "name": "IVA 14%",
+      "rate": 14,
+      "tag": "standard"
+    },
+    {
+      "name": "IVA 7%",
+      "rate": 7,
+      "tag": "reduced"
+    },
+    {
+      "name": "IVA 5%",
+      "rate": 5,
+      "tag": "reduced"
+    },
+    {
+      "name": "IVA Zero-rated",
+      "rate": 0,
+      "tag": "zero"
+    },
+    {
+      "name": "IVA Exempt",
+      "rate": 0,
+      "tag": "exempt"
+    }
+  ],
+  "legalForms": [
+    {
+      "id": "proprietorship",
+      "label": "Sole trader (Empresário em nome individual)",
+      "chart": "proprietorship"
+    },
+    {
+      "id": "partnership",
+      "label": "General partnership (Sociedade em nome colectivo)",
+      "chart": "partnership"
+    },
+    {
+      "id": "company",
+      "label": "Private limited company (Lda.)",
+      "chart": "company"
+    },
+    {
+      "id": "unipessoal",
+      "label": "Single-member company (Sociedade unipessoal)",
+      "chart": "company"
+    },
+    {
+      "id": "sa",
+      "label": "Public limited company (S.A.)",
+      "chart": "company"
+    },
+    {
+      "id": "cooperative",
+      "label": "Cooperative (Cooperativa)",
+      "chart": "cooperative"
+    },
+    {
+      "id": "nonprofit",
+      "label": "Association or foundation (Associação / ONG)",
+      "chart": "nonprofit"
+    },
+    {
+      "id": "branch",
+      "label": "Branch of a foreign company (Sucursal)",
+      "chart": "branch"
+    }
+  ],
+  "payroll": {
+    "ratesFrom": "January 2026",
+    "note": "Some allowances are free of tax up to a limit, which is not included: lower the tax in the run.",
+    "leaveTypes": [
+      {
+        "name": "Annual leave",
+        "code": "AL",
+        "daysAYear": 22,
+        "isMonthly": true,
+        "about": "22 working days a year."
+      }
+    ],
+    "components": [
+      {
+        "id": "basic",
+        "name": "Basic salary",
+        "kind": "earning",
+        "calculation": "fixed",
+        "isBasic": true,
+        "expenseAccount": "Wages and salaries",
+        "about": "The fixed pay each employee has. The other rules follow it."
+      },
+      {
+        "id": "allowance",
+        "name": "Meal and transport allowance",
+        "kind": "earning",
+        "calculation": "fixed",
+        "expenseAccount": "Wages and salaries",
+        "about": "A fixed amount for each employee."
+      },
+      {
+        "id": "ao-inss-employee",
+        "name": "Social security (INSS)",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 3
+            }
+          ]
+        },
+        "payableAccount": "INSS payable",
+        "about": "3% of gross.",
+        "outsideTax": true
+      },
+      {
+        "id": "ao-irt",
+        "name": "Income tax (IRT)",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "taxable",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 0
+            },
+            {
+              "from": 150000,
+              "percent": 16,
+              "amount": 12500
+            },
+            {
+              "from": 200000,
+              "percent": 18,
+              "amount": 23250
+            },
+            {
+              "from": 300000,
+              "percent": 19,
+              "amount": 23250
+            },
+            {
+              "from": 500000,
+              "percent": 20,
+              "amount": 23250
+            },
+            {
+              "from": 1000000,
+              "percent": 21,
+              "amount": 23250
+            },
+            {
+              "from": 1500000,
+              "percent": 22,
+              "amount": 23250
+            },
+            {
+              "from": 2000000,
+              "percent": 23,
+              "amount": 23250
+            },
+            {
+              "from": 2500000,
+              "percent": 24,
+              "amount": 23250
+            },
+            {
+              "from": 5000000,
+              "percent": 24.5,
+              "amount": 23250
+            },
+            {
+              "from": 10000000,
+              "percent": 25,
+              "amount": 23250
+            }
+          ]
+        },
+        "payableAccount": "IRT payable",
+        "about": "Nothing up to AOA 150,000 a month; above it the fixed amounts and rates (16% to 25%) of the table."
+      },
+      {
+        "id": "ao-inss-employer",
+        "name": "Social security (INSS) (employer)",
+        "kind": "employer_contribution",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 8
+            }
+          ]
+        },
+        "expenseAccount": "Pension/retirement contributions",
+        "payableAccount": "INSS payable",
+        "about": "8% of gross."
+      }
+    ]
+  }
+}

@@ -1,0 +1,207 @@
+{
+  "schemaVersion": 1,
+  "id": "GE",
+  "version": 1,
+  "lastReviewed": "2026-12-30",
+  "label": "Georgia",
+  "description": "VAT 18% standard, zero-rated and exempt. Electronic invoices and waybills (rs.ge) are not included yet.",
+  "settings": {
+    "currencyCode": "GEL",
+    "currencyName": "Georgian Lari",
+    "numberLocale": "ka-GE",
+    "currencyStyle": "symbol",
+    "dateFormat": "dd.MM.yyyy",
+    "financialYearEnd": "12-31",
+    "taxIdLabel": "Identification code",
+    "salesTaxName": "VAT",
+    "paperSize": "a4",
+    "weeklyOff": [
+      0,
+      6
+    ]
+  },
+  "labels": {
+    "phoneCode": "+995",
+    "accountNumber": "IBAN",
+    "regions": [
+      "Abkhazia",
+      "Adjara",
+      "Guria",
+      "Imereti",
+      "Kakheti",
+      "Kvemo Kartli",
+      "Mtskheta-Mtianeti",
+      "Racha-Lechkhumi and Kvemo Svaneti",
+      "Samegrelo-Zemo Svaneti",
+      "Samtskhe-Javakheti",
+      "Shida Kartli",
+      "Tbilisi"
+    ]
+  },
+  "documents": {
+    "taxInvoiceTitle": "Tax Invoice",
+    "taxCreditNoteTitle": "Credit Note",
+    "itemCodeLabel": null,
+    "regionLabel": "Region",
+    "amountInWords": {
+      "one": "Lari",
+      "many": "Lari",
+      "hundredth": "Tetri",
+      "hundredths": "Tetri",
+      "grouping": "western"
+    }
+  },
+  "accountRenames": {
+    "1600": "Input VAT recoverable",
+    "2340": "Output VAT payable",
+    "6365": "Non-recoverable VAT expense"
+  },
+  "accounts": [],
+  "taxRates": [
+    {
+      "name": "VAT 18%",
+      "rate": 18,
+      "tag": "standard"
+    },
+    {
+      "name": "VAT Zero-rated",
+      "rate": 0,
+      "tag": "zero"
+    },
+    {
+      "name": "VAT Exempt",
+      "rate": 0,
+      "tag": "exempt"
+    }
+  ],
+  "legalForms": [
+    {
+      "id": "proprietorship",
+      "label": "Individual entrepreneur",
+      "chart": "proprietorship"
+    },
+    {
+      "id": "partnership",
+      "label": "General partnership",
+      "chart": "partnership"
+    },
+    {
+      "id": "lp",
+      "label": "Limited partnership",
+      "chart": "partnership"
+    },
+    {
+      "id": "company",
+      "label": "Limited liability company (LLC)",
+      "chart": "company"
+    },
+    {
+      "id": "joint-stock",
+      "label": "Joint stock company (JSC)",
+      "chart": "company"
+    },
+    {
+      "id": "cooperative",
+      "label": "Cooperative",
+      "chart": "cooperative"
+    },
+    {
+      "id": "nonprofit",
+      "label": "Non-entrepreneurial legal entity (N(N)LE)",
+      "chart": "nonprofit"
+    },
+    {
+      "id": "branch",
+      "label": "Branch or representative office of a foreign company",
+      "chart": "branch"
+    }
+  ],
+  "payroll": {
+    "ratesFrom": "January 2026",
+    "note": "The pension is for those in the state pension scheme. Micro and small businesses have rules of their own.",
+    "leaveTypes": [
+      {
+        "name": "Annual leave",
+        "code": "AL",
+        "daysAYear": 24,
+        "isMonthly": true,
+        "about": "24 working days a year."
+      }
+    ],
+    "components": [
+      {
+        "id": "basic",
+        "name": "Basic salary",
+        "kind": "earning",
+        "calculation": "fixed",
+        "isBasic": true,
+        "expenseAccount": "Wages and salaries",
+        "about": "The fixed pay each employee has. The other rules follow it."
+      },
+      {
+        "id": "bonus",
+        "name": "Bonus",
+        "kind": "earning",
+        "calculation": "fixed",
+        "expenseAccount": "Wages and salaries",
+        "about": "A fixed amount for each employee."
+      },
+      {
+        "id": "ge-pension-employee",
+        "name": "Pension",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 2
+            }
+          ]
+        },
+        "payableAccount": "Pension payable",
+        "about": "2% of gross.",
+        "outsideTax": true
+      },
+      {
+        "id": "ge-pension-employer",
+        "name": "Pension (employer)",
+        "kind": "employer_contribution",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 2
+            }
+          ]
+        },
+        "expenseAccount": "Pension/retirement contributions",
+        "payableAccount": "Pension payable",
+        "about": "2% of gross."
+      },
+      {
+        "id": "ge-tax",
+        "name": "Income tax",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "taxable",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 20
+            }
+          ]
+        },
+        "payableAccount": "Wage tax payable",
+        "about": "20% of what is left after the pension."
+      }
+    ]
+  }
+}

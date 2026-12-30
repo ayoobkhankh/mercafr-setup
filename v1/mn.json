@@ -1,0 +1,233 @@
+{
+  "schemaVersion": 1,
+  "id": "MN",
+  "version": 1,
+  "lastReviewed": "2026-12-30",
+  "label": "Mongolia",
+  "description": "VAT 10% standard, zero-rated exports and exempt. The city tax and the e-Barimt receipts are not included yet.",
+  "settings": {
+    "currencyCode": "MNT",
+    "currencyName": "Mongolian Tugrik",
+    "numberLocale": "mn-MN",
+    "currencyStyle": "symbol",
+    "dateFormat": "yyyy.MM.dd",
+    "financialYearEnd": "12-31",
+    "taxIdLabel": "TIN",
+    "salesTaxName": "VAT",
+    "paperSize": "a4",
+    "weeklyOff": [
+      0,
+      6
+    ]
+  },
+  "labels": {
+    "phoneCode": "+976",
+    "registration": "Register No.",
+    "accountNumber": "IBAN",
+    "regions": [
+      "Arkhangai",
+      "Bayan-Ölgii",
+      "Bayankhongor",
+      "Bulgan",
+      "Darkhan-Uul",
+      "Dornod",
+      "Dornogovi",
+      "Dundgovi",
+      "Govi-Altai",
+      "Govisümber",
+      "Khentii",
+      "Khovd",
+      "Khövsgöl",
+      "Orkhon",
+      "Ömnögovi",
+      "Övörkhangai",
+      "Selenge",
+      "Sükhbaatar",
+      "Töv",
+      "Ulaanbaatar",
+      "Uvs",
+      "Zavkhan"
+    ]
+  },
+  "documents": {
+    "taxInvoiceTitle": "Tax Invoice",
+    "taxCreditNoteTitle": "Credit Note",
+    "itemCodeLabel": null,
+    "regionLabel": "Province",
+    "amountInWords": {
+      "one": "Tugrik",
+      "many": "Tugriks",
+      "hundredth": "Mongo",
+      "hundredths": "Mongo",
+      "grouping": "western"
+    }
+  },
+  "accountRenames": {
+    "1600": "Input VAT recoverable",
+    "2340": "Output VAT payable",
+    "6365": "Non-recoverable VAT expense"
+  },
+  "accounts": [
+    {
+      "code": "1545",
+      "name": "QPay, SocialPay and other wallets",
+      "nature": "Assets",
+      "group": "Current assets",
+      "subGroup": "Cash and cash equivalents"
+    }
+  ],
+  "taxRates": [
+    {
+      "name": "VAT 10%",
+      "rate": 10,
+      "tag": "standard"
+    },
+    {
+      "name": "VAT Zero-rated",
+      "rate": 0,
+      "tag": "zero"
+    },
+    {
+      "name": "VAT Exempt",
+      "rate": 0,
+      "tag": "exempt"
+    }
+  ],
+  "legalForms": [
+    {
+      "id": "proprietorship",
+      "label": "Individual entrepreneur",
+      "chart": "proprietorship"
+    },
+    {
+      "id": "partnership",
+      "label": "Partnership (Nukhurlul)",
+      "chart": "partnership"
+    },
+    {
+      "id": "company",
+      "label": "Limited liability company (LLC / ХХК)",
+      "chart": "company"
+    },
+    {
+      "id": "joint-stock",
+      "label": "Joint stock company (JSC / ХК)",
+      "chart": "company"
+    },
+    {
+      "id": "cooperative",
+      "label": "Cooperative (Khorshoo)",
+      "chart": "cooperative"
+    },
+    {
+      "id": "nonprofit",
+      "label": "NGO or foundation",
+      "chart": "nonprofit"
+    },
+    {
+      "id": "branch",
+      "label": "Representative office or branch",
+      "chart": "branch"
+    }
+  ],
+  "payroll": {
+    "ratesFrom": "April 2025",
+    "note": "The accident insurance of the employer is 0.5%, 1.5% or 2.5% by the risk of the work: here the lowest. Those who earn up to MNT 36 million a year have a deduction of MNT 120,000 to 240,000: lower the tax in the run.",
+    "leaveTypes": [
+      {
+        "name": "Annual leave",
+        "code": "AL",
+        "daysAYear": 15,
+        "isMonthly": true,
+        "about": "15 working days a year, and more with the years of work."
+      }
+    ],
+    "components": [
+      {
+        "id": "basic",
+        "name": "Basic salary",
+        "kind": "earning",
+        "calculation": "fixed",
+        "isBasic": true,
+        "expenseAccount": "Wages and salaries",
+        "about": "The fixed pay each employee has. The other rules follow it."
+      },
+      {
+        "id": "allowance",
+        "name": "Allowances",
+        "kind": "earning",
+        "calculation": "fixed",
+        "expenseAccount": "Wages and salaries",
+        "about": "A fixed amount for each employee."
+      },
+      {
+        "id": "mn-social-employee",
+        "name": "Social insurance",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 11.5
+            },
+            {
+              "from": 7920000,
+              "percent": 0
+            }
+          ]
+        },
+        "payableAccount": "Social insurance payable",
+        "about": "11.5% of gross, up to MNT 7,920,000 a month (pension 8.5%, benefits 0.8%, health 2%, unemployment 0.2%).",
+        "outsideTax": true
+      },
+      {
+        "id": "mn-social-employer",
+        "name": "Social insurance (employer)",
+        "kind": "employer_contribution",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 12.5
+            }
+          ]
+        },
+        "expenseAccount": "Pension/retirement contributions",
+        "payableAccount": "Social insurance payable",
+        "about": "12.5% of gross (pension 8.5%, benefits 1%, health 2%, unemployment 0.5%, accidents 0.5%)."
+      },
+      {
+        "id": "mn-tax",
+        "name": "Personal income tax",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "taxable",
+          "per": "year",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 10
+            },
+            {
+              "from": 120000000,
+              "percent": 15
+            },
+            {
+              "from": 180000000,
+              "percent": 20
+            }
+          ]
+        },
+        "payableAccount": "Wage tax payable",
+        "about": "10% up to MNT 120 million a year, 15% up to 180 million and 20% above."
+      }
+    ]
+  }
+}

@@ -1,0 +1,154 @@
+{
+  "schemaVersion": 1,
+  "id": "BN",
+  "version": 1,
+  "lastReviewed": "2026-12-30",
+  "label": "Brunei",
+  "description": "No VAT, GST or income tax for persons, so no taxes are added.",
+  "settings": {
+    "currencyCode": "BND",
+    "currencyName": "Brunei Dollar",
+    "numberLocale": "en-BN",
+    "currencyStyle": "code",
+    "dateFormat": "dd/MM/yyyy",
+    "financialYearEnd": "12-31",
+    "taxIdLabel": "Tax reference No.",
+    "salesTaxName": null,
+    "paperSize": "a4",
+    "weeklyOff": [
+      0,
+      5
+    ]
+  },
+  "labels": {
+    "phoneCode": "+673",
+    "registration": "Registration No. (UEN)",
+    "regions": [
+      "Belait",
+      "Brunei-Muara",
+      "Temburong",
+      "Tutong"
+    ]
+  },
+  "documents": {
+    "taxInvoiceTitle": "Invoice",
+    "taxCreditNoteTitle": "Credit Note",
+    "itemCodeLabel": null,
+    "regionLabel": "District",
+    "amountInWords": {
+      "one": "Dollar",
+      "many": "Dollars",
+      "hundredth": "Cent",
+      "hundredths": "Cents",
+      "grouping": "western"
+    }
+  },
+  "accountRenames": {},
+  "accounts": [],
+  "taxRates": [],
+  "legalForms": [
+    {
+      "id": "proprietorship",
+      "label": "Sole proprietorship",
+      "chart": "proprietorship"
+    },
+    {
+      "id": "partnership",
+      "label": "Partnership",
+      "chart": "partnership"
+    },
+    {
+      "id": "company",
+      "label": "Private company (Sdn Bhd)",
+      "chart": "company"
+    },
+    {
+      "id": "public-company",
+      "label": "Public company (Bhd)",
+      "chart": "company"
+    },
+    {
+      "id": "cooperative",
+      "label": "Cooperative society",
+      "chart": "cooperative"
+    },
+    {
+      "id": "nonprofit",
+      "label": "Society or association",
+      "chart": "nonprofit"
+    },
+    {
+      "id": "trust",
+      "label": "Trust",
+      "chart": "trust",
+      "description": "Settled sum, distributions to beneficiaries and undistributed income.",
+      "accountRenames": {
+        "3100": "Settled sum"
+      }
+    },
+    {
+      "id": "branch",
+      "label": "Branch of a foreign company",
+      "chart": "branch"
+    }
+  ],
+  "payroll": {
+    "ratesFrom": "August 2026",
+    "note": "There is no income tax for persons. The retirement scheme (SPK) is for citizens and permanent residents. The employer pays at least BND 57.50 a month; 10.5% of the basic salary from BND 500, 9.5% from BND 1,500 and 8.5% from BND 2,800, so enter it in the run.",
+    "leaveTypes": [
+      {
+        "name": "Annual leave",
+        "code": "AL",
+        "daysAYear": 7,
+        "isMonthly": true,
+        "about": "7 days in the first year, then one more a year up to 14."
+      }
+    ],
+    "components": [
+      {
+        "id": "basic",
+        "name": "Basic salary",
+        "kind": "earning",
+        "calculation": "fixed",
+        "isBasic": true,
+        "expenseAccount": "Wages and salaries",
+        "about": "The fixed pay each employee has. The other rules follow it."
+      },
+      {
+        "id": "allowance",
+        "name": "Allowances",
+        "kind": "earning",
+        "calculation": "fixed",
+        "expenseAccount": "Wages and salaries",
+        "about": "A fixed amount for each employee."
+      },
+      {
+        "id": "bn-spk-employee",
+        "name": "Retirement scheme (SPK)",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "basic",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 8.5
+            }
+          ]
+        },
+        "payableAccount": "SPK payable",
+        "about": "8.5% of basic salary."
+      },
+      {
+        "id": "bn-spk-employer",
+        "name": "Retirement scheme (SPK) (employer)",
+        "kind": "employer_contribution",
+        "calculation": "variable",
+        "expenseAccount": "Employer payroll taxes",
+        "payableAccount": "SPK payable",
+        "about": "At least BND 57.50 a month: 10.5%, 9.5% or 8.5% of the basic salary."
+      }
+    ]
+  }
+}

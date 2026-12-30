@@ -1,0 +1,264 @@
+{
+  "schemaVersion": 1,
+  "id": "LA",
+  "version": 1,
+  "lastReviewed": "2026-12-30",
+  "label": "Laos",
+  "description": "VAT 10% standard, zero-rated exports and exempt.",
+  "settings": {
+    "currencyCode": "LAK",
+    "currencyName": "Lao Kip",
+    "numberLocale": "en-LA",
+    "currencyStyle": "code",
+    "dateFormat": "dd/MM/yyyy",
+    "financialYearEnd": "12-31",
+    "taxIdLabel": "TIN",
+    "salesTaxName": "VAT",
+    "paperSize": "a4",
+    "weeklyOff": [
+      0,
+      6
+    ]
+  },
+  "labels": {
+    "phoneCode": "+856",
+    "registration": "Enterprise registration No.",
+    "regions": [
+      "Attapeu",
+      "Bokeo",
+      "Bolikhamxay",
+      "Champasak",
+      "Houaphanh",
+      "Khammouane",
+      "Luang Namtha",
+      "Luang Prabang",
+      "Oudomxay",
+      "Phongsaly",
+      "Salavan",
+      "Savannakhet",
+      "Sekong",
+      "Vientiane Capital",
+      "Vientiane Province",
+      "Xaisomboun",
+      "Xayaburi",
+      "Xiangkhouang"
+    ]
+  },
+  "documents": {
+    "taxInvoiceTitle": "Tax Invoice",
+    "taxCreditNoteTitle": "Credit Note",
+    "itemCodeLabel": null,
+    "regionLabel": "Province",
+    "amountInWords": {
+      "one": "Kip",
+      "many": "Kip",
+      "hundredth": "Att",
+      "hundredths": "Att",
+      "grouping": "western"
+    }
+  },
+  "accountRenames": {
+    "1600": "Input VAT recoverable",
+    "2340": "Output VAT payable",
+    "6365": "Non-recoverable VAT expense"
+  },
+  "accounts": [
+    {
+      "code": "3151",
+      "name": "Legal reserve",
+      "nature": "Equity",
+      "group": "Equity",
+      "subGroup": "Reserves",
+      "onlyFor": [
+        "company"
+      ]
+    },
+    {
+      "code": "1545",
+      "name": "BCEL One, U-Money and other wallets",
+      "nature": "Assets",
+      "group": "Current assets",
+      "subGroup": "Cash and cash equivalents"
+    }
+  ],
+  "taxRates": [
+    {
+      "name": "VAT 10%",
+      "rate": 10,
+      "tag": "standard"
+    },
+    {
+      "name": "VAT Zero-rated",
+      "rate": 0,
+      "tag": "zero"
+    },
+    {
+      "name": "VAT Exempt",
+      "rate": 0,
+      "tag": "exempt"
+    }
+  ],
+  "legalForms": [
+    {
+      "id": "proprietorship",
+      "label": "Sole enterprise",
+      "chart": "proprietorship"
+    },
+    {
+      "id": "partnership",
+      "label": "Ordinary partnership",
+      "chart": "partnership"
+    },
+    {
+      "id": "lp",
+      "label": "Limited partnership",
+      "chart": "partnership"
+    },
+    {
+      "id": "company",
+      "label": "Limited company (Co., Ltd)",
+      "chart": "company"
+    },
+    {
+      "id": "single-member",
+      "label": "Sole limited company",
+      "chart": "company"
+    },
+    {
+      "id": "public-company",
+      "label": "Public company",
+      "chart": "company"
+    },
+    {
+      "id": "cooperative",
+      "label": "Cooperative",
+      "chart": "cooperative"
+    },
+    {
+      "id": "nonprofit",
+      "label": "Association",
+      "chart": "nonprofit"
+    },
+    {
+      "id": "branch",
+      "label": "Branch or representative office of a foreign company",
+      "chart": "branch"
+    }
+  ],
+  "payroll": {
+    "ratesFrom": "December 2026",
+    "note": "Each dependant (up to three) frees LAK 5 million a year: lower the tax in the run for them.",
+    "leaveTypes": [
+      {
+        "name": "Annual leave",
+        "code": "AL",
+        "daysAYear": 15,
+        "isMonthly": true,
+        "about": "15 days a year, after a year of work."
+      }
+    ],
+    "components": [
+      {
+        "id": "basic",
+        "name": "Basic salary",
+        "kind": "earning",
+        "calculation": "fixed",
+        "isBasic": true,
+        "expenseAccount": "Wages and salaries",
+        "about": "The fixed pay each employee has. The other rules follow it."
+      },
+      {
+        "id": "allowance",
+        "name": "Allowances",
+        "kind": "earning",
+        "calculation": "fixed",
+        "expenseAccount": "Wages and salaries",
+        "about": "A fixed amount for each employee."
+      },
+      {
+        "id": "la-lsso-employee",
+        "name": "Social security (LSSO)",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 5.5
+            },
+            {
+              "from": 4500000,
+              "percent": 0
+            }
+          ]
+        },
+        "payableAccount": "Social security payable",
+        "about": "5.5% of gross, up to LAK 4,500,000 a month.",
+        "outsideTax": true
+      },
+      {
+        "id": "la-lsso-employer",
+        "name": "Social security (LSSO) (employer)",
+        "kind": "employer_contribution",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 6
+            },
+            {
+              "from": 4500000,
+              "percent": 0
+            }
+          ]
+        },
+        "expenseAccount": "Pension/retirement contributions",
+        "payableAccount": "Social security payable",
+        "about": "6% of gross, up to LAK 4,500,000 a month."
+      },
+      {
+        "id": "la-tax",
+        "name": "Income tax on salary",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "taxable",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 0
+            },
+            {
+              "from": 2500000,
+              "percent": 5
+            },
+            {
+              "from": 5000000,
+              "percent": 10
+            },
+            {
+              "from": 15000000,
+              "percent": 15
+            },
+            {
+              "from": 25000000,
+              "percent": 20
+            },
+            {
+              "from": 65000000,
+              "percent": 25
+            }
+          ]
+        },
+        "payableAccount": "Wage tax payable",
+        "about": "Nothing up to LAK 2.5 million a month, then 5% to 25%."
+      }
+    ]
+  }
+}

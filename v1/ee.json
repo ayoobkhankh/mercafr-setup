@@ -1,0 +1,294 @@
+{
+  "schemaVersion": 1,
+  "id": "EE",
+  "version": 1,
+  "lastReviewed": "2026-12-30",
+  "label": "Estonia",
+  "description": "VAT (käibemaks) 24% standard, 13% on lodging, 9% reduced, 0% and exempt. The income tax on dividends paid out is not included.",
+  "settings": {
+    "currencyCode": "EUR",
+    "currencyName": "Euro",
+    "numberLocale": "et-EE",
+    "currencyStyle": "symbol",
+    "dateFormat": "dd.MM.yyyy",
+    "financialYearEnd": "12-31",
+    "taxIdLabel": "KMKR No.",
+    "salesTaxName": "KM",
+    "paperSize": "a4",
+    "weeklyOff": [
+      0,
+      6
+    ]
+  },
+  "labels": {
+    "phoneCode": "+372",
+    "registration": "Registry code",
+    "accountNumber": "IBAN",
+    "regions": [
+      "Harju",
+      "Hiiu",
+      "Ida-Viru",
+      "Järva",
+      "Jõgeva",
+      "Lääne",
+      "Lääne-Viru",
+      "Pärnu",
+      "Põlva",
+      "Rapla",
+      "Saare",
+      "Tartu",
+      "Valga",
+      "Viljandi",
+      "Võru"
+    ]
+  },
+  "documents": {
+    "taxInvoiceTitle": "Invoice",
+    "taxCreditNoteTitle": "Credit Note",
+    "itemCodeLabel": null,
+    "regionLabel": "County",
+    "amountInWords": {
+      "one": "Euro",
+      "many": "Euros",
+      "hundredth": "Cent",
+      "hundredths": "Cents",
+      "grouping": "western"
+    }
+  },
+  "accountRenames": {
+    "1600": "Input VAT (KM) recoverable",
+    "2340": "Output VAT (KM) payable",
+    "6365": "Non-recoverable VAT (KM) expense"
+  },
+  "accounts": [
+    {
+      "code": "3151",
+      "name": "Statutory reserve (Kohustuslik reservkapital)",
+      "nature": "Equity",
+      "group": "Equity",
+      "subGroup": "Reserves",
+      "onlyFor": [
+        "company"
+      ]
+    },
+    {
+      "code": "2135",
+      "name": "Holiday pay liability (Puhkusetasu kohustus)",
+      "nature": "Liabilities",
+      "group": "Non-current liabilities",
+      "subGroup": "Provisions"
+    },
+    {
+      "code": "6125",
+      "name": "Holiday pay expense",
+      "nature": "Expenses",
+      "group": "Operating expenses",
+      "subGroup": "Salaries and employee benefits"
+    }
+  ],
+  "taxRates": [
+    {
+      "name": "KM 24%",
+      "rate": 24,
+      "tag": "standard"
+    },
+    {
+      "name": "KM 13%",
+      "rate": 13,
+      "tag": "reduced"
+    },
+    {
+      "name": "KM 9%",
+      "rate": 9,
+      "tag": "reduced"
+    },
+    {
+      "name": "KM 0%",
+      "rate": 0,
+      "tag": "zero"
+    },
+    {
+      "name": "KM Exempt",
+      "rate": 0,
+      "tag": "exempt"
+    }
+  ],
+  "legalForms": [
+    {
+      "id": "proprietorship",
+      "label": "Sole proprietor (FIE)",
+      "chart": "proprietorship"
+    },
+    {
+      "id": "partnership",
+      "label": "General partnership (TÜ)",
+      "chart": "partnership"
+    },
+    {
+      "id": "uu",
+      "label": "Limited partnership (UÜ)",
+      "chart": "partnership"
+    },
+    {
+      "id": "company",
+      "label": "Private limited company (OÜ)",
+      "chart": "company"
+    },
+    {
+      "id": "as",
+      "label": "Public limited company (AS)",
+      "chart": "company"
+    },
+    {
+      "id": "cooperative",
+      "label": "Commercial association (Tulundusühistu)",
+      "chart": "cooperative"
+    },
+    {
+      "id": "nonprofit",
+      "label": "Non-profit association or foundation (MTÜ / SA)",
+      "chart": "nonprofit"
+    },
+    {
+      "id": "branch",
+      "label": "Branch of a foreign company (Filiaal)",
+      "chart": "branch"
+    }
+  ],
+  "payroll": {
+    "ratesFrom": "January 2027",
+    "note": "The allowance of EUR 700 a month is used with one employer (EUR 776 at the pension age). The social tax is at least EUR 312.18 a month for most employees. Those who chose 4% or 6% for the second pillar need another rate.",
+    "leaveTypes": [
+      {
+        "name": "Annual leave",
+        "code": "AL",
+        "daysAYear": 28,
+        "isMonthly": true,
+        "about": "28 calendar days a year."
+      }
+    ],
+    "components": [
+      {
+        "id": "basic",
+        "name": "Basic salary",
+        "kind": "earning",
+        "calculation": "fixed",
+        "isBasic": true,
+        "expenseAccount": "Wages and salaries",
+        "about": "The fixed pay each employee has. The other rules follow it."
+      },
+      {
+        "id": "allowance",
+        "name": "Allowances",
+        "kind": "earning",
+        "calculation": "fixed",
+        "expenseAccount": "Wages and salaries",
+        "about": "A fixed amount for each employee."
+      },
+      {
+        "id": "ee-unemployment-employee",
+        "name": "Unemployment insurance",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 1.6
+            }
+          ]
+        },
+        "payableAccount": "Taxes payable to EMTA",
+        "about": "1.6% of gross.",
+        "outsideTax": true
+      },
+      {
+        "id": "ee-pension-2",
+        "name": "Funded pension (second pillar)",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 2
+            }
+          ]
+        },
+        "payableAccount": "Taxes payable to EMTA",
+        "about": "2% of gross.",
+        "outsideTax": true
+      },
+      {
+        "id": "ee-tax",
+        "name": "Income tax",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "taxable",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 0
+            },
+            {
+              "from": 700,
+              "percent": 22
+            }
+          ]
+        },
+        "payableAccount": "Taxes payable to EMTA",
+        "about": "22% of what is left after EUR 700 a month."
+      },
+      {
+        "id": "ee-social-tax",
+        "name": "Social tax (employer)",
+        "kind": "employer_contribution",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 0,
+              "amount": 312.18
+            },
+            {
+              "from": 946,
+              "percent": 33,
+              "amount": 312.18
+            }
+          ]
+        },
+        "expenseAccount": "Pension/retirement contributions",
+        "payableAccount": "Taxes payable to EMTA",
+        "about": "33% of gross, and at least EUR 312.18 a month."
+      },
+      {
+        "id": "ee-unemployment-employer",
+        "name": "Unemployment insurance (employer)",
+        "kind": "employer_contribution",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 0.8
+            }
+          ]
+        },
+        "expenseAccount": "Employer payroll taxes",
+        "payableAccount": "Taxes payable to EMTA",
+        "about": "0.8% of gross."
+      }
+    ]
+  }
+}

@@ -1,0 +1,255 @@
+{
+  "schemaVersion": 1,
+  "id": "JO",
+  "version": 1,
+  "lastReviewed": "2026-12-30",
+  "label": "Jordan",
+  "description": "General sales tax 16%, zero-rated and exempt. Special rates are not included: add the ones you use under Masters → Taxes. E-invoicing (JoFotara) is not included yet.",
+  "settings": {
+    "currencyCode": "JOD",
+    "currencyName": "Jordanian Dinar",
+    "numberLocale": "en-JO",
+    "currencyStyle": "code",
+    "dateFormat": "dd/MM/yyyy",
+    "financialYearEnd": "12-31",
+    "taxIdLabel": "Tax No.",
+    "salesTaxName": "GST",
+    "paperSize": "a4",
+    "weeklyOff": [
+      5,
+      6
+    ]
+  },
+  "labels": {
+    "phoneCode": "+962",
+    "registration": "Commercial register No.",
+    "accountNumber": "IBAN",
+    "regions": [
+      "Ajloun",
+      "Amman",
+      "Aqaba",
+      "Balqa",
+      "Irbid",
+      "Jerash",
+      "Karak",
+      "Maan",
+      "Madaba",
+      "Mafraq",
+      "Tafilah",
+      "Zarqa"
+    ]
+  },
+  "documents": {
+    "taxInvoiceTitle": "Tax Invoice",
+    "taxCreditNoteTitle": "Credit Note",
+    "itemCodeLabel": null,
+    "regionLabel": "Governorate",
+    "amountInWords": {
+      "one": "Dinar",
+      "many": "Dinars",
+      "hundredth": "Fils",
+      "hundredths": "Fils",
+      "grouping": "western"
+    }
+  },
+  "accountRenames": {
+    "1600": "Input GST recoverable",
+    "2340": "Output GST payable",
+    "6365": "Non-recoverable GST expense"
+  },
+  "accounts": [
+    {
+      "code": "3151",
+      "name": "Statutory reserve",
+      "nature": "Equity",
+      "group": "Equity",
+      "subGroup": "Reserves",
+      "onlyFor": [
+        "company"
+      ]
+    }
+  ],
+  "taxRates": [
+    {
+      "name": "GST 16%",
+      "rate": 16,
+      "tag": "standard"
+    },
+    {
+      "name": "GST Zero-rated",
+      "rate": 0,
+      "tag": "zero"
+    },
+    {
+      "name": "GST Exempt",
+      "rate": 0,
+      "tag": "exempt"
+    }
+  ],
+  "legalForms": [
+    {
+      "id": "proprietorship",
+      "label": "Individual establishment",
+      "chart": "proprietorship"
+    },
+    {
+      "id": "partnership",
+      "label": "General partnership",
+      "chart": "partnership"
+    },
+    {
+      "id": "lp",
+      "label": "Limited partnership",
+      "chart": "partnership"
+    },
+    {
+      "id": "company",
+      "label": "Limited liability company (LLC)",
+      "chart": "company"
+    },
+    {
+      "id": "private-shareholding",
+      "label": "Private shareholding company (PSC)",
+      "chart": "company"
+    },
+    {
+      "id": "public-company",
+      "label": "Public shareholding company",
+      "chart": "company"
+    },
+    {
+      "id": "cooperative",
+      "label": "Cooperative",
+      "chart": "cooperative"
+    },
+    {
+      "id": "nonprofit",
+      "label": "Society or non-profit company",
+      "chart": "nonprofit"
+    },
+    {
+      "id": "branch",
+      "label": "Operating branch of a foreign company",
+      "chart": "branch"
+    }
+  ],
+  "payroll": {
+    "ratesFrom": "January 2026",
+    "note": "The tax is for a single person: with tax-resident dependants another JOD 9,000 a year is free, and up to JOD 1,000 to 3,000 for medical, education and rent costs. The ceiling of social security changes each year, so check it with the SSC.",
+    "leaveTypes": [
+      {
+        "name": "Annual leave",
+        "code": "AL",
+        "daysAYear": 14,
+        "isMonthly": true,
+        "about": "14 days a year; 21 after five years."
+      }
+    ],
+    "components": [
+      {
+        "id": "basic",
+        "name": "Basic salary",
+        "kind": "earning",
+        "calculation": "fixed",
+        "isBasic": true,
+        "expenseAccount": "Wages and salaries",
+        "about": "The fixed pay each employee has. The other rules follow it."
+      },
+      {
+        "id": "transport",
+        "name": "Transport allowance",
+        "kind": "earning",
+        "calculation": "fixed",
+        "expenseAccount": "Wages and salaries",
+        "about": "A fixed amount for each employee."
+      },
+      {
+        "id": "jo-ssc-employee",
+        "name": "Social security",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 7.5
+            },
+            {
+              "from": 3733,
+              "percent": 0
+            }
+          ]
+        },
+        "payableAccount": "Social security payable",
+        "about": "7.5% of gross, up to JOD 3,733 a month."
+      },
+      {
+        "id": "jo-ssc-employer",
+        "name": "Social security (employer)",
+        "kind": "employer_contribution",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 14.25
+            },
+            {
+              "from": 3733,
+              "percent": 0
+            }
+          ]
+        },
+        "expenseAccount": "Pension/retirement contributions",
+        "payableAccount": "Social security payable",
+        "about": "14.25% of gross, up to JOD 3,733 a month."
+      },
+      {
+        "id": "jo-tax",
+        "name": "Income tax",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "year",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 0
+            },
+            {
+              "from": 9000,
+              "percent": 5
+            },
+            {
+              "from": 14000,
+              "percent": 10
+            },
+            {
+              "from": 19000,
+              "percent": 15
+            },
+            {
+              "from": 24000,
+              "percent": 20
+            },
+            {
+              "from": 29000,
+              "percent": 25
+            },
+            {
+              "from": 1009000,
+              "percent": 30
+            }
+          ]
+        },
+        "payableAccount": "Wage tax payable",
+        "about": "Nothing on the first JOD 9,000 a year, then 5% to 30%."
+      }
+    ]
+  }
+}

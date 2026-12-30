@@ -1,0 +1,298 @@
+{
+  "schemaVersion": 1,
+  "id": "PA",
+  "version": 1,
+  "lastReviewed": "2026-12-30",
+  "label": "Panama",
+  "description": "ITBMS 7% standard, 10% on alcohol and hotels, 15% on tobacco, 0% and exempt. The balboa is worth the same as the US dollar: choose the dollar above if you would rather keep the books in it. Fiscal printers and e-invoicing are not included.",
+  "settings": {
+    "currencyCode": "PAB",
+    "currencyName": "Panamanian Balboa",
+    "numberLocale": "es-PA",
+    "currencyStyle": "symbol",
+    "dateFormat": "dd/MM/yyyy",
+    "financialYearEnd": "12-31",
+    "taxIdLabel": "RUC and DV",
+    "salesTaxName": "ITBMS",
+    "paperSize": "letter",
+    "weeklyOff": [
+      0,
+      6
+    ]
+  },
+  "labels": {
+    "phoneCode": "+507",
+    "registration": "Folio No.",
+    "regions": [
+      "Bocas del Toro",
+      "Chiriquí",
+      "Coclé",
+      "Colón",
+      "Darién",
+      "Emberá-Wounaan",
+      "Guna Yala",
+      "Herrera",
+      "Los Santos",
+      "Ngäbe-Buglé",
+      "Panamá",
+      "Panamá Oeste",
+      "Veraguas"
+    ]
+  },
+  "documents": {
+    "taxInvoiceTitle": "Invoice",
+    "taxCreditNoteTitle": "Credit Note",
+    "itemCodeLabel": null,
+    "regionLabel": "Province",
+    "amountInWords": {
+      "one": "Balboa",
+      "many": "Balboas",
+      "hundredth": "Centésimo",
+      "hundredths": "Centésimos",
+      "grouping": "western"
+    }
+  },
+  "accountRenames": {
+    "1600": "Input ITBMS recoverable",
+    "2340": "Output ITBMS payable",
+    "6365": "Non-recoverable ITBMS expense"
+  },
+  "accounts": [
+    {
+      "code": "1545",
+      "name": "Yappy and other wallets",
+      "nature": "Assets",
+      "group": "Current assets",
+      "subGroup": "Cash and cash equivalents"
+    },
+    {
+      "code": "2135",
+      "name": "Seniority and severance fund (Fondo de cesantía)",
+      "nature": "Liabilities",
+      "group": "Non-current liabilities",
+      "subGroup": "Provisions"
+    },
+    {
+      "code": "6125",
+      "name": "Seniority and severance expense",
+      "nature": "Expenses",
+      "group": "Operating expenses",
+      "subGroup": "Salaries and employee benefits"
+    }
+  ],
+  "taxRates": [
+    {
+      "name": "ITBMS 7%",
+      "rate": 7,
+      "tag": "standard"
+    },
+    {
+      "name": "ITBMS 10% (alcohol and hotels)",
+      "rate": 10,
+      "tag": "high"
+    },
+    {
+      "name": "ITBMS 15% (tobacco)",
+      "rate": 15,
+      "tag": "high"
+    },
+    {
+      "name": "ITBMS 0%",
+      "rate": 0,
+      "tag": "zero"
+    },
+    {
+      "name": "ITBMS Exempt",
+      "rate": 0,
+      "tag": "exempt"
+    }
+  ],
+  "legalForms": [
+    {
+      "id": "proprietorship",
+      "label": "Individual with a business (Persona natural)",
+      "chart": "proprietorship"
+    },
+    {
+      "id": "partnership",
+      "label": "General partnership (Sociedad colectiva)",
+      "chart": "partnership"
+    },
+    {
+      "id": "eirl",
+      "label": "Individual limited enterprise (E.I.R.L.)",
+      "chart": "proprietorship"
+    },
+    {
+      "id": "company",
+      "label": "Limited liability company (S. de R.L.)",
+      "chart": "company"
+    },
+    {
+      "id": "sa",
+      "label": "Corporation (S.A.)",
+      "chart": "company"
+    },
+    {
+      "id": "cooperative",
+      "label": "Cooperative (Cooperativa)",
+      "chart": "cooperative"
+    },
+    {
+      "id": "foundation",
+      "label": "Private interest foundation",
+      "chart": "trust"
+    },
+    {
+      "id": "nonprofit",
+      "label": "Association or foundation (Asociación / Fundación)",
+      "chart": "nonprofit"
+    },
+    {
+      "id": "branch",
+      "label": "Branch of a foreign company (Sucursal)",
+      "chart": "branch"
+    }
+  ],
+  "payroll": {
+    "ratesFrom": "January 2027",
+    "note": "From 1 March 2027 the employer pays 14.25% to the CSS instead of 13.25%: change it then. The professional risk goes by the trade (0.33% to 6.25%), so it is typed. The 13th month has contributions of its own. The seniority bonus and severance fund are not included.",
+    "leaveTypes": [
+      {
+        "name": "Annual leave",
+        "code": "AL",
+        "daysAYear": 30,
+        "isMonthly": true,
+        "about": "30 days for every 11 months of work."
+      }
+    ],
+    "components": [
+      {
+        "id": "basic",
+        "name": "Basic salary",
+        "kind": "earning",
+        "calculation": "fixed",
+        "isBasic": true,
+        "expenseAccount": "Wages and salaries",
+        "about": "The fixed pay each employee has. The other rules follow it."
+      },
+      {
+        "id": "allowance",
+        "name": "Allowances",
+        "kind": "earning",
+        "calculation": "fixed",
+        "expenseAccount": "Wages and salaries",
+        "about": "A fixed amount for each employee."
+      },
+      {
+        "id": "pa-css-employee",
+        "name": "Social security (CSS)",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 9.75
+            }
+          ]
+        },
+        "payableAccount": "CSS payable",
+        "about": "9.75% of gross."
+      },
+      {
+        "id": "pa-education-employee",
+        "name": "Educational insurance",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 1.25
+            }
+          ]
+        },
+        "payableAccount": "CSS payable",
+        "about": "1.25% of gross."
+      },
+      {
+        "id": "pa-isr",
+        "name": "Income tax (ISR)",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "year",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 0
+            },
+            {
+              "from": 11000,
+              "percent": 15
+            },
+            {
+              "from": 50000,
+              "percent": 25
+            }
+          ]
+        },
+        "payableAccount": "Wage tax payable",
+        "about": "Nothing up to PAB 11,000 a year, 15% up to 50,000 and 25% above."
+      },
+      {
+        "id": "pa-css-employer",
+        "name": "Social security (CSS) (employer)",
+        "kind": "employer_contribution",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 13.25
+            }
+          ]
+        },
+        "expenseAccount": "Pension/retirement contributions",
+        "payableAccount": "CSS payable",
+        "about": "13.25% of gross."
+      },
+      {
+        "id": "pa-education-employer",
+        "name": "Educational insurance (employer)",
+        "kind": "employer_contribution",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 1.5
+            }
+          ]
+        },
+        "expenseAccount": "Employer payroll taxes",
+        "payableAccount": "CSS payable",
+        "about": "1.5% of gross."
+      },
+      {
+        "id": "pa-risk",
+        "name": "Professional risk (employer)",
+        "kind": "employer_contribution",
+        "calculation": "variable",
+        "expenseAccount": "Employer payroll taxes",
+        "payableAccount": "CSS payable",
+        "about": "0.33% to 6.25% of gross by the trade, typed into each run."
+      }
+    ]
+  }
+}

@@ -1,17 +1,37 @@
 {
   "schemaVersion": 1,
   "id": "NP",
-  "version": 1,
-  "lastReviewed": "2026-12-29",
+  "version": 2,
+  "lastReviewed": "2026-12-30",
   "label": "Nepal",
   "description": "VAT 13% standard, zero-rated and exempt. The financial year ends with Ashadh, here 16 July; change it in Settings when it ends a day earlier or later.",
   "settings": {
     "currencyCode": "NPR",
     "currencyName": "Nepalese Rupee",
     "numberLocale": "en-IN",
+    "currencyStyle": "code",
     "dateFormat": "dd/MM/yyyy",
     "financialYearEnd": "07-16",
-    "taxIdLabel": "PAN"
+    "taxIdLabel": "PAN",
+    "salesTaxName": "VAT",
+    "paperSize": "a4",
+    "weeklyOff": [
+      0,
+      6
+    ]
+  },
+  "labels": {
+    "phoneCode": "+977",
+    "registration": "Registration No.",
+    "regions": [
+      "Bagmati",
+      "Gandaki",
+      "Karnali",
+      "Koshi",
+      "Lumbini",
+      "Madhesh",
+      "Sudurpashchim"
+    ]
   },
   "documents": {
     "taxInvoiceTitle": "Tax Invoice",
@@ -31,7 +51,22 @@
     "2340": "Output VAT payable",
     "6365": "Non-recoverable VAT expense"
   },
-  "accounts": [],
+  "accounts": [
+    {
+      "code": "2135",
+      "name": "Gratuity provision",
+      "nature": "Liabilities",
+      "group": "Non-current liabilities",
+      "subGroup": "Provisions"
+    },
+    {
+      "code": "6125",
+      "name": "Gratuity expense",
+      "nature": "Expenses",
+      "group": "Operating expenses",
+      "subGroup": "Salaries and employee benefits"
+    }
+  ],
   "taxRates": [
     {
       "name": "VAT 13%",
@@ -49,7 +84,7 @@
       "tag": "exempt"
     }
   ],
-  "businessTypes": [
+  "legalForms": [
     {
       "id": "proprietorship",
       "label": "Private firm (sole proprietorship)",
@@ -69,6 +104,26 @@
       "id": "public-company",
       "label": "Public limited company (Ltd.)",
       "chart": "company"
+    },
+    {
+      "id": "single-shareholder",
+      "label": "Single shareholder company",
+      "chart": "company"
+    },
+    {
+      "id": "cooperative",
+      "label": "Cooperative (Sahakari)",
+      "chart": "cooperative"
+    },
+    {
+      "id": "nonprofit",
+      "label": "Non-profit company, association or NGO",
+      "chart": "nonprofit"
+    },
+    {
+      "id": "branch",
+      "label": "Branch or liaison office of a foreign company",
+      "chart": "branch"
     }
   ],
   "payroll": {

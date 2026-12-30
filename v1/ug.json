@@ -1,0 +1,245 @@
+{
+  "schemaVersion": 1,
+  "id": "UG",
+  "version": 1,
+  "lastReviewed": "2026-12-30",
+  "label": "Uganda",
+  "description": "VAT 18% standard, zero-rated and exempt. EFRIS and withholding tax are not included.",
+  "settings": {
+    "currencyCode": "UGX",
+    "currencyName": "Ugandan Shilling",
+    "numberLocale": "en-UG",
+    "currencyStyle": "symbol",
+    "dateFormat": "dd/MM/yyyy",
+    "financialYearEnd": "06-30",
+    "taxIdLabel": "TIN",
+    "salesTaxName": "VAT",
+    "paperSize": "a4",
+    "weeklyOff": [
+      0
+    ]
+  },
+  "labels": {
+    "phoneCode": "+256",
+    "registration": "URSB No.",
+    "bankCode": "Branch code",
+    "regions": [
+      "Central",
+      "Eastern",
+      "Kampala",
+      "Northern",
+      "Western"
+    ]
+  },
+  "documents": {
+    "taxInvoiceTitle": "Tax Invoice",
+    "taxCreditNoteTitle": "Credit Note",
+    "itemCodeLabel": null,
+    "regionLabel": "Region",
+    "amountInWords": {
+      "one": "Shilling",
+      "many": "Shillings",
+      "hundredth": "Cent",
+      "hundredths": "Cents",
+      "grouping": "western"
+    }
+  },
+  "accountRenames": {
+    "1600": "Input VAT recoverable",
+    "2340": "Output VAT payable",
+    "6365": "Non-recoverable VAT expense"
+  },
+  "accounts": [
+    {
+      "code": "1545",
+      "name": "MTN MoMo and Airtel Money",
+      "nature": "Assets",
+      "group": "Current assets",
+      "subGroup": "Cash and cash equivalents"
+    }
+  ],
+  "taxRates": [
+    {
+      "name": "VAT 18%",
+      "rate": 18,
+      "tag": "standard"
+    },
+    {
+      "name": "VAT Zero-rated",
+      "rate": 0,
+      "tag": "zero"
+    },
+    {
+      "name": "VAT Exempt",
+      "rate": 0,
+      "tag": "exempt"
+    }
+  ],
+  "legalForms": [
+    {
+      "id": "proprietorship",
+      "label": "Sole proprietorship",
+      "chart": "proprietorship"
+    },
+    {
+      "id": "partnership",
+      "label": "Partnership",
+      "chart": "partnership"
+    },
+    {
+      "id": "llp",
+      "label": "Limited liability partnership (LLP)",
+      "chart": "partnership"
+    },
+    {
+      "id": "company",
+      "label": "Private limited company",
+      "chart": "company"
+    },
+    {
+      "id": "single-member",
+      "label": "Single member company",
+      "chart": "company"
+    },
+    {
+      "id": "public-company",
+      "label": "Public limited company",
+      "chart": "company"
+    },
+    {
+      "id": "cooperative",
+      "label": "Co-operative society or SACCO",
+      "chart": "cooperative"
+    },
+    {
+      "id": "nonprofit",
+      "label": "NGO or company limited by guarantee",
+      "chart": "nonprofit"
+    },
+    {
+      "id": "trust",
+      "label": "Trust",
+      "chart": "trust",
+      "description": "Settled sum, distributions to beneficiaries and undistributed income.",
+      "accountRenames": {
+        "3100": "Settled sum"
+      }
+    },
+    {
+      "id": "branch",
+      "label": "Branch of a foreign company",
+      "chart": "branch"
+    }
+  ],
+  "payroll": {
+    "ratesFrom": "July 2026",
+    "note": "For a resident. NSSF is not taken off before the tax. The Local Service Tax (at most UGX 100,000 a year) is taken off in the first four months of the tax year, so enter it in the run.",
+    "leaveTypes": [
+      {
+        "name": "Annual leave",
+        "code": "AL",
+        "daysAYear": 21,
+        "isMonthly": true,
+        "about": "Seven working days for every four months of work."
+      }
+    ],
+    "components": [
+      {
+        "id": "basic",
+        "name": "Basic salary",
+        "kind": "earning",
+        "calculation": "fixed",
+        "isBasic": true,
+        "expenseAccount": "Wages and salaries",
+        "about": "The fixed pay each employee has. The other rules follow it."
+      },
+      {
+        "id": "transport",
+        "name": "Transport allowance",
+        "kind": "earning",
+        "calculation": "fixed",
+        "expenseAccount": "Wages and salaries",
+        "about": "A fixed amount for each employee."
+      },
+      {
+        "id": "ug-nssf-employee",
+        "name": "NSSF",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 5
+            }
+          ]
+        },
+        "payableAccount": "NSSF payable",
+        "about": "5% of gross."
+      },
+      {
+        "id": "ug-nssf-employer",
+        "name": "NSSF (employer)",
+        "kind": "employer_contribution",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 10
+            }
+          ]
+        },
+        "expenseAccount": "Pension/retirement contributions",
+        "payableAccount": "NSSF payable",
+        "about": "10% of gross."
+      },
+      {
+        "id": "ug-paye",
+        "name": "PAYE",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "year",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 0
+            },
+            {
+              "from": 4020000,
+              "percent": 20
+            },
+            {
+              "from": 4920000,
+              "percent": 25
+            },
+            {
+              "from": 5820000,
+              "percent": 30
+            },
+            {
+              "from": 120000000,
+              "percent": 40
+            }
+          ]
+        },
+        "payableAccount": "PAYE payable",
+        "about": "Nothing on the first UGX 335,000 a month, then 20% to 40%."
+      },
+      {
+        "id": "ug-lst",
+        "name": "Local Service Tax",
+        "kind": "deduction",
+        "calculation": "variable",
+        "payableAccount": "Local Service Tax payable",
+        "about": "Typed into each run."
+      }
+    ]
+  }
+}

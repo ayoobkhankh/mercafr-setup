@@ -1,17 +1,59 @@
 {
   "schemaVersion": 1,
   "id": "IE",
-  "version": 3,
+  "version": 4,
   "lastReviewed": "2026-12-30",
   "label": "Ireland",
-  "description": "VAT 23% standard, 13.5% and 9% reduced, zero-rated and exempt. January to December financial year.",
+  "description": "VAT 23% standard, 13.5% and 9% reduced, zero-rated and exempt.",
   "settings": {
     "currencyCode": "EUR",
     "currencyName": "Euro",
     "numberLocale": "en-IE",
+    "currencyStyle": "symbol",
     "dateFormat": "dd/MM/yyyy",
     "financialYearEnd": "12-31",
-    "taxIdLabel": "VAT No."
+    "taxIdLabel": "VAT No.",
+    "salesTaxName": "VAT",
+    "paperSize": "a4",
+    "weeklyOff": [
+      0,
+      6
+    ]
+  },
+  "labels": {
+    "phoneCode": "+353",
+    "registration": "Company No.",
+    "accountNumber": "IBAN",
+    "incomeTax": "Tax reference No.",
+    "postcode": "Eircode",
+    "regions": [
+      "Carlow",
+      "Cavan",
+      "Clare",
+      "Cork",
+      "Donegal",
+      "Dublin",
+      "Galway",
+      "Kerry",
+      "Kildare",
+      "Kilkenny",
+      "Laois",
+      "Leitrim",
+      "Limerick",
+      "Longford",
+      "Louth",
+      "Mayo",
+      "Meath",
+      "Monaghan",
+      "Offaly",
+      "Roscommon",
+      "Sligo",
+      "Tipperary",
+      "Waterford",
+      "Westmeath",
+      "Wexford",
+      "Wicklow"
+    ]
   },
   "documents": {
     "taxInvoiceTitle": "VAT Invoice",
@@ -61,7 +103,7 @@
       "tag": "exempt"
     }
   ],
-  "businessTypes": [
+  "legalForms": [
     {
       "id": "proprietorship",
       "label": "Sole trader",
@@ -86,6 +128,26 @@
       "id": "public-company",
       "label": "Public limited company (PLC)",
       "chart": "company"
+    },
+    {
+      "id": "clg",
+      "label": "Company limited by guarantee (CLG)",
+      "chart": "nonprofit"
+    },
+    {
+      "id": "cooperative",
+      "label": "Co-operative",
+      "chart": "cooperative"
+    },
+    {
+      "id": "nonprofit",
+      "label": "Charity or club",
+      "chart": "nonprofit"
+    },
+    {
+      "id": "branch",
+      "label": "Branch of a foreign company",
+      "chart": "branch"
     }
   ],
   "payroll": {

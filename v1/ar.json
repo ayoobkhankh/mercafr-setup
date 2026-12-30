@@ -1,0 +1,332 @@
+{
+  "schemaVersion": 1,
+  "id": "AR",
+  "version": 1,
+  "lastReviewed": "2026-12-30",
+  "label": "Argentina",
+  "description": "VAT (IVA) 21% standard, 10.5% reduced, 27% on utilities, exports and exempt. ARCA e-invoicing (CAE), turnover tax and withholdings are not included.",
+  "settings": {
+    "currencyCode": "ARS",
+    "currencyName": "Argentine Peso",
+    "numberLocale": "es-AR",
+    "currencyStyle": "symbol",
+    "dateFormat": "dd/MM/yyyy",
+    "financialYearEnd": "12-31",
+    "taxIdLabel": "CUIT",
+    "salesTaxName": "IVA",
+    "paperSize": "a4",
+    "weeklyOff": [
+      0,
+      6
+    ]
+  },
+  "labels": {
+    "phoneCode": "+54",
+    "registration": "Registro público (IGJ)",
+    "accountNumber": "CBU / CVU",
+    "regions": [
+      "Buenos Aires",
+      "Catamarca",
+      "Chaco",
+      "Chubut",
+      "Ciudad de Buenos Aires",
+      "Córdoba",
+      "Corrientes",
+      "Entre Ríos",
+      "Formosa",
+      "Jujuy",
+      "La Pampa",
+      "La Rioja",
+      "Mendoza",
+      "Misiones",
+      "Neuquén",
+      "Río Negro",
+      "Salta",
+      "San Juan",
+      "San Luis",
+      "Santa Cruz",
+      "Santa Fe",
+      "Santiago del Estero",
+      "Tierra del Fuego",
+      "Tucumán"
+    ]
+  },
+  "documents": {
+    "taxInvoiceTitle": "Invoice",
+    "taxCreditNoteTitle": "Credit Note",
+    "itemCodeLabel": null,
+    "regionLabel": "Province",
+    "amountInWords": {
+      "one": "Peso",
+      "many": "Pesos",
+      "hundredth": "Centavo",
+      "hundredths": "Centavos",
+      "grouping": "western"
+    }
+  },
+  "accountRenames": {
+    "1600": "Input IVA recoverable",
+    "2340": "Output IVA payable",
+    "6365": "Non-recoverable IVA expense"
+  },
+  "accounts": [
+    {
+      "code": "3151",
+      "name": "Legal reserve (Reserva legal)",
+      "nature": "Equity",
+      "group": "Equity",
+      "subGroup": "Reserves",
+      "onlyFor": [
+        "company"
+      ]
+    },
+    {
+      "code": "1545",
+      "name": "Mercado Pago, MODO and other digital wallets",
+      "nature": "Assets",
+      "group": "Current assets",
+      "subGroup": "Cash and cash equivalents"
+    },
+    {
+      "code": "2135",
+      "name": "Holiday pay and bonus (SAC) provision",
+      "nature": "Liabilities",
+      "group": "Non-current liabilities",
+      "subGroup": "Provisions"
+    },
+    {
+      "code": "6125",
+      "name": "Holiday pay and bonus (SAC) expense",
+      "nature": "Expenses",
+      "group": "Operating expenses",
+      "subGroup": "Salaries and employee benefits"
+    }
+  ],
+  "taxRates": [
+    {
+      "name": "IVA 21%",
+      "rate": 21,
+      "tag": "standard"
+    },
+    {
+      "name": "IVA 10.5%",
+      "rate": 10.5,
+      "tag": "reduced"
+    },
+    {
+      "name": "IVA 27%",
+      "rate": 27,
+      "tag": "high"
+    },
+    {
+      "name": "IVA 0%",
+      "rate": 0,
+      "tag": "zero"
+    },
+    {
+      "name": "IVA Exempt",
+      "rate": 0,
+      "tag": "exempt"
+    }
+  ],
+  "legalForms": [
+    {
+      "id": "proprietorship",
+      "label": "Sole trader (Unipersonal)",
+      "chart": "proprietorship"
+    },
+    {
+      "id": "monotributo",
+      "label": "Monotributo taxpayer (Monotributista)",
+      "chart": "proprietorship"
+    },
+    {
+      "id": "partnership",
+      "label": "Simple partnership (Sociedad simple)",
+      "chart": "partnership"
+    },
+    {
+      "id": "company",
+      "label": "Limited liability company (S.R.L.)",
+      "chart": "company"
+    },
+    {
+      "id": "sas",
+      "label": "Simplified stock company (S.A.S.)",
+      "chart": "company"
+    },
+    {
+      "id": "sa",
+      "label": "Corporation (S.A.)",
+      "chart": "company"
+    },
+    {
+      "id": "cooperative",
+      "label": "Cooperative (Cooperativa)",
+      "chart": "cooperative"
+    },
+    {
+      "id": "nonprofit",
+      "label": "Civil association or foundation",
+      "chart": "nonprofit"
+    },
+    {
+      "id": "branch",
+      "label": "Branch of a foreign company (Sucursal)",
+      "chart": "branch"
+    }
+  ],
+  "payroll": {
+    "ratesFrom": "November 2026",
+    "note": "The ceiling of the employee shares changes every month, so check it with ARCA before each run. The income tax (Ganancias) builds up through the year with each person's deductions, so enter it in the run. The union share, the ART and the life insurance depend on the agreement and the insurer. The half-year bonus (SAC) is a pay of its own in June and December.",
+    "leaveTypes": [
+      {
+        "name": "Annual leave",
+        "code": "AL",
+        "daysAYear": 14,
+        "isMonthly": false,
+        "about": "14 days in a row in the first five years, 21, 28 and 35 after 5, 10 and 20."
+      }
+    ],
+    "components": [
+      {
+        "id": "basic",
+        "name": "Basic salary",
+        "kind": "earning",
+        "calculation": "fixed",
+        "isBasic": true,
+        "expenseAccount": "Wages and salaries",
+        "about": "The fixed pay each employee has. The other rules follow it."
+      },
+      {
+        "id": "ar-pension",
+        "name": "Pension (Jubilación)",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 11
+            },
+            {
+              "from": 4861685.38,
+              "percent": 0
+            }
+          ]
+        },
+        "payableAccount": "Social security payable",
+        "about": "11% of gross, up to ARS 4,861,685.38 a month."
+      },
+      {
+        "id": "ar-pami",
+        "name": "PAMI (Ley 19.032)",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 3
+            },
+            {
+              "from": 4861685.38,
+              "percent": 0
+            }
+          ]
+        },
+        "payableAccount": "Social security payable",
+        "about": "3% of gross, up to ARS 4,861,685.38 a month."
+      },
+      {
+        "id": "ar-health-employee",
+        "name": "Health fund (Obra social)",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 3
+            },
+            {
+              "from": 4861685.38,
+              "percent": 0
+            }
+          ]
+        },
+        "payableAccount": "Social security payable",
+        "about": "3% of gross, up to ARS 4,861,685.38 a month."
+      },
+      {
+        "id": "ar-social-employer",
+        "name": "Social security (employer)",
+        "kind": "employer_contribution",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 18
+            }
+          ]
+        },
+        "expenseAccount": "Employer payroll taxes",
+        "payableAccount": "Social security payable",
+        "about": "18% of gross; 20.4% for large companies in trade and services."
+      },
+      {
+        "id": "ar-health-employer",
+        "name": "Health fund (Obra social) (employer)",
+        "kind": "employer_contribution",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 6
+            }
+          ]
+        },
+        "expenseAccount": "Employer payroll taxes",
+        "payableAccount": "Social security payable",
+        "about": "6% of gross."
+      },
+      {
+        "id": "ar-art",
+        "name": "Work risk insurance (ART) and life insurance (employer)",
+        "kind": "employer_contribution",
+        "calculation": "variable",
+        "expenseAccount": "Employer payroll taxes",
+        "payableAccount": "Social security payable",
+        "about": "Typed into each run."
+      },
+      {
+        "id": "ar-union",
+        "name": "Union share",
+        "kind": "deduction",
+        "calculation": "variable",
+        "payableAccount": "Other payroll deductions payable",
+        "about": "Typed into each run."
+      },
+      {
+        "id": "ar-tax",
+        "name": "Income tax (Ganancias)",
+        "kind": "deduction",
+        "calculation": "variable",
+        "payableAccount": "Wage tax payable",
+        "about": "Typed into each run."
+      }
+    ]
+  }
+}

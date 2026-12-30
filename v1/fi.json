@@ -1,0 +1,298 @@
+{
+  "schemaVersion": 1,
+  "id": "FI",
+  "version": 1,
+  "lastReviewed": "2026-12-30",
+  "label": "Finland",
+  "description": "VAT (ALV) 25.5% standard, 13.5% and 10% reduced, exports and exempt.",
+  "settings": {
+    "currencyCode": "EUR",
+    "currencyName": "Euro",
+    "numberLocale": "fi-FI",
+    "currencyStyle": "symbol",
+    "dateFormat": "dd.MM.yyyy",
+    "financialYearEnd": "12-31",
+    "taxIdLabel": "VAT No. (ALV)",
+    "salesTaxName": "ALV",
+    "paperSize": "a4",
+    "weeklyOff": [
+      0,
+      6
+    ]
+  },
+  "labels": {
+    "phoneCode": "+358",
+    "registration": "Business ID (Y-tunnus)",
+    "accountNumber": "IBAN"
+  },
+  "documents": {
+    "taxInvoiceTitle": "Invoice",
+    "taxCreditNoteTitle": "Credit Note",
+    "itemCodeLabel": null,
+    "regionLabel": "Region",
+    "amountInWords": {
+      "one": "Euro",
+      "many": "Euros",
+      "hundredth": "Cent",
+      "hundredths": "Cents",
+      "grouping": "western"
+    }
+  },
+  "accountRenames": {
+    "1600": "Input VAT (ALV) recoverable",
+    "2340": "Output VAT (ALV) payable",
+    "6365": "Non-recoverable VAT (ALV) expense"
+  },
+  "accounts": [
+    {
+      "code": "1545",
+      "name": "MobilePay",
+      "nature": "Assets",
+      "group": "Current assets",
+      "subGroup": "Cash and cash equivalents"
+    },
+    {
+      "code": "2135",
+      "name": "Accrued holiday pay (Lomapalkkavelka)",
+      "nature": "Liabilities",
+      "group": "Non-current liabilities",
+      "subGroup": "Provisions"
+    },
+    {
+      "code": "6125",
+      "name": "Holiday pay expense",
+      "nature": "Expenses",
+      "group": "Operating expenses",
+      "subGroup": "Salaries and employee benefits"
+    }
+  ],
+  "taxRates": [
+    {
+      "name": "ALV 25.5%",
+      "rate": 25.5,
+      "tag": "standard"
+    },
+    {
+      "name": "ALV 13.5%",
+      "rate": 13.5,
+      "tag": "reduced"
+    },
+    {
+      "name": "ALV 10%",
+      "rate": 10,
+      "tag": "reduced"
+    },
+    {
+      "name": "ALV 0%",
+      "rate": 0,
+      "tag": "zero"
+    },
+    {
+      "name": "ALV Exempt",
+      "rate": 0,
+      "tag": "exempt"
+    }
+  ],
+  "legalForms": [
+    {
+      "id": "proprietorship",
+      "label": "Sole trader (Toiminimi)",
+      "chart": "proprietorship"
+    },
+    {
+      "id": "partnership",
+      "label": "General partnership (Avoin yhtiö, Ay)",
+      "chart": "partnership"
+    },
+    {
+      "id": "ky",
+      "label": "Limited partnership (Kommandiittiyhtiö, Ky)",
+      "chart": "partnership"
+    },
+    {
+      "id": "company",
+      "label": "Limited company (Osakeyhtiö, Oy)",
+      "chart": "company"
+    },
+    {
+      "id": "oyj",
+      "label": "Public limited company (Oyj)",
+      "chart": "company"
+    },
+    {
+      "id": "cooperative",
+      "label": "Cooperative (Osuuskunta)",
+      "chart": "cooperative"
+    },
+    {
+      "id": "nonprofit",
+      "label": "Association or foundation (Yhdistys / Säätiö)",
+      "chart": "nonprofit"
+    },
+    {
+      "id": "housing-company",
+      "label": "Housing company (Asunto-osakeyhtiö)",
+      "chart": "nonprofit"
+    },
+    {
+      "id": "branch",
+      "label": "Branch of a foreign company (Sivuliike)",
+      "chart": "branch"
+    }
+  ],
+  "payroll": {
+    "ratesFrom": "January 2027",
+    "note": "The withheld tax follows each person's tax card and holds the health care contribution of 1.11%, so enter it in the run. The employer's pension rate is the average one; the unemployment rate is for a yearly payroll of up to EUR 2,568,000 (1.04% above it). Accident and group life insurance depend on the insurer.",
+    "leaveTypes": [
+      {
+        "name": "Annual leave",
+        "code": "AL",
+        "daysAYear": 25,
+        "isMonthly": true,
+        "about": "Two and a half days a month (30 days with Saturdays counted), two in the first year."
+      }
+    ],
+    "components": [
+      {
+        "id": "basic",
+        "name": "Basic salary",
+        "kind": "earning",
+        "calculation": "fixed",
+        "isBasic": true,
+        "expenseAccount": "Wages and salaries",
+        "about": "The fixed pay each employee has. The other rules follow it."
+      },
+      {
+        "id": "fi-tyel-employee",
+        "name": "Pension (TyEL)",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 7.3
+            }
+          ]
+        },
+        "payableAccount": "Pension payable",
+        "about": "7.3% of gross.",
+        "outsideTax": true
+      },
+      {
+        "id": "fi-tyel-employer",
+        "name": "Pension (TyEL) (employer)",
+        "kind": "employer_contribution",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 17.1
+            }
+          ]
+        },
+        "expenseAccount": "Pension/retirement contributions",
+        "payableAccount": "Pension payable",
+        "about": "17.1% of gross."
+      },
+      {
+        "id": "fi-unemployment-employee",
+        "name": "Unemployment insurance",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 0.74
+            }
+          ]
+        },
+        "payableAccount": "Unemployment insurance payable",
+        "about": "0.74% of gross.",
+        "outsideTax": true
+      },
+      {
+        "id": "fi-unemployment-employer",
+        "name": "Unemployment insurance (employer)",
+        "kind": "employer_contribution",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 0.26
+            }
+          ]
+        },
+        "expenseAccount": "Employer payroll taxes",
+        "payableAccount": "Unemployment insurance payable",
+        "about": "0.26% of gross."
+      },
+      {
+        "id": "fi-daily-allowance",
+        "name": "Daily allowance contribution",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 0.82
+            }
+          ]
+        },
+        "payableAccount": "Withheld tax payable",
+        "about": "0.82% of gross.",
+        "outsideTax": true
+      },
+      {
+        "id": "fi-health",
+        "name": "Health insurance contribution (employer)",
+        "kind": "employer_contribution",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 1.87
+            }
+          ]
+        },
+        "expenseAccount": "Employer payroll taxes",
+        "payableAccount": "Withheld tax payable",
+        "about": "1.87% of gross."
+      },
+      {
+        "id": "fi-tax",
+        "name": "Withheld tax (ennakonpidätys)",
+        "kind": "deduction",
+        "calculation": "variable",
+        "payableAccount": "Withheld tax payable",
+        "about": "Typed into each run."
+      },
+      {
+        "id": "fi-accident",
+        "name": "Accident and group life insurance (employer)",
+        "kind": "employer_contribution",
+        "calculation": "variable",
+        "expenseAccount": "Employer payroll taxes",
+        "payableAccount": "Accident insurance payable",
+        "about": "Typed into each run."
+      }
+    ]
+  }
+}

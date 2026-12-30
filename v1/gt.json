@@ -1,0 +1,246 @@
+{
+  "schemaVersion": 1,
+  "id": "GT",
+  "version": 1,
+  "lastReviewed": "2026-12-30",
+  "label": "Guatemala",
+  "description": "VAT (IVA) 12% standard, exports and exempt. The small taxpayer rate of 5%, withholding tax and FEL e-invoicing are not included.",
+  "settings": {
+    "currencyCode": "GTQ",
+    "currencyName": "Guatemalan Quetzal",
+    "numberLocale": "es-GT",
+    "currencyStyle": "symbol",
+    "dateFormat": "dd/MM/yyyy",
+    "financialYearEnd": "12-31",
+    "taxIdLabel": "NIT",
+    "salesTaxName": "IVA",
+    "paperSize": "letter",
+    "weeklyOff": [
+      0,
+      6
+    ]
+  },
+  "labels": {
+    "phoneCode": "+502",
+    "registration": "Patente de comercio",
+    "accountNumber": "IBAN / account No.",
+    "regions": [
+      "Alta Verapaz",
+      "Baja Verapaz",
+      "Chimaltenango",
+      "Chiquimula",
+      "El Progreso",
+      "Escuintla",
+      "Guatemala",
+      "Huehuetenango",
+      "Izabal",
+      "Jalapa",
+      "Jutiapa",
+      "Petén",
+      "Quetzaltenango",
+      "Quiché",
+      "Retalhuleu",
+      "Sacatepéquez",
+      "San Marcos",
+      "Santa Rosa",
+      "Sololá",
+      "Suchitepéquez",
+      "Totonicapán",
+      "Zacapa"
+    ]
+  },
+  "documents": {
+    "taxInvoiceTitle": "Invoice",
+    "taxCreditNoteTitle": "Credit Note",
+    "itemCodeLabel": null,
+    "regionLabel": "Department",
+    "amountInWords": {
+      "one": "Quetzal",
+      "many": "Quetzales",
+      "hundredth": "Centavo",
+      "hundredths": "Centavos",
+      "grouping": "western"
+    }
+  },
+  "accountRenames": {
+    "1600": "Input IVA recoverable",
+    "2340": "Output IVA payable",
+    "6365": "Non-recoverable IVA expense"
+  },
+  "accounts": [
+    {
+      "code": "3151",
+      "name": "Legal reserve (Reserva legal)",
+      "nature": "Equity",
+      "group": "Equity",
+      "subGroup": "Reserves",
+      "onlyFor": [
+        "company"
+      ]
+    },
+    {
+      "code": "2135",
+      "name": "Bonus and severance provision (Bono 14, aguinaldo)",
+      "nature": "Liabilities",
+      "group": "Non-current liabilities",
+      "subGroup": "Provisions"
+    },
+    {
+      "code": "6125",
+      "name": "Bonus and severance expense (Bono 14, aguinaldo)",
+      "nature": "Expenses",
+      "group": "Operating expenses",
+      "subGroup": "Salaries and employee benefits"
+    }
+  ],
+  "taxRates": [
+    {
+      "name": "IVA 12%",
+      "rate": 12,
+      "tag": "standard"
+    },
+    {
+      "name": "IVA Export",
+      "rate": 0,
+      "tag": "zero"
+    },
+    {
+      "name": "IVA Exempt",
+      "rate": 0,
+      "tag": "exempt"
+    }
+  ],
+  "legalForms": [
+    {
+      "id": "proprietorship",
+      "label": "Sole trader (Comerciante individual)",
+      "chart": "proprietorship"
+    },
+    {
+      "id": "partnership",
+      "label": "General partnership (Sociedad colectiva)",
+      "chart": "partnership"
+    },
+    {
+      "id": "company",
+      "label": "Limited liability company (S.R.L. / Ltda.)",
+      "chart": "company"
+    },
+    {
+      "id": "sa",
+      "label": "Corporation (S.A.)",
+      "chart": "company"
+    },
+    {
+      "id": "cooperative",
+      "label": "Cooperative (Cooperativa)",
+      "chart": "cooperative"
+    },
+    {
+      "id": "nonprofit",
+      "label": "Association or foundation (Asociación / Fundación)",
+      "chart": "nonprofit"
+    },
+    {
+      "id": "branch",
+      "label": "Branch of a foreign company (Sucursal)",
+      "chart": "branch"
+    }
+  ],
+  "payroll": {
+    "ratesFrom": "January 2026",
+    "note": "IGSS is for employers with three employees or more; the 12.67% holds IRTRA and INTECAP (1% each). The two bonuses (Bono 14 and Aguinaldo) and the severance are earned with each month: set them aside with a journal entry or rules of your own.",
+    "leaveTypes": [
+      {
+        "name": "Annual leave",
+        "code": "AL",
+        "daysAYear": 15,
+        "isMonthly": true,
+        "about": "15 working days a year."
+      }
+    ],
+    "components": [
+      {
+        "id": "basic",
+        "name": "Basic salary",
+        "kind": "earning",
+        "calculation": "fixed",
+        "isBasic": true,
+        "expenseAccount": "Wages and salaries",
+        "about": "The fixed pay each employee has. The other rules follow it."
+      },
+      {
+        "id": "incentive",
+        "name": "Incentive bonus (Bonificación incentivo)",
+        "kind": "earning",
+        "calculation": "fixed",
+        "expenseAccount": "Wages and salaries",
+        "about": "At least GTQ 250 a month. It is free of IGSS: lower that in the run."
+      },
+      {
+        "id": "gt-igss-employee",
+        "name": "IGSS",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 4.83
+            }
+          ]
+        },
+        "payableAccount": "IGSS payable",
+        "about": "4.83% of gross.",
+        "outsideTax": true
+      },
+      {
+        "id": "gt-isr",
+        "name": "Income tax (ISR)",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "taxable",
+          "per": "year",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 0
+            },
+            {
+              "from": 48000,
+              "percent": 5
+            },
+            {
+              "from": 348000,
+              "percent": 7
+            }
+          ]
+        },
+        "payableAccount": "Wage tax payable",
+        "about": "5% after IGSS and GTQ 48,000 a year, and 7% on what is above GTQ 300,000 of that."
+      },
+      {
+        "id": "gt-igss-employer",
+        "name": "IGSS, IRTRA and INTECAP (employer)",
+        "kind": "employer_contribution",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 12.67
+            }
+          ]
+        },
+        "expenseAccount": "Pension/retirement contributions",
+        "payableAccount": "IGSS payable",
+        "about": "12.67% of gross."
+      }
+    ]
+  }
+}

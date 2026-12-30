@@ -1,0 +1,249 @@
+{
+  "schemaVersion": 1,
+  "id": "AM",
+  "version": 1,
+  "lastReviewed": "2026-12-30",
+  "label": "Armenia",
+  "description": "VAT 20% standard, zero-rated exports and exempt. The turnover tax of small businesses is not included.",
+  "settings": {
+    "currencyCode": "AMD",
+    "currencyName": "Armenian Dram",
+    "numberLocale": "hy-AM",
+    "currencyStyle": "symbol",
+    "dateFormat": "dd.MM.yyyy",
+    "financialYearEnd": "12-31",
+    "taxIdLabel": "TIN (HVHH)",
+    "salesTaxName": "VAT",
+    "paperSize": "a4",
+    "weeklyOff": [
+      0,
+      6
+    ]
+  },
+  "labels": {
+    "phoneCode": "+374",
+    "registration": "State register No.",
+    "regions": [
+      "Aragatsotn",
+      "Ararat",
+      "Armavir",
+      "Gegharkunik",
+      "Kotayk",
+      "Lori",
+      "Shirak",
+      "Syunik",
+      "Tavush",
+      "Vayots Dzor",
+      "Yerevan"
+    ]
+  },
+  "documents": {
+    "taxInvoiceTitle": "Tax Invoice",
+    "taxCreditNoteTitle": "Credit Note",
+    "itemCodeLabel": null,
+    "regionLabel": "Province",
+    "amountInWords": {
+      "one": "Dram",
+      "many": "Drams",
+      "hundredth": "Luma",
+      "hundredths": "Luma",
+      "grouping": "western"
+    }
+  },
+  "accountRenames": {
+    "1600": "Input VAT recoverable",
+    "2340": "Output VAT payable",
+    "6365": "Non-recoverable VAT expense"
+  },
+  "accounts": [
+    {
+      "code": "1545",
+      "name": "Idram, Telcell and other wallets",
+      "nature": "Assets",
+      "group": "Current assets",
+      "subGroup": "Cash and cash equivalents"
+    }
+  ],
+  "taxRates": [
+    {
+      "name": "VAT 20%",
+      "rate": 20,
+      "tag": "standard"
+    },
+    {
+      "name": "VAT Zero-rated",
+      "rate": 0,
+      "tag": "zero"
+    },
+    {
+      "name": "VAT Exempt",
+      "rate": 0,
+      "tag": "exempt"
+    }
+  ],
+  "legalForms": [
+    {
+      "id": "proprietorship",
+      "label": "Individual entrepreneur",
+      "chart": "proprietorship"
+    },
+    {
+      "id": "partnership",
+      "label": "Full partnership",
+      "chart": "partnership"
+    },
+    {
+      "id": "lp",
+      "label": "Trust partnership",
+      "chart": "partnership"
+    },
+    {
+      "id": "company",
+      "label": "Limited liability company (LLC)",
+      "chart": "company"
+    },
+    {
+      "id": "joint-stock",
+      "label": "Joint stock company (CJSC / OJSC)",
+      "chart": "company"
+    },
+    {
+      "id": "cooperative",
+      "label": "Cooperative",
+      "chart": "cooperative"
+    },
+    {
+      "id": "nonprofit",
+      "label": "Public organisation or foundation",
+      "chart": "nonprofit"
+    },
+    {
+      "id": "branch",
+      "label": "Branch or representative office of a foreign company",
+      "chart": "branch"
+    }
+  ],
+  "payroll": {
+    "ratesFrom": "January 2027",
+    "note": "The funded pension is for those born after 1973. The health insurance is the full amount of 2027 for Armenian citizens who earn more than AMD 200,000 a month: enter 0 for the others.",
+    "leaveTypes": [
+      {
+        "name": "Annual leave",
+        "code": "AL",
+        "daysAYear": 20,
+        "isMonthly": true,
+        "about": "20 working days a year for a five-day week."
+      }
+    ],
+    "components": [
+      {
+        "id": "basic",
+        "name": "Basic salary",
+        "kind": "earning",
+        "calculation": "fixed",
+        "isBasic": true,
+        "expenseAccount": "Wages and salaries",
+        "about": "The fixed pay each employee has. The other rules follow it."
+      },
+      {
+        "id": "bonus",
+        "name": "Bonus",
+        "kind": "earning",
+        "calculation": "fixed",
+        "expenseAccount": "Wages and salaries",
+        "about": "A fixed amount for each employee."
+      },
+      {
+        "id": "am-tax",
+        "name": "Income tax",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 20
+            }
+          ]
+        },
+        "payableAccount": "Wage tax payable",
+        "about": "20% of gross."
+      },
+      {
+        "id": "am-pension",
+        "name": "Funded pension",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 5
+            },
+            {
+              "from": 500000,
+              "percent": 10
+            },
+            {
+              "from": 1125000,
+              "percent": 0
+            }
+          ]
+        },
+        "payableAccount": "Pension payable",
+        "about": "5% up to AMD 500,000 a month; above it 10% less AMD 25,000, up to AMD 1,125,000."
+      },
+      {
+        "id": "am-stamp",
+        "name": "Stamp duty (military fund)",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 0,
+              "amount": 1000
+            },
+            {
+              "from": 1000000,
+              "percent": 0,
+              "amount": 15000
+            }
+          ]
+        },
+        "payableAccount": "Stamp duty payable",
+        "about": "AMD 1,000 a month, and AMD 15,000 on more than AMD 1 million."
+      },
+      {
+        "id": "am-health",
+        "name": "Health insurance",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 0
+            },
+            {
+              "from": 200000,
+              "percent": 0,
+              "amount": 10800
+            }
+          ]
+        },
+        "payableAccount": "Health insurance payable",
+        "about": "AMD 10,800 a month on more than AMD 200,000."
+      }
+    ]
+  }
+}

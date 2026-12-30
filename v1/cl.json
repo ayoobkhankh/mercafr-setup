@@ -1,0 +1,373 @@
+{
+  "schemaVersion": 1,
+  "id": "CL",
+  "version": 1,
+  "lastReviewed": "2026-12-30",
+  "label": "Chile",
+  "description": "VAT (IVA) 19%, exports and exempt. SII e-invoicing (DTE) and the withholding on fee notes are not included.",
+  "settings": {
+    "currencyCode": "CLP",
+    "currencyName": "Chilean Peso",
+    "numberLocale": "es-CL",
+    "currencyStyle": "symbol",
+    "dateFormat": "dd/MM/yyyy",
+    "financialYearEnd": "12-31",
+    "taxIdLabel": "RUT",
+    "salesTaxName": "IVA",
+    "paperSize": "letter",
+    "weeklyOff": [
+      0,
+      6
+    ]
+  },
+  "labels": {
+    "phoneCode": "+56",
+    "registration": "Registro de Comercio",
+    "regions": [
+      "Antofagasta",
+      "Araucanía",
+      "Arica y Parinacota",
+      "Atacama",
+      "Aysén",
+      "Biobío",
+      "Coquimbo",
+      "Los Lagos",
+      "Los Ríos",
+      "Magallanes",
+      "Maule",
+      "Ñuble",
+      "O'Higgins",
+      "Santiago Metropolitan",
+      "Tarapacá",
+      "Valparaíso"
+    ]
+  },
+  "documents": {
+    "taxInvoiceTitle": "Invoice",
+    "taxCreditNoteTitle": "Credit Note",
+    "itemCodeLabel": null,
+    "regionLabel": "Region",
+    "amountInWords": {
+      "one": "Peso",
+      "many": "Pesos",
+      "hundredth": "Centavo",
+      "hundredths": "Centavos",
+      "grouping": "western"
+    }
+  },
+  "accountRenames": {
+    "1600": "Input IVA recoverable",
+    "2340": "Output IVA payable",
+    "6365": "Non-recoverable IVA expense"
+  },
+  "accounts": [
+    {
+      "code": "1545",
+      "name": "Mercado Pago, MACH and other digital wallets",
+      "nature": "Assets",
+      "group": "Current assets",
+      "subGroup": "Cash and cash equivalents"
+    },
+    {
+      "code": "2135",
+      "name": "Holiday and severance provision",
+      "nature": "Liabilities",
+      "group": "Non-current liabilities",
+      "subGroup": "Provisions"
+    },
+    {
+      "code": "6125",
+      "name": "Holiday and severance expense",
+      "nature": "Expenses",
+      "group": "Operating expenses",
+      "subGroup": "Salaries and employee benefits"
+    }
+  ],
+  "taxRates": [
+    {
+      "name": "IVA 19%",
+      "rate": 19,
+      "tag": "standard"
+    },
+    {
+      "name": "IVA Export",
+      "rate": 0,
+      "tag": "zero"
+    },
+    {
+      "name": "IVA Exempt",
+      "rate": 0,
+      "tag": "exempt"
+    }
+  ],
+  "legalForms": [
+    {
+      "id": "proprietorship",
+      "label": "Individual entrepreneur (Empresario individual)",
+      "chart": "proprietorship"
+    },
+    {
+      "id": "eirl",
+      "label": "Individual limited liability enterprise (EIRL)",
+      "chart": "proprietorship"
+    },
+    {
+      "id": "partnership",
+      "label": "Partnership (Sociedad colectiva)",
+      "chart": "partnership"
+    },
+    {
+      "id": "company",
+      "label": "Limited liability company (Ltda.)",
+      "chart": "company"
+    },
+    {
+      "id": "spa",
+      "label": "Simplified stock company (SpA)",
+      "chart": "company"
+    },
+    {
+      "id": "sa",
+      "label": "Corporation (S.A.)",
+      "chart": "company"
+    },
+    {
+      "id": "cooperative",
+      "label": "Cooperative (Cooperativa)",
+      "chart": "cooperative"
+    },
+    {
+      "id": "nonprofit",
+      "label": "Foundation or corporation (Fundación / Corporación)",
+      "chart": "nonprofit"
+    },
+    {
+      "id": "branch",
+      "label": "Agency of a foreign company",
+      "chart": "branch"
+    }
+  ],
+  "payroll": {
+    "ratesFrom": "December 2026",
+    "note": "The ceilings (90 UF and 135.2 UF) and the tax bands (in UTM) change every month, so check them with Previred before each run. For an employee with an open-ended contract: with a fixed term the employer pays 3% unemployment insurance and the employee nothing. A health plan above 7% (Isapre) and the legal bonus are not known.",
+    "leaveTypes": [
+      {
+        "name": "Annual leave",
+        "code": "AL",
+        "daysAYear": 15,
+        "isMonthly": false,
+        "about": "15 working days a year, after a year of work."
+      }
+    ],
+    "components": [
+      {
+        "id": "basic",
+        "name": "Basic salary",
+        "kind": "earning",
+        "calculation": "fixed",
+        "isBasic": true,
+        "expenseAccount": "Wages and salaries",
+        "about": "The fixed pay each employee has. The other rules follow it."
+      },
+      {
+        "id": "transport",
+        "name": "Transport and meal allowance (Colación y movilización)",
+        "kind": "earning",
+        "calculation": "fixed",
+        "expenseAccount": "Wages and salaries",
+        "about": "A fixed amount for each employee."
+      },
+      {
+        "id": "cl-afp",
+        "name": "Pension (AFP)",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 11.27
+            },
+            {
+              "from": 3751065,
+              "percent": 0
+            }
+          ],
+          "rounding": "nearest"
+        },
+        "payableAccount": "Pension and health payable",
+        "about": "10% and the fee of the fund, here 1.27% (Habitat); 0.46% to 1.45% by fund.",
+        "outsideTax": true
+      },
+      {
+        "id": "cl-health",
+        "name": "Health (Fonasa or Isapre)",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 7
+            },
+            {
+              "from": 3751065,
+              "percent": 0
+            }
+          ],
+          "rounding": "nearest"
+        },
+        "payableAccount": "Pension and health payable",
+        "about": "7% of gross, up to CLP 3,751,065 a month.",
+        "outsideTax": true
+      },
+      {
+        "id": "cl-unemployment-employee",
+        "name": "Unemployment insurance (AFC)",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 0.6
+            },
+            {
+              "from": 5634933,
+              "percent": 0
+            }
+          ],
+          "rounding": "nearest"
+        },
+        "payableAccount": "Pension and health payable",
+        "about": "0.6% of gross, up to CLP 5,634,933 a month.",
+        "outsideTax": true
+      },
+      {
+        "id": "cl-unemployment-employer",
+        "name": "Unemployment insurance (AFC) (employer)",
+        "kind": "employer_contribution",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 2.4
+            },
+            {
+              "from": 5634933,
+              "percent": 0
+            }
+          ],
+          "rounding": "nearest"
+        },
+        "expenseAccount": "Employer payroll taxes",
+        "payableAccount": "Pension and health payable",
+        "about": "2.4% of gross, up to CLP 5,634,933 a month."
+      },
+      {
+        "id": "cl-pension-reform",
+        "name": "Pension contribution with SIS (employer)",
+        "kind": "employer_contribution",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 3.5
+            },
+            {
+              "from": 3751065,
+              "percent": 0
+            }
+          ],
+          "rounding": "nearest"
+        },
+        "expenseAccount": "Pension/retirement contributions",
+        "payableAccount": "Pension and health payable",
+        "about": "3.5% of gross, the disability insurance (SIS) of 1.79% included."
+      },
+      {
+        "id": "cl-accident",
+        "name": "Work accident insurance (employer)",
+        "kind": "employer_contribution",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 0.93
+            },
+            {
+              "from": 3751065,
+              "percent": 0
+            }
+          ],
+          "rounding": "nearest"
+        },
+        "expenseAccount": "Employer payroll taxes",
+        "payableAccount": "Pension and health payable",
+        "about": "0.93% and the extra rate of your activity."
+      },
+      {
+        "id": "cl-tax",
+        "name": "Income tax (Impuesto único)",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "taxable",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 0
+            },
+            {
+              "from": 982827,
+              "percent": 4
+            },
+            {
+              "from": 2184060,
+              "percent": 8
+            },
+            {
+              "from": 3640100,
+              "percent": 13.5
+            },
+            {
+              "from": 5096140,
+              "percent": 23
+            },
+            {
+              "from": 6552180,
+              "percent": 30.4
+            },
+            {
+              "from": 8736240,
+              "percent": 35
+            },
+            {
+              "from": 22568620,
+              "percent": 40
+            }
+          ],
+          "rounding": "nearest"
+        },
+        "payableAccount": "Wage tax payable",
+        "about": "4% to 40% above 13.5 UTM a month, after pension, health and unemployment insurance."
+      }
+    ]
+  }
+}

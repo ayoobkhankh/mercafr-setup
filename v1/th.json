@@ -1,0 +1,333 @@
+{
+  "schemaVersion": 1,
+  "id": "TH",
+  "version": 1,
+  "lastReviewed": "2026-12-30",
+  "label": "Thailand",
+  "description": "VAT 7% (until 30 September 2027), zero-rated and exempt. Withholding tax on payments is not included.",
+  "settings": {
+    "currencyCode": "THB",
+    "currencyName": "Thai Baht",
+    "numberLocale": "th-TH",
+    "currencyStyle": "symbol",
+    "dateFormat": "dd/MM/yyyy",
+    "financialYearEnd": "12-31",
+    "taxIdLabel": "Tax ID No.",
+    "salesTaxName": "VAT",
+    "paperSize": "a4",
+    "weeklyOff": [
+      0,
+      6
+    ]
+  },
+  "labels": {
+    "phoneCode": "+66",
+    "registration": "Registration No.",
+    "bankCode": "Branch code",
+    "regions": [
+      "Amnat Charoen",
+      "Ang Thong",
+      "Bangkok",
+      "Bueng Kan",
+      "Buriram",
+      "Chachoengsao",
+      "Chai Nat",
+      "Chaiyaphum",
+      "Chanthaburi",
+      "Chiang Mai",
+      "Chiang Rai",
+      "Chonburi",
+      "Chumphon",
+      "Kalasin",
+      "Kamphaeng Phet",
+      "Kanchanaburi",
+      "Khon Kaen",
+      "Krabi",
+      "Lampang",
+      "Lamphun",
+      "Loei",
+      "Lopburi",
+      "Mae Hong Son",
+      "Maha Sarakham",
+      "Mukdahan",
+      "Nakhon Nayok",
+      "Nakhon Pathom",
+      "Nakhon Phanom",
+      "Nakhon Ratchasima",
+      "Nakhon Sawan",
+      "Nakhon Si Thammarat",
+      "Nan",
+      "Narathiwat",
+      "Nong Bua Lamphu",
+      "Nong Khai",
+      "Nonthaburi",
+      "Pathum Thani",
+      "Pattani",
+      "Phang Nga",
+      "Phatthalung",
+      "Phayao",
+      "Phetchabun",
+      "Phetchaburi",
+      "Phichit",
+      "Phitsanulok",
+      "Phra Nakhon Si Ayutthaya",
+      "Phrae",
+      "Phuket",
+      "Prachinburi",
+      "Prachuap Khiri Khan",
+      "Ranong",
+      "Ratchaburi",
+      "Rayong",
+      "Roi Et",
+      "Sa Kaeo",
+      "Sakon Nakhon",
+      "Samut Prakan",
+      "Samut Sakhon",
+      "Samut Songkhram",
+      "Saraburi",
+      "Satun",
+      "Sing Buri",
+      "Sisaket",
+      "Songkhla",
+      "Sukhothai",
+      "Suphan Buri",
+      "Surat Thani",
+      "Surin",
+      "Tak",
+      "Trang",
+      "Trat",
+      "Ubon Ratchathani",
+      "Udon Thani",
+      "Uthai Thani",
+      "Uttaradit",
+      "Yala",
+      "Yasothon"
+    ]
+  },
+  "documents": {
+    "taxInvoiceTitle": "Tax Invoice",
+    "taxCreditNoteTitle": "Credit Note",
+    "itemCodeLabel": null,
+    "regionLabel": "Province",
+    "amountInWords": {
+      "one": "Baht",
+      "many": "Baht",
+      "hundredth": "Satang",
+      "hundredths": "Satang",
+      "grouping": "western"
+    }
+  },
+  "accountRenames": {
+    "1600": "Input VAT recoverable",
+    "2340": "Output VAT payable",
+    "6365": "Non-recoverable VAT expense"
+  },
+  "accounts": [
+    {
+      "code": "3151",
+      "name": "Legal reserve",
+      "nature": "Equity",
+      "group": "Equity",
+      "subGroup": "Reserves",
+      "onlyFor": [
+        "company"
+      ]
+    },
+    {
+      "code": "1545",
+      "name": "TrueMoney and other e-wallets",
+      "nature": "Assets",
+      "group": "Current assets",
+      "subGroup": "Cash and cash equivalents"
+    },
+    {
+      "code": "2135",
+      "name": "Employee benefits provision (severance)",
+      "nature": "Liabilities",
+      "group": "Non-current liabilities",
+      "subGroup": "Provisions"
+    },
+    {
+      "code": "6125",
+      "name": "Severance and long service expense",
+      "nature": "Expenses",
+      "group": "Operating expenses",
+      "subGroup": "Salaries and employee benefits"
+    }
+  ],
+  "taxRates": [
+    {
+      "name": "VAT 7%",
+      "rate": 7,
+      "tag": "standard"
+    },
+    {
+      "name": "VAT Zero-rated",
+      "rate": 0,
+      "tag": "zero"
+    },
+    {
+      "name": "VAT Exempt",
+      "rate": 0,
+      "tag": "exempt"
+    }
+  ],
+  "legalForms": [
+    {
+      "id": "proprietorship",
+      "label": "Sole proprietorship",
+      "chart": "proprietorship"
+    },
+    {
+      "id": "partnership",
+      "label": "Ordinary partnership",
+      "chart": "partnership"
+    },
+    {
+      "id": "lp",
+      "label": "Limited partnership",
+      "chart": "partnership"
+    },
+    {
+      "id": "company",
+      "label": "Limited company (Co., Ltd.)",
+      "chart": "company"
+    },
+    {
+      "id": "public-company",
+      "label": "Public limited company (PCL)",
+      "chart": "company"
+    },
+    {
+      "id": "cooperative",
+      "label": "Cooperative",
+      "chart": "cooperative"
+    },
+    {
+      "id": "nonprofit",
+      "label": "Association or foundation",
+      "chart": "nonprofit"
+    },
+    {
+      "id": "branch",
+      "label": "Branch or representative office of a foreign company",
+      "chart": "branch"
+    }
+  ],
+  "payroll": {
+    "ratesFrom": "January 2026",
+    "note": "The tax takes off half of the pay (at most THB 100,000 a year), the personal allowance of THB 60,000 and social security. Allowances for a spouse, children, insurance and funds are not known, so lower the tax in the run.",
+    "leaveTypes": [
+      {
+        "name": "Annual leave",
+        "code": "AL",
+        "daysAYear": 6,
+        "isMonthly": false,
+        "about": "At least 6 working days, after a year of work."
+      }
+    ],
+    "components": [
+      {
+        "id": "basic",
+        "name": "Basic salary",
+        "kind": "earning",
+        "calculation": "fixed",
+        "isBasic": true,
+        "expenseAccount": "Wages and salaries",
+        "about": "The fixed pay each employee has. The other rules follow it."
+      },
+      {
+        "id": "th-sso-employee",
+        "name": "Social security",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 5
+            },
+            {
+              "from": 17500,
+              "percent": 0
+            }
+          ]
+        },
+        "payableAccount": "Social security payable",
+        "about": "5% of gross, at most THB 875 a month.",
+        "outsideTax": true
+      },
+      {
+        "id": "th-sso-employer",
+        "name": "Social security (employer)",
+        "kind": "employer_contribution",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 5
+            },
+            {
+              "from": 17500,
+              "percent": 0
+            }
+          ]
+        },
+        "expenseAccount": "Employer payroll taxes",
+        "payableAccount": "Social security payable",
+        "about": "5% of gross, at most THB 875 a month."
+      },
+      {
+        "id": "th-tax",
+        "name": "Withholding tax (PND 1)",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "taxable",
+          "per": "year",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 0
+            },
+            {
+              "from": 310000,
+              "percent": 5
+            },
+            {
+              "from": 460000,
+              "percent": 10
+            },
+            {
+              "from": 660000,
+              "percent": 15
+            },
+            {
+              "from": 910000,
+              "percent": 20
+            },
+            {
+              "from": 1160000,
+              "percent": 25
+            },
+            {
+              "from": 2160000,
+              "percent": 30
+            },
+            {
+              "from": 5160000,
+              "percent": 35
+            }
+          ]
+        },
+        "payableAccount": "PND 1 withholding tax payable",
+        "about": "Nothing up to THB 310,000 a year, then 5% to 35%."
+      }
+    ]
+  }
+}

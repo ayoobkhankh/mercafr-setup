@@ -1,0 +1,647 @@
+{
+  "schemaVersion": 1,
+  "id": "AT",
+  "version": 1,
+  "lastReviewed": "2026-12-30",
+  "label": "Austria",
+  "description": "VAT (USt) 20% standard, 13% and 10% reduced, 4.9% on staple foods, zero-rated and exempt.",
+  "settings": {
+    "currencyCode": "EUR",
+    "currencyName": "Euro",
+    "numberLocale": "de-AT",
+    "currencyStyle": "symbol",
+    "dateFormat": "dd.MM.yyyy",
+    "financialYearEnd": "12-31",
+    "taxIdLabel": "UID-Nr.",
+    "salesTaxName": "USt",
+    "paperSize": "a4",
+    "weeklyOff": [
+      0,
+      6
+    ]
+  },
+  "labels": {
+    "phoneCode": "+43",
+    "registration": "Firmenbuch No.",
+    "accountNumber": "IBAN",
+    "incomeTax": "Steuernummer",
+    "regions": [
+      "Burgenland",
+      "Kärnten",
+      "Niederösterreich",
+      "Oberösterreich",
+      "Salzburg",
+      "Steiermark",
+      "Tirol",
+      "Vorarlberg",
+      "Wien"
+    ]
+  },
+  "documents": {
+    "taxInvoiceTitle": "Invoice",
+    "taxCreditNoteTitle": "Credit Note",
+    "itemCodeLabel": null,
+    "regionLabel": "State",
+    "amountInWords": {
+      "one": "Euro",
+      "many": "Euros",
+      "hundredth": "Cent",
+      "hundredths": "Cents",
+      "grouping": "western"
+    }
+  },
+  "accountRenames": {
+    "1600": "Input VAT (Vorsteuer)",
+    "2340": "Output VAT (USt)",
+    "6365": "Non-deductible VAT expense"
+  },
+  "accounts": [
+    {
+      "code": "3151",
+      "name": "Statutory reserve (Gesetzliche Rücklage)",
+      "nature": "Equity",
+      "group": "Equity",
+      "subGroup": "Reserves",
+      "onlyFor": [
+        "company"
+      ]
+    },
+    {
+      "code": "2135",
+      "name": "Severance and jubilee provision (Abfertigung alt)",
+      "nature": "Liabilities",
+      "group": "Non-current liabilities",
+      "subGroup": "Provisions"
+    },
+    {
+      "code": "6125",
+      "name": "Severance and jubilee expense",
+      "nature": "Expenses",
+      "group": "Operating expenses",
+      "subGroup": "Salaries and employee benefits"
+    }
+  ],
+  "accountNumbers": [
+    {
+      "id": "ekr",
+      "label": "Einheitskontenrahmen (EKR)",
+      "digits": 4,
+      "numbers": {
+        "Accounts Payable": "3300",
+        "Accounts Receivable": "2000",
+        "Accrued expenses": "3700",
+        "Accumulated amortisation - Software": "0129",
+        "Accumulated depreciation - Buildings": "0349",
+        "Accumulated depreciation - Computer equipment": "0692",
+        "Accumulated depreciation - Furniture and fittings": "0696",
+        "Accumulated depreciation - Leasehold improvements": "0369",
+        "Accumulated depreciation - Machinery and equipment": "0499",
+        "Accumulated depreciation - Motor vehicles": "0693",
+        "Accumulated depreciation - Moulds, dies and tools": "0499",
+        "Accumulated depreciation - Office equipment": "0696",
+        "Accumulated depreciation - ROU asset": "0349",
+        "Accumulated depreciation - Rental equipment": "0499",
+        "Accumulated general fund": "9390",
+        "Advances for coming events": "1800",
+        "Advances for projects": "1800",
+        "Advances to airlines and hotels": "1800",
+        "Advances to drivers": "2300",
+        "Advances to subcontractors": "1800",
+        "Advertising": "7650",
+        "Amortisation - Software": "7010",
+        "App store and payment fees": "7540",
+        "Assets held for sale": "0400",
+        "Bad debts expense": "7800",
+        "Bank charges": "7790",
+        "Booking site commission": "7540",
+        "Building insurance": "7700",
+        "Buildings": "0300",
+        "Cash at bank": "2800",
+        "Cash on hand": "2700",
+        "Cleaning and security": "7200",
+        "Cleaning materials and supplies": "5100",
+        "Client money held": "2800",
+        "Closing inventory (for cost of sales)": "5000",
+        "Commission to stylists and trainers": "7540",
+        "Computer consumables/peripherals": "7600",
+        "Computer equipment": "0620",
+        "Consumables and loose tools": "7600",
+        "Contract labour (non-direct)": "7500",
+        "Cost of goods sold": "5000",
+        "Credit card payable": "3700",
+        "Current portion of long-term loan": "3110",
+        "Current year income/(loss)": "9390",
+        "Current year profit/(loss)": "9390",
+        "Current year surplus/(deficit)": "9390",
+        "Customer deposits / unearned revenue": "3200",
+        "Customer entertainment": "7650",
+        "Customers' security deposits": "3200",
+        "Customs and import duties": "5010",
+        "Cybersecurity": "7480",
+        "Deferred income - non-current": "3900",
+        "Deferred tax asset": "2980",
+        "Deferred tax liability": "3020",
+        "Delivery / shipping income": "4000",
+        "Delivery and distribution (outbound)": "7300",
+        "Delivery app commission": "7540",
+        "Deposits paid (utilities/rent etc.)": "2300",
+        "Depreciation - Buildings": "7020",
+        "Depreciation - Computer equipment": "7020",
+        "Depreciation - Factory": "7020",
+        "Depreciation - Furniture and fittings": "7020",
+        "Depreciation - Leasehold improvements": "7020",
+        "Depreciation - Machinery and equipment": "7020",
+        "Depreciation - Motor vehicles": "7020",
+        "Depreciation - Office equipment": "7020",
+        "Depreciation - ROU asset": "7020",
+        "Depreciation - Rental equipment": "7020",
+        "Designated funds": "9300",
+        "Digital marketing": "7650",
+        "Direct labour": "6000",
+        "Discounts given": "4400",
+        "Distributions payable to beneficiaries": "3480",
+        "Distributions to beneficiaries": "9390",
+        "Dividends and refunds to members": "9390",
+        "Dividends declared": "9390",
+        "Dividends payable": "3480",
+        "Dividends payable to members": "3480",
+        "Donations": "4800",
+        "Drivers' allowances and trip expenses": "7340",
+        "Drivers' wages": "6200",
+        "Education and welfare fund": "9300",
+        "Employee benefits": "6700",
+        "Employee leave payable": "3700",
+        "Employee/owner advances receivable": "2300",
+        "Employer payroll taxes": "6560",
+        "Endowment fund": "9300",
+        "Evaporation and dip losses": "5000",
+        "Events and trade shows": "7650",
+        "Expired medicines": "5000",
+        "Export incentives and duty refunds": "4800",
+        "Facility insurance": "7700",
+        "Factory power and fuel": "5600",
+        "Factory rent": "7400",
+        "Factory repairs and maintenance": "7200",
+        "Factory supervision and indirect labour": "6000",
+        "Farm labour": "6200",
+        "Foreign exchange gain/(loss)": "4860",
+        "Founding capital": "9000",
+        "Freight and carriage inwards": "5010",
+        "Fuel": "7320",
+        "Fundraising costs": "7650",
+        "Fundraising income": "4800",
+        "Further contributions": "9000",
+        "Gain/(loss) on disposal of assets": "4600",
+        "General reserve": "9300",
+        "Goodwill": "0150",
+        "Grants and donations given": "7780",
+        "Grants received": "4800",
+        "Grants received in advance": "3200",
+        "Head office account": "3480",
+        "Head office charges": "7750",
+        "Hire of tools and equipment": "7400",
+        "Hired vehicles": "7400",
+        "Hosting and cloud services": "7480",
+        "IT support and maintenance": "7200",
+        "Impairment - PPE/intangibles": "7020",
+        "Impairment - receivables": "7800",
+        "Import duty and clearing advances": "1800",
+        "Income tax expense": "8500",
+        "Income tax payable": "3530",
+        "Input tax receivable": "2500",
+        "Insurance - general": "7700",
+        "Intangible assets - Software": "0120",
+        "Interest expense": "8280",
+        "Interest income - bank": "8100",
+        "Interest income - other": "8100",
+        "Interest payable": "3700",
+        "Interest receivable": "2300",
+        "Internet and telephone": "7380",
+        "Inventory - Finished goods": "1500",
+        "Inventory - Goods for resale": "1600",
+        "Inventory - Materials and supplies": "1300",
+        "Inventory - Raw materials": "1100",
+        "Inventory - Stores and spare parts": "1300",
+        "Inventory adjustments / shrinkage": "5000",
+        "Inventory write-down / obsolescence": "5000",
+        "Investment property": "0300",
+        "Job work charges": "5700",
+        "Kitchen gas and fuel": "5600",
+        "Kitchen gas and supplies": "5100",
+        "Kitchen wastage and staff meals": "5000",
+        "Land": "0200",
+        "Laundry and linen": "7200",
+        "Laundry and towels": "7200",
+        "Lease liability - current": "3110",
+        "Lease liability - non-current": "3110",
+        "Leasehold improvements": "0360",
+        "Letting agents' fees": "7540",
+        "Licences and permits": "7100",
+        "Loan fees and charges": "8280",
+        "Loan receivable - long term": "0860",
+        "Long-term deposits": "2300",
+        "Long-term investments": "0830",
+        "Long-term loan": "3110",
+        "Machinery and equipment": "0400",
+        "Marketing materials and printing": "7650",
+        "Marketplace fees": "7540",
+        "Materials at site": "1100",
+        "Materials with job workers": "1100",
+        "Meals and entertainment": "7650",
+        "Members' entrance fees": "9200",
+        "Members' share capital": "9000",
+        "Membership fees": "4800",
+        "Merchant/processing fees": "7790",
+        "Motor vehicle expenses": "7320",
+        "Motor vehicles": "0630",
+        "Moulds, dies and tools": "0400",
+        "Non-creditable tax expense": "7100",
+        "Office equipment": "0660",
+        "Office furniture and fittings": "0660",
+        "Office supplies": "7600",
+        "Opening inventory (for cost of sales)": "5000",
+        "Other comprehensive income": "9300",
+        "Other income - Government grants": "4800",
+        "Other income - Insurance recoveries": "4800",
+        "Other income - Rebates": "4800",
+        "Other income - Rental income": "4800",
+        "Other non-current assets": "0860",
+        "Other payables": "3700",
+        "Other receivables": "2300",
+        "Other taxes payable": "3530",
+        "Other taxes receivable": "2300",
+        "Output tax payable": "3500",
+        "Owner's capital": "9000",
+        "Owner's drawings": "9600",
+        "Owner's income tax paid": "9600",
+        "Packaging (direct)": "5010",
+        "Parking and tolls": "7320",
+        "Partner A - capital": "9000",
+        "Partner A - current account": "3480",
+        "Partner A - drawings": "9600",
+        "Partner B - capital": "9000",
+        "Partner B - current account": "3480",
+        "Partner B - drawings": "9600",
+        "Payable to head office": "3700",
+        "Payment processor clearing (Stripe/PayPal etc.)": "2880",
+        "Payroll taxes payable": "3600",
+        "Pension/retirement contributions": "6400",
+        "Petty cash": "2700",
+        "Plant and equipment hire": "7400",
+        "Postage and courier": "7380",
+        "Premiums held for insurers": "2800",
+        "Prepaid expenses": "2900",
+        "Printing and stationery": "7600",
+        "Product development": "7750",
+        "Products used in treatments": "5100",
+        "Professional fees - accounting": "7750",
+        "Professional fees - consulting": "7750",
+        "Professional fees - legal": "7750",
+        "Professional indemnity insurance": "7700",
+        "Profits sent to head office": "9390",
+        "Promotions and samples": "7650",
+        "Property rates / municipal charges": "7100",
+        "Property repairs and maintenance": "7200",
+        "Property taxes and ground rent": "7100",
+        "Prototyping and testing": "7750",
+        "Provisions - current": "3040",
+        "Provisions - non-current": "3040",
+        "Pump maintenance and calibration": "7200",
+        "Purchase returns and allowances": "5800",
+        "Purchases - inventory/stock": "5010",
+        "R&D contractors": "7750",
+        "R&D tools and materials": "7750",
+        "Raw materials consumed": "5100",
+        "Recruitment expenses": "7750",
+        "Related party loan payable": "3480",
+        "Rent - office/shop": "7400",
+        "Rental equipment": "0400",
+        "Repairs and maintenance": "7200",
+        "Repairs of machines and equipment": "7200",
+        "Repairs of rental equipment": "7200",
+        "Research expenses": "7750",
+        "Restricted funds": "9300",
+        "Retained earnings": "9390",
+        "Retained earnings / prior years": "9390",
+        "Retained surplus": "9390",
+        "Returns handling": "7300",
+        "Right-of-use asset - Premises": "0300",
+        "Room supplies and amenities": "5100",
+        "Royalties and licence fees on production": "5700",
+        "Sales - Commissions / fees": "4000",
+        "Sales - Products": "4000",
+        "Sales - Services": "4000",
+        "Sales commissions": "7540",
+        "Sales returns and allowances": "4400",
+        "Sales software / CRM": "7480",
+        "Scrap and by-product sales": "4000",
+        "Security deposits": "2300",
+        "Severance and jubilee expense": "6700",
+        "Severance and jubilee provision (Abfertigung alt)": "3000",
+        "Share capital": "9000",
+        "Share premium": "9200",
+        "Shift cash differences": "7990",
+        "Shipping to customers": "7300",
+        "Short-term investments": "2620",
+        "Short-term loan": "3110",
+        "Site staff wages": "6200",
+        "Site transport and fuel": "7320",
+        "Site wages": "6200",
+        "Small tools and equipment (expensed)": "7600",
+        "Software subscriptions": "7480",
+        "Staff training and development": "7770",
+        "Staff transport and accommodation": "7340",
+        "Staff welfare": "6700",
+        "Statutory reserve (Gesetzliche Rücklage)": "9300",
+        "Statutory reserve fund": "9300",
+        "Student deposits": "3200",
+        "Sub-agents' commission": "7540",
+        "Subcontractors / job costs": "5700",
+        "Subscriptions and memberships": "7780",
+        "Sundry expenses": "7990",
+        "Suspense / clearing (credit)": "2300",
+        "Suspense / clearing (debit)": "2300",
+        "Takeaway packaging and disposables": "5010",
+        "Teaching materials": "5100",
+        "Tenants' deposits": "3200",
+        "Tender deposits and bid bonds": "2300",
+        "Till differences": "7990",
+        "Tips and service charge payable to staff": "3700",
+        "Tips payable to staff": "3700",
+        "Tolls and road permits": "7320",
+        "Travel and accommodation": "7340",
+        "Trust capital": "9000",
+        "Trust reserves": "9300",
+        "Tyres": "7320",
+        "Undeposited funds": "2880",
+        "Undistributed income": "9390",
+        "Undistributed profit / prior years": "9390",
+        "Unrealised gain/(loss) on investments": "8210",
+        "Utilities - electricity": "5600",
+        "Utilities - gas": "5600",
+        "Utilities - water": "5600",
+        "Utilities of common areas": "5600",
+        "Van running costs": "7320",
+        "Vehicle insurance and licences": "7700",
+        "Vehicle repairs and servicing": "7200",
+        "Venue hire": "7400",
+        "Visiting doctors' fees": "7750",
+        "Wages and salaries": "6200",
+        "Wages payable": "3700",
+        "Warehouse handling and labour": "7500",
+        "Warehouse rent and storage": "7400",
+        "Waste disposal": "7200",
+        "Website hosting and domains": "7480",
+        "Withholding payable (contractors)": "3585",
+        "Work in progress": "1400"
+      }
+    }
+  ],
+  "taxRates": [
+    {
+      "name": "USt 20%",
+      "rate": 20,
+      "tag": "standard"
+    },
+    {
+      "name": "USt 13%",
+      "rate": 13,
+      "tag": "reduced"
+    },
+    {
+      "name": "USt 10%",
+      "rate": 10,
+      "tag": "reduced"
+    },
+    {
+      "name": "USt 4.9%",
+      "rate": 4.9,
+      "tag": "reduced"
+    },
+    {
+      "name": "USt Zero-rated",
+      "rate": 0,
+      "tag": "zero"
+    },
+    {
+      "name": "USt Exempt",
+      "rate": 0,
+      "tag": "exempt"
+    }
+  ],
+  "legalForms": [
+    {
+      "id": "proprietorship",
+      "label": "Sole proprietorship (Einzelunternehmen)",
+      "chart": "proprietorship"
+    },
+    {
+      "id": "partnership",
+      "label": "Civil law partnership (GesbR)",
+      "chart": "partnership"
+    },
+    {
+      "id": "og",
+      "label": "General partnership (OG)",
+      "chart": "partnership"
+    },
+    {
+      "id": "kg",
+      "label": "Limited partnership (KG)",
+      "chart": "partnership"
+    },
+    {
+      "id": "gmbh-co-kg",
+      "label": "GmbH & Co KG",
+      "chart": "partnership"
+    },
+    {
+      "id": "company",
+      "label": "Limited company (GmbH)",
+      "chart": "company"
+    },
+    {
+      "id": "flexco",
+      "label": "Flexible company (FlexCo)",
+      "chart": "company"
+    },
+    {
+      "id": "ag",
+      "label": "Stock corporation (AG)",
+      "chart": "company"
+    },
+    {
+      "id": "cooperative",
+      "label": "Cooperative (eGen)",
+      "chart": "cooperative"
+    },
+    {
+      "id": "nonprofit",
+      "label": "Association (Verein) or charity",
+      "chart": "nonprofit"
+    },
+    {
+      "id": "foundation",
+      "label": "Private foundation (Privatstiftung)",
+      "chart": "nonprofit"
+    },
+    {
+      "id": "branch",
+      "label": "Branch of a foreign company (Zweigniederlassung)",
+      "chart": "branch"
+    }
+  ],
+  "payroll": {
+    "ratesFrom": "January 2027",
+    "note": "The ceiling of EUR 7,410 is the expected one: it was not yet published when this was made. Those who earn little pay less unemployment insurance, so lower the contribution in the run. The wage tax follows the table and each person's credits, so enter it in the run. The 13th and 14th salary have their own ceiling and are taxed at 6%. The levies of the employer are those of 2026.",
+    "leaveTypes": [
+      {
+        "name": "Annual leave",
+        "code": "AL",
+        "daysAYear": 25,
+        "isMonthly": true,
+        "about": "25 days for a five-day week; 30 after 25 years."
+      }
+    ],
+    "components": [
+      {
+        "id": "basic",
+        "name": "Basic salary",
+        "kind": "earning",
+        "calculation": "fixed",
+        "isBasic": true,
+        "expenseAccount": "Wages and salaries",
+        "about": "The fixed pay each employee has. The other rules follow it."
+      },
+      {
+        "id": "at-social-employee",
+        "name": "Social insurance",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 18.07
+            },
+            {
+              "from": 7410,
+              "percent": 0
+            }
+          ]
+        },
+        "payableAccount": "Social security payable",
+        "about": "18.07% of gross, up to EUR 7,410 a month (sickness 3.87%, pension 10.25%, unemployment 2.95%, others 1%)."
+      },
+      {
+        "id": "at-social-employer",
+        "name": "Social insurance (employer)",
+        "kind": "employer_contribution",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 20.98
+            },
+            {
+              "from": 7410,
+              "percent": 0
+            }
+          ]
+        },
+        "expenseAccount": "Employer payroll taxes",
+        "payableAccount": "Social security payable",
+        "about": "20.98% of gross, up to EUR 7,410 a month."
+      },
+      {
+        "id": "at-wage-tax",
+        "name": "Wage tax (Lohnsteuer)",
+        "kind": "deduction",
+        "calculation": "variable",
+        "payableAccount": "Wage tax payable",
+        "about": "Typed into each run."
+      },
+      {
+        "id": "at-provision-fund",
+        "name": "Staff provision fund (BV) (employer)",
+        "kind": "employer_contribution",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 1.53
+            }
+          ]
+        },
+        "expenseAccount": "Pension/retirement contributions",
+        "payableAccount": "Social security payable",
+        "about": "1.53% of gross."
+      },
+      {
+        "id": "at-family-fund",
+        "name": "Family fund contribution (DB) (employer)",
+        "kind": "employer_contribution",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 3.7
+            }
+          ]
+        },
+        "expenseAccount": "Employer payroll taxes",
+        "payableAccount": "Wage tax payable",
+        "about": "3.7% of gross."
+      },
+      {
+        "id": "at-municipal-tax",
+        "name": "Municipal tax (Kommunalsteuer) (employer)",
+        "kind": "employer_contribution",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 3
+            }
+          ]
+        },
+        "expenseAccount": "Employer payroll taxes",
+        "payableAccount": "Municipal tax payable",
+        "about": "3% of gross."
+      },
+      {
+        "id": "at-chamber",
+        "name": "Surcharge to the family fund (DZ) (employer)",
+        "kind": "employer_contribution",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 0.4
+            }
+          ]
+        },
+        "expenseAccount": "Employer payroll taxes",
+        "payableAccount": "Wage tax payable",
+        "about": "About 0.4% of gross; it depends on the province."
+      }
+    ]
+  }
+}

@@ -1,0 +1,236 @@
+{
+  "schemaVersion": 1,
+  "id": "PG",
+  "version": 1,
+  "lastReviewed": "2026-12-30",
+  "label": "Papua New Guinea",
+  "description": "GST 10% standard, zero-rated and exempt.",
+  "settings": {
+    "currencyCode": "PGK",
+    "currencyName": "Papua New Guinean Kina",
+    "numberLocale": "en-PG",
+    "currencyStyle": "code",
+    "dateFormat": "dd/MM/yyyy",
+    "financialYearEnd": "12-31",
+    "taxIdLabel": "TIN",
+    "salesTaxName": "GST",
+    "paperSize": "a4",
+    "weeklyOff": [
+      0,
+      6
+    ]
+  },
+  "labels": {
+    "phoneCode": "+675",
+    "registration": "Company No. (IPA)",
+    "regions": [
+      "Bougainville",
+      "Central",
+      "Chimbu",
+      "East New Britain",
+      "East Sepik",
+      "Eastern Highlands",
+      "Enga",
+      "Gulf",
+      "Hela",
+      "Jiwaka",
+      "Madang",
+      "Manus",
+      "Milne Bay",
+      "Morobe",
+      "National Capital District",
+      "New Ireland",
+      "Oro",
+      "Southern Highlands",
+      "West New Britain",
+      "West Sepik",
+      "Western",
+      "Western Highlands"
+    ]
+  },
+  "documents": {
+    "taxInvoiceTitle": "Tax Invoice",
+    "taxCreditNoteTitle": "Credit Note",
+    "itemCodeLabel": null,
+    "regionLabel": "Province",
+    "amountInWords": {
+      "one": "Kina",
+      "many": "Kina",
+      "hundredth": "Toea",
+      "hundredths": "Toea",
+      "grouping": "western"
+    }
+  },
+  "accountRenames": {
+    "1600": "Input GST recoverable",
+    "2340": "Output GST payable",
+    "6365": "Non-recoverable GST expense"
+  },
+  "accounts": [],
+  "taxRates": [
+    {
+      "name": "GST 10%",
+      "rate": 10,
+      "tag": "standard"
+    },
+    {
+      "name": "GST Zero-rated",
+      "rate": 0,
+      "tag": "zero"
+    },
+    {
+      "name": "GST Exempt",
+      "rate": 0,
+      "tag": "exempt"
+    }
+  ],
+  "legalForms": [
+    {
+      "id": "proprietorship",
+      "label": "Sole trader",
+      "chart": "proprietorship"
+    },
+    {
+      "id": "partnership",
+      "label": "Partnership",
+      "chart": "partnership"
+    },
+    {
+      "id": "company",
+      "label": "Company limited by shares (Ltd)",
+      "chart": "company"
+    },
+    {
+      "id": "business-group",
+      "label": "Incorporated land or business group",
+      "chart": "cooperative"
+    },
+    {
+      "id": "cooperative",
+      "label": "Co-operative society",
+      "chart": "cooperative"
+    },
+    {
+      "id": "nonprofit",
+      "label": "Incorporated association",
+      "chart": "nonprofit"
+    },
+    {
+      "id": "trust",
+      "label": "Trust",
+      "chart": "trust",
+      "description": "Settled sum, distributions to beneficiaries and undistributed income.",
+      "accountRenames": {
+        "3100": "Settled sum"
+      }
+    },
+    {
+      "id": "branch",
+      "label": "Overseas company",
+      "chart": "branch"
+    }
+  ],
+  "payroll": {
+    "ratesFrom": "January 2026",
+    "note": "The tax is worked out on a year; the tables of the IRC are by fortnight, so an amount can differ a little. Dependants give a rebate: lower the tax in the run. Super is compulsory for citizens where an employer has 15 employees or more.",
+    "leaveTypes": [
+      {
+        "name": "Annual leave",
+        "code": "AL",
+        "daysAYear": 14,
+        "isMonthly": true,
+        "about": "14 consecutive days a year, after a year of work."
+      }
+    ],
+    "components": [
+      {
+        "id": "basic",
+        "name": "Basic salary",
+        "kind": "earning",
+        "calculation": "fixed",
+        "isBasic": true,
+        "expenseAccount": "Wages and salaries",
+        "about": "The fixed pay each employee has. The other rules follow it."
+      },
+      {
+        "id": "allowance",
+        "name": "Allowances",
+        "kind": "earning",
+        "calculation": "fixed",
+        "expenseAccount": "Wages and salaries",
+        "about": "A fixed amount for each employee."
+      },
+      {
+        "id": "pg-tax",
+        "name": "Salary or wages tax",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "year",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 0
+            },
+            {
+              "from": 20000,
+              "percent": 30
+            },
+            {
+              "from": 33000,
+              "percent": 35
+            },
+            {
+              "from": 70000,
+              "percent": 40
+            },
+            {
+              "from": 250000,
+              "percent": 42
+            }
+          ]
+        },
+        "payableAccount": "Salary or wages tax payable",
+        "about": "Nothing up to PGK 20,000 a year, then 30% to 42%."
+      },
+      {
+        "id": "pg-super-employee",
+        "name": "Superannuation",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "basic",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 6
+            }
+          ]
+        },
+        "payableAccount": "Superannuation payable",
+        "about": "6% of basic salary."
+      },
+      {
+        "id": "pg-super-employer",
+        "name": "Superannuation (employer)",
+        "kind": "employer_contribution",
+        "calculation": "bands",
+        "rules": {
+          "base": "basic",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 8.4
+            }
+          ]
+        },
+        "expenseAccount": "Pension/retirement contributions",
+        "payableAccount": "Superannuation payable",
+        "about": "8.4% of basic salary."
+      }
+    ]
+  }
+}

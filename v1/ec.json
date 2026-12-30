@@ -1,0 +1,304 @@
+{
+  "schemaVersion": 1,
+  "id": "EC",
+  "version": 1,
+  "lastReviewed": "2026-12-30",
+  "label": "Ecuador",
+  "description": "VAT (IVA) 15% standard, 5% on building materials, 0% and exempt. SRI electronic invoicing and withholding tax are not included.",
+  "settings": {
+    "currencyCode": "USD",
+    "currencyName": "US Dollar",
+    "numberLocale": "es-EC",
+    "currencyStyle": "symbol",
+    "dateFormat": "dd/MM/yyyy",
+    "financialYearEnd": "12-31",
+    "taxIdLabel": "RUC",
+    "salesTaxName": "IVA",
+    "paperSize": "a4",
+    "weeklyOff": [
+      0,
+      6
+    ]
+  },
+  "labels": {
+    "phoneCode": "+593",
+    "registration": "Expediente No.",
+    "regions": [
+      "Azuay",
+      "Bolívar",
+      "Cañar",
+      "Carchi",
+      "Chimborazo",
+      "Cotopaxi",
+      "El Oro",
+      "Esmeraldas",
+      "Galápagos",
+      "Guayas",
+      "Imbabura",
+      "Loja",
+      "Los Ríos",
+      "Manabí",
+      "Morona Santiago",
+      "Napo",
+      "Orellana",
+      "Pastaza",
+      "Pichincha",
+      "Santa Elena",
+      "Santo Domingo",
+      "Sucumbíos",
+      "Tungurahua",
+      "Zamora Chinchipe"
+    ]
+  },
+  "documents": {
+    "taxInvoiceTitle": "Invoice",
+    "taxCreditNoteTitle": "Credit Note",
+    "itemCodeLabel": null,
+    "regionLabel": "Province",
+    "amountInWords": {
+      "one": "Dollar",
+      "many": "Dollars",
+      "hundredth": "Cent",
+      "hundredths": "Cents",
+      "grouping": "western"
+    }
+  },
+  "accountRenames": {
+    "1600": "Input IVA recoverable",
+    "2340": "Output IVA payable",
+    "6365": "Non-recoverable IVA expense"
+  },
+  "accounts": [
+    {
+      "code": "2319",
+      "name": "Employee profit sharing payable",
+      "nature": "Liabilities",
+      "group": "Current liabilities",
+      "subGroup": "Other Payables"
+    },
+    {
+      "code": "3151",
+      "name": "Legal reserve (Reserva legal)",
+      "nature": "Equity",
+      "group": "Equity",
+      "subGroup": "Reserves",
+      "onlyFor": [
+        "company"
+      ]
+    },
+    {
+      "code": "1545",
+      "name": "DeUna, PeiGo and other wallets",
+      "nature": "Assets",
+      "group": "Current assets",
+      "subGroup": "Cash and cash equivalents"
+    },
+    {
+      "code": "2135",
+      "name": "Social benefits provision (Beneficios sociales)",
+      "nature": "Liabilities",
+      "group": "Non-current liabilities",
+      "subGroup": "Provisions"
+    },
+    {
+      "code": "6125",
+      "name": "Social benefits expense (Beneficios sociales)",
+      "nature": "Expenses",
+      "group": "Operating expenses",
+      "subGroup": "Salaries and employee benefits"
+    }
+  ],
+  "taxRates": [
+    {
+      "name": "IVA 15%",
+      "rate": 15,
+      "tag": "standard"
+    },
+    {
+      "name": "IVA 5%",
+      "rate": 5,
+      "tag": "reduced"
+    },
+    {
+      "name": "IVA 0%",
+      "rate": 0,
+      "tag": "zero"
+    },
+    {
+      "name": "IVA Exempt",
+      "rate": 0,
+      "tag": "exempt"
+    }
+  ],
+  "legalForms": [
+    {
+      "id": "proprietorship",
+      "label": "Natural person (Persona natural)",
+      "chart": "proprietorship"
+    },
+    {
+      "id": "rimpe",
+      "label": "Small business (RIMPE)",
+      "chart": "proprietorship"
+    },
+    {
+      "id": "partnership",
+      "label": "General partnership (Cía. en nombre colectivo)",
+      "chart": "partnership"
+    },
+    {
+      "id": "company",
+      "label": "Limited liability company (Cía. Ltda.)",
+      "chart": "company"
+    },
+    {
+      "id": "sas",
+      "label": "Simplified stock company (S.A.S.)",
+      "chart": "company"
+    },
+    {
+      "id": "sa",
+      "label": "Corporation (S.A.)",
+      "chart": "company"
+    },
+    {
+      "id": "cooperative",
+      "label": "Cooperative (Cooperativa)",
+      "chart": "cooperative"
+    },
+    {
+      "id": "nonprofit",
+      "label": "Association or foundation (Asociación / Fundación)",
+      "chart": "nonprofit"
+    },
+    {
+      "id": "branch",
+      "label": "Branch of a foreign company (Sucursal)",
+      "chart": "branch"
+    }
+  ],
+  "payroll": {
+    "ratesFrom": "January 2027",
+    "note": "The rebate for personal expenses is not included, so lower the tax in the run. The 13th and 14th salary, holidays and the reserve fund (8.33% from the second year) are earned with each month: set them aside with a journal entry or rules of your own. The 15% of the profit for the workers is booked at the year end.",
+    "leaveTypes": [
+      {
+        "name": "Annual leave",
+        "code": "AL",
+        "daysAYear": 15,
+        "isMonthly": true,
+        "about": "15 consecutive days a year, and more after five years."
+      }
+    ],
+    "components": [
+      {
+        "id": "basic",
+        "name": "Basic salary",
+        "kind": "earning",
+        "calculation": "fixed",
+        "isBasic": true,
+        "expenseAccount": "Wages and salaries",
+        "about": "The fixed pay each employee has. The other rules follow it."
+      },
+      {
+        "id": "allowance",
+        "name": "Allowances",
+        "kind": "earning",
+        "calculation": "fixed",
+        "expenseAccount": "Wages and salaries",
+        "about": "A fixed amount for each employee."
+      },
+      {
+        "id": "ec-iess-employee",
+        "name": "IESS",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 9.45
+            }
+          ]
+        },
+        "payableAccount": "IESS payable",
+        "about": "9.45% of gross.",
+        "outsideTax": true
+      },
+      {
+        "id": "ec-ir",
+        "name": "Income tax withheld",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "taxable",
+          "per": "year",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 0
+            },
+            {
+              "from": 12452,
+              "percent": 5
+            },
+            {
+              "from": 15860,
+              "percent": 10
+            },
+            {
+              "from": 20592,
+              "percent": 12
+            },
+            {
+              "from": 27234,
+              "percent": 15
+            },
+            {
+              "from": 35839,
+              "percent": 20
+            },
+            {
+              "from": 47507,
+              "percent": 25
+            },
+            {
+              "from": 63246,
+              "percent": 30
+            },
+            {
+              "from": 84334,
+              "percent": 35
+            },
+            {
+              "from": 112157,
+              "percent": 37
+            }
+          ]
+        },
+        "payableAccount": "Wage tax payable",
+        "about": "Nothing up to US$12,452 a year after IESS, then 5% to 37%."
+      },
+      {
+        "id": "ec-iess-employer",
+        "name": "IESS (employer)",
+        "kind": "employer_contribution",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 12.15
+            }
+          ]
+        },
+        "expenseAccount": "Pension/retirement contributions",
+        "payableAccount": "IESS payable",
+        "about": "12.15% of gross."
+      }
+    ]
+  }
+}

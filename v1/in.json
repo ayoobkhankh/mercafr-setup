@@ -1,17 +1,68 @@
 {
   "schemaVersion": 1,
   "id": "IN",
-  "version": 2,
-  "lastReviewed": "2026-12-29",
+  "version": 3,
+  "lastReviewed": "2026-12-30",
   "label": "India",
-  "description": "GST at the rates in force from 22 September 2025 (5%, 18%, 40%, nil/exempt) as one tax each; CGST/SGST/IGST split is not modelled yet. April to March financial year.",
+  "description": "GST 5%, 18% and 40%, as CGST and SGST or as IGST by the place of supply, nil-rated and exempt.",
   "settings": {
     "currencyCode": "INR",
     "currencyName": "Indian Rupees",
     "numberLocale": "en-IN",
+    "currencyStyle": "symbol",
     "dateFormat": "dd-MM-yyyy",
     "financialYearEnd": "03-31",
-    "taxIdLabel": "GSTIN"
+    "taxIdLabel": "GSTIN",
+    "salesTaxName": "GST",
+    "paperSize": "a4",
+    "weeklyOff": [
+      0
+    ]
+  },
+  "labels": {
+    "phoneCode": "+91",
+    "registration": "CIN / LLPIN",
+    "bankCode": "IFSC",
+    "incomeTax": "PAN",
+    "postcode": "PIN code",
+    "regions": [
+      "Andaman and Nicobar Islands",
+      "Andhra Pradesh",
+      "Arunachal Pradesh",
+      "Assam",
+      "Bihar",
+      "Chandigarh",
+      "Chhattisgarh",
+      "Dadra and Nagar Haveli and Daman and Diu",
+      "Delhi",
+      "Goa",
+      "Gujarat",
+      "Haryana",
+      "Himachal Pradesh",
+      "Jammu and Kashmir",
+      "Jharkhand",
+      "Karnataka",
+      "Kerala",
+      "Ladakh",
+      "Lakshadweep",
+      "Madhya Pradesh",
+      "Maharashtra",
+      "Manipur",
+      "Meghalaya",
+      "Mizoram",
+      "Nagaland",
+      "Odisha",
+      "Puducherry",
+      "Punjab",
+      "Rajasthan",
+      "Sikkim",
+      "Tamil Nadu",
+      "Telangana",
+      "Tripura",
+      "Uttar Pradesh",
+      "Uttarakhand",
+      "West Bengal"
+    ]
   },
   "documents": {
     "taxInvoiceTitle": "Tax Invoice",
@@ -33,6 +84,66 @@
     "2495": "TDS payable"
   },
   "accounts": [
+    {
+      "code": "1602",
+      "name": "Input CGST",
+      "nature": "Assets",
+      "group": "Current assets",
+      "subGroup": "Tax receivables",
+      "onlyFor": [
+        "sales-tax"
+      ]
+    },
+    {
+      "code": "1603",
+      "name": "Input SGST",
+      "nature": "Assets",
+      "group": "Current assets",
+      "subGroup": "Tax receivables",
+      "onlyFor": [
+        "sales-tax"
+      ]
+    },
+    {
+      "code": "1604",
+      "name": "Input IGST",
+      "nature": "Assets",
+      "group": "Current assets",
+      "subGroup": "Tax receivables",
+      "onlyFor": [
+        "sales-tax"
+      ]
+    },
+    {
+      "code": "2341",
+      "name": "Output CGST",
+      "nature": "Liabilities",
+      "group": "Current liabilities",
+      "subGroup": "Tax payables",
+      "onlyFor": [
+        "sales-tax"
+      ]
+    },
+    {
+      "code": "2342",
+      "name": "Output SGST",
+      "nature": "Liabilities",
+      "group": "Current liabilities",
+      "subGroup": "Tax payables",
+      "onlyFor": [
+        "sales-tax"
+      ]
+    },
+    {
+      "code": "2343",
+      "name": "Output IGST",
+      "nature": "Liabilities",
+      "group": "Current liabilities",
+      "subGroup": "Tax payables",
+      "onlyFor": [
+        "sales-tax"
+      ]
+    },
     {
       "code": "1601",
       "name": "TDS receivable",
@@ -60,23 +171,106 @@
       "nature": "Liabilities",
       "group": "Current liabilities",
       "subGroup": "Tax payables"
+    },
+    {
+      "code": "2135",
+      "name": "Gratuity provision",
+      "nature": "Liabilities",
+      "group": "Non-current liabilities",
+      "subGroup": "Provisions"
+    },
+    {
+      "code": "6125",
+      "name": "Gratuity expense",
+      "nature": "Expenses",
+      "group": "Operating expenses",
+      "subGroup": "Salaries and employee benefits"
     }
   ],
   "taxRates": [
     {
       "name": "GST 18%",
       "rate": 18,
-      "tag": "standard"
+      "tag": "standard",
+      "parts": [
+        {
+          "name": "CGST",
+          "rate": 9,
+          "place": "inside",
+          "owedAccount": "2341",
+          "claimedAccount": "1602"
+        },
+        {
+          "name": "SGST",
+          "rate": 9,
+          "place": "inside",
+          "owedAccount": "2342",
+          "claimedAccount": "1603"
+        },
+        {
+          "name": "IGST",
+          "rate": 18,
+          "place": "outside",
+          "owedAccount": "2343",
+          "claimedAccount": "1604"
+        }
+      ]
     },
     {
       "name": "GST 5%",
       "rate": 5,
-      "tag": "reduced"
+      "tag": "reduced",
+      "parts": [
+        {
+          "name": "CGST",
+          "rate": 2.5,
+          "place": "inside",
+          "owedAccount": "2341",
+          "claimedAccount": "1602"
+        },
+        {
+          "name": "SGST",
+          "rate": 2.5,
+          "place": "inside",
+          "owedAccount": "2342",
+          "claimedAccount": "1603"
+        },
+        {
+          "name": "IGST",
+          "rate": 5,
+          "place": "outside",
+          "owedAccount": "2343",
+          "claimedAccount": "1604"
+        }
+      ]
     },
     {
       "name": "GST 40%",
       "rate": 40,
-      "tag": "high"
+      "tag": "high",
+      "parts": [
+        {
+          "name": "CGST",
+          "rate": 20,
+          "place": "inside",
+          "owedAccount": "2341",
+          "claimedAccount": "1602"
+        },
+        {
+          "name": "SGST",
+          "rate": 20,
+          "place": "inside",
+          "owedAccount": "2342",
+          "claimedAccount": "1603"
+        },
+        {
+          "name": "IGST",
+          "rate": 40,
+          "place": "outside",
+          "owedAccount": "2343",
+          "claimedAccount": "1604"
+        }
+      ]
     },
     {
       "name": "GST Nil/Exempt",
@@ -84,7 +278,7 @@
       "tag": "exempt"
     }
   ],
-  "businessTypes": [
+  "legalForms": [
     {
       "id": "proprietorship",
       "label": "Sole proprietorship",
@@ -130,6 +324,36 @@
         "3100": "HUF capital",
         "3120": "HUF drawings"
       }
+    },
+    {
+      "id": "cooperative",
+      "label": "Cooperative society",
+      "chart": "cooperative"
+    },
+    {
+      "id": "producer-company",
+      "label": "Producer company",
+      "chart": "company"
+    },
+    {
+      "id": "section-8",
+      "label": "Section 8 company",
+      "chart": "nonprofit"
+    },
+    {
+      "id": "nonprofit",
+      "label": "Society or association",
+      "chart": "nonprofit"
+    },
+    {
+      "id": "trust",
+      "label": "Trust",
+      "chart": "trust"
+    },
+    {
+      "id": "branch",
+      "label": "Branch, liaison or project office of a foreign company",
+      "chart": "branch"
     }
   ],
   "payroll": {

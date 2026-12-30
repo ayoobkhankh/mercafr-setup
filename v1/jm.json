@@ -1,0 +1,341 @@
+{
+  "schemaVersion": 1,
+  "id": "JM",
+  "version": 1,
+  "lastReviewed": "2026-12-30",
+  "label": "Jamaica",
+  "description": "GCT 15% standard, 25% on telephone services, 10% in tourism (15% from April 2027), zero-rated and exempt.",
+  "settings": {
+    "currencyCode": "JMD",
+    "currencyName": "Jamaican Dollar",
+    "numberLocale": "en-JM",
+    "currencyStyle": "symbol",
+    "dateFormat": "dd/MM/yyyy",
+    "financialYearEnd": "12-31",
+    "taxIdLabel": "TRN",
+    "salesTaxName": "GCT",
+    "paperSize": "letter",
+    "weeklyOff": [
+      0,
+      6
+    ]
+  },
+  "labels": {
+    "phoneCode": "+1",
+    "registration": "Company No.",
+    "bankCode": "Transit No.",
+    "regions": [
+      "Clarendon",
+      "Hanover",
+      "Kingston",
+      "Manchester",
+      "Portland",
+      "Saint Andrew",
+      "Saint Ann",
+      "Saint Catherine",
+      "Saint Elizabeth",
+      "Saint James",
+      "Saint Mary",
+      "Saint Thomas",
+      "Trelawny",
+      "Westmoreland"
+    ]
+  },
+  "documents": {
+    "taxInvoiceTitle": "Tax Invoice",
+    "taxCreditNoteTitle": "Credit Note",
+    "itemCodeLabel": null,
+    "regionLabel": "Parish",
+    "amountInWords": {
+      "one": "Dollar",
+      "many": "Dollars",
+      "hundredth": "Cent",
+      "hundredths": "Cents",
+      "grouping": "western"
+    }
+  },
+  "accountRenames": {
+    "1600": "Input GCT recoverable",
+    "2340": "Output GCT payable",
+    "6365": "Non-recoverable GCT expense"
+  },
+  "accounts": [
+    {
+      "code": "1545",
+      "name": "Lynk and other wallets",
+      "nature": "Assets",
+      "group": "Current assets",
+      "subGroup": "Cash and cash equivalents"
+    }
+  ],
+  "taxRates": [
+    {
+      "name": "GCT 15%",
+      "rate": 15,
+      "tag": "standard"
+    },
+    {
+      "name": "GCT 25% (telephone services)",
+      "rate": 25,
+      "tag": "high"
+    },
+    {
+      "name": "GCT 10% (tourism)",
+      "rate": 10,
+      "tag": "reduced"
+    },
+    {
+      "name": "GCT Zero-rated",
+      "rate": 0,
+      "tag": "zero"
+    },
+    {
+      "name": "GCT Exempt",
+      "rate": 0,
+      "tag": "exempt"
+    }
+  ],
+  "legalForms": [
+    {
+      "id": "proprietorship",
+      "label": "Sole trader",
+      "chart": "proprietorship"
+    },
+    {
+      "id": "partnership",
+      "label": "Partnership",
+      "chart": "partnership"
+    },
+    {
+      "id": "company",
+      "label": "Private limited company (Ltd)",
+      "chart": "company"
+    },
+    {
+      "id": "plc",
+      "label": "Public limited company",
+      "chart": "company"
+    },
+    {
+      "id": "cooperative",
+      "label": "Co-operative society",
+      "chart": "cooperative"
+    },
+    {
+      "id": "nonprofit",
+      "label": "Charity or company limited by guarantee",
+      "chart": "nonprofit"
+    },
+    {
+      "id": "trust",
+      "label": "Trust",
+      "chart": "trust",
+      "description": "Settled sum, distributions to beneficiaries and undistributed income.",
+      "accountRenames": {
+        "3100": "Settled sum"
+      }
+    },
+    {
+      "id": "branch",
+      "label": "Overseas company",
+      "chart": "branch"
+    }
+  ],
+  "payroll": {
+    "ratesFrom": "April 2026",
+    "note": "From April 2027 the free amount goes up to JMD 2,003,496 a year: change it then. HEART is for employers whose monthly payroll is above JMD 14,444. Pension plan contributions come off before the tax: add a rule for them.",
+    "leaveTypes": [
+      {
+        "name": "Annual leave",
+        "code": "AL",
+        "daysAYear": 10,
+        "isMonthly": true,
+        "about": "Two weeks a year, three after ten years."
+      }
+    ],
+    "components": [
+      {
+        "id": "basic",
+        "name": "Basic salary",
+        "kind": "earning",
+        "calculation": "fixed",
+        "isBasic": true,
+        "expenseAccount": "Wages and salaries",
+        "about": "The fixed pay each employee has. The other rules follow it."
+      },
+      {
+        "id": "allowance",
+        "name": "Allowances",
+        "kind": "earning",
+        "calculation": "fixed",
+        "expenseAccount": "Wages and salaries",
+        "about": "A fixed amount for each employee."
+      },
+      {
+        "id": "jm-nis-employee",
+        "name": "National insurance (NIS)",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 3
+            },
+            {
+              "from": 416666.666667,
+              "percent": 0
+            }
+          ]
+        },
+        "payableAccount": "NIS payable",
+        "about": "3% of gross, up to JMD 5 million a year.",
+        "outsideTax": true
+      },
+      {
+        "id": "jm-nht-employee",
+        "name": "Housing trust (NHT)",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 2
+            }
+          ]
+        },
+        "payableAccount": "NHT payable",
+        "about": "2% of gross."
+      },
+      {
+        "id": "jm-education-employee",
+        "name": "Education tax",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "taxable",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 2.25
+            }
+          ]
+        },
+        "payableAccount": "Education tax payable",
+        "about": "2.25% of what is left after NIS."
+      },
+      {
+        "id": "jm-paye",
+        "name": "PAYE",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "taxable",
+          "per": "year",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 0
+            },
+            {
+              "from": 1902360,
+              "percent": 25
+            },
+            {
+              "from": 6000000,
+              "percent": 30
+            }
+          ]
+        },
+        "payableAccount": "PAYE payable",
+        "about": "Nothing up to JMD 1,902,360 a year after NIS, 25% up to 6 million and 30% above."
+      },
+      {
+        "id": "jm-nis-employer",
+        "name": "National insurance (NIS) (employer)",
+        "kind": "employer_contribution",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 3
+            },
+            {
+              "from": 416666.666667,
+              "percent": 0
+            }
+          ]
+        },
+        "expenseAccount": "Pension/retirement contributions",
+        "payableAccount": "NIS payable",
+        "about": "3% of gross, up to JMD 5 million a year."
+      },
+      {
+        "id": "jm-nht-employer",
+        "name": "Housing trust (NHT) (employer)",
+        "kind": "employer_contribution",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 3
+            }
+          ]
+        },
+        "expenseAccount": "Employer payroll taxes",
+        "payableAccount": "NHT payable",
+        "about": "3% of gross."
+      },
+      {
+        "id": "jm-education-employer",
+        "name": "Education tax (employer)",
+        "kind": "employer_contribution",
+        "calculation": "bands",
+        "rules": {
+          "base": "taxable",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 3.5
+            }
+          ]
+        },
+        "expenseAccount": "Employer payroll taxes",
+        "payableAccount": "Education tax payable",
+        "about": "3.5% of what is left after NIS."
+      },
+      {
+        "id": "jm-heart",
+        "name": "HEART contribution (employer)",
+        "kind": "employer_contribution",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 3
+            }
+          ]
+        },
+        "expenseAccount": "Employer payroll taxes",
+        "payableAccount": "HEART payable",
+        "about": "3% of gross."
+      }
+    ]
+  }
+}

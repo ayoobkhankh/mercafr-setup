@@ -1,0 +1,343 @@
+{
+  "schemaVersion": 1,
+  "id": "BR",
+  "version": 1,
+  "lastReviewed": "2026-12-30",
+  "label": "Brazil",
+  "description": "The new CBS (10.4%) and IBS (0.1%) from January 2027, the rate reduced by 60%, 0% and exempt. ICMS and ISS are inside the price, so book them with a journal entry on the accounts made for them. NF-e is not included.",
+  "settings": {
+    "currencyCode": "BRL",
+    "currencyName": "Brazilian Real",
+    "numberLocale": "pt-BR",
+    "currencyStyle": "symbol",
+    "dateFormat": "dd/MM/yyyy",
+    "financialYearEnd": "12-31",
+    "taxIdLabel": "CNPJ",
+    "salesTaxName": "CBS/IBS",
+    "paperSize": "a4",
+    "weeklyOff": [
+      0,
+      6
+    ]
+  },
+  "labels": {
+    "phoneCode": "+55",
+    "registration": "Inscrição estadual",
+    "bankCode": "Agência",
+    "postcode": "CEP",
+    "regions": [
+      "Acre",
+      "Alagoas",
+      "Amapá",
+      "Amazonas",
+      "Bahia",
+      "Ceará",
+      "Distrito Federal",
+      "Espírito Santo",
+      "Goiás",
+      "Maranhão",
+      "Mato Grosso",
+      "Mato Grosso do Sul",
+      "Minas Gerais",
+      "Pará",
+      "Paraíba",
+      "Paraná",
+      "Pernambuco",
+      "Piauí",
+      "Rio de Janeiro",
+      "Rio Grande do Norte",
+      "Rio Grande do Sul",
+      "Rondônia",
+      "Roraima",
+      "Santa Catarina",
+      "São Paulo",
+      "Sergipe",
+      "Tocantins"
+    ]
+  },
+  "documents": {
+    "taxInvoiceTitle": "Invoice",
+    "taxCreditNoteTitle": "Credit Note",
+    "itemCodeLabel": null,
+    "regionLabel": "State",
+    "amountInWords": {
+      "one": "Real",
+      "many": "Reais",
+      "hundredth": "Centavo",
+      "hundredths": "Centavos",
+      "grouping": "western"
+    }
+  },
+  "accountRenames": {
+    "1600": "Input CBS/IBS recoverable",
+    "2340": "Output CBS/IBS payable",
+    "6365": "Non-recoverable CBS/IBS expense"
+  },
+  "accounts": [
+    {
+      "code": "2349",
+      "name": "ICMS, ISS and Simples Nacional payable",
+      "nature": "Liabilities",
+      "group": "Current liabilities",
+      "subGroup": "Tax payables"
+    },
+    {
+      "code": "4131",
+      "name": "ICMS and ISS on sales",
+      "nature": "Income",
+      "group": "Revenue",
+      "subGroup": "Revenue"
+    },
+    {
+      "code": "3151",
+      "name": "Legal reserve (Reserva legal)",
+      "nature": "Equity",
+      "group": "Equity",
+      "subGroup": "Reserves",
+      "onlyFor": [
+        "company"
+      ]
+    },
+    {
+      "code": "1545",
+      "name": "Mercado Pago, PicPay and other digital wallets",
+      "nature": "Assets",
+      "group": "Current assets",
+      "subGroup": "Cash and cash equivalents"
+    },
+    {
+      "code": "2135",
+      "name": "13th salary and holiday pay provision",
+      "nature": "Liabilities",
+      "group": "Non-current liabilities",
+      "subGroup": "Provisions"
+    },
+    {
+      "code": "6125",
+      "name": "13th salary and holiday pay expense",
+      "nature": "Expenses",
+      "group": "Operating expenses",
+      "subGroup": "Salaries and employee benefits"
+    }
+  ],
+  "taxRates": [
+    {
+      "name": "CBS and IBS 10.5%",
+      "rate": 10.5,
+      "tag": "standard"
+    },
+    {
+      "name": "CBS and IBS reduced 60%",
+      "rate": 4.2,
+      "tag": "reduced"
+    },
+    {
+      "name": "CBS and IBS 0%",
+      "rate": 0,
+      "tag": "zero"
+    },
+    {
+      "name": "CBS and IBS Exempt",
+      "rate": 0,
+      "tag": "exempt"
+    }
+  ],
+  "legalForms": [
+    {
+      "id": "mei",
+      "label": "Individual micro-entrepreneur (MEI)",
+      "chart": "proprietorship"
+    },
+    {
+      "id": "proprietorship",
+      "label": "Individual entrepreneur (EI)",
+      "chart": "proprietorship"
+    },
+    {
+      "id": "partnership",
+      "label": "Simple partnership (Sociedade simples)",
+      "chart": "partnership"
+    },
+    {
+      "id": "company",
+      "label": "Limited company (Ltda.)",
+      "chart": "company"
+    },
+    {
+      "id": "slu",
+      "label": "Single-member limited company (SLU)",
+      "chart": "company"
+    },
+    {
+      "id": "sa",
+      "label": "Corporation (S.A.)",
+      "chart": "company"
+    },
+    {
+      "id": "cooperative",
+      "label": "Cooperative (Cooperativa)",
+      "chart": "cooperative"
+    },
+    {
+      "id": "nonprofit",
+      "label": "Association, foundation or OSC",
+      "chart": "nonprofit"
+    },
+    {
+      "id": "branch",
+      "label": "Branch of a foreign company (Filial)",
+      "chart": "branch"
+    }
+  ],
+  "payroll": {
+    "ratesFrom": "January 2026",
+    "note": "The new INSS table is only published in January 2027, after the minimum wage rose to BRL 1,743, so change the bands then. The tax is without dependants (BRL 189.59 a month each) and takes the simplified discount where it is better. Companies in the Simples Nacional mostly don't pay the employer INSS, the work risk (RAT) and the third-party shares.",
+    "leaveTypes": [
+      {
+        "name": "Annual leave",
+        "code": "AL",
+        "daysAYear": 30,
+        "isMonthly": false,
+        "about": "30 days in a row after each year of work, paid with a third more."
+      }
+    ],
+    "components": [
+      {
+        "id": "basic",
+        "name": "Basic salary",
+        "kind": "earning",
+        "calculation": "fixed",
+        "isBasic": true,
+        "expenseAccount": "Wages and salaries",
+        "about": "The fixed pay each employee has. The other rules follow it."
+      },
+      {
+        "id": "meal",
+        "name": "Meal voucher (Vale-refeição)",
+        "kind": "earning",
+        "calculation": "fixed",
+        "expenseAccount": "Wages and salaries",
+        "about": "A fixed amount for each employee."
+      },
+      {
+        "id": "br-inss-employee",
+        "name": "INSS",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 7.5
+            },
+            {
+              "from": 1621,
+              "percent": 9
+            },
+            {
+              "from": 2902.84,
+              "percent": 12
+            },
+            {
+              "from": 4354.27,
+              "percent": 14
+            },
+            {
+              "from": 8475.55,
+              "percent": 0
+            }
+          ]
+        },
+        "payableAccount": "INSS payable",
+        "about": "7.5% to 14% by band, up to BRL 8,475.55 a month."
+      },
+      {
+        "id": "br-irrf",
+        "name": "Income tax withheld (IRRF)",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 0
+            },
+            {
+              "from": 5000.01,
+              "percent": 35.8145
+            },
+            {
+              "from": 5271.88,
+              "percent": 40.8145
+            },
+            {
+              "from": 5754.9,
+              "percent": 36.9645
+            },
+            {
+              "from": 7350.03,
+              "percent": 23.65
+            },
+            {
+              "from": 8475.55,
+              "percent": 27.5
+            }
+          ]
+        },
+        "payableAccount": "IRRF payable",
+        "about": "Nothing up to BRL 5,000 a month, less tax up to BRL 7,350, then up to 27.5%."
+      },
+      {
+        "id": "br-inss-employer",
+        "name": "INSS (employer)",
+        "kind": "employer_contribution",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 20
+            }
+          ]
+        },
+        "expenseAccount": "Employer payroll taxes",
+        "payableAccount": "INSS payable",
+        "about": "20% of gross."
+      },
+      {
+        "id": "br-fgts",
+        "name": "FGTS (employer)",
+        "kind": "employer_contribution",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 8
+            }
+          ]
+        },
+        "expenseAccount": "Employer payroll taxes",
+        "payableAccount": "FGTS payable",
+        "about": "8% of gross."
+      },
+      {
+        "id": "br-rat",
+        "name": "Work risk and third parties (RAT, Sistema S) (employer)",
+        "kind": "employer_contribution",
+        "calculation": "variable",
+        "expenseAccount": "Employer payroll taxes",
+        "payableAccount": "INSS payable",
+        "about": "About 6.8% to 8.8% by the activity, typed into each run."
+      }
+    ]
+  }
+}

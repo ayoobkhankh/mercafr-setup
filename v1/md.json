@@ -1,0 +1,268 @@
+{
+  "schemaVersion": 1,
+  "id": "MD",
+  "version": 1,
+  "lastReviewed": "2026-12-30",
+  "label": "Moldova",
+  "description": "VAT (TVA) 20% standard, 12% on restaurants, hotels and some farm goods, 8% reduced, 0% and exempt. e-Factura is not included yet.",
+  "settings": {
+    "currencyCode": "MDL",
+    "currencyName": "Moldovan Leu",
+    "numberLocale": "ro-MD",
+    "currencyStyle": "code",
+    "dateFormat": "dd.MM.yyyy",
+    "financialYearEnd": "12-31",
+    "taxIdLabel": "VAT code (TVA)",
+    "salesTaxName": "TVA",
+    "paperSize": "a4",
+    "weeklyOff": [
+      0,
+      6
+    ]
+  },
+  "labels": {
+    "phoneCode": "+373",
+    "registration": "IDNO",
+    "accountNumber": "IBAN",
+    "regions": [
+      "Anenii Noi",
+      "Bălți",
+      "Basarabeasca",
+      "Bender",
+      "Briceni",
+      "Cahul",
+      "Călărași",
+      "Cantemir",
+      "Căușeni",
+      "Chișinău",
+      "Cimișlia",
+      "Criuleni",
+      "Dondușeni",
+      "Drochia",
+      "Dubăsari",
+      "Edineț",
+      "Fălești",
+      "Florești",
+      "Găgăuzia",
+      "Glodeni",
+      "Hîncești",
+      "Ialoveni",
+      "Leova",
+      "Nisporeni",
+      "Ocnița",
+      "Orhei",
+      "Rezina",
+      "Rîșcani",
+      "Sîngerei",
+      "Soroca",
+      "Ștefan Vodă",
+      "Strășeni",
+      "Șoldănești",
+      "Taraclia",
+      "Telenești",
+      "Transnistria",
+      "Ungheni"
+    ]
+  },
+  "documents": {
+    "taxInvoiceTitle": "Tax Invoice",
+    "taxCreditNoteTitle": "Credit Note",
+    "itemCodeLabel": null,
+    "regionLabel": "District",
+    "amountInWords": {
+      "one": "Leu",
+      "many": "Lei",
+      "hundredth": "Ban",
+      "hundredths": "Bani",
+      "grouping": "western"
+    }
+  },
+  "accountRenames": {
+    "1600": "Input VAT (TVA) recoverable",
+    "2340": "Output VAT (TVA) payable",
+    "6365": "Non-recoverable VAT (TVA) expense"
+  },
+  "accounts": [
+    {
+      "code": "3151",
+      "name": "Legal reserve (Capital de rezervă)",
+      "nature": "Equity",
+      "group": "Equity",
+      "subGroup": "Reserves",
+      "onlyFor": [
+        "company"
+      ]
+    }
+  ],
+  "taxRates": [
+    {
+      "name": "TVA 20%",
+      "rate": 20,
+      "tag": "standard"
+    },
+    {
+      "name": "TVA 12%",
+      "rate": 12,
+      "tag": "reduced"
+    },
+    {
+      "name": "TVA 8%",
+      "rate": 8,
+      "tag": "reduced"
+    },
+    {
+      "name": "TVA 0%",
+      "rate": 0,
+      "tag": "zero"
+    },
+    {
+      "name": "TVA Exempt",
+      "rate": 0,
+      "tag": "exempt"
+    }
+  ],
+  "legalForms": [
+    {
+      "id": "proprietorship",
+      "label": "Individual entrepreneur (ÎI)",
+      "chart": "proprietorship"
+    },
+    {
+      "id": "freelancer",
+      "label": "Freelancer or patent holder",
+      "chart": "proprietorship"
+    },
+    {
+      "id": "partnership",
+      "label": "General partnership (SNC)",
+      "chart": "partnership"
+    },
+    {
+      "id": "sc",
+      "label": "Limited partnership (SC)",
+      "chart": "partnership"
+    },
+    {
+      "id": "company",
+      "label": "Limited liability company (SRL)",
+      "chart": "company"
+    },
+    {
+      "id": "sa",
+      "label": "Joint stock company (SA)",
+      "chart": "company"
+    },
+    {
+      "id": "cooperative",
+      "label": "Cooperative (Cooperativă)",
+      "chart": "cooperative"
+    },
+    {
+      "id": "nonprofit",
+      "label": "Public association or foundation (AO)",
+      "chart": "nonprofit"
+    },
+    {
+      "id": "branch",
+      "label": "Branch of a foreign company (Filială)",
+      "chart": "branch"
+    }
+  ],
+  "payroll": {
+    "ratesFrom": "January 2027",
+    "note": "The personal exemption of MDL 3,335 a month is only for those who earn less than MDL 360,000 a year; children and dependants free more. Farms and IT park residents have rates of their own.",
+    "leaveTypes": [
+      {
+        "name": "Annual leave",
+        "code": "AL",
+        "daysAYear": 28,
+        "isMonthly": true,
+        "about": "At least 28 calendar days a year."
+      }
+    ],
+    "components": [
+      {
+        "id": "basic",
+        "name": "Basic salary",
+        "kind": "earning",
+        "calculation": "fixed",
+        "isBasic": true,
+        "expenseAccount": "Wages and salaries",
+        "about": "The fixed pay each employee has. The other rules follow it."
+      },
+      {
+        "id": "meal",
+        "name": "Meal vouchers",
+        "kind": "earning",
+        "calculation": "fixed",
+        "expenseAccount": "Wages and salaries",
+        "about": "A fixed amount for each employee."
+      },
+      {
+        "id": "md-health",
+        "name": "Health insurance (CNAM)",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 9
+            }
+          ]
+        },
+        "payableAccount": "Social contributions payable",
+        "about": "9% of gross.",
+        "outsideTax": true
+      },
+      {
+        "id": "md-tax",
+        "name": "Income tax",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "taxable",
+          "per": "year",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 0
+            },
+            {
+              "from": 40020,
+              "percent": 12
+            },
+            {
+              "from": 360000,
+              "percent": 12,
+              "amount": 4802.4
+            }
+          ]
+        },
+        "payableAccount": "Wage tax payable",
+        "about": "12% of what is left after health insurance and MDL 40,020 a year; without that exemption from MDL 360,000."
+      },
+      {
+        "id": "md-social",
+        "name": "Social insurance (CNAS) (employer)",
+        "kind": "employer_contribution",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 24
+            }
+          ]
+        },
+        "expenseAccount": "Pension/retirement contributions",
+        "payableAccount": "Social contributions payable",
+        "about": "24% of gross."
+      }
+    ]
+  }
+}

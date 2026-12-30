@@ -1,17 +1,46 @@
 {
   "schemaVersion": 1,
   "id": "CA",
-  "version": 2,
-  "lastReviewed": "2026-12-29",
+  "version": 3,
+  "lastReviewed": "2026-12-30",
   "label": "Canada",
-  "description": "GST 5%, HST 13%, 14% and 15%, and GST with Quebec's QST, zero-rated and exempt. Provincial sales tax (PST) is not included. January to December financial year.",
+  "description": "GST 5%, HST 13%, 14% and 15%, GST with Quebec's QST, and GST with the PST or RST of British Columbia, Saskatchewan and Manitoba, zero-rated and exempt.",
   "settings": {
     "currencyCode": "CAD",
     "currencyName": "Canadian Dollar",
     "numberLocale": "en-CA",
+    "currencyStyle": "symbol",
     "dateFormat": "yyyy-MM-dd",
     "financialYearEnd": "12-31",
-    "taxIdLabel": "GST/HST No."
+    "taxIdLabel": "GST/HST No.",
+    "salesTaxName": "GST/HST",
+    "paperSize": "letter",
+    "weeklyOff": [
+      0,
+      6
+    ]
+  },
+  "labels": {
+    "phoneCode": "+1",
+    "registration": "Corporation No.",
+    "bankCode": "Transit and institution No.",
+    "incomeTax": "Business No. (BN)",
+    "postcode": "Postal code",
+    "regions": [
+      "Alberta",
+      "British Columbia",
+      "Manitoba",
+      "New Brunswick",
+      "Newfoundland and Labrador",
+      "Northwest Territories",
+      "Nova Scotia",
+      "Nunavut",
+      "Ontario",
+      "Prince Edward Island",
+      "Quebec",
+      "Saskatchewan",
+      "Yukon"
+    ]
   },
   "documents": {
     "taxInvoiceTitle": "Invoice",
@@ -29,9 +58,40 @@
   "accountRenames": {
     "1600": "GST/HST credits receivable",
     "2340": "GST/HST payable",
-    "6365": "Non-creditable GST/HST expense"
+    "6365": "Non-recoverable sales tax expense"
   },
-  "accounts": [],
+  "accounts": [
+    {
+      "code": "1602",
+      "name": "QST refunds receivable",
+      "nature": "Assets",
+      "group": "Current assets",
+      "subGroup": "Tax receivables",
+      "onlyFor": [
+        "sales-tax"
+      ]
+    },
+    {
+      "code": "2341",
+      "name": "PST payable",
+      "nature": "Liabilities",
+      "group": "Current liabilities",
+      "subGroup": "Tax payables",
+      "onlyFor": [
+        "sales-tax"
+      ]
+    },
+    {
+      "code": "2342",
+      "name": "QST payable",
+      "nature": "Liabilities",
+      "group": "Current liabilities",
+      "subGroup": "Tax payables",
+      "onlyFor": [
+        "sales-tax"
+      ]
+    }
+  ],
   "taxRates": [
     {
       "name": "GST 5%",
@@ -54,9 +114,72 @@
       "tag": "other"
     },
     {
+      "name": "GST + PST 12%",
+      "rate": 12,
+      "tag": "other",
+      "parts": [
+        {
+          "name": "GST",
+          "rate": 5
+        },
+        {
+          "name": "PST",
+          "rate": 7,
+          "owedAccount": "2341",
+          "isCost": true
+        }
+      ]
+    },
+    {
+      "name": "GST + PST 11%",
+      "rate": 11,
+      "tag": "other",
+      "parts": [
+        {
+          "name": "GST",
+          "rate": 5
+        },
+        {
+          "name": "PST",
+          "rate": 6,
+          "owedAccount": "2341",
+          "isCost": true
+        }
+      ]
+    },
+    {
+      "name": "GST + RST 12%",
+      "rate": 12,
+      "tag": "other",
+      "parts": [
+        {
+          "name": "GST",
+          "rate": 5
+        },
+        {
+          "name": "RST",
+          "rate": 7,
+          "owedAccount": "2341",
+          "isCost": true
+        }
+      ]
+    },
+    {
       "name": "GST + QST 14.975%",
       "rate": 14.975,
-      "tag": "other"
+      "tag": "other",
+      "parts": [
+        {
+          "name": "GST",
+          "rate": 5
+        },
+        {
+          "name": "QST",
+          "rate": 9.975,
+          "owedAccount": "2342",
+          "claimedAccount": "1602"
+        }
+      ]
     },
     {
       "name": "GST/HST Zero-rated",
@@ -69,7 +192,7 @@
       "tag": "exempt"
     }
   ],
-  "businessTypes": [
+  "legalForms": [
     {
       "id": "proprietorship",
       "label": "Sole proprietorship",
@@ -94,6 +217,26 @@
       "id": "company",
       "label": "Corporation (Inc. / Ltd. / Corp.)",
       "chart": "company"
+    },
+    {
+      "id": "cooperative",
+      "label": "Cooperative",
+      "chart": "cooperative"
+    },
+    {
+      "id": "nonprofit",
+      "label": "Non-profit or registered charity",
+      "chart": "nonprofit"
+    },
+    {
+      "id": "trust",
+      "label": "Trust",
+      "chart": "trust"
+    },
+    {
+      "id": "branch",
+      "label": "Branch of a foreign company",
+      "chart": "branch"
     }
   ],
   "payroll": {

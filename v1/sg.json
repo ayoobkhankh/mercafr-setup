@@ -1,17 +1,30 @@
 {
   "schemaVersion": 1,
   "id": "SG",
-  "version": 2,
-  "lastReviewed": "2026-12-29",
+  "version": 3,
+  "lastReviewed": "2026-12-30",
   "label": "Singapore",
-  "description": "GST 9%, zero-rated and exempt. January to December financial year.",
+  "description": "GST 9%, zero-rated and exempt.",
   "settings": {
     "currencyCode": "SGD",
     "currencyName": "Singapore Dollar",
     "numberLocale": "en-SG",
+    "currencyStyle": "symbol",
     "dateFormat": "dd/MM/yyyy",
     "financialYearEnd": "12-31",
-    "taxIdLabel": "GST Reg. No."
+    "taxIdLabel": "GST Reg. No.",
+    "salesTaxName": "GST",
+    "paperSize": "a4",
+    "weeklyOff": [
+      0,
+      6
+    ]
+  },
+  "labels": {
+    "phoneCode": "+65",
+    "registration": "UEN",
+    "bankCode": "Bank and branch code",
+    "postcode": "Postal code"
   },
   "documents": {
     "taxInvoiceTitle": "Tax Invoice",
@@ -49,7 +62,7 @@
       "tag": "exempt"
     }
   ],
-  "businessTypes": [
+  "legalForms": [
     {
       "id": "proprietorship",
       "label": "Sole proprietorship",
@@ -79,6 +92,26 @@
       "id": "public-company",
       "label": "Public limited company (Ltd)",
       "chart": "company"
+    },
+    {
+      "id": "lp",
+      "label": "Limited partnership (LP)",
+      "chart": "partnership"
+    },
+    {
+      "id": "cooperative",
+      "label": "Co-operative society",
+      "chart": "cooperative"
+    },
+    {
+      "id": "nonprofit",
+      "label": "Society, charity or company limited by guarantee",
+      "chart": "nonprofit"
+    },
+    {
+      "id": "branch",
+      "label": "Branch of a foreign company",
+      "chart": "branch"
     }
   ],
   "payroll": {

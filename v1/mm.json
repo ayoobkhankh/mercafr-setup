@@ -1,0 +1,266 @@
+{
+  "schemaVersion": 1,
+  "id": "MM",
+  "version": 1,
+  "lastReviewed": "2026-12-30",
+  "label": "Myanmar",
+  "description": "No VAT: commercial tax of 5%, with other rates for hotels, jewellery and internet services. The special goods tax is not included.",
+  "settings": {
+    "currencyCode": "MMK",
+    "currencyName": "Myanmar Kyat",
+    "numberLocale": "en-MM",
+    "currencyStyle": "code",
+    "dateFormat": "dd/MM/yyyy",
+    "financialYearEnd": "03-31",
+    "taxIdLabel": "TIN",
+    "salesTaxName": "Commercial tax",
+    "paperSize": "a4",
+    "weeklyOff": [
+      0,
+      6
+    ]
+  },
+  "labels": {
+    "phoneCode": "+95",
+    "registration": "Company registration No.",
+    "regions": [
+      "Ayeyarwady",
+      "Bago",
+      "Chin",
+      "Kachin",
+      "Kayah",
+      "Kayin",
+      "Magway",
+      "Mandalay",
+      "Mon",
+      "Naypyidaw",
+      "Rakhine",
+      "Sagaing",
+      "Shan",
+      "Tanintharyi",
+      "Yangon"
+    ]
+  },
+  "documents": {
+    "taxInvoiceTitle": "Invoice",
+    "taxCreditNoteTitle": "Credit Note",
+    "itemCodeLabel": null,
+    "regionLabel": "State or region",
+    "amountInWords": {
+      "one": "Kyat",
+      "many": "Kyats",
+      "hundredth": "Pya",
+      "hundredths": "Pyas",
+      "grouping": "western"
+    }
+  },
+  "accountRenames": {
+    "1600": "Input CT recoverable",
+    "2340": "Output CT payable",
+    "6365": "Non-recoverable CT expense"
+  },
+  "accounts": [
+    {
+      "code": "1545",
+      "name": "KBZPay, Wave Money and other wallets",
+      "nature": "Assets",
+      "group": "Current assets",
+      "subGroup": "Cash and cash equivalents"
+    }
+  ],
+  "taxRates": [
+    {
+      "name": "Commercial tax 5%",
+      "rate": 5,
+      "tag": "standard"
+    },
+    {
+      "name": "Commercial tax 3% (hotels, tourism, building)",
+      "rate": 3,
+      "tag": "reduced"
+    },
+    {
+      "name": "Commercial tax 1% (gold and jewellery)",
+      "rate": 1,
+      "tag": "reduced"
+    },
+    {
+      "name": "Commercial tax 15% (internet services)",
+      "rate": 15,
+      "tag": "high"
+    },
+    {
+      "name": "Commercial tax Export",
+      "rate": 0,
+      "tag": "zero"
+    },
+    {
+      "name": "Commercial tax Exempt",
+      "rate": 0,
+      "tag": "exempt"
+    }
+  ],
+  "legalForms": [
+    {
+      "id": "proprietorship",
+      "label": "Sole proprietorship",
+      "chart": "proprietorship"
+    },
+    {
+      "id": "partnership",
+      "label": "Partnership",
+      "chart": "partnership"
+    },
+    {
+      "id": "company",
+      "label": "Private company limited by shares (Co., Ltd.)",
+      "chart": "company"
+    },
+    {
+      "id": "public-company",
+      "label": "Public company",
+      "chart": "company"
+    },
+    {
+      "id": "cooperative",
+      "label": "Cooperative society",
+      "chart": "cooperative"
+    },
+    {
+      "id": "nonprofit",
+      "label": "Association or company limited by guarantee",
+      "chart": "nonprofit"
+    },
+    {
+      "id": "branch",
+      "label": "Overseas corporation",
+      "chart": "branch"
+    }
+  ],
+  "payroll": {
+    "ratesFrom": "April 2026",
+    "note": "The tax takes off the basic relief of 20% (at most MMK 10 million a year) and social security. A spouse without income and parents living with the employee free MMK 1 million a year each and every child 500,000: lower the tax in the run. Social security is for employers with five employees or more.",
+    "leaveTypes": [
+      {
+        "name": "Annual leave",
+        "code": "AL",
+        "daysAYear": 10,
+        "isMonthly": true,
+        "about": "10 days of earned leave a year, after a year of work."
+      }
+    ],
+    "components": [
+      {
+        "id": "basic",
+        "name": "Basic salary",
+        "kind": "earning",
+        "calculation": "fixed",
+        "isBasic": true,
+        "expenseAccount": "Wages and salaries",
+        "about": "The fixed pay each employee has. The other rules follow it."
+      },
+      {
+        "id": "allowance",
+        "name": "Allowances",
+        "kind": "earning",
+        "calculation": "fixed",
+        "expenseAccount": "Wages and salaries",
+        "about": "A fixed amount for each employee."
+      },
+      {
+        "id": "mm-ssb-employee",
+        "name": "Social security (SSB)",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 2
+            },
+            {
+              "from": 300000,
+              "percent": 0
+            }
+          ]
+        },
+        "payableAccount": "Social security payable",
+        "about": "2% of gross, up to MMK 300,000 a month.",
+        "outsideTax": true
+      },
+      {
+        "id": "mm-ssb-employer",
+        "name": "Social security (SSB) (employer)",
+        "kind": "employer_contribution",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 3
+            },
+            {
+              "from": 300000,
+              "percent": 0
+            }
+          ]
+        },
+        "expenseAccount": "Pension/retirement contributions",
+        "payableAccount": "Social security payable",
+        "about": "3% of gross, up to MMK 300,000 a month."
+      },
+      {
+        "id": "mm-tax",
+        "name": "Income tax on salary",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "taxable",
+          "per": "year",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 0
+            },
+            {
+              "from": 4728000,
+              "percent": 4,
+              "amount": 88400
+            },
+            {
+              "from": 12518000,
+              "percent": 8,
+              "amount": 88400
+            },
+            {
+              "from": 37518000,
+              "percent": 12,
+              "amount": 88400
+            },
+            {
+              "from": 49928000,
+              "percent": 15,
+              "amount": 88400
+            },
+            {
+              "from": 60000000,
+              "percent": 20,
+              "amount": 88400
+            },
+            {
+              "from": 80000000,
+              "percent": 25,
+              "amount": 88400
+            }
+          ]
+        },
+        "payableAccount": "Wage tax payable",
+        "about": "Nothing on a salary up to MMK 4.8 million a year; above it 5% to 25% after the relief."
+      }
+    ]
+  }
+}

@@ -1,0 +1,267 @@
+{
+  "schemaVersion": 1,
+  "id": "BG",
+  "version": 1,
+  "lastReviewed": "2026-12-30",
+  "label": "Bulgaria",
+  "description": "VAT (ДДС) 20% standard, 9% reduced, 0% and exempt. The euro has been the currency since January 2026.",
+  "settings": {
+    "currencyCode": "EUR",
+    "currencyName": "Euro",
+    "numberLocale": "bg-BG",
+    "currencyStyle": "symbol",
+    "dateFormat": "dd.MM.yyyy",
+    "financialYearEnd": "12-31",
+    "taxIdLabel": "VAT No. (ДДС)",
+    "salesTaxName": "VAT",
+    "paperSize": "a4",
+    "weeklyOff": [
+      0,
+      6
+    ]
+  },
+  "labels": {
+    "phoneCode": "+359",
+    "registration": "EIK",
+    "accountNumber": "IBAN",
+    "regions": [
+      "Blagoevgrad",
+      "Burgas",
+      "Dobrich",
+      "Gabrovo",
+      "Haskovo",
+      "Kardzhali",
+      "Kyustendil",
+      "Lovech",
+      "Montana",
+      "Pazardzhik",
+      "Pernik",
+      "Pleven",
+      "Plovdiv",
+      "Razgrad",
+      "Ruse",
+      "Shumen",
+      "Silistra",
+      "Sliven",
+      "Smolyan",
+      "Sofia City",
+      "Sofia Province",
+      "Stara Zagora",
+      "Targovishte",
+      "Varna",
+      "Veliko Tarnovo",
+      "Vidin",
+      "Vratsa",
+      "Yambol"
+    ]
+  },
+  "documents": {
+    "taxInvoiceTitle": "Invoice",
+    "taxCreditNoteTitle": "Credit Note",
+    "itemCodeLabel": null,
+    "regionLabel": "Province",
+    "amountInWords": {
+      "one": "Euro",
+      "many": "Euros",
+      "hundredth": "Cent",
+      "hundredths": "Cents",
+      "grouping": "western"
+    }
+  },
+  "accountRenames": {
+    "1600": "Input VAT (ДДС) recoverable",
+    "2340": "Output VAT (ДДС) payable",
+    "6365": "Non-recoverable VAT (ДДС) expense"
+  },
+  "accounts": [
+    {
+      "code": "3151",
+      "name": "Reserve fund (Фонд Резервен)",
+      "nature": "Equity",
+      "group": "Equity",
+      "subGroup": "Reserves",
+      "onlyFor": [
+        "company"
+      ]
+    },
+    {
+      "code": "2135",
+      "name": "Unused leave provision",
+      "nature": "Liabilities",
+      "group": "Non-current liabilities",
+      "subGroup": "Provisions"
+    },
+    {
+      "code": "6125",
+      "name": "Unused leave expense",
+      "nature": "Expenses",
+      "group": "Operating expenses",
+      "subGroup": "Salaries and employee benefits"
+    }
+  ],
+  "taxRates": [
+    {
+      "name": "ДДС 20%",
+      "rate": 20,
+      "tag": "standard"
+    },
+    {
+      "name": "ДДС 9%",
+      "rate": 9,
+      "tag": "reduced"
+    },
+    {
+      "name": "ДДС 0%",
+      "rate": 0,
+      "tag": "zero"
+    },
+    {
+      "name": "ДДС Exempt",
+      "rate": 0,
+      "tag": "exempt"
+    }
+  ],
+  "legalForms": [
+    {
+      "id": "proprietorship",
+      "label": "Sole trader (ЕТ)",
+      "chart": "proprietorship"
+    },
+    {
+      "id": "partnership",
+      "label": "General partnership (СД)",
+      "chart": "partnership"
+    },
+    {
+      "id": "kd",
+      "label": "Limited partnership (КД)",
+      "chart": "partnership"
+    },
+    {
+      "id": "company",
+      "label": "Limited liability company (ООД)",
+      "chart": "company"
+    },
+    {
+      "id": "eood",
+      "label": "Single-member limited company (ЕООД)",
+      "chart": "company"
+    },
+    {
+      "id": "ad",
+      "label": "Joint stock company (АД)",
+      "chart": "company"
+    },
+    {
+      "id": "cooperative",
+      "label": "Cooperative (Кооперация)",
+      "chart": "cooperative"
+    },
+    {
+      "id": "nonprofit",
+      "label": "Association or foundation (Сдружение / Фондация)",
+      "chart": "nonprofit"
+    },
+    {
+      "id": "branch",
+      "label": "Branch of a foreign company (Клон)",
+      "chart": "branch"
+    }
+  ],
+  "payroll": {
+    "ratesFrom": "January 2027",
+    "note": "For those born after 1959 in the third work category. The accident part of the employer is 0.4% to 1.1% by the business: here 0.5%. The least the contributions are worked out on goes by trade.",
+    "leaveTypes": [
+      {
+        "name": "Annual leave",
+        "code": "AL",
+        "daysAYear": 20,
+        "isMonthly": true,
+        "about": "At least 20 working days a year."
+      }
+    ],
+    "components": [
+      {
+        "id": "basic",
+        "name": "Basic salary",
+        "kind": "earning",
+        "calculation": "fixed",
+        "isBasic": true,
+        "expenseAccount": "Wages and salaries",
+        "about": "The fixed pay each employee has. The other rules follow it."
+      },
+      {
+        "id": "allowance",
+        "name": "Allowances and food vouchers",
+        "kind": "earning",
+        "calculation": "fixed",
+        "expenseAccount": "Wages and salaries",
+        "about": "A fixed amount for each employee."
+      },
+      {
+        "id": "bg-social-employee",
+        "name": "Social and health insurance",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 13.78
+            },
+            {
+              "from": 2400,
+              "percent": 0
+            }
+          ]
+        },
+        "payableAccount": "Social insurance payable",
+        "about": "13.78% of gross, up to EUR 2,400 a month.",
+        "outsideTax": true
+      },
+      {
+        "id": "bg-tax",
+        "name": "Income tax",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "taxable",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 10
+            }
+          ]
+        },
+        "payableAccount": "Wage tax payable",
+        "about": "10% of what is left after the insurance."
+      },
+      {
+        "id": "bg-social-employer",
+        "name": "Social and health insurance (employer)",
+        "kind": "employer_contribution",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 19.02
+            },
+            {
+              "from": 2400,
+              "percent": 0
+            }
+          ]
+        },
+        "expenseAccount": "Pension/retirement contributions",
+        "payableAccount": "Social insurance payable",
+        "about": "19.02% of gross, up to EUR 2,400 a month."
+      }
+    ]
+  }
+}

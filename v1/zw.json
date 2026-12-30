@@ -1,0 +1,259 @@
+{
+  "schemaVersion": 1,
+  "id": "ZW",
+  "version": 1,
+  "lastReviewed": "2026-12-30",
+  "label": "Zimbabwe",
+  "description": "VAT 15.5% standard, zero-rated and exempt. The books are in US dollars; choose ZWG above for books in Zimbabwe Gold. The money transfer tax (IMTT) and fiscal devices are not included.",
+  "settings": {
+    "currencyCode": "USD",
+    "currencyName": "US Dollar",
+    "numberLocale": "en-ZW",
+    "currencyStyle": "symbol",
+    "dateFormat": "dd/MM/yyyy",
+    "financialYearEnd": "12-31",
+    "taxIdLabel": "TIN",
+    "salesTaxName": "VAT",
+    "paperSize": "a4",
+    "weeklyOff": [
+      0,
+      6
+    ]
+  },
+  "labels": {
+    "phoneCode": "+263",
+    "registration": "Registration No.",
+    "regions": [
+      "Bulawayo",
+      "Harare",
+      "Manicaland",
+      "Mashonaland Central",
+      "Mashonaland East",
+      "Mashonaland West",
+      "Masvingo",
+      "Matabeleland North",
+      "Matabeleland South",
+      "Midlands"
+    ]
+  },
+  "documents": {
+    "taxInvoiceTitle": "Tax Invoice",
+    "taxCreditNoteTitle": "Credit Note",
+    "itemCodeLabel": null,
+    "regionLabel": "Province",
+    "amountInWords": {
+      "one": "Dollar",
+      "many": "Dollars",
+      "hundredth": "Cent",
+      "hundredths": "Cents",
+      "grouping": "western"
+    }
+  },
+  "accountRenames": {
+    "1600": "Input VAT recoverable",
+    "2340": "Output VAT payable",
+    "6365": "Non-recoverable VAT expense"
+  },
+  "accounts": [
+    {
+      "code": "1545",
+      "name": "EcoCash, OneMoney and other wallets",
+      "nature": "Assets",
+      "group": "Current assets",
+      "subGroup": "Cash and cash equivalents"
+    }
+  ],
+  "taxRates": [
+    {
+      "name": "VAT 15.5%",
+      "rate": 15.5,
+      "tag": "standard"
+    },
+    {
+      "name": "VAT Zero-rated",
+      "rate": 0,
+      "tag": "zero"
+    },
+    {
+      "name": "VAT Exempt",
+      "rate": 0,
+      "tag": "exempt"
+    }
+  ],
+  "legalForms": [
+    {
+      "id": "proprietorship",
+      "label": "Sole trader",
+      "chart": "proprietorship"
+    },
+    {
+      "id": "partnership",
+      "label": "Partnership",
+      "chart": "partnership"
+    },
+    {
+      "id": "company",
+      "label": "Private limited company (Pvt) Ltd",
+      "chart": "company"
+    },
+    {
+      "id": "pbc",
+      "label": "Private business corporation (PBC)",
+      "chart": "company"
+    },
+    {
+      "id": "plc",
+      "label": "Public limited company",
+      "chart": "company"
+    },
+    {
+      "id": "cooperative",
+      "label": "Co-operative company",
+      "chart": "cooperative"
+    },
+    {
+      "id": "nonprofit",
+      "label": "Private voluntary organisation or trust",
+      "chart": "nonprofit"
+    },
+    {
+      "id": "trust",
+      "label": "Trust",
+      "chart": "trust",
+      "description": "Settled sum, distributions to beneficiaries and undistributed income.",
+      "accountRenames": {
+        "3100": "Settled sum"
+      }
+    },
+    {
+      "id": "branch",
+      "label": "Foreign company",
+      "chart": "branch"
+    }
+  ],
+  "payroll": {
+    "ratesFrom": "December 2026",
+    "note": "The tables are those for pay in US dollars in 2026, with the AIDS levy of 3% in the rates. The Finance Bill for 2027 has nothing on the first US$150 a month and other bands, and was not yet confirmed as law when this was made: change them once ZIMRA publishes its tables. Pay in ZiG has tables of its own. The levy for training (ZIMDEF) is typed.",
+    "leaveTypes": [
+      {
+        "name": "Annual leave",
+        "code": "AL",
+        "daysAYear": 22,
+        "isMonthly": true,
+        "about": "One twelfth of the time worked: 22 working days or 30 calendar days a year."
+      }
+    ],
+    "components": [
+      {
+        "id": "basic",
+        "name": "Basic salary",
+        "kind": "earning",
+        "calculation": "fixed",
+        "isBasic": true,
+        "expenseAccount": "Wages and salaries",
+        "about": "The fixed pay each employee has. The other rules follow it."
+      },
+      {
+        "id": "allowance",
+        "name": "Allowances",
+        "kind": "earning",
+        "calculation": "fixed",
+        "expenseAccount": "Wages and salaries",
+        "about": "A fixed amount for each employee."
+      },
+      {
+        "id": "zw-nssa-employee",
+        "name": "NSSA pension",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 4.5
+            },
+            {
+              "from": 700,
+              "percent": 0
+            }
+          ]
+        },
+        "payableAccount": "NSSA payable",
+        "about": "4.5% of gross, up to USD 700 a month.",
+        "outsideTax": true
+      },
+      {
+        "id": "zw-paye",
+        "name": "PAYE and AIDS levy",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "taxable",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 0
+            },
+            {
+              "from": 100,
+              "percent": 20.6
+            },
+            {
+              "from": 300,
+              "percent": 25.75
+            },
+            {
+              "from": 1000,
+              "percent": 30.9
+            },
+            {
+              "from": 2000,
+              "percent": 36.05
+            },
+            {
+              "from": 3000,
+              "percent": 41.2
+            }
+          ]
+        },
+        "payableAccount": "PAYE payable",
+        "about": "Nothing up to US$100 a month, then 20% to 40%, with the AIDS levy of 3% of the tax."
+      },
+      {
+        "id": "zw-nssa-employer",
+        "name": "NSSA pension (employer)",
+        "kind": "employer_contribution",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 4.5
+            },
+            {
+              "from": 700,
+              "percent": 0
+            }
+          ]
+        },
+        "expenseAccount": "Pension/retirement contributions",
+        "payableAccount": "NSSA payable",
+        "about": "4.5% of gross, up to USD 700 a month."
+      },
+      {
+        "id": "zw-zimdef",
+        "name": "Training levy (ZIMDEF) (employer)",
+        "kind": "employer_contribution",
+        "calculation": "variable",
+        "expenseAccount": "Employer payroll taxes",
+        "payableAccount": "ZIMDEF payable",
+        "about": "Typed into each run."
+      }
+    ]
+  }
+}

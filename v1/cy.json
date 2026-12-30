@@ -1,0 +1,384 @@
+{
+  "schemaVersion": 1,
+  "id": "CY",
+  "version": 1,
+  "lastReviewed": "2026-12-30",
+  "label": "Cyprus",
+  "description": "VAT (ΦΠΑ) 19% standard, 9%, 5% and 3% reduced, 0% and exempt. Some basic goods are at 0% until 31 May or 31 December 2027.",
+  "settings": {
+    "currencyCode": "EUR",
+    "currencyName": "Euro",
+    "numberLocale": "el-CY",
+    "currencyStyle": "symbol",
+    "dateFormat": "dd/MM/yyyy",
+    "financialYearEnd": "12-31",
+    "taxIdLabel": "VAT No. (ΦΠΑ)",
+    "salesTaxName": "VAT",
+    "paperSize": "a4",
+    "weeklyOff": [
+      0,
+      6
+    ]
+  },
+  "labels": {
+    "phoneCode": "+357",
+    "registration": "Company No. (HE)",
+    "accountNumber": "IBAN",
+    "incomeTax": "TIC",
+    "regions": [
+      "Famagusta",
+      "Kyrenia",
+      "Larnaca",
+      "Limassol",
+      "Nicosia",
+      "Paphos"
+    ]
+  },
+  "documents": {
+    "taxInvoiceTitle": "Invoice",
+    "taxCreditNoteTitle": "Credit Note",
+    "itemCodeLabel": null,
+    "regionLabel": "District",
+    "amountInWords": {
+      "one": "Euro",
+      "many": "Euros",
+      "hundredth": "Cent",
+      "hundredths": "Cents",
+      "grouping": "western"
+    }
+  },
+  "accountRenames": {
+    "1600": "Input VAT recoverable",
+    "2340": "Output VAT payable",
+    "6365": "Non-recoverable VAT expense"
+  },
+  "accounts": [
+    {
+      "code": "1545",
+      "name": "Revolut and other wallets",
+      "nature": "Assets",
+      "group": "Current assets",
+      "subGroup": "Cash and cash equivalents"
+    },
+    {
+      "code": "2135",
+      "name": "13th salary and holiday pay provision",
+      "nature": "Liabilities",
+      "group": "Non-current liabilities",
+      "subGroup": "Provisions"
+    },
+    {
+      "code": "6125",
+      "name": "13th salary and holiday pay expense",
+      "nature": "Expenses",
+      "group": "Operating expenses",
+      "subGroup": "Salaries and employee benefits"
+    }
+  ],
+  "taxRates": [
+    {
+      "name": "VAT 19%",
+      "rate": 19,
+      "tag": "standard"
+    },
+    {
+      "name": "VAT 9%",
+      "rate": 9,
+      "tag": "reduced"
+    },
+    {
+      "name": "VAT 5%",
+      "rate": 5,
+      "tag": "reduced"
+    },
+    {
+      "name": "VAT 3%",
+      "rate": 3,
+      "tag": "reduced"
+    },
+    {
+      "name": "VAT 0%",
+      "rate": 0,
+      "tag": "zero"
+    },
+    {
+      "name": "VAT Exempt",
+      "rate": 0,
+      "tag": "exempt"
+    }
+  ],
+  "legalForms": [
+    {
+      "id": "proprietorship",
+      "label": "Sole trader",
+      "chart": "proprietorship"
+    },
+    {
+      "id": "partnership",
+      "label": "General partnership",
+      "chart": "partnership"
+    },
+    {
+      "id": "lp",
+      "label": "Limited partnership",
+      "chart": "partnership"
+    },
+    {
+      "id": "company",
+      "label": "Private company limited by shares (Ltd)",
+      "chart": "company"
+    },
+    {
+      "id": "plc",
+      "label": "Public company (Plc)",
+      "chart": "company"
+    },
+    {
+      "id": "cooperative",
+      "label": "Cooperative company",
+      "chart": "cooperative"
+    },
+    {
+      "id": "nonprofit",
+      "label": "Association, foundation or company limited by guarantee",
+      "chart": "nonprofit"
+    },
+    {
+      "id": "trust",
+      "label": "Trust",
+      "chart": "trust",
+      "description": "Settled sum, distributions to beneficiaries and undistributed income.",
+      "accountRenames": {
+        "3100": "Settled sum"
+      }
+    },
+    {
+      "id": "branch",
+      "label": "Overseas company (branch)",
+      "chart": "branch"
+    }
+  ],
+  "payroll": {
+    "ratesFrom": "January 2027",
+    "note": "The ceiling of social insurance is EUR 6,084 a month; that of the GHS EUR 180,000 a year. Employers without an exemption also pay 8% to the central holiday fund. The deductions for children, rent or loans of the 2026 reform are not included: lower the tax in the run.",
+    "leaveTypes": [
+      {
+        "name": "Annual leave",
+        "code": "AL",
+        "daysAYear": 20,
+        "isMonthly": true,
+        "about": "20 working days for a five-day week."
+      }
+    ],
+    "components": [
+      {
+        "id": "basic",
+        "name": "Basic salary",
+        "kind": "earning",
+        "calculation": "fixed",
+        "isBasic": true,
+        "expenseAccount": "Wages and salaries",
+        "about": "The fixed pay each employee has. The other rules follow it."
+      },
+      {
+        "id": "allowance",
+        "name": "Allowances",
+        "kind": "earning",
+        "calculation": "fixed",
+        "expenseAccount": "Wages and salaries",
+        "about": "A fixed amount for each employee."
+      },
+      {
+        "id": "cy-si-employee",
+        "name": "Social insurance",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 8.8
+            },
+            {
+              "from": 6084,
+              "percent": 0
+            }
+          ]
+        },
+        "payableAccount": "Social insurance payable",
+        "about": "8.8% of gross, up to EUR 6,084 a month.",
+        "outsideTax": true
+      },
+      {
+        "id": "cy-ghs-employee",
+        "name": "Health system (GHS)",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 2.65
+            },
+            {
+              "from": 15000,
+              "percent": 0
+            }
+          ]
+        },
+        "payableAccount": "Social insurance payable",
+        "about": "2.65% of gross, up to EUR 15,000 a month.",
+        "outsideTax": true
+      },
+      {
+        "id": "cy-tax",
+        "name": "Income tax (PAYE)",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "taxable",
+          "per": "year",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 0
+            },
+            {
+              "from": 22000,
+              "percent": 20
+            },
+            {
+              "from": 32000,
+              "percent": 25
+            },
+            {
+              "from": 42000,
+              "percent": 30
+            },
+            {
+              "from": 72000,
+              "percent": 35
+            }
+          ]
+        },
+        "payableAccount": "PAYE payable",
+        "about": "Nothing up to EUR 22,000 a year, then 20% to 35%."
+      },
+      {
+        "id": "cy-si-employer",
+        "name": "Social insurance (employer)",
+        "kind": "employer_contribution",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 8.8
+            },
+            {
+              "from": 6084,
+              "percent": 0
+            }
+          ]
+        },
+        "expenseAccount": "Pension/retirement contributions",
+        "payableAccount": "Social insurance payable",
+        "about": "8.8% of gross, up to EUR 6,084 a month."
+      },
+      {
+        "id": "cy-ghs-employer",
+        "name": "Health system (GHS) (employer)",
+        "kind": "employer_contribution",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 2.9
+            },
+            {
+              "from": 15000,
+              "percent": 0
+            }
+          ]
+        },
+        "expenseAccount": "Employer payroll taxes",
+        "payableAccount": "Social insurance payable",
+        "about": "2.9% of gross, up to EUR 15,000 a month."
+      },
+      {
+        "id": "cy-redundancy",
+        "name": "Redundancy fund (employer)",
+        "kind": "employer_contribution",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 1.2
+            },
+            {
+              "from": 6084,
+              "percent": 0
+            }
+          ]
+        },
+        "expenseAccount": "Employer payroll taxes",
+        "payableAccount": "Social insurance payable",
+        "about": "1.2% of gross, up to EUR 6,084 a month."
+      },
+      {
+        "id": "cy-training",
+        "name": "Training fund (HRDA) (employer)",
+        "kind": "employer_contribution",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 0.5
+            },
+            {
+              "from": 6084,
+              "percent": 0
+            }
+          ]
+        },
+        "expenseAccount": "Employer payroll taxes",
+        "payableAccount": "Social insurance payable",
+        "about": "0.5% of gross, up to EUR 6,084 a month."
+      },
+      {
+        "id": "cy-cohesion",
+        "name": "Social cohesion fund (employer)",
+        "kind": "employer_contribution",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 2
+            }
+          ]
+        },
+        "expenseAccount": "Employer payroll taxes",
+        "payableAccount": "Social insurance payable",
+        "about": "2% of gross."
+      }
+    ]
+  }
+}

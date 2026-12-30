@@ -1,17 +1,47 @@
 {
   "schemaVersion": 1,
   "id": "NZ",
-  "version": 2,
-  "lastReviewed": "2026-12-29",
+  "version": 3,
+  "lastReviewed": "2026-12-30",
   "label": "New Zealand",
-  "description": "GST 15%, zero-rated and exempt. April to March financial year.",
+  "description": "GST 15%, zero-rated and exempt.",
   "settings": {
     "currencyCode": "NZD",
     "currencyName": "New Zealand Dollar",
     "numberLocale": "en-NZ",
+    "currencyStyle": "symbol",
     "dateFormat": "dd/MM/yyyy",
     "financialYearEnd": "03-31",
-    "taxIdLabel": "GST No."
+    "taxIdLabel": "GST No.",
+    "salesTaxName": "GST",
+    "paperSize": "a4",
+    "weeklyOff": [
+      0,
+      6
+    ]
+  },
+  "labels": {
+    "phoneCode": "+64",
+    "registration": "NZBN",
+    "incomeTax": "IRD No.",
+    "regions": [
+      "Auckland",
+      "Bay of Plenty",
+      "Canterbury",
+      "Gisborne",
+      "Hawke's Bay",
+      "Manawatū-Whanganui",
+      "Marlborough",
+      "Nelson",
+      "Northland",
+      "Otago",
+      "Southland",
+      "Taranaki",
+      "Tasman",
+      "Waikato",
+      "Wellington",
+      "West Coast"
+    ]
   },
   "documents": {
     "taxInvoiceTitle": "Tax Invoice",
@@ -49,7 +79,7 @@
       "tag": "exempt"
     }
   ],
-  "businessTypes": [
+  "legalForms": [
     {
       "id": "proprietorship",
       "label": "Sole trader",
@@ -63,18 +93,38 @@
     {
       "id": "trust",
       "label": "Trust",
-      "chart": "proprietorship",
+      "chart": "trust",
       "description": "Settled sum, distributions to beneficiaries and undistributed income.",
       "accountRenames": {
-        "3100": "Settled sum",
-        "3120": "Distributions to beneficiaries",
-        "3130": "Undistributed income / prior years"
+        "3100": "Settled sum"
       }
     },
     {
       "id": "company",
       "label": "Limited liability company (Ltd)",
       "chart": "company"
+    },
+    {
+      "id": "look-through",
+      "label": "Look-through company (LTC)",
+      "chart": "company",
+      "paysIncomeTax": false,
+      "description": "A company whose profit is taxed at its shareholders."
+    },
+    {
+      "id": "cooperative",
+      "label": "Co-operative company",
+      "chart": "cooperative"
+    },
+    {
+      "id": "nonprofit",
+      "label": "Incorporated society or charity",
+      "chart": "nonprofit"
+    },
+    {
+      "id": "branch",
+      "label": "Branch of an overseas company",
+      "chart": "branch"
     }
   ],
   "payroll": {

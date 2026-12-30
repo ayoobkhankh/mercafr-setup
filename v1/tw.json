@@ -1,0 +1,311 @@
+{
+  "schemaVersion": 1,
+  "id": "TW",
+  "version": 1,
+  "lastReviewed": "2026-12-30",
+  "label": "Taiwan",
+  "description": "Business tax (VAT) 5%, zero-rated and exempt. The numbers of the Government Uniform Invoice (GUI) are not included.",
+  "settings": {
+    "currencyCode": "TWD",
+    "currencyName": "New Taiwan Dollar",
+    "numberLocale": "zh-TW",
+    "currencyStyle": "symbol",
+    "dateFormat": "yyyy/MM/dd",
+    "financialYearEnd": "12-31",
+    "taxIdLabel": "Unified Business No.",
+    "salesTaxName": "VAT",
+    "paperSize": "a4",
+    "weeklyOff": [
+      0,
+      6
+    ],
+    "roundTotalsTo": 1
+  },
+  "labels": {
+    "phoneCode": "+886",
+    "bankCode": "Bank code",
+    "regions": [
+      "Changhua",
+      "Chiayi City",
+      "Chiayi County",
+      "Hsinchu City",
+      "Hsinchu County",
+      "Hualien",
+      "Kaohsiung",
+      "Keelung",
+      "Kinmen",
+      "Lienchiang",
+      "Miaoli",
+      "Nantou",
+      "New Taipei",
+      "Penghu",
+      "Pingtung",
+      "Taichung",
+      "Tainan",
+      "Taipei",
+      "Taitung",
+      "Taoyuan",
+      "Yilan",
+      "Yunlin"
+    ]
+  },
+  "documents": {
+    "taxInvoiceTitle": "Uniform Invoice",
+    "taxCreditNoteTitle": "Sales Return and Allowance Certificate",
+    "itemCodeLabel": null,
+    "regionLabel": "City or county",
+    "amountInWords": {
+      "one": "Dollar",
+      "many": "Dollars",
+      "hundredth": "Cent",
+      "hundredths": "Cents",
+      "grouping": "western"
+    }
+  },
+  "accountRenames": {
+    "1600": "Input VAT recoverable",
+    "2340": "Output VAT payable",
+    "6365": "Non-recoverable VAT expense"
+  },
+  "accounts": [
+    {
+      "code": "3151",
+      "name": "Legal reserve",
+      "nature": "Equity",
+      "group": "Equity",
+      "subGroup": "Reserves",
+      "onlyFor": [
+        "company"
+      ]
+    },
+    {
+      "code": "1545",
+      "name": "LINE Pay, JKOPAY and other e-money",
+      "nature": "Assets",
+      "group": "Current assets",
+      "subGroup": "Cash and cash equivalents"
+    }
+  ],
+  "taxRates": [
+    {
+      "name": "VAT 5%",
+      "rate": 5,
+      "tag": "standard"
+    },
+    {
+      "name": "VAT Zero-rated",
+      "rate": 0,
+      "tag": "zero"
+    },
+    {
+      "name": "VAT Exempt",
+      "rate": 0,
+      "tag": "exempt"
+    }
+  ],
+  "legalForms": [
+    {
+      "id": "proprietorship",
+      "label": "Sole proprietorship",
+      "chart": "proprietorship"
+    },
+    {
+      "id": "partnership",
+      "label": "Partnership",
+      "chart": "partnership"
+    },
+    {
+      "id": "lp",
+      "label": "Limited partnership",
+      "chart": "partnership"
+    },
+    {
+      "id": "company",
+      "label": "Limited company",
+      "chart": "company"
+    },
+    {
+      "id": "joint-stock",
+      "label": "Company limited by shares",
+      "chart": "company"
+    },
+    {
+      "id": "closely-held",
+      "label": "Closely held company",
+      "chart": "company"
+    },
+    {
+      "id": "cooperative",
+      "label": "Cooperative",
+      "chart": "cooperative"
+    },
+    {
+      "id": "nonprofit",
+      "label": "Association or foundation",
+      "chart": "nonprofit"
+    },
+    {
+      "id": "branch",
+      "label": "Branch of a foreign company",
+      "chart": "branch"
+    }
+  ],
+  "payroll": {
+    "ratesFrom": "January 2027",
+    "note": "Labour insurance is worked out on the insured grade, so an amount can differ a little. The employer pays the health insurance for 1.56 people on average; dependants raise the part of the employee. The withheld income tax follows the table and each person's dependants, so enter it in the run. Occupational accident insurance depends on the business.",
+    "leaveTypes": [
+      {
+        "name": "Annual leave",
+        "code": "AL",
+        "daysAYear": 7,
+        "isMonthly": false,
+        "about": "3 days after six months, 7 after a year, 10 after two years, up to 30."
+      }
+    ],
+    "components": [
+      {
+        "id": "basic",
+        "name": "Basic salary",
+        "kind": "earning",
+        "calculation": "fixed",
+        "isBasic": true,
+        "expenseAccount": "Wages and salaries",
+        "about": "The fixed pay each employee has. The other rules follow it."
+      },
+      {
+        "id": "meal",
+        "name": "Meal allowance",
+        "kind": "earning",
+        "calculation": "fixed",
+        "expenseAccount": "Wages and salaries",
+        "about": "A fixed amount for each employee."
+      },
+      {
+        "id": "tw-labour-employee",
+        "name": "Labour and employment insurance",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 2.6
+            },
+            {
+              "from": 45800,
+              "percent": 0
+            }
+          ],
+          "rounding": "nearest"
+        },
+        "payableAccount": "Labour insurance payable",
+        "about": "20% of 13%, up to TWD 45,800 a month."
+      },
+      {
+        "id": "tw-labour-employer",
+        "name": "Labour and employment insurance (employer)",
+        "kind": "employer_contribution",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 9.1
+            },
+            {
+              "from": 45800,
+              "percent": 0
+            }
+          ],
+          "rounding": "nearest"
+        },
+        "expenseAccount": "Employer payroll taxes",
+        "payableAccount": "Labour insurance payable",
+        "about": "70% of 13%, up to TWD 45,800 a month."
+      },
+      {
+        "id": "tw-health-employee",
+        "name": "National health insurance",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 1.551
+            },
+            {
+              "from": 313000,
+              "percent": 0
+            }
+          ],
+          "rounding": "nearest"
+        },
+        "payableAccount": "Health insurance payable",
+        "about": "30% of 5.17%, up to TWD 313,000 a month, without dependants."
+      },
+      {
+        "id": "tw-health-employer",
+        "name": "National health insurance (employer)",
+        "kind": "employer_contribution",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 4.83912
+            },
+            {
+              "from": 313000,
+              "percent": 0
+            }
+          ],
+          "rounding": "nearest"
+        },
+        "expenseAccount": "Employer payroll taxes",
+        "payableAccount": "Health insurance payable",
+        "about": "60% of 5.17% for 1.56 people, up to TWD 313,000 a month."
+      },
+      {
+        "id": "tw-pension",
+        "name": "Labour pension (employer)",
+        "kind": "employer_contribution",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 6
+            },
+            {
+              "from": 150000,
+              "percent": 0
+            }
+          ],
+          "rounding": "nearest"
+        },
+        "expenseAccount": "Pension/retirement contributions",
+        "payableAccount": "Labour pension payable",
+        "about": "6% of gross, up to TWD 150,000 a month."
+      },
+      {
+        "id": "tw-income-tax",
+        "name": "Income tax withheld",
+        "kind": "deduction",
+        "calculation": "variable",
+        "payableAccount": "Withholding tax payable",
+        "about": "Typed into each run."
+      }
+    ]
+  }
+}

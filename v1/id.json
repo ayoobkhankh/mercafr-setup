@@ -1,0 +1,414 @@
+{
+  "schemaVersion": 1,
+  "id": "ID",
+  "version": 1,
+  "lastReviewed": "2026-12-30",
+  "label": "Indonesia",
+  "description": "VAT (PPN) of 12% on 11/12 of the price, here as 11%, 12% on luxury goods, exports and exempt. Coretax e-Faktur is not included yet.",
+  "settings": {
+    "currencyCode": "IDR",
+    "currencyName": "Indonesian Rupiah",
+    "numberLocale": "id-ID",
+    "currencyStyle": "symbol",
+    "dateFormat": "dd/MM/yyyy",
+    "financialYearEnd": "12-31",
+    "taxIdLabel": "NPWP",
+    "salesTaxName": "PPN",
+    "paperSize": "a4",
+    "weeklyOff": [
+      0,
+      6
+    ]
+  },
+  "labels": {
+    "phoneCode": "+62",
+    "registration": "NIB",
+    "regions": [
+      "Aceh",
+      "Bali",
+      "Bangka Belitung",
+      "Banten",
+      "Bengkulu",
+      "Central Java",
+      "Central Kalimantan",
+      "Central Papua",
+      "Central Sulawesi",
+      "East Java",
+      "East Kalimantan",
+      "East Nusa Tenggara",
+      "Gorontalo",
+      "Highland Papua",
+      "Jakarta",
+      "Jambi",
+      "Lampung",
+      "Maluku",
+      "North Kalimantan",
+      "North Maluku",
+      "North Sulawesi",
+      "North Sumatra",
+      "Papua",
+      "Riau",
+      "Riau Islands",
+      "South Kalimantan",
+      "South Papua",
+      "South Sulawesi",
+      "South Sumatra",
+      "Southeast Sulawesi",
+      "Southwest Papua",
+      "West Java",
+      "West Kalimantan",
+      "West Nusa Tenggara",
+      "West Papua",
+      "West Sulawesi",
+      "West Sumatra",
+      "Yogyakarta"
+    ]
+  },
+  "documents": {
+    "taxInvoiceTitle": "Tax Invoice",
+    "taxCreditNoteTitle": "Credit Note",
+    "itemCodeLabel": null,
+    "regionLabel": "Province",
+    "amountInWords": {
+      "one": "Rupiah",
+      "many": "Rupiah",
+      "hundredth": "Sen",
+      "hundredths": "Sen",
+      "grouping": "western"
+    }
+  },
+  "accountRenames": {
+    "1600": "Input PPN recoverable",
+    "2340": "Output PPN payable",
+    "6365": "Non-recoverable PPN expense"
+  },
+  "accounts": [
+    {
+      "code": "3151",
+      "name": "Mandatory reserve (Cadangan wajib)",
+      "nature": "Equity",
+      "group": "Equity",
+      "subGroup": "Reserves",
+      "onlyFor": [
+        "company"
+      ]
+    },
+    {
+      "code": "1545",
+      "name": "GoPay, OVO, DANA and other e-wallets",
+      "nature": "Assets",
+      "group": "Current assets",
+      "subGroup": "Cash and cash equivalents"
+    },
+    {
+      "code": "2135",
+      "name": "Post-employment benefits provision",
+      "nature": "Liabilities",
+      "group": "Non-current liabilities",
+      "subGroup": "Provisions"
+    },
+    {
+      "code": "6125",
+      "name": "Post-employment benefits expense",
+      "nature": "Expenses",
+      "group": "Operating expenses",
+      "subGroup": "Salaries and employee benefits"
+    }
+  ],
+  "taxRates": [
+    {
+      "name": "PPN 11%",
+      "rate": 11,
+      "tag": "standard"
+    },
+    {
+      "name": "PPN 12% (luxury goods)",
+      "rate": 12,
+      "tag": "high"
+    },
+    {
+      "name": "PPN Export",
+      "rate": 0,
+      "tag": "zero"
+    },
+    {
+      "name": "PPN Exempt",
+      "rate": 0,
+      "tag": "exempt"
+    }
+  ],
+  "legalForms": [
+    {
+      "id": "proprietorship",
+      "label": "Sole proprietorship (UD)",
+      "chart": "proprietorship"
+    },
+    {
+      "id": "partnership",
+      "label": "Firm (Firma)",
+      "chart": "partnership"
+    },
+    {
+      "id": "cv",
+      "label": "Limited partnership (CV)",
+      "chart": "partnership"
+    },
+    {
+      "id": "company",
+      "label": "Limited liability company (PT)",
+      "chart": "company"
+    },
+    {
+      "id": "pt-perorangan",
+      "label": "Individual company (PT Perorangan)",
+      "chart": "company"
+    },
+    {
+      "id": "pt-pma",
+      "label": "Foreign investment company (PT PMA)",
+      "chart": "company"
+    },
+    {
+      "id": "public-company",
+      "label": "Public company (PT Tbk)",
+      "chart": "company"
+    },
+    {
+      "id": "cooperative",
+      "label": "Cooperative (Koperasi)",
+      "chart": "cooperative"
+    },
+    {
+      "id": "nonprofit",
+      "label": "Foundation or association (Yayasan / Perkumpulan)",
+      "chart": "nonprofit"
+    },
+    {
+      "id": "branch",
+      "label": "Permanent establishment of a foreign company (BUT)",
+      "chart": "branch"
+    }
+  ],
+  "payroll": {
+    "ratesFrom": "March 2026",
+    "note": "Accident insurance is for the lowest risk class (0.24% to 1.74%). The tax is the tax of the whole year spread evenly, for a single person without dependants (PTKP TK/0); with the monthly TER tables the months differ and December settles it. The premiums the employer pays for accident, death and health insurance also count as income.",
+    "leaveTypes": [
+      {
+        "name": "Annual leave",
+        "code": "AL",
+        "daysAYear": 12,
+        "isMonthly": false,
+        "about": "12 working days a year, after a year of work."
+      }
+    ],
+    "components": [
+      {
+        "id": "basic",
+        "name": "Basic salary",
+        "kind": "earning",
+        "calculation": "fixed",
+        "isBasic": true,
+        "expenseAccount": "Wages and salaries",
+        "about": "The fixed pay each employee has. The other rules follow it."
+      },
+      {
+        "id": "meal",
+        "name": "Meal and transport allowance",
+        "kind": "earning",
+        "calculation": "fixed",
+        "expenseAccount": "Wages and salaries",
+        "about": "A fixed amount for each employee."
+      },
+      {
+        "id": "id-jht-employee",
+        "name": "BPJS old age (JHT)",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 2
+            }
+          ]
+        },
+        "payableAccount": "BPJS payable",
+        "about": "2% of gross.",
+        "outsideTax": true
+      },
+      {
+        "id": "id-jht-employer",
+        "name": "BPJS old age (JHT) (employer)",
+        "kind": "employer_contribution",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 3.7
+            }
+          ]
+        },
+        "expenseAccount": "Pension/retirement contributions",
+        "payableAccount": "BPJS payable",
+        "about": "3.7% of gross."
+      },
+      {
+        "id": "id-jp-employee",
+        "name": "BPJS pension (JP)",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 1
+            },
+            {
+              "from": 11086300,
+              "percent": 0
+            }
+          ]
+        },
+        "payableAccount": "BPJS payable",
+        "about": "1% of gross, up to IDR 11,086,300 a month.",
+        "outsideTax": true
+      },
+      {
+        "id": "id-jp-employer",
+        "name": "BPJS pension (JP) (employer)",
+        "kind": "employer_contribution",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 2
+            },
+            {
+              "from": 11086300,
+              "percent": 0
+            }
+          ]
+        },
+        "expenseAccount": "Pension/retirement contributions",
+        "payableAccount": "BPJS payable",
+        "about": "2% of gross, up to IDR 11,086,300 a month."
+      },
+      {
+        "id": "id-health-employee",
+        "name": "BPJS health",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 1
+            },
+            {
+              "from": 12000000,
+              "percent": 0
+            }
+          ]
+        },
+        "payableAccount": "BPJS payable",
+        "about": "1% of gross, up to IDR 12,000,000 a month."
+      },
+      {
+        "id": "id-health-employer",
+        "name": "BPJS health (employer)",
+        "kind": "employer_contribution",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 4
+            },
+            {
+              "from": 12000000,
+              "percent": 0
+            }
+          ]
+        },
+        "expenseAccount": "Employer payroll taxes",
+        "payableAccount": "BPJS payable",
+        "about": "4% of gross, up to IDR 12,000,000 a month."
+      },
+      {
+        "id": "id-accident",
+        "name": "BPJS accident and death (JKK, JKM) (employer)",
+        "kind": "employer_contribution",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 0.54
+            }
+          ]
+        },
+        "expenseAccount": "Employer payroll taxes",
+        "payableAccount": "BPJS payable",
+        "about": "0.24% for work accidents and 0.3% for death."
+      },
+      {
+        "id": "id-tax",
+        "name": "Income tax (PPh 21)",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "taxable",
+          "per": "year",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 0
+            },
+            {
+              "from": 56934782.61,
+              "percent": 4.742268
+            },
+            {
+              "from": 116400000,
+              "percent": 5
+            },
+            {
+              "from": 120000000,
+              "percent": 15
+            },
+            {
+              "from": 310000000,
+              "percent": 25
+            },
+            {
+              "from": 560000000,
+              "percent": 30
+            },
+            {
+              "from": 5060000000,
+              "percent": 35
+            }
+          ]
+        },
+        "payableAccount": "PPh 21 payable",
+        "about": "5% to 35% above IDR 54 million a year, after 5% occupational costs (at most IDR 6 million)."
+      }
+    ]
+  }
+}

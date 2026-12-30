@@ -1,17 +1,44 @@
 {
   "schemaVersion": 1,
   "id": "NL",
-  "version": 2,
-  "lastReviewed": "2026-12-29",
+  "version": 3,
+  "lastReviewed": "2026-12-30",
   "label": "Netherlands",
-  "description": "VAT (btw) 21% standard, 9% reduced, zero-rated and exempt. January to December financial year.",
+  "description": "VAT (btw) 21% standard, 9% reduced, zero-rated and exempt.",
   "settings": {
     "currencyCode": "EUR",
     "currencyName": "Euro",
-    "numberLocale": "en-IE",
+    "numberLocale": "nl-NL",
+    "currencyStyle": "symbol",
     "dateFormat": "dd-MM-yyyy",
     "financialYearEnd": "12-31",
-    "taxIdLabel": "Btw-id"
+    "taxIdLabel": "Btw-id",
+    "salesTaxName": "BTW",
+    "paperSize": "a4",
+    "weeklyOff": [
+      0,
+      6
+    ]
+  },
+  "labels": {
+    "phoneCode": "+31",
+    "registration": "KvK No.",
+    "accountNumber": "IBAN",
+    "incomeTax": "RSIN",
+    "regions": [
+      "Drenthe",
+      "Flevoland",
+      "Friesland",
+      "Gelderland",
+      "Groningen",
+      "Limburg",
+      "Noord-Brabant",
+      "Noord-Holland",
+      "Overijssel",
+      "Utrecht",
+      "Zeeland",
+      "Zuid-Holland"
+    ]
   },
   "documents": {
     "taxInvoiceTitle": "Invoice",
@@ -27,34 +54,34 @@
     }
   },
   "accountRenames": {
-    "1600": "Input VAT recoverable",
-    "2340": "Output VAT payable",
-    "6365": "Non-recoverable VAT expense"
+    "1600": "Input VAT (BTW) recoverable",
+    "2340": "Output VAT (BTW) payable",
+    "6365": "Non-recoverable VAT (BTW) expense"
   },
   "accounts": [],
   "taxRates": [
     {
-      "name": "VAT 21%",
+      "name": "BTW 21%",
       "rate": 21,
       "tag": "standard"
     },
     {
-      "name": "VAT 9%",
+      "name": "BTW 9%",
       "rate": 9,
       "tag": "reduced"
     },
     {
-      "name": "VAT Zero-rated",
+      "name": "BTW Zero-rated",
       "rate": 0,
       "tag": "zero"
     },
     {
-      "name": "VAT Exempt",
+      "name": "BTW Exempt",
       "rate": 0,
       "tag": "exempt"
     }
   ],
-  "businessTypes": [
+  "legalForms": [
     {
       "id": "proprietorship",
       "label": "Sole proprietorship (Eenmanszaak)",
@@ -88,6 +115,26 @@
       "id": "nv",
       "label": "Public limited company (NV)",
       "chart": "company"
+    },
+    {
+      "id": "maatschap",
+      "label": "Professional partnership (Maatschap)",
+      "chart": "partnership"
+    },
+    {
+      "id": "cooperative",
+      "label": "Cooperative (Coöperatie)",
+      "chart": "cooperative"
+    },
+    {
+      "id": "nonprofit",
+      "label": "Foundation (Stichting) or association (Vereniging)",
+      "chart": "nonprofit"
+    },
+    {
+      "id": "branch",
+      "label": "Branch of a foreign company (Nevenvestiging)",
+      "chart": "branch"
     }
   ],
   "payroll": {

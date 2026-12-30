@@ -1,0 +1,434 @@
+{
+  "schemaVersion": 1,
+  "id": "MX",
+  "version": 1,
+  "lastReviewed": "2026-12-30",
+  "label": "Mexico",
+  "description": "VAT (IVA) 16% standard, 8% in the border regions, 0% and exempt. CFDI e-invoicing and tax withheld are not included.",
+  "settings": {
+    "currencyCode": "MXN",
+    "currencyName": "Mexican Peso",
+    "numberLocale": "es-MX",
+    "currencyStyle": "symbol",
+    "dateFormat": "dd/MM/yyyy",
+    "financialYearEnd": "12-31",
+    "taxIdLabel": "RFC",
+    "salesTaxName": "IVA",
+    "paperSize": "letter",
+    "weeklyOff": [
+      0
+    ]
+  },
+  "labels": {
+    "phoneCode": "+52",
+    "registration": "Folio mercantil",
+    "accountNumber": "CLABE",
+    "regions": [
+      "Aguascalientes",
+      "Baja California",
+      "Baja California Sur",
+      "Campeche",
+      "Chiapas",
+      "Chihuahua",
+      "Ciudad de México",
+      "Coahuila",
+      "Colima",
+      "Durango",
+      "Estado de México",
+      "Guanajuato",
+      "Guerrero",
+      "Hidalgo",
+      "Jalisco",
+      "Michoacán",
+      "Morelos",
+      "Nayarit",
+      "Nuevo León",
+      "Oaxaca",
+      "Puebla",
+      "Querétaro",
+      "Quintana Roo",
+      "San Luis Potosí",
+      "Sinaloa",
+      "Sonora",
+      "Tabasco",
+      "Tamaulipas",
+      "Tlaxcala",
+      "Veracruz",
+      "Yucatán",
+      "Zacatecas"
+    ]
+  },
+  "documents": {
+    "taxInvoiceTitle": "Invoice",
+    "taxCreditNoteTitle": "Credit Note",
+    "itemCodeLabel": null,
+    "regionLabel": "State",
+    "amountInWords": {
+      "one": "Peso",
+      "many": "Pesos",
+      "hundredth": "Centavo",
+      "hundredths": "Centavos",
+      "grouping": "western"
+    }
+  },
+  "accountRenames": {
+    "1600": "Input IVA recoverable",
+    "2340": "Output IVA payable",
+    "6365": "Non-recoverable IVA expense"
+  },
+  "accounts": [
+    {
+      "code": "2319",
+      "name": "Employee profit sharing payable (PTU)",
+      "nature": "Liabilities",
+      "group": "Current liabilities",
+      "subGroup": "Other Payables"
+    },
+    {
+      "code": "3151",
+      "name": "Legal reserve (Reserva legal)",
+      "nature": "Equity",
+      "group": "Equity",
+      "subGroup": "Reserves",
+      "onlyFor": [
+        "company"
+      ]
+    },
+    {
+      "code": "2135",
+      "name": "Aguinaldo and holiday bonus provision",
+      "nature": "Liabilities",
+      "group": "Non-current liabilities",
+      "subGroup": "Provisions"
+    },
+    {
+      "code": "6125",
+      "name": "Aguinaldo and holiday bonus expense",
+      "nature": "Expenses",
+      "group": "Operating expenses",
+      "subGroup": "Salaries and employee benefits"
+    }
+  ],
+  "taxRates": [
+    {
+      "name": "IVA 16%",
+      "rate": 16,
+      "tag": "standard"
+    },
+    {
+      "name": "IVA 8% (border region)",
+      "rate": 8,
+      "tag": "reduced"
+    },
+    {
+      "name": "IVA 0%",
+      "rate": 0,
+      "tag": "zero"
+    },
+    {
+      "name": "IVA Exempt",
+      "rate": 0,
+      "tag": "exempt"
+    }
+  ],
+  "legalForms": [
+    {
+      "id": "proprietorship",
+      "label": "Individual with business activity (Persona física)",
+      "chart": "proprietorship"
+    },
+    {
+      "id": "partnership",
+      "label": "Civil partnership (S.C.)",
+      "chart": "partnership"
+    },
+    {
+      "id": "company",
+      "label": "Limited liability company (S. de R.L.)",
+      "chart": "company"
+    },
+    {
+      "id": "sa-cv",
+      "label": "Stock company (S.A. de C.V.)",
+      "chart": "company"
+    },
+    {
+      "id": "sapi",
+      "label": "Investment promotion company (S.A.P.I. de C.V.)",
+      "chart": "company"
+    },
+    {
+      "id": "sas",
+      "label": "Simplified stock company (S.A.S.)",
+      "chart": "company"
+    },
+    {
+      "id": "cooperative",
+      "label": "Cooperative (S.C. de R.L.)",
+      "chart": "cooperative"
+    },
+    {
+      "id": "nonprofit",
+      "label": "Civil association (A.C.)",
+      "chart": "nonprofit"
+    },
+    {
+      "id": "branch",
+      "label": "Branch of a foreign company (Sucursal)",
+      "chart": "branch"
+    }
+  ],
+  "payroll": {
+    "ratesFrom": "January 2027",
+    "note": "The IMSS shares are worked out on the pay of the month: the integrated daily wage (SBC) with holiday bonus and aguinaldo is a little higher, so raise the rates by that factor. The UMA is that of 2026 (MXN 117.31 a day), which counts until the end of January 2027. The employment subsidy for low pay and the payroll tax of the state (about 2% to 4%) are not included.",
+    "leaveTypes": [
+      {
+        "name": "Annual leave",
+        "code": "AL",
+        "daysAYear": 12,
+        "isMonthly": false,
+        "about": "12 working days after the first year, two more each year up to 20."
+      }
+    ],
+    "components": [
+      {
+        "id": "basic",
+        "name": "Basic salary",
+        "kind": "earning",
+        "calculation": "fixed",
+        "isBasic": true,
+        "expenseAccount": "Wages and salaries",
+        "about": "The fixed pay each employee has. The other rules follow it."
+      },
+      {
+        "id": "mx-imss-employee",
+        "name": "IMSS",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 2.375
+            },
+            {
+              "from": 10698.66,
+              "percent": 2.775
+            },
+            {
+              "from": 89155.5,
+              "percent": 0
+            }
+          ],
+          "payOver": 10582.85
+        },
+        "payableAccount": "IMSS payable",
+        "about": "2.375% and another 0.4% above three UMA, up to 25 UMA; nothing on the minimum wage."
+      },
+      {
+        "id": "mx-imss-employer",
+        "name": "IMSS (employer)",
+        "kind": "employer_contribution",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 4.5,
+              "amount": 727.51
+            },
+            {
+              "from": 10698.66,
+              "percent": 5.6,
+              "amount": 727.51
+            },
+            {
+              "from": 89155.5,
+              "percent": 0,
+              "amount": 727.51
+            }
+          ]
+        },
+        "expenseAccount": "Employer payroll taxes",
+        "payableAccount": "IMSS payable",
+        "about": "20.4% of the UMA, 4.5% of the pay and another 1.1% above three UMA, up to 25 UMA."
+      },
+      {
+        "id": "mx-risk",
+        "name": "IMSS work risk (employer)",
+        "kind": "employer_contribution",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 0.54355
+            },
+            {
+              "from": 89155.5,
+              "percent": 0
+            }
+          ]
+        },
+        "expenseAccount": "Employer payroll taxes",
+        "payableAccount": "IMSS payable",
+        "about": "0.54355% for risk class I; use the premium of your business."
+      },
+      {
+        "id": "mx-retirement",
+        "name": "Retirement (SAR) (employer)",
+        "kind": "employer_contribution",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 2
+            },
+            {
+              "from": 89155.5,
+              "percent": 0
+            }
+          ]
+        },
+        "expenseAccount": "Pension/retirement contributions",
+        "payableAccount": "IMSS payable",
+        "about": "2% of gross, up to MXN 89,155.5 a month."
+      },
+      {
+        "id": "mx-ceav",
+        "name": "Old age insurance (CEAV) (employer)",
+        "kind": "employer_contribution",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 3.15
+            },
+            {
+              "from": 10582.85,
+              "percent": 6.745,
+              "amount": 380.45
+            },
+            {
+              "from": 10698.66,
+              "percent": 7.164,
+              "amount": 425.28
+            },
+            {
+              "from": 12481.77,
+              "percent": 7.479,
+              "amount": 464.6
+            },
+            {
+              "from": 14264.88,
+              "percent": 8.603,
+              "amount": 624.94
+            },
+            {
+              "from": 89155.5,
+              "percent": 0,
+              "amount": 624.94
+            }
+          ]
+        },
+        "expenseAccount": "Pension/retirement contributions",
+        "payableAccount": "IMSS payable",
+        "about": "3.15% for the minimum wage and up to 8.603% above four UMA."
+      },
+      {
+        "id": "mx-infonavit",
+        "name": "Infonavit housing fund (employer)",
+        "kind": "employer_contribution",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 5
+            },
+            {
+              "from": 89155.5,
+              "percent": 0
+            }
+          ]
+        },
+        "expenseAccount": "Employer payroll taxes",
+        "payableAccount": "Infonavit payable",
+        "about": "5% of gross, up to MXN 89,155.5 a month."
+      },
+      {
+        "id": "mx-isr",
+        "name": "Income tax (ISR)",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "year",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 1.92
+            },
+            {
+              "from": 10135.12,
+              "percent": 6.4
+            },
+            {
+              "from": 86022.12,
+              "percent": 10.88
+            },
+            {
+              "from": 151176.2,
+              "percent": 16
+            },
+            {
+              "from": 175735.67,
+              "percent": 17.92
+            },
+            {
+              "from": 210403.7,
+              "percent": 21.36
+            },
+            {
+              "from": 424353.98,
+              "percent": 23.52
+            },
+            {
+              "from": 668840.15,
+              "percent": 30
+            },
+            {
+              "from": 1276925.99,
+              "percent": 32
+            },
+            {
+              "from": 1702567.98,
+              "percent": 34
+            },
+            {
+              "from": 5107703.93,
+              "percent": 35
+            }
+          ],
+          "payOver": 126994.20000000001
+        },
+        "payableAccount": "ISR on wages payable",
+        "about": "1.92% to 35% by the yearly table; nothing is taken off the minimum wage."
+      }
+    ]
+  }
+}

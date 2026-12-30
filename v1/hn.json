@@ -1,0 +1,329 @@
+{
+  "schemaVersion": 1,
+  "id": "HN",
+  "version": 1,
+  "lastReviewed": "2026-12-30",
+  "label": "Honduras",
+  "description": "Sales tax (ISV) 15% standard, 18% on alcohol, tobacco and first-class travel, exports and exempt. The CAI numbers of invoices are not checked.",
+  "settings": {
+    "currencyCode": "HNL",
+    "currencyName": "Honduran Lempira",
+    "numberLocale": "es-HN",
+    "currencyStyle": "symbol",
+    "dateFormat": "dd/MM/yyyy",
+    "financialYearEnd": "12-31",
+    "taxIdLabel": "RTN",
+    "salesTaxName": "ISV",
+    "paperSize": "letter",
+    "weeklyOff": [
+      0,
+      6
+    ]
+  },
+  "labels": {
+    "phoneCode": "+504",
+    "registration": "Registro mercantil",
+    "accountNumber": "IBAN / account No.",
+    "regions": [
+      "Atlántida",
+      "Choluteca",
+      "Colón",
+      "Comayagua",
+      "Copán",
+      "Cortés",
+      "El Paraíso",
+      "Francisco Morazán",
+      "Gracias a Dios",
+      "Intibucá",
+      "Islas de la Bahía",
+      "La Paz",
+      "Lempira",
+      "Ocotepeque",
+      "Olancho",
+      "Santa Bárbara",
+      "Valle",
+      "Yoro"
+    ]
+  },
+  "documents": {
+    "taxInvoiceTitle": "Invoice",
+    "taxCreditNoteTitle": "Credit Note",
+    "itemCodeLabel": null,
+    "regionLabel": "Department",
+    "amountInWords": {
+      "one": "Lempira",
+      "many": "Lempiras",
+      "hundredth": "Centavo",
+      "hundredths": "Centavos",
+      "grouping": "western"
+    }
+  },
+  "accountRenames": {
+    "1600": "Input ISV recoverable",
+    "2340": "Output ISV payable",
+    "6365": "Non-recoverable ISV expense"
+  },
+  "accounts": [
+    {
+      "code": "3151",
+      "name": "Legal reserve (Reserva legal)",
+      "nature": "Equity",
+      "group": "Equity",
+      "subGroup": "Reserves",
+      "onlyFor": [
+        "company"
+      ]
+    },
+    {
+      "code": "1545",
+      "name": "Tigo Money, Tengo and other wallets",
+      "nature": "Assets",
+      "group": "Current assets",
+      "subGroup": "Cash and cash equivalents"
+    },
+    {
+      "code": "2135",
+      "name": "Bonus and severance provision (Aguinaldo, cesantía)",
+      "nature": "Liabilities",
+      "group": "Non-current liabilities",
+      "subGroup": "Provisions"
+    },
+    {
+      "code": "6125",
+      "name": "Bonus and severance expense (Aguinaldo, cesantía)",
+      "nature": "Expenses",
+      "group": "Operating expenses",
+      "subGroup": "Salaries and employee benefits"
+    }
+  ],
+  "taxRates": [
+    {
+      "name": "ISV 15%",
+      "rate": 15,
+      "tag": "standard"
+    },
+    {
+      "name": "ISV 18% (alcohol, tobacco, first-class travel)",
+      "rate": 18,
+      "tag": "high"
+    },
+    {
+      "name": "ISV Export",
+      "rate": 0,
+      "tag": "zero"
+    },
+    {
+      "name": "ISV Exempt",
+      "rate": 0,
+      "tag": "exempt"
+    }
+  ],
+  "legalForms": [
+    {
+      "id": "proprietorship",
+      "label": "Sole trader (Comerciante individual)",
+      "chart": "proprietorship"
+    },
+    {
+      "id": "partnership",
+      "label": "General partnership (Sociedad en nombre colectivo)",
+      "chart": "partnership"
+    },
+    {
+      "id": "company",
+      "label": "Limited liability company (S. de R.L.)",
+      "chart": "company"
+    },
+    {
+      "id": "sa",
+      "label": "Corporation (S.A.)",
+      "chart": "company"
+    },
+    {
+      "id": "cooperative",
+      "label": "Cooperative (Cooperativa)",
+      "chart": "cooperative"
+    },
+    {
+      "id": "nonprofit",
+      "label": "Association or foundation (Asociación / Fundación)",
+      "chart": "nonprofit"
+    },
+    {
+      "id": "branch",
+      "label": "Branch of a foreign company (Sucursal)",
+      "chart": "branch"
+    }
+  ],
+  "payroll": {
+    "ratesFrom": "January 2026",
+    "note": "The IHSS ceiling (HNL 11,903.13 a month) and the tax bands change in January, and the sources did not agree on the pension rates, so check them with the IHSS and the SAR before the first run. The tax takes off the HNL 40,000 a year for medical costs. The two bonuses are earned with each month.",
+    "leaveTypes": [
+      {
+        "name": "Annual leave",
+        "code": "AL",
+        "daysAYear": 10,
+        "isMonthly": true,
+        "about": "10 days in the first year, 12, 15 and 20 in the next three."
+      }
+    ],
+    "components": [
+      {
+        "id": "basic",
+        "name": "Basic salary",
+        "kind": "earning",
+        "calculation": "fixed",
+        "isBasic": true,
+        "expenseAccount": "Wages and salaries",
+        "about": "The fixed pay each employee has. The other rules follow it."
+      },
+      {
+        "id": "allowance",
+        "name": "Allowances",
+        "kind": "earning",
+        "calculation": "fixed",
+        "expenseAccount": "Wages and salaries",
+        "about": "A fixed amount for each employee."
+      },
+      {
+        "id": "hn-ihss-employee",
+        "name": "IHSS (health and pension)",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 5
+            },
+            {
+              "from": 11903.13,
+              "percent": 0
+            }
+          ]
+        },
+        "payableAccount": "IHSS payable",
+        "about": "2.5% for health and 2.5% for pension, up to HNL 11,903.13 a month."
+      },
+      {
+        "id": "hn-rap-employee",
+        "name": "Private contributions (RAP)",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 0
+            },
+            {
+              "from": 11903.13,
+              "percent": 1.5
+            }
+          ]
+        },
+        "payableAccount": "RAP payable",
+        "about": "1.5% of what is above HNL 11,903.13 a month."
+      },
+      {
+        "id": "hn-isr",
+        "name": "Income tax (ISR)",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "year",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 0
+            },
+            {
+              "from": 268324.32,
+              "percent": 15
+            },
+            {
+              "from": 388154.1,
+              "percent": 20
+            },
+            {
+              "from": 849660.75,
+              "percent": 25
+            }
+          ]
+        },
+        "payableAccount": "Wage tax payable",
+        "about": "Nothing up to HNL 268,324.32 a year with the medical costs, then 15%, 20% and 25%."
+      },
+      {
+        "id": "hn-ihss-employer",
+        "name": "IHSS (health and pension) (employer)",
+        "kind": "employer_contribution",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 8.5
+            },
+            {
+              "from": 11903.13,
+              "percent": 0
+            }
+          ]
+        },
+        "expenseAccount": "Pension/retirement contributions",
+        "payableAccount": "IHSS payable",
+        "about": "5% for health and 3.5% for pension and risks, up to HNL 11,903.13 a month."
+      },
+      {
+        "id": "hn-rap-employer",
+        "name": "Private contributions (RAP) (employer)",
+        "kind": "employer_contribution",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 0
+            },
+            {
+              "from": 11903.13,
+              "percent": 1.5
+            }
+          ]
+        },
+        "expenseAccount": "Pension/retirement contributions",
+        "payableAccount": "RAP payable",
+        "about": "1.5% of what is above HNL 11,903.13 a month."
+      },
+      {
+        "id": "hn-infop",
+        "name": "Training institute (INFOP) (employer)",
+        "kind": "employer_contribution",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 1
+            }
+          ]
+        },
+        "expenseAccount": "Employer payroll taxes",
+        "payableAccount": "INFOP payable",
+        "about": "1% of gross."
+      }
+    ]
+  }
+}

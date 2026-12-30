@@ -1,0 +1,347 @@
+{
+  "schemaVersion": 1,
+  "id": "PL",
+  "version": 1,
+  "lastReviewed": "2026-12-30",
+  "label": "Poland",
+  "description": "VAT 23% standard, 8% and 5% reduced, 0% and exempt. KSeF e-invoicing and split payment are not included yet.",
+  "settings": {
+    "currencyCode": "PLN",
+    "currencyName": "Polish Zloty",
+    "numberLocale": "pl-PL",
+    "currencyStyle": "symbol",
+    "dateFormat": "dd.MM.yyyy",
+    "financialYearEnd": "12-31",
+    "taxIdLabel": "NIP",
+    "salesTaxName": "VAT",
+    "paperSize": "a4",
+    "weeklyOff": [
+      0,
+      6
+    ]
+  },
+  "labels": {
+    "phoneCode": "+48",
+    "registration": "KRS / REGON",
+    "accountNumber": "IBAN / NRB",
+    "regions": [
+      "Dolnośląskie",
+      "Kujawsko-Pomorskie",
+      "Łódzkie",
+      "Lubelskie",
+      "Lubuskie",
+      "Małopolskie",
+      "Mazowieckie",
+      "Opolskie",
+      "Podkarpackie",
+      "Podlaskie",
+      "Pomorskie",
+      "Śląskie",
+      "Świętokrzyskie",
+      "Warmińsko-Mazurskie",
+      "Wielkopolskie",
+      "Zachodniopomorskie"
+    ]
+  },
+  "documents": {
+    "taxInvoiceTitle": "VAT Invoice",
+    "taxCreditNoteTitle": "Correcting Invoice",
+    "itemCodeLabel": null,
+    "regionLabel": "Voivodeship",
+    "amountInWords": {
+      "one": "Zloty",
+      "many": "Zlotys",
+      "hundredth": "Grosz",
+      "hundredths": "Groszy",
+      "grouping": "western"
+    }
+  },
+  "accountRenames": {
+    "1600": "Input VAT recoverable",
+    "2340": "Output VAT payable",
+    "6365": "Non-recoverable VAT expense"
+  },
+  "accounts": [
+    {
+      "code": "2319",
+      "name": "Company social benefits fund (ZFŚS)",
+      "nature": "Liabilities",
+      "group": "Current liabilities",
+      "subGroup": "Other Payables"
+    },
+    {
+      "code": "3151",
+      "name": "Supplementary capital (Kapitał zapasowy)",
+      "nature": "Equity",
+      "group": "Equity",
+      "subGroup": "Reserves",
+      "onlyFor": [
+        "company"
+      ]
+    },
+    {
+      "code": "1545",
+      "name": "BLIK",
+      "nature": "Assets",
+      "group": "Current assets",
+      "subGroup": "Cash and cash equivalents"
+    }
+  ],
+  "taxRates": [
+    {
+      "name": "VAT 23%",
+      "rate": 23,
+      "tag": "standard"
+    },
+    {
+      "name": "VAT 8%",
+      "rate": 8,
+      "tag": "reduced"
+    },
+    {
+      "name": "VAT 5%",
+      "rate": 5,
+      "tag": "reduced"
+    },
+    {
+      "name": "VAT 0%",
+      "rate": 0,
+      "tag": "zero"
+    },
+    {
+      "name": "VAT Exempt (zw.)",
+      "rate": 0,
+      "tag": "exempt"
+    }
+  ],
+  "legalForms": [
+    {
+      "id": "proprietorship",
+      "label": "Sole proprietorship (JDG)",
+      "chart": "proprietorship"
+    },
+    {
+      "id": "partnership",
+      "label": "Civil law partnership (s.c.)",
+      "chart": "partnership"
+    },
+    {
+      "id": "spj",
+      "label": "General partnership (sp. j.)",
+      "chart": "partnership"
+    },
+    {
+      "id": "spp",
+      "label": "Professional partnership (sp. p.)",
+      "chart": "partnership"
+    },
+    {
+      "id": "spk",
+      "label": "Limited partnership (sp. k.)",
+      "chart": "partnership"
+    },
+    {
+      "id": "company",
+      "label": "Limited liability company (sp. z o.o.)",
+      "chart": "company"
+    },
+    {
+      "id": "psa",
+      "label": "Simple joint stock company (P.S.A.)",
+      "chart": "company"
+    },
+    {
+      "id": "sa",
+      "label": "Joint stock company (S.A.)",
+      "chart": "company"
+    },
+    {
+      "id": "cooperative",
+      "label": "Cooperative (Spółdzielnia)",
+      "chart": "cooperative"
+    },
+    {
+      "id": "nonprofit",
+      "label": "Association or foundation (Stowarzyszenie / Fundacja)",
+      "chart": "nonprofit"
+    },
+    {
+      "id": "branch",
+      "label": "Branch of a foreign company (Oddział)",
+      "chart": "branch"
+    }
+  ],
+  "payroll": {
+    "ratesFrom": "January 2027",
+    "note": "For one job with a signed PIT-2 and the usual costs of PLN 250 a month. Young people below 26 and others with the relief of PLN 85,528 pay no income tax, so lower it in the run. Pension and disability stop at PLN 300,990 a year; here each pay is worked out as the same part of the year. The accident rate is for up to nine employees. Employee capital plans (PPK) are not included.",
+    "leaveTypes": [
+      {
+        "name": "Annual leave",
+        "code": "AL",
+        "daysAYear": 20,
+        "isMonthly": true,
+        "about": "20 days in the first ten years (school years count too), 26 after them."
+      }
+    ],
+    "components": [
+      {
+        "id": "basic",
+        "name": "Basic salary",
+        "kind": "earning",
+        "calculation": "fixed",
+        "isBasic": true,
+        "expenseAccount": "Wages and salaries",
+        "about": "The fixed pay each employee has. The other rules follow it."
+      },
+      {
+        "id": "pl-social-employee",
+        "name": "ZUS pension and disability",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "year",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 11.26
+            },
+            {
+              "from": 300990,
+              "percent": 0
+            }
+          ]
+        },
+        "payableAccount": "ZUS payable",
+        "about": "11.26% of gross, up to PLN 300,990 a year.",
+        "outsideTax": true
+      },
+      {
+        "id": "pl-sickness",
+        "name": "ZUS sickness",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 2.45
+            }
+          ]
+        },
+        "payableAccount": "ZUS payable",
+        "about": "2.45% of gross.",
+        "outsideTax": true
+      },
+      {
+        "id": "pl-social-employer",
+        "name": "ZUS pension and disability (employer)",
+        "kind": "employer_contribution",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "year",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 16.26
+            },
+            {
+              "from": 300990,
+              "percent": 0
+            }
+          ]
+        },
+        "expenseAccount": "Pension/retirement contributions",
+        "payableAccount": "ZUS payable",
+        "about": "16.26% of gross, up to PLN 300,990 a year."
+      },
+      {
+        "id": "pl-accident",
+        "name": "ZUS accident (employer)",
+        "kind": "employer_contribution",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 1.67
+            }
+          ]
+        },
+        "expenseAccount": "Employer payroll taxes",
+        "payableAccount": "ZUS payable",
+        "about": "1.67% of gross."
+      },
+      {
+        "id": "pl-labour-fund",
+        "name": "Labour fund and guaranteed benefits fund (employer)",
+        "kind": "employer_contribution",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 2.55
+            }
+          ]
+        },
+        "expenseAccount": "Employer payroll taxes",
+        "payableAccount": "ZUS payable",
+        "about": "2.45% for the labour and solidarity funds and 0.1% for guaranteed benefits."
+      },
+      {
+        "id": "pl-health",
+        "name": "Health insurance",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "taxable",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 9
+            }
+          ]
+        },
+        "payableAccount": "ZUS payable",
+        "about": "9% of what is left after pension, disability and sickness."
+      },
+      {
+        "id": "pl-pit",
+        "name": "Income tax advance (PIT)",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "taxable",
+          "per": "year",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 0
+            },
+            {
+              "from": 3000,
+              "percent": 12
+            },
+            {
+              "from": 123000,
+              "percent": 32
+            }
+          ],
+          "relief": 3600,
+          "rounding": "nearest"
+        },
+        "payableAccount": "PIT payable",
+        "about": "12% up to PLN 120,000 a year and 32% above, less PLN 300 a month."
+      }
+    ]
+  }
+}

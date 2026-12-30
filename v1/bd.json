@@ -1,17 +1,40 @@
 {
   "schemaVersion": 1,
   "id": "BD",
-  "version": 2,
-  "lastReviewed": "2026-12-29",
+  "version": 3,
+  "lastReviewed": "2026-12-30",
   "label": "Bangladesh",
-  "description": "VAT 15% standard, zero-rated and exempt. July to June financial year. Reduced rates have no input credit: add the ones you use under Masters → Taxes.",
+  "description": "VAT 15% standard, zero-rated and exempt. Reduced rates have no input credit: add the ones you use under Masters → Taxes.",
   "settings": {
     "currencyCode": "BDT",
     "currencyName": "Bangladeshi Taka",
     "numberLocale": "en-IN",
+    "currencyStyle": "code",
     "dateFormat": "dd/MM/yyyy",
     "financialYearEnd": "06-30",
-    "taxIdLabel": "BIN"
+    "taxIdLabel": "BIN",
+    "salesTaxName": "VAT",
+    "paperSize": "a4",
+    "weeklyOff": [
+      5,
+      6
+    ]
+  },
+  "labels": {
+    "phoneCode": "+880",
+    "registration": "RJSC No.",
+    "bankCode": "Routing No.",
+    "incomeTax": "e-TIN",
+    "regions": [
+      "Barishal",
+      "Chattogram",
+      "Dhaka",
+      "Khulna",
+      "Mymensingh",
+      "Rajshahi",
+      "Rangpur",
+      "Sylhet"
+    ]
   },
   "documents": {
     "taxInvoiceTitle": "Tax Invoice",
@@ -31,7 +54,22 @@
     "2340": "Output VAT payable",
     "6365": "Non-recoverable VAT expense"
   },
-  "accounts": [],
+  "accounts": [
+    {
+      "code": "2135",
+      "name": "Gratuity provision",
+      "nature": "Liabilities",
+      "group": "Non-current liabilities",
+      "subGroup": "Provisions"
+    },
+    {
+      "code": "6125",
+      "name": "Gratuity expense",
+      "nature": "Expenses",
+      "group": "Operating expenses",
+      "subGroup": "Salaries and employee benefits"
+    }
+  ],
   "taxRates": [
     {
       "name": "VAT 15%",
@@ -49,7 +87,7 @@
       "tag": "exempt"
     }
   ],
-  "businessTypes": [
+  "legalForms": [
     {
       "id": "proprietorship",
       "label": "Sole proprietorship",
@@ -75,6 +113,21 @@
       "id": "public-company",
       "label": "Public limited company (PLC)",
       "chart": "company"
+    },
+    {
+      "id": "cooperative",
+      "label": "Cooperative society",
+      "chart": "cooperative"
+    },
+    {
+      "id": "nonprofit",
+      "label": "Society, trust or NGO",
+      "chart": "nonprofit"
+    },
+    {
+      "id": "branch",
+      "label": "Branch or liaison office of a foreign company",
+      "chart": "branch"
     }
   ],
   "payroll": {

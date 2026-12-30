@@ -1,0 +1,242 @@
+{
+  "schemaVersion": 1,
+  "id": "MV",
+  "version": 1,
+  "lastReviewed": "2026-12-30",
+  "label": "Maldives",
+  "description": "GST 8% standard, 17% in tourism, zero-rated and exempt. The green tax is not included.",
+  "settings": {
+    "currencyCode": "MVR",
+    "currencyName": "Maldivian Rufiyaa",
+    "numberLocale": "en-MV",
+    "currencyStyle": "code",
+    "dateFormat": "dd/MM/yyyy",
+    "financialYearEnd": "12-31",
+    "taxIdLabel": "TIN",
+    "salesTaxName": "GST",
+    "paperSize": "a4",
+    "weeklyOff": [
+      5,
+      6
+    ]
+  },
+  "labels": {
+    "phoneCode": "+960",
+    "registration": "Registration No.",
+    "regions": [
+      "Addu City",
+      "Alif Alif",
+      "Alif Dhaalu",
+      "Baa",
+      "Dhaalu",
+      "Faafu",
+      "Fuvahmulah City",
+      "Gaafu Alif",
+      "Gaafu Dhaalu",
+      "Haa Alif",
+      "Haa Dhaalu",
+      "Kaafu",
+      "Kulhudhuffushi City",
+      "Laamu",
+      "Lhaviyani",
+      "Malé City",
+      "Meemu",
+      "Noonu",
+      "Raa",
+      "Shaviyani",
+      "Thaa",
+      "Thinadhoo City",
+      "Vaavu"
+    ]
+  },
+  "documents": {
+    "taxInvoiceTitle": "Tax Invoice",
+    "taxCreditNoteTitle": "Credit Note",
+    "itemCodeLabel": null,
+    "regionLabel": "Atoll or city",
+    "amountInWords": {
+      "one": "Rufiyaa",
+      "many": "Rufiyaa",
+      "hundredth": "Laari",
+      "hundredths": "Laari",
+      "grouping": "western"
+    }
+  },
+  "accountRenames": {
+    "1600": "Input GST recoverable",
+    "2340": "Output GST payable",
+    "6365": "Non-recoverable GST expense"
+  },
+  "accounts": [
+    {
+      "code": "1545",
+      "name": "m-Faisaa, Ooredoo m-Faisaa and other wallets",
+      "nature": "Assets",
+      "group": "Current assets",
+      "subGroup": "Cash and cash equivalents"
+    }
+  ],
+  "taxRates": [
+    {
+      "name": "GST 8%",
+      "rate": 8,
+      "tag": "standard"
+    },
+    {
+      "name": "Tourism GST 17%",
+      "rate": 17,
+      "tag": "high"
+    },
+    {
+      "name": "GST Zero-rated",
+      "rate": 0,
+      "tag": "zero"
+    },
+    {
+      "name": "GST Exempt",
+      "rate": 0,
+      "tag": "exempt"
+    }
+  ],
+  "legalForms": [
+    {
+      "id": "proprietorship",
+      "label": "Sole proprietorship",
+      "chart": "proprietorship"
+    },
+    {
+      "id": "partnership",
+      "label": "Partnership",
+      "chart": "partnership"
+    },
+    {
+      "id": "company",
+      "label": "Private limited company (Pvt Ltd)",
+      "chart": "company"
+    },
+    {
+      "id": "public-company",
+      "label": "Public limited company",
+      "chart": "company"
+    },
+    {
+      "id": "cooperative",
+      "label": "Cooperative society",
+      "chart": "cooperative"
+    },
+    {
+      "id": "nonprofit",
+      "label": "Association or NGO",
+      "chart": "nonprofit"
+    },
+    {
+      "id": "branch",
+      "label": "Re-registered foreign company",
+      "chart": "branch"
+    }
+  ],
+  "payroll": {
+    "ratesFrom": "October 2026",
+    "note": "The pension is for Maldivians from 16 to 65; others may join. The tax was changed by a law of August 2026, so check the bands with MIRA before the first run.",
+    "leaveTypes": [
+      {
+        "name": "Annual leave",
+        "code": "AL",
+        "daysAYear": 30,
+        "isMonthly": true,
+        "about": "30 days a year, after a year of work."
+      }
+    ],
+    "components": [
+      {
+        "id": "basic",
+        "name": "Basic salary",
+        "kind": "earning",
+        "calculation": "fixed",
+        "isBasic": true,
+        "expenseAccount": "Wages and salaries",
+        "about": "The fixed pay each employee has. The other rules follow it."
+      },
+      {
+        "id": "service",
+        "name": "Service charge",
+        "kind": "earning",
+        "calculation": "fixed",
+        "expenseAccount": "Wages and salaries",
+        "about": "What each person gets from the service charge of the month."
+      },
+      {
+        "id": "mv-pension-employee",
+        "name": "Pension (MRPS)",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "basic",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 7
+            }
+          ]
+        },
+        "payableAccount": "Pension payable",
+        "about": "7% of the pensionable wage, here the basic salary.",
+        "outsideTax": true
+      },
+      {
+        "id": "mv-pension-employer",
+        "name": "Pension (MRPS) (employer)",
+        "kind": "employer_contribution",
+        "calculation": "bands",
+        "rules": {
+          "base": "basic",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 7
+            }
+          ]
+        },
+        "expenseAccount": "Pension/retirement contributions",
+        "payableAccount": "Pension payable",
+        "about": "7% of the pensionable wage, here the basic salary."
+      },
+      {
+        "id": "mv-tax",
+        "name": "Employee withholding tax",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "taxable",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 0
+            },
+            {
+              "from": 60000,
+              "percent": 5.5
+            },
+            {
+              "from": 100000,
+              "percent": 8
+            },
+            {
+              "from": 150000,
+              "percent": 12
+            },
+            {
+              "from": 200000,
+              "percent": 15
+            }
+          ]
+        },
+        "payableAccount": "Employee withholding tax payable",
+        "about": "Nothing up to MVR 60,000 a month, then 5.5% to 15%."
+      }
+    ]
+  }
+}

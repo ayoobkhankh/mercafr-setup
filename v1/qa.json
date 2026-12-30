@@ -1,17 +1,39 @@
 {
   "schemaVersion": 1,
   "id": "QA",
-  "version": 2,
-  "lastReviewed": "2026-12-29",
+  "version": 3,
+  "lastReviewed": "2026-12-30",
   "label": "Qatar",
-  "description": "No VAT yet, so no taxes are added. January to December financial year.",
+  "description": "No VAT yet, so no taxes are added.",
   "settings": {
     "currencyCode": "QAR",
     "currencyName": "Qatari Riyal",
-    "numberLocale": "en-US",
+    "numberLocale": "en-QA",
+    "currencyStyle": "code",
     "dateFormat": "dd/MM/yyyy",
     "financialYearEnd": "12-31",
-    "taxIdLabel": "Tax ID"
+    "taxIdLabel": "Tax ID",
+    "salesTaxName": null,
+    "paperSize": "a4",
+    "weeklyOff": [
+      5,
+      6
+    ]
+  },
+  "labels": {
+    "phoneCode": "+974",
+    "registration": "CR No.",
+    "accountNumber": "IBAN",
+    "regions": [
+      "Al Daayen",
+      "Al Khor",
+      "Al Rayyan",
+      "Al Shamal",
+      "Al Shahaniya",
+      "Al Wakrah",
+      "Doha",
+      "Umm Salal"
+    ]
   },
   "documents": {
     "taxInvoiceTitle": "Invoice",
@@ -27,9 +49,34 @@
     }
   },
   "accountRenames": {},
-  "accounts": [],
+  "accounts": [
+    {
+      "code": "3151",
+      "name": "Legal reserve",
+      "nature": "Equity",
+      "group": "Equity",
+      "subGroup": "Reserves",
+      "onlyFor": [
+        "company"
+      ]
+    },
+    {
+      "code": "2135",
+      "name": "End of service benefits provision",
+      "nature": "Liabilities",
+      "group": "Non-current liabilities",
+      "subGroup": "Provisions"
+    },
+    {
+      "code": "6125",
+      "name": "End of service benefits expense",
+      "nature": "Expenses",
+      "group": "Operating expenses",
+      "subGroup": "Salaries and employee benefits"
+    }
+  ],
   "taxRates": [],
-  "businessTypes": [
+  "legalForms": [
     {
       "id": "proprietorship",
       "label": "Sole proprietorship",
@@ -44,6 +91,26 @@
       "id": "company",
       "label": "Limited liability company (WLL)",
       "chart": "company"
+    },
+    {
+      "id": "single-person",
+      "label": "Single person company",
+      "chart": "company"
+    },
+    {
+      "id": "qfc",
+      "label": "Qatar Financial Centre company (QFC LLC)",
+      "chart": "company"
+    },
+    {
+      "id": "nonprofit",
+      "label": "Private institution or charity",
+      "chart": "nonprofit"
+    },
+    {
+      "id": "branch",
+      "label": "Branch of a foreign company",
+      "chart": "branch"
     }
   ],
   "payroll": {

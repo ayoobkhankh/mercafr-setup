@@ -1,0 +1,301 @@
+{
+  "schemaVersion": 1,
+  "id": "IS",
+  "version": 1,
+  "lastReviewed": "2026-12-30",
+  "label": "Iceland",
+  "description": "VAT (VSK) 24% standard, 11% reduced, 0% and exempt.",
+  "settings": {
+    "currencyCode": "ISK",
+    "currencyName": "Icelandic Króna",
+    "numberLocale": "is-IS",
+    "currencyStyle": "symbol",
+    "dateFormat": "dd.MM.yyyy",
+    "financialYearEnd": "12-31",
+    "taxIdLabel": "VSK No.",
+    "salesTaxName": "VSK",
+    "paperSize": "a4",
+    "weeklyOff": [
+      0,
+      6
+    ]
+  },
+  "labels": {
+    "phoneCode": "+354",
+    "registration": "Kennitala",
+    "accountNumber": "IBAN / account No.",
+    "regions": [
+      "Austurland",
+      "Höfuðborgarsvæðið",
+      "Norðurland eystra",
+      "Norðurland vestra",
+      "Suðurland",
+      "Suðurnes",
+      "Vestfirðir",
+      "Vesturland"
+    ]
+  },
+  "documents": {
+    "taxInvoiceTitle": "Invoice",
+    "taxCreditNoteTitle": "Credit Note",
+    "itemCodeLabel": null,
+    "regionLabel": "Region",
+    "amountInWords": {
+      "one": "Króna",
+      "many": "Krónur",
+      "hundredth": "Eyrir",
+      "hundredths": "Aurar",
+      "grouping": "western"
+    }
+  },
+  "accountRenames": {
+    "1600": "Input VAT (VSK) recoverable",
+    "2340": "Output VAT (VSK) payable",
+    "6365": "Non-recoverable VAT (VSK) expense"
+  },
+  "accounts": [
+    {
+      "code": "3151",
+      "name": "Statutory reserve (Lögbundinn varasjóður)",
+      "nature": "Equity",
+      "group": "Equity",
+      "subGroup": "Reserves",
+      "onlyFor": [
+        "company"
+      ]
+    },
+    {
+      "code": "1545",
+      "name": "Aur and other wallets",
+      "nature": "Assets",
+      "group": "Current assets",
+      "subGroup": "Cash and cash equivalents"
+    },
+    {
+      "code": "2135",
+      "name": "Accrued holiday pay (Ógreitt orlof)",
+      "nature": "Liabilities",
+      "group": "Non-current liabilities",
+      "subGroup": "Provisions"
+    },
+    {
+      "code": "6125",
+      "name": "Holiday pay expense (Orlof)",
+      "nature": "Expenses",
+      "group": "Operating expenses",
+      "subGroup": "Salaries and employee benefits"
+    }
+  ],
+  "taxRates": [
+    {
+      "name": "VSK 24%",
+      "rate": 24,
+      "tag": "standard"
+    },
+    {
+      "name": "VSK 11%",
+      "rate": 11,
+      "tag": "reduced"
+    },
+    {
+      "name": "VSK 0%",
+      "rate": 0,
+      "tag": "zero"
+    },
+    {
+      "name": "VSK Exempt",
+      "rate": 0,
+      "tag": "exempt"
+    }
+  ],
+  "legalForms": [
+    {
+      "id": "proprietorship",
+      "label": "Sole proprietorship (Einstaklingsrekstur)",
+      "chart": "proprietorship"
+    },
+    {
+      "id": "partnership",
+      "label": "General partnership (Sf.)",
+      "chart": "partnership"
+    },
+    {
+      "id": "slf",
+      "label": "Limited partnership (Slf.)",
+      "chart": "partnership"
+    },
+    {
+      "id": "company",
+      "label": "Private limited company (Ehf.)",
+      "chart": "company"
+    },
+    {
+      "id": "hf",
+      "label": "Public limited company (Hf.)",
+      "chart": "company"
+    },
+    {
+      "id": "cooperative",
+      "label": "Cooperative (Svf.)",
+      "chart": "cooperative"
+    },
+    {
+      "id": "nonprofit",
+      "label": "Association or foundation (Félagasamtök / Sjálfseignarstofnun)",
+      "chart": "nonprofit"
+    },
+    {
+      "id": "branch",
+      "label": "Branch of a foreign company (Útibú)",
+      "chart": "branch"
+    }
+  ],
+  "payroll": {
+    "ratesFrom": "January 2027",
+    "note": "For one employer that uses the whole personal credit of ISK 76,248 a month. The extra private pension (2% to 4%) and union fees differ by person and agreement.",
+    "leaveTypes": [
+      {
+        "name": "Annual leave",
+        "code": "AL",
+        "daysAYear": 24,
+        "isMonthly": true,
+        "about": "24 working days a year; more by the agreements."
+      }
+    ],
+    "components": [
+      {
+        "id": "basic",
+        "name": "Basic salary",
+        "kind": "earning",
+        "calculation": "fixed",
+        "isBasic": true,
+        "expenseAccount": "Wages and salaries",
+        "about": "The fixed pay each employee has. The other rules follow it."
+      },
+      {
+        "id": "allowance",
+        "name": "Allowances",
+        "kind": "earning",
+        "calculation": "fixed",
+        "expenseAccount": "Wages and salaries",
+        "about": "A fixed amount for each employee."
+      },
+      {
+        "id": "is-pension-employee",
+        "name": "Pension fund",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 4
+            }
+          ],
+          "rounding": "nearest"
+        },
+        "payableAccount": "Pension payable",
+        "about": "4% of gross.",
+        "outsideTax": true
+      },
+      {
+        "id": "is-union",
+        "name": "Union fee",
+        "kind": "deduction",
+        "calculation": "variable",
+        "payableAccount": "Other payroll deductions payable",
+        "about": "Typed into each run."
+      },
+      {
+        "id": "is-tax",
+        "name": "Withheld tax (staðgreiðsla)",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "taxable",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 31.49
+            },
+            {
+              "from": 523934,
+              "percent": 37.99
+            },
+            {
+              "from": 1470914,
+              "percent": 46.29
+            }
+          ],
+          "relief": 76248,
+          "rounding": "nearest"
+        },
+        "payableAccount": "Withheld tax payable",
+        "about": "31.49% up to ISK 523,934 a month, 37.99% up to 1,470,914 and 46.29% above, less ISK 76,248."
+      },
+      {
+        "id": "is-pension-employer",
+        "name": "Pension fund (employer)",
+        "kind": "employer_contribution",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 11.5
+            }
+          ],
+          "rounding": "nearest"
+        },
+        "expenseAccount": "Pension/retirement contributions",
+        "payableAccount": "Pension payable",
+        "about": "11.5% of gross."
+      },
+      {
+        "id": "is-payroll-tax",
+        "name": "Payroll tax (tryggingagjald) (employer)",
+        "kind": "employer_contribution",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 7.08
+            }
+          ],
+          "rounding": "nearest"
+        },
+        "expenseAccount": "Employer payroll taxes",
+        "payableAccount": "Withheld tax payable",
+        "about": "6.35% of gross and of the 11.5% pension of the employer, which is 7.08% of gross."
+      },
+      {
+        "id": "is-rehabilitation",
+        "name": "Rehabilitation fund (VIRK) (employer)",
+        "kind": "employer_contribution",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 0.1
+            }
+          ],
+          "rounding": "nearest"
+        },
+        "expenseAccount": "Employer payroll taxes",
+        "payableAccount": "Pension payable",
+        "about": "0.1% of gross."
+      }
+    ]
+  }
+}

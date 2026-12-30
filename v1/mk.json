@@ -1,0 +1,222 @@
+{
+  "schemaVersion": 1,
+  "id": "MK",
+  "version": 1,
+  "lastReviewed": "2026-12-30",
+  "label": "North Macedonia",
+  "description": "VAT (ДДВ) 18% standard, 10% and 5% reduced, 0% and exempt. e-Faktura is not included yet.",
+  "settings": {
+    "currencyCode": "MKD",
+    "currencyName": "Macedonian Denar",
+    "numberLocale": "mk-MK",
+    "currencyStyle": "symbol",
+    "dateFormat": "dd.MM.yyyy",
+    "financialYearEnd": "12-31",
+    "taxIdLabel": "VAT No. (ДДВ)",
+    "salesTaxName": "VAT",
+    "paperSize": "a4",
+    "weeklyOff": [
+      0,
+      6
+    ]
+  },
+  "labels": {
+    "phoneCode": "+389",
+    "registration": "EMBS",
+    "accountNumber": "Account No. / IBAN",
+    "incomeTax": "EDB",
+    "regions": [
+      "East",
+      "Northeast",
+      "Pelagonia",
+      "Polog",
+      "Skopje",
+      "Southeast",
+      "Southwest",
+      "Vardar"
+    ]
+  },
+  "documents": {
+    "taxInvoiceTitle": "Invoice",
+    "taxCreditNoteTitle": "Credit Note",
+    "itemCodeLabel": null,
+    "regionLabel": "Region",
+    "amountInWords": {
+      "one": "Denar",
+      "many": "Denars",
+      "hundredth": "Deni",
+      "hundredths": "Deni",
+      "grouping": "western"
+    }
+  },
+  "accountRenames": {
+    "1600": "Input VAT (ДДВ) recoverable",
+    "2340": "Output VAT (ДДВ) payable",
+    "6365": "Non-recoverable VAT (ДДВ) expense"
+  },
+  "accounts": [
+    {
+      "code": "3151",
+      "name": "Mandatory reserve",
+      "nature": "Equity",
+      "group": "Equity",
+      "subGroup": "Reserves",
+      "onlyFor": [
+        "company"
+      ]
+    }
+  ],
+  "taxRates": [
+    {
+      "name": "ДДВ 18%",
+      "rate": 18,
+      "tag": "standard"
+    },
+    {
+      "name": "ДДВ 10%",
+      "rate": 10,
+      "tag": "reduced"
+    },
+    {
+      "name": "ДДВ 5%",
+      "rate": 5,
+      "tag": "reduced"
+    },
+    {
+      "name": "ДДВ 0%",
+      "rate": 0,
+      "tag": "zero"
+    },
+    {
+      "name": "ДДВ Exempt",
+      "rate": 0,
+      "tag": "exempt"
+    }
+  ],
+  "legalForms": [
+    {
+      "id": "proprietorship",
+      "label": "Sole proprietor (ТП)",
+      "chart": "proprietorship"
+    },
+    {
+      "id": "partnership",
+      "label": "General partnership (ЈТД)",
+      "chart": "partnership"
+    },
+    {
+      "id": "kd",
+      "label": "Limited partnership (КД)",
+      "chart": "partnership"
+    },
+    {
+      "id": "company",
+      "label": "Limited liability company (ДОО)",
+      "chart": "company"
+    },
+    {
+      "id": "dooel",
+      "label": "Single-member limited company (ДООЕЛ)",
+      "chart": "company"
+    },
+    {
+      "id": "ad",
+      "label": "Joint stock company (АД)",
+      "chart": "company"
+    },
+    {
+      "id": "cooperative",
+      "label": "Cooperative (Задруга)",
+      "chart": "cooperative"
+    },
+    {
+      "id": "nonprofit",
+      "label": "Association or foundation (Здружение / Фондација)",
+      "chart": "nonprofit"
+    },
+    {
+      "id": "branch",
+      "label": "Branch of a foreign company (Подружница)",
+      "chart": "branch"
+    }
+  ],
+  "payroll": {
+    "ratesFrom": "January 2027",
+    "note": "The lowest and highest base (MKD 34,570 and 1,106,256) and the allowance (MKD 10,932 a month) are those of 2026: check them when the new ones come out.",
+    "leaveTypes": [
+      {
+        "name": "Annual leave",
+        "code": "AL",
+        "daysAYear": 20,
+        "isMonthly": true,
+        "about": "At least 20 working days a year."
+      }
+    ],
+    "components": [
+      {
+        "id": "basic",
+        "name": "Basic salary",
+        "kind": "earning",
+        "calculation": "fixed",
+        "isBasic": true,
+        "expenseAccount": "Wages and salaries",
+        "about": "The fixed pay each employee has. The other rules follow it."
+      },
+      {
+        "id": "allowance",
+        "name": "Allowances",
+        "kind": "earning",
+        "calculation": "fixed",
+        "expenseAccount": "Wages and salaries",
+        "about": "A fixed amount for each employee."
+      },
+      {
+        "id": "mk-social",
+        "name": "Social contributions",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 28
+            },
+            {
+              "from": 1106256,
+              "percent": 0
+            }
+          ],
+          "rounding": "nearest"
+        },
+        "payableAccount": "Social contributions payable",
+        "about": "28% of gross (pension 18.8%, health 7.5%, injury 0.5%, employment 1.2%), up to MKD 1,106,256 a month.",
+        "outsideTax": true
+      },
+      {
+        "id": "mk-tax",
+        "name": "Income tax",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "taxable",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 0
+            },
+            {
+              "from": 10932,
+              "percent": 10
+            }
+          ],
+          "rounding": "nearest"
+        },
+        "payableAccount": "Wage tax payable",
+        "about": "10% of what is left after the contributions and MKD 10,932 a month."
+      }
+    ]
+  }
+}

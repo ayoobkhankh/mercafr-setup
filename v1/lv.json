@@ -1,0 +1,239 @@
+{
+  "schemaVersion": 1,
+  "id": "LV",
+  "version": 1,
+  "lastReviewed": "2026-12-30",
+  "label": "Latvia",
+  "description": "VAT (PVN) 21% standard, 12% and 5% reduced (12% on bread, milk, poultry and eggs until June 2027), 0% and exempt.",
+  "settings": {
+    "currencyCode": "EUR",
+    "currencyName": "Euro",
+    "numberLocale": "lv-LV",
+    "currencyStyle": "symbol",
+    "dateFormat": "dd.MM.yyyy",
+    "financialYearEnd": "12-31",
+    "taxIdLabel": "PVN No.",
+    "salesTaxName": "PVN",
+    "paperSize": "a4",
+    "weeklyOff": [
+      0,
+      6
+    ]
+  },
+  "labels": {
+    "phoneCode": "+371",
+    "registration": "Registration No.",
+    "accountNumber": "IBAN",
+    "regions": [
+      "Kurzeme",
+      "Latgale",
+      "Rīga",
+      "Vidzeme",
+      "Zemgale"
+    ]
+  },
+  "documents": {
+    "taxInvoiceTitle": "Invoice",
+    "taxCreditNoteTitle": "Credit Note",
+    "itemCodeLabel": null,
+    "regionLabel": "Region",
+    "amountInWords": {
+      "one": "Euro",
+      "many": "Euros",
+      "hundredth": "Cent",
+      "hundredths": "Cents",
+      "grouping": "western"
+    }
+  },
+  "accountRenames": {
+    "1600": "Input VAT (PVN) recoverable",
+    "2340": "Output VAT (PVN) payable",
+    "6365": "Non-recoverable VAT (PVN) expense"
+  },
+  "accounts": [
+    {
+      "code": "2135",
+      "name": "Unused holiday accrual",
+      "nature": "Liabilities",
+      "group": "Non-current liabilities",
+      "subGroup": "Provisions"
+    },
+    {
+      "code": "6125",
+      "name": "Unused holiday expense",
+      "nature": "Expenses",
+      "group": "Operating expenses",
+      "subGroup": "Salaries and employee benefits"
+    }
+  ],
+  "taxRates": [
+    {
+      "name": "PVN 21%",
+      "rate": 21,
+      "tag": "standard"
+    },
+    {
+      "name": "PVN 12%",
+      "rate": 12,
+      "tag": "reduced"
+    },
+    {
+      "name": "PVN 5%",
+      "rate": 5,
+      "tag": "reduced"
+    },
+    {
+      "name": "PVN 0%",
+      "rate": 0,
+      "tag": "zero"
+    },
+    {
+      "name": "PVN Exempt",
+      "rate": 0,
+      "tag": "exempt"
+    }
+  ],
+  "legalForms": [
+    {
+      "id": "proprietorship",
+      "label": "Self-employed person",
+      "chart": "proprietorship"
+    },
+    {
+      "id": "individual-merchant",
+      "label": "Individual merchant (IK)",
+      "chart": "proprietorship"
+    },
+    {
+      "id": "partnership",
+      "label": "General partnership (PS)",
+      "chart": "partnership"
+    },
+    {
+      "id": "ks",
+      "label": "Limited partnership (KS)",
+      "chart": "partnership"
+    },
+    {
+      "id": "company",
+      "label": "Limited liability company (SIA)",
+      "chart": "company"
+    },
+    {
+      "id": "as",
+      "label": "Joint stock company (AS)",
+      "chart": "company"
+    },
+    {
+      "id": "cooperative",
+      "label": "Cooperative society",
+      "chart": "cooperative"
+    },
+    {
+      "id": "nonprofit",
+      "label": "Association or foundation (Biedrība / Nodibinājums)",
+      "chart": "nonprofit"
+    },
+    {
+      "id": "branch",
+      "label": "Branch of a foreign company (Filiāle)",
+      "chart": "branch"
+    }
+  ],
+  "payroll": {
+    "ratesFrom": "January 2027",
+    "note": "The allowance of EUR 570 a month is used where the tax book is. Dependants free more, so lower the tax in the run. Above EUR 105,300 a year the contributions turn into the solidarity tax at the same rates. The small business risk duty for each employee is not included.",
+    "leaveTypes": [
+      {
+        "name": "Annual leave",
+        "code": "AL",
+        "daysAYear": 20,
+        "isMonthly": true,
+        "about": "Four weeks a year."
+      }
+    ],
+    "components": [
+      {
+        "id": "basic",
+        "name": "Basic salary",
+        "kind": "earning",
+        "calculation": "fixed",
+        "isBasic": true,
+        "expenseAccount": "Wages and salaries",
+        "about": "The fixed pay each employee has. The other rules follow it."
+      },
+      {
+        "id": "allowance",
+        "name": "Allowances",
+        "kind": "earning",
+        "calculation": "fixed",
+        "expenseAccount": "Wages and salaries",
+        "about": "A fixed amount for each employee."
+      },
+      {
+        "id": "lv-social-employee",
+        "name": "Social insurance (VSAOI)",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 10.5
+            }
+          ]
+        },
+        "payableAccount": "Social insurance payable",
+        "about": "10.5% of gross.",
+        "outsideTax": true
+      },
+      {
+        "id": "lv-tax",
+        "name": "Income tax (IIN)",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "taxable",
+          "per": "year",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 0
+            },
+            {
+              "from": 6840,
+              "percent": 25.5
+            },
+            {
+              "from": 112140,
+              "percent": 33
+            }
+          ]
+        },
+        "payableAccount": "Wage tax payable",
+        "about": "25.5% after EUR 570 a month, 33% above EUR 105,300 a year."
+      },
+      {
+        "id": "lv-social-employer",
+        "name": "Social insurance (VSAOI) (employer)",
+        "kind": "employer_contribution",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 23.59
+            }
+          ]
+        },
+        "expenseAccount": "Pension/retirement contributions",
+        "payableAccount": "Social insurance payable",
+        "about": "23.59% of gross."
+      }
+    ]
+  }
+}

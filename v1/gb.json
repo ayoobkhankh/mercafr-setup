@@ -1,17 +1,30 @@
 {
   "schemaVersion": 1,
   "id": "GB",
-  "version": 2,
-  "lastReviewed": "2026-12-29",
+  "version": 3,
+  "lastReviewed": "2026-12-30",
   "label": "United Kingdom",
-  "description": "VAT 20% standard, 5% reduced, zero-rated and exempt. April to March financial year.",
+  "description": "VAT 20% standard, 5% reduced, zero-rated and exempt.",
   "settings": {
     "currencyCode": "GBP",
     "currencyName": "British Pound",
     "numberLocale": "en-GB",
+    "currencyStyle": "symbol",
     "dateFormat": "dd/MM/yyyy",
     "financialYearEnd": "03-31",
-    "taxIdLabel": "VAT No."
+    "taxIdLabel": "VAT No.",
+    "salesTaxName": "VAT",
+    "paperSize": "a4",
+    "weeklyOff": [
+      0,
+      6
+    ]
+  },
+  "labels": {
+    "phoneCode": "+44",
+    "registration": "Company No.",
+    "bankCode": "Sort code",
+    "incomeTax": "UTR"
   },
   "documents": {
     "taxInvoiceTitle": "VAT Invoice",
@@ -56,7 +69,7 @@
       "tag": "exempt"
     }
   ],
-  "businessTypes": [
+  "legalForms": [
     {
       "id": "proprietorship",
       "label": "Sole trader",
@@ -86,6 +99,31 @@
       "id": "public-company",
       "label": "Public limited company (PLC)",
       "chart": "company"
+    },
+    {
+      "id": "cic",
+      "label": "Community interest company (CIC)",
+      "chart": "company"
+    },
+    {
+      "id": "cooperative",
+      "label": "Co-operative or community benefit society",
+      "chart": "cooperative"
+    },
+    {
+      "id": "nonprofit",
+      "label": "Charity or unincorporated association",
+      "chart": "nonprofit"
+    },
+    {
+      "id": "trust",
+      "label": "Trust",
+      "chart": "trust"
+    },
+    {
+      "id": "branch",
+      "label": "UK establishment of a foreign company",
+      "chart": "branch"
     }
   ],
   "payroll": {

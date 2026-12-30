@@ -1,0 +1,312 @@
+{
+  "schemaVersion": 1,
+  "id": "LB",
+  "version": 1,
+  "lastReviewed": "2026-12-30",
+  "label": "Lebanon",
+  "description": "VAT 11% standard, zero-rated and exempt. Many businesses keep their books in US dollars: choose the currency above.",
+  "settings": {
+    "currencyCode": "LBP",
+    "currencyName": "Lebanese Pound",
+    "numberLocale": "en-LB",
+    "currencyStyle": "code",
+    "dateFormat": "dd/MM/yyyy",
+    "financialYearEnd": "12-31",
+    "taxIdLabel": "MOF tax No.",
+    "salesTaxName": "VAT",
+    "paperSize": "a4",
+    "weeklyOff": [
+      0,
+      6
+    ]
+  },
+  "labels": {
+    "phoneCode": "+961",
+    "registration": "Commercial register No.",
+    "accountNumber": "IBAN",
+    "regions": [
+      "Akkar",
+      "Baalbek-Hermel",
+      "Beirut",
+      "Beqaa",
+      "Keserwan-Jbeil",
+      "Mount Lebanon",
+      "Nabatieh",
+      "North",
+      "South"
+    ]
+  },
+  "documents": {
+    "taxInvoiceTitle": "Tax Invoice",
+    "taxCreditNoteTitle": "Credit Note",
+    "itemCodeLabel": null,
+    "regionLabel": "Governorate",
+    "amountInWords": {
+      "one": "Pound",
+      "many": "Pounds",
+      "hundredth": "Piastre",
+      "hundredths": "Piastres",
+      "grouping": "western"
+    }
+  },
+  "accountRenames": {
+    "1600": "Input VAT recoverable",
+    "2340": "Output VAT payable",
+    "6365": "Non-recoverable VAT expense"
+  },
+  "accounts": [
+    {
+      "code": "3151",
+      "name": "Legal reserve",
+      "nature": "Equity",
+      "group": "Equity",
+      "subGroup": "Reserves",
+      "onlyFor": [
+        "company"
+      ]
+    },
+    {
+      "code": "2135",
+      "name": "End of service indemnity",
+      "nature": "Liabilities",
+      "group": "Non-current liabilities",
+      "subGroup": "Provisions"
+    },
+    {
+      "code": "6125",
+      "name": "End of service expense",
+      "nature": "Expenses",
+      "group": "Operating expenses",
+      "subGroup": "Salaries and employee benefits"
+    }
+  ],
+  "taxRates": [
+    {
+      "name": "VAT 11%",
+      "rate": 11,
+      "tag": "standard"
+    },
+    {
+      "name": "VAT Zero-rated",
+      "rate": 0,
+      "tag": "zero"
+    },
+    {
+      "name": "VAT Exempt",
+      "rate": 0,
+      "tag": "exempt"
+    }
+  ],
+  "legalForms": [
+    {
+      "id": "proprietorship",
+      "label": "Sole establishment",
+      "chart": "proprietorship"
+    },
+    {
+      "id": "partnership",
+      "label": "General partnership (SNC)",
+      "chart": "partnership"
+    },
+    {
+      "id": "lp",
+      "label": "Limited partnership (SCS)",
+      "chart": "partnership"
+    },
+    {
+      "id": "company",
+      "label": "Limited liability company (SARL)",
+      "chart": "company"
+    },
+    {
+      "id": "joint-stock",
+      "label": "Joint stock company (SAL)",
+      "chart": "company"
+    },
+    {
+      "id": "holding",
+      "label": "Holding or offshore company",
+      "chart": "company"
+    },
+    {
+      "id": "cooperative",
+      "label": "Cooperative",
+      "chart": "cooperative"
+    },
+    {
+      "id": "nonprofit",
+      "label": "Association or NGO",
+      "chart": "nonprofit"
+    },
+    {
+      "id": "branch",
+      "label": "Branch or representative office of a foreign company",
+      "chart": "branch"
+    }
+  ],
+  "payroll": {
+    "ratesFrom": "November 2026",
+    "note": "The tax is for a single person: a spouse frees another LBP 225 million a year and each child (up to five) 45 million. The NSSF changes its ceilings often, so check them before the first run.",
+    "leaveTypes": [
+      {
+        "name": "Annual leave",
+        "code": "AL",
+        "daysAYear": 15,
+        "isMonthly": true,
+        "about": "15 days a year, after a year of work."
+      }
+    ],
+    "components": [
+      {
+        "id": "basic",
+        "name": "Basic salary",
+        "kind": "earning",
+        "calculation": "fixed",
+        "isBasic": true,
+        "expenseAccount": "Wages and salaries",
+        "about": "The fixed pay each employee has. The other rules follow it."
+      },
+      {
+        "id": "transport",
+        "name": "Transport allowance",
+        "kind": "earning",
+        "calculation": "fixed",
+        "expenseAccount": "Wages and salaries",
+        "about": "A fixed amount for each employee."
+      },
+      {
+        "id": "lb-nssf-employee",
+        "name": "NSSF sickness and maternity",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 3
+            },
+            {
+              "from": 120000000,
+              "percent": 0
+            }
+          ]
+        },
+        "payableAccount": "NSSF payable",
+        "about": "3% of gross, up to LBP 120,000,000 a month."
+      },
+      {
+        "id": "lb-nssf-employer",
+        "name": "NSSF sickness and maternity (employer)",
+        "kind": "employer_contribution",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 8
+            },
+            {
+              "from": 120000000,
+              "percent": 0
+            }
+          ]
+        },
+        "expenseAccount": "Employer payroll taxes",
+        "payableAccount": "NSSF payable",
+        "about": "8% of gross, up to LBP 120,000,000 a month."
+      },
+      {
+        "id": "lb-family",
+        "name": "NSSF family allowances (employer)",
+        "kind": "employer_contribution",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 6
+            },
+            {
+              "from": 28000000,
+              "percent": 0
+            }
+          ]
+        },
+        "expenseAccount": "Employer payroll taxes",
+        "payableAccount": "NSSF payable",
+        "about": "6% of gross, up to LBP 28,000,000 a month."
+      },
+      {
+        "id": "lb-end-of-service",
+        "name": "NSSF end of service (employer)",
+        "kind": "employer_contribution",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 8.5
+            }
+          ]
+        },
+        "expenseAccount": "Pension/retirement contributions",
+        "payableAccount": "NSSF payable",
+        "about": "8.5% of gross."
+      },
+      {
+        "id": "lb-tax",
+        "name": "Payroll tax",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "year",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 0
+            },
+            {
+              "from": 450000000,
+              "percent": 2
+            },
+            {
+              "from": 810000000,
+              "percent": 4
+            },
+            {
+              "from": 1350000000,
+              "percent": 7
+            },
+            {
+              "from": 2250000000,
+              "percent": 11
+            },
+            {
+              "from": 4050000000,
+              "percent": 15
+            },
+            {
+              "from": 7650000000,
+              "percent": 20
+            },
+            {
+              "from": 13950000000,
+              "percent": 25
+            }
+          ]
+        },
+        "payableAccount": "Payroll tax payable",
+        "about": "Nothing on the first LBP 450 million a year, then 2% to 25%."
+      }
+    ]
+  }
+}

@@ -1,0 +1,222 @@
+{
+  "schemaVersion": 1,
+  "id": "UZ",
+  "version": 1,
+  "lastReviewed": "2026-12-30",
+  "label": "Uzbekistan",
+  "description": "VAT 12% standard, the 6% that small trade and service businesses may choose, zero-rated exports and exempt. The turnover tax and e-invoicing are not included.",
+  "settings": {
+    "currencyCode": "UZS",
+    "currencyName": "Uzbekistani Som",
+    "numberLocale": "uz-UZ",
+    "currencyStyle": "code",
+    "dateFormat": "dd.MM.yyyy",
+    "financialYearEnd": "12-31",
+    "taxIdLabel": "STIR (INN)",
+    "salesTaxName": "VAT",
+    "paperSize": "a4",
+    "weeklyOff": [
+      0,
+      6
+    ]
+  },
+  "labels": {
+    "phoneCode": "+998",
+    "registration": "Registration No.",
+    "bankCode": "MFO",
+    "regions": [
+      "Andijan",
+      "Bukhara",
+      "Fergana",
+      "Jizzakh",
+      "Karakalpakstan",
+      "Kashkadarya",
+      "Khorezm",
+      "Namangan",
+      "Navoiy",
+      "Samarkand",
+      "Sirdaryo",
+      "Surxondaryo",
+      "Tashkent",
+      "Tashkent Region"
+    ]
+  },
+  "documents": {
+    "taxInvoiceTitle": "Tax Invoice",
+    "taxCreditNoteTitle": "Credit Note",
+    "itemCodeLabel": null,
+    "regionLabel": "Region",
+    "amountInWords": {
+      "one": "Som",
+      "many": "Som",
+      "hundredth": "Tiyin",
+      "hundredths": "Tiyin",
+      "grouping": "western"
+    }
+  },
+  "accountRenames": {
+    "1600": "Input VAT recoverable",
+    "2340": "Output VAT payable",
+    "6365": "Non-recoverable VAT expense"
+  },
+  "accounts": [
+    {
+      "code": "1545",
+      "name": "Payme, Click and other wallets",
+      "nature": "Assets",
+      "group": "Current assets",
+      "subGroup": "Cash and cash equivalents"
+    }
+  ],
+  "taxRates": [
+    {
+      "name": "VAT 12%",
+      "rate": 12,
+      "tag": "standard"
+    },
+    {
+      "name": "VAT 6% (small trade and services)",
+      "rate": 6,
+      "tag": "reduced"
+    },
+    {
+      "name": "VAT Zero-rated",
+      "rate": 0,
+      "tag": "zero"
+    },
+    {
+      "name": "VAT Exempt",
+      "rate": 0,
+      "tag": "exempt"
+    }
+  ],
+  "legalForms": [
+    {
+      "id": "proprietorship",
+      "label": "Individual entrepreneur (YaTT)",
+      "chart": "proprietorship"
+    },
+    {
+      "id": "partnership",
+      "label": "Full partnership",
+      "chart": "partnership"
+    },
+    {
+      "id": "family",
+      "label": "Family enterprise",
+      "chart": "partnership"
+    },
+    {
+      "id": "company",
+      "label": "Limited liability company (MChJ)",
+      "chart": "company"
+    },
+    {
+      "id": "joint-stock",
+      "label": "Joint stock company (AJ)",
+      "chart": "company"
+    },
+    {
+      "id": "cooperative",
+      "label": "Cooperative",
+      "chart": "cooperative"
+    },
+    {
+      "id": "nonprofit",
+      "label": "Public association or foundation",
+      "chart": "nonprofit"
+    },
+    {
+      "id": "branch",
+      "label": "Representative office or permanent establishment",
+      "chart": "branch"
+    }
+  ],
+  "payroll": {
+    "ratesFrom": "January 2026",
+    "note": "Residents of the IT Park pay 7.5% income tax, and some industries have lower social tax.",
+    "leaveTypes": [
+      {
+        "name": "Annual leave",
+        "code": "AL",
+        "daysAYear": 21,
+        "isMonthly": true,
+        "about": "At least 21 calendar days a year."
+      }
+    ],
+    "components": [
+      {
+        "id": "basic",
+        "name": "Basic salary",
+        "kind": "earning",
+        "calculation": "fixed",
+        "isBasic": true,
+        "expenseAccount": "Wages and salaries",
+        "about": "The fixed pay each employee has. The other rules follow it."
+      },
+      {
+        "id": "bonus",
+        "name": "Bonus",
+        "kind": "earning",
+        "calculation": "fixed",
+        "expenseAccount": "Wages and salaries",
+        "about": "A fixed amount for each employee."
+      },
+      {
+        "id": "uz-inps",
+        "name": "Funded pension (INPS)",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 0.1
+            }
+          ]
+        },
+        "payableAccount": "Funded pension payable",
+        "about": "0.1% of gross, which is part of the 12% income tax."
+      },
+      {
+        "id": "uz-tax",
+        "name": "Income tax",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 11.9
+            }
+          ]
+        },
+        "payableAccount": "Wage tax payable",
+        "about": "12% of gross, less the 0.1% that goes to the funded pension."
+      },
+      {
+        "id": "uz-social-tax",
+        "name": "Social tax (employer)",
+        "kind": "employer_contribution",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 12
+            }
+          ]
+        },
+        "expenseAccount": "Employer payroll taxes",
+        "payableAccount": "Social tax payable",
+        "about": "12% of gross."
+      }
+    ]
+  }
+}

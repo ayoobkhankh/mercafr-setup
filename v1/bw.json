@@ -1,0 +1,232 @@
+{
+  "schemaVersion": 1,
+  "id": "BW",
+  "version": 1,
+  "lastReviewed": "2026-12-30",
+  "label": "Botswana",
+  "description": "VAT 14% standard, zero-rated and exempt.",
+  "settings": {
+    "currencyCode": "BWP",
+    "currencyName": "Botswana Pula",
+    "numberLocale": "en-BW",
+    "currencyStyle": "symbol",
+    "dateFormat": "dd/MM/yyyy",
+    "financialYearEnd": "12-31",
+    "taxIdLabel": "TIN",
+    "salesTaxName": "VAT",
+    "paperSize": "a4",
+    "weeklyOff": [
+      0,
+      6
+    ]
+  },
+  "labels": {
+    "phoneCode": "+267",
+    "registration": "UIN (CIPA)",
+    "regions": [
+      "Central",
+      "Chobe",
+      "Francistown",
+      "Gaborone",
+      "Ghanzi",
+      "Jwaneng",
+      "Kgalagadi",
+      "Kgatleng",
+      "Kweneng",
+      "Lobatse",
+      "North-East",
+      "North-West",
+      "Selebi-Phikwe",
+      "South-East",
+      "Southern",
+      "Sowa Town"
+    ]
+  },
+  "documents": {
+    "taxInvoiceTitle": "Tax Invoice",
+    "taxCreditNoteTitle": "Credit Note",
+    "itemCodeLabel": null,
+    "regionLabel": "District",
+    "amountInWords": {
+      "one": "Pula",
+      "many": "Pula",
+      "hundredth": "Thebe",
+      "hundredths": "Thebe",
+      "grouping": "western"
+    }
+  },
+  "accountRenames": {
+    "1600": "Input VAT recoverable",
+    "2340": "Output VAT payable",
+    "6365": "Non-recoverable VAT expense"
+  },
+  "accounts": [
+    {
+      "code": "1545",
+      "name": "Orange Money, MyZaka and Smega",
+      "nature": "Assets",
+      "group": "Current assets",
+      "subGroup": "Cash and cash equivalents"
+    },
+    {
+      "code": "2135",
+      "name": "Severance provision",
+      "nature": "Liabilities",
+      "group": "Non-current liabilities",
+      "subGroup": "Provisions"
+    },
+    {
+      "code": "6125",
+      "name": "Severance expense",
+      "nature": "Expenses",
+      "group": "Operating expenses",
+      "subGroup": "Salaries and employee benefits"
+    }
+  ],
+  "taxRates": [
+    {
+      "name": "VAT 14%",
+      "rate": 14,
+      "tag": "standard"
+    },
+    {
+      "name": "VAT Zero-rated",
+      "rate": 0,
+      "tag": "zero"
+    },
+    {
+      "name": "VAT Exempt",
+      "rate": 0,
+      "tag": "exempt"
+    }
+  ],
+  "legalForms": [
+    {
+      "id": "proprietorship",
+      "label": "Sole trader",
+      "chart": "proprietorship"
+    },
+    {
+      "id": "partnership",
+      "label": "Partnership",
+      "chart": "partnership"
+    },
+    {
+      "id": "company",
+      "label": "Private company (Pty) Ltd",
+      "chart": "company"
+    },
+    {
+      "id": "close-company",
+      "label": "Close company",
+      "chart": "company"
+    },
+    {
+      "id": "plc",
+      "label": "Public company (Ltd)",
+      "chart": "company"
+    },
+    {
+      "id": "cooperative",
+      "label": "Co-operative society",
+      "chart": "cooperative"
+    },
+    {
+      "id": "nonprofit",
+      "label": "Society or company limited by guarantee",
+      "chart": "nonprofit"
+    },
+    {
+      "id": "trust",
+      "label": "Trust",
+      "chart": "trust",
+      "description": "Settled sum, distributions to beneficiaries and undistributed income.",
+      "accountRenames": {
+        "3100": "Settled sum"
+      }
+    },
+    {
+      "id": "branch",
+      "label": "External company",
+      "chart": "branch"
+    }
+  ],
+  "payroll": {
+    "ratesFrom": "July 2026",
+    "note": "There are no social security contributions. Severance or gratuity is earned with each month of work: set it aside with a journal entry or a rule of your own.",
+    "leaveTypes": [
+      {
+        "name": "Annual leave",
+        "code": "AL",
+        "daysAYear": 15,
+        "isMonthly": true,
+        "about": "15 working days a year."
+      }
+    ],
+    "components": [
+      {
+        "id": "basic",
+        "name": "Basic salary",
+        "kind": "earning",
+        "calculation": "fixed",
+        "isBasic": true,
+        "expenseAccount": "Wages and salaries",
+        "about": "The fixed pay each employee has. The other rules follow it."
+      },
+      {
+        "id": "allowance",
+        "name": "Housing and other allowances",
+        "kind": "earning",
+        "calculation": "fixed",
+        "expenseAccount": "Wages and salaries",
+        "about": "A fixed amount for each employee."
+      },
+      {
+        "id": "bw-paye",
+        "name": "PAYE",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "year",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 0
+            },
+            {
+              "from": 48000,
+              "percent": 5
+            },
+            {
+              "from": 84000,
+              "percent": 12.5
+            },
+            {
+              "from": 120000,
+              "percent": 18.75
+            },
+            {
+              "from": 156000,
+              "percent": 25
+            },
+            {
+              "from": 400000,
+              "percent": 27.5
+            }
+          ]
+        },
+        "payableAccount": "PAYE payable",
+        "about": "Nothing up to BWP 48,000 a year, then 5% to 25%, and 27.5% above 400,000."
+      },
+      {
+        "id": "bw-pension",
+        "name": "Pension fund",
+        "kind": "deduction",
+        "calculation": "variable",
+        "payableAccount": "Pension payable",
+        "about": "Typed into each run."
+      }
+    ]
+  }
+}

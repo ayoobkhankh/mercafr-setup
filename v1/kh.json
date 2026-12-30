@@ -1,0 +1,326 @@
+{
+  "schemaVersion": 1,
+  "id": "KH",
+  "version": 1,
+  "lastReviewed": "2026-12-30",
+  "label": "Cambodia",
+  "description": "VAT 10% standard, zero-rated and exempt. Withholding tax and the prepayment of income tax (1%) are not included. Many businesses keep their books in US dollars: choose the currency above.",
+  "settings": {
+    "currencyCode": "KHR",
+    "currencyName": "Cambodian Riel",
+    "numberLocale": "en-KH",
+    "currencyStyle": "code",
+    "dateFormat": "dd/MM/yyyy",
+    "financialYearEnd": "12-31",
+    "taxIdLabel": "VAT TIN",
+    "salesTaxName": "VAT",
+    "paperSize": "a4",
+    "weeklyOff": [
+      0,
+      6
+    ]
+  },
+  "labels": {
+    "phoneCode": "+855",
+    "registration": "Registration No.",
+    "regions": [
+      "Banteay Meanchey",
+      "Battambang",
+      "Kampong Cham",
+      "Kampong Chhnang",
+      "Kampong Speu",
+      "Kampong Thom",
+      "Kampot",
+      "Kandal",
+      "Kep",
+      "Koh Kong",
+      "Kratie",
+      "Mondulkiri",
+      "Oddar Meanchey",
+      "Pailin",
+      "Phnom Penh",
+      "Preah Sihanouk",
+      "Preah Vihear",
+      "Prey Veng",
+      "Pursat",
+      "Ratanakiri",
+      "Siem Reap",
+      "Stung Treng",
+      "Svay Rieng",
+      "Takeo",
+      "Tboung Khmum"
+    ]
+  },
+  "documents": {
+    "taxInvoiceTitle": "Tax Invoice",
+    "taxCreditNoteTitle": "Credit Note",
+    "itemCodeLabel": null,
+    "regionLabel": "Province",
+    "amountInWords": {
+      "one": "Riel",
+      "many": "Riels",
+      "hundredth": "Sen",
+      "hundredths": "Sen",
+      "grouping": "western"
+    }
+  },
+  "accountRenames": {
+    "1600": "Input VAT recoverable",
+    "2340": "Output VAT payable",
+    "6365": "Non-recoverable VAT expense"
+  },
+  "accounts": [
+    {
+      "code": "3151",
+      "name": "Legal reserve",
+      "nature": "Equity",
+      "group": "Equity",
+      "subGroup": "Reserves",
+      "onlyFor": [
+        "company"
+      ]
+    },
+    {
+      "code": "1545",
+      "name": "ABA, Wing, Bakong and other wallets",
+      "nature": "Assets",
+      "group": "Current assets",
+      "subGroup": "Cash and cash equivalents"
+    },
+    {
+      "code": "2135",
+      "name": "Seniority payment provision",
+      "nature": "Liabilities",
+      "group": "Non-current liabilities",
+      "subGroup": "Provisions"
+    },
+    {
+      "code": "6125",
+      "name": "Seniority payment expense",
+      "nature": "Expenses",
+      "group": "Operating expenses",
+      "subGroup": "Salaries and employee benefits"
+    }
+  ],
+  "taxRates": [
+    {
+      "name": "VAT 10%",
+      "rate": 10,
+      "tag": "standard"
+    },
+    {
+      "name": "VAT Zero-rated",
+      "rate": 0,
+      "tag": "zero"
+    },
+    {
+      "name": "VAT Exempt",
+      "rate": 0,
+      "tag": "exempt"
+    }
+  ],
+  "legalForms": [
+    {
+      "id": "proprietorship",
+      "label": "Sole proprietorship",
+      "chart": "proprietorship"
+    },
+    {
+      "id": "partnership",
+      "label": "General partnership",
+      "chart": "partnership"
+    },
+    {
+      "id": "lp",
+      "label": "Limited partnership",
+      "chart": "partnership"
+    },
+    {
+      "id": "company",
+      "label": "Private limited company (Co., Ltd.)",
+      "chart": "company"
+    },
+    {
+      "id": "single-member",
+      "label": "Single member private limited company",
+      "chart": "company"
+    },
+    {
+      "id": "public-company",
+      "label": "Public limited company (Plc.)",
+      "chart": "company"
+    },
+    {
+      "id": "cooperative",
+      "label": "Cooperative",
+      "chart": "cooperative"
+    },
+    {
+      "id": "nonprofit",
+      "label": "Association or NGO",
+      "chart": "nonprofit"
+    },
+    {
+      "id": "branch",
+      "label": "Branch or representative office of a foreign company",
+      "chart": "branch"
+    }
+  ],
+  "payroll": {
+    "ratesFrom": "November 2026",
+    "note": "The least the NSSF is worked out on is KHR 600,000 a month. From October 2027 the pension goes up from 2% to 4% for each side. Each dependent child, and a spouse without work, free another KHR 150,000 a month: lower the tax in the run. Those who are not resident pay 20%.",
+    "leaveTypes": [
+      {
+        "name": "Annual leave",
+        "code": "AL",
+        "daysAYear": 18,
+        "isMonthly": true,
+        "about": "18 working days a year, and one more for every three years."
+      }
+    ],
+    "components": [
+      {
+        "id": "basic",
+        "name": "Basic salary",
+        "kind": "earning",
+        "calculation": "fixed",
+        "isBasic": true,
+        "expenseAccount": "Wages and salaries",
+        "about": "The fixed pay each employee has. The other rules follow it."
+      },
+      {
+        "id": "attendance",
+        "name": "Attendance, transport and housing",
+        "kind": "earning",
+        "calculation": "fixed",
+        "expenseAccount": "Wages and salaries",
+        "about": "A fixed amount for each employee."
+      },
+      {
+        "id": "kh-pension-employee",
+        "name": "NSSF pension",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 2
+            },
+            {
+              "from": 1500000,
+              "percent": 0
+            }
+          ]
+        },
+        "payableAccount": "NSSF payable",
+        "about": "2% of gross, up to KHR 1,500,000 a month."
+      },
+      {
+        "id": "kh-pension-employer",
+        "name": "NSSF pension (employer)",
+        "kind": "employer_contribution",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 2
+            },
+            {
+              "from": 1500000,
+              "percent": 0
+            }
+          ]
+        },
+        "expenseAccount": "Pension/retirement contributions",
+        "payableAccount": "NSSF payable",
+        "about": "2% of gross, up to KHR 1,500,000 a month."
+      },
+      {
+        "id": "kh-risk",
+        "name": "NSSF occupational risk (employer)",
+        "kind": "employer_contribution",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 0.8
+            },
+            {
+              "from": 1500000,
+              "percent": 0
+            }
+          ]
+        },
+        "expenseAccount": "Employer payroll taxes",
+        "payableAccount": "NSSF payable",
+        "about": "0.8% of gross, up to KHR 1,500,000 a month."
+      },
+      {
+        "id": "kh-health",
+        "name": "NSSF health care (employer)",
+        "kind": "employer_contribution",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 2.6
+            },
+            {
+              "from": 1500000,
+              "percent": 0
+            }
+          ]
+        },
+        "expenseAccount": "Employer payroll taxes",
+        "payableAccount": "NSSF payable",
+        "about": "2.6% of gross, up to KHR 1,500,000 a month."
+      },
+      {
+        "id": "kh-tax",
+        "name": "Tax on salary",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 0
+            },
+            {
+              "from": 1500000,
+              "percent": 5
+            },
+            {
+              "from": 2000000,
+              "percent": 10
+            },
+            {
+              "from": 8500000,
+              "percent": 15
+            },
+            {
+              "from": 12500000,
+              "percent": 20
+            }
+          ]
+        },
+        "payableAccount": "Tax on salary payable",
+        "about": "Nothing up to KHR 1.5 million a month, then 5% to 20%."
+      }
+    ]
+  }
+}

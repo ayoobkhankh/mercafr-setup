@@ -1,0 +1,323 @@
+{
+  "schemaVersion": 1,
+  "id": "MU",
+  "version": 1,
+  "lastReviewed": "2026-12-30",
+  "label": "Mauritius",
+  "description": "VAT 15% standard, zero-rated and exempt. e-Invoicing (MRA) is not included yet.",
+  "settings": {
+    "currencyCode": "MUR",
+    "currencyName": "Mauritian Rupee",
+    "numberLocale": "en-MU",
+    "currencyStyle": "symbol",
+    "dateFormat": "dd/MM/yyyy",
+    "financialYearEnd": "06-30",
+    "taxIdLabel": "VAT Reg. No.",
+    "salesTaxName": "VAT",
+    "paperSize": "a4",
+    "weeklyOff": [
+      0,
+      6
+    ]
+  },
+  "labels": {
+    "phoneCode": "+230",
+    "registration": "BRN",
+    "accountNumber": "IBAN",
+    "incomeTax": "TAN",
+    "regions": [
+      "Black River",
+      "Flacq",
+      "Grand Port",
+      "Moka",
+      "Pamplemousses",
+      "Plaines Wilhems",
+      "Port Louis",
+      "Rivière du Rempart",
+      "Rodrigues",
+      "Savanne"
+    ]
+  },
+  "documents": {
+    "taxInvoiceTitle": "Tax Invoice",
+    "taxCreditNoteTitle": "Credit Note",
+    "itemCodeLabel": null,
+    "regionLabel": "District",
+    "amountInWords": {
+      "one": "Rupee",
+      "many": "Rupees",
+      "hundredth": "Cent",
+      "hundredths": "Cents",
+      "grouping": "western"
+    }
+  },
+  "accountRenames": {
+    "1600": "Input VAT recoverable",
+    "2340": "Output VAT payable",
+    "6365": "Non-recoverable VAT expense"
+  },
+  "accounts": [
+    {
+      "code": "1545",
+      "name": "Juice, my.t money and Blink",
+      "nature": "Assets",
+      "group": "Current assets",
+      "subGroup": "Cash and cash equivalents"
+    }
+  ],
+  "taxRates": [
+    {
+      "name": "VAT 15%",
+      "rate": 15,
+      "tag": "standard"
+    },
+    {
+      "name": "VAT Zero-rated",
+      "rate": 0,
+      "tag": "zero"
+    },
+    {
+      "name": "VAT Exempt",
+      "rate": 0,
+      "tag": "exempt"
+    }
+  ],
+  "legalForms": [
+    {
+      "id": "proprietorship",
+      "label": "Sole trader",
+      "chart": "proprietorship"
+    },
+    {
+      "id": "partnership",
+      "label": "Partnership (Société)",
+      "chart": "partnership"
+    },
+    {
+      "id": "lp",
+      "label": "Limited partnership",
+      "chart": "partnership"
+    },
+    {
+      "id": "company",
+      "label": "Private company limited by shares (Ltd)",
+      "chart": "company"
+    },
+    {
+      "id": "plc",
+      "label": "Public company",
+      "chart": "company"
+    },
+    {
+      "id": "gbc",
+      "label": "Global business company (GBC)",
+      "chart": "company"
+    },
+    {
+      "id": "cooperative",
+      "label": "Co-operative society",
+      "chart": "cooperative"
+    },
+    {
+      "id": "nonprofit",
+      "label": "Association, foundation or NGO",
+      "chart": "nonprofit"
+    },
+    {
+      "id": "trust",
+      "label": "Trust",
+      "chart": "trust",
+      "description": "Settled sum, distributions to beneficiaries and undistributed income.",
+      "accountRenames": {
+        "3100": "Settled sum"
+      }
+    },
+    {
+      "id": "branch",
+      "label": "Foreign company",
+      "chart": "branch"
+    }
+  ],
+  "payroll": {
+    "ratesFrom": "July 2026",
+    "note": "The savings fund is for citizens of Mauritius, with a ceiling of MUR 29,710 of basic pay. The gratuity fund (PRGF) depends on the pension plan, so enter it in the run. The end of year bonus is a month's pay.",
+    "leaveTypes": [
+      {
+        "name": "Annual leave",
+        "code": "AL",
+        "daysAYear": 22,
+        "isMonthly": true,
+        "about": "20 days a year and two more after a year of work."
+      }
+    ],
+    "components": [
+      {
+        "id": "basic",
+        "name": "Basic salary",
+        "kind": "earning",
+        "calculation": "fixed",
+        "isBasic": true,
+        "expenseAccount": "Wages and salaries",
+        "about": "The fixed pay each employee has. The other rules follow it."
+      },
+      {
+        "id": "transport",
+        "name": "Travelling and other allowances",
+        "kind": "earning",
+        "calculation": "fixed",
+        "expenseAccount": "Wages and salaries",
+        "about": "A fixed amount for each employee."
+      },
+      {
+        "id": "mu-paye",
+        "name": "PAYE",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "year",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 0
+            },
+            {
+              "from": 500000,
+              "percent": 10
+            },
+            {
+              "from": 1000000,
+              "percent": 20
+            },
+            {
+              "from": 12000000,
+              "percent": 35
+            }
+          ]
+        },
+        "payableAccount": "PAYE payable",
+        "about": "Nothing up to MUR 500,000 a year, 10% on the next 500,000, 20% above and 35% from 12 million."
+      },
+      {
+        "id": "mu-csg-employee",
+        "name": "Social contribution (CSG)",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "basic",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 1.5
+            },
+            {
+              "from": 50000,
+              "percent": 3,
+              "amount": 750
+            }
+          ]
+        },
+        "payableAccount": "CSG and NSF payable",
+        "about": "1.5% of the basic salary, and 3% of all of it when it is above MUR 50,000 a month."
+      },
+      {
+        "id": "mu-nsf-employee",
+        "name": "National Savings Fund (NSF)",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "basic",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 1
+            },
+            {
+              "from": 29710,
+              "percent": 0
+            }
+          ]
+        },
+        "payableAccount": "CSG and NSF payable",
+        "about": "1% of basic salary, up to MUR 29,710 a month."
+      },
+      {
+        "id": "mu-csg-employer",
+        "name": "Social contribution (CSG) (employer)",
+        "kind": "employer_contribution",
+        "calculation": "bands",
+        "rules": {
+          "base": "basic",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 3
+            },
+            {
+              "from": 50000,
+              "percent": 6,
+              "amount": 1500
+            }
+          ]
+        },
+        "expenseAccount": "Pension/retirement contributions",
+        "payableAccount": "CSG and NSF payable",
+        "about": "3% of the basic salary, and 6% of all of it when it is above MUR 50,000 a month."
+      },
+      {
+        "id": "mu-nsf-employer",
+        "name": "National Savings Fund (NSF) (employer)",
+        "kind": "employer_contribution",
+        "calculation": "bands",
+        "rules": {
+          "base": "basic",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 2.5
+            },
+            {
+              "from": 29710,
+              "percent": 0
+            }
+          ]
+        },
+        "expenseAccount": "Employer payroll taxes",
+        "payableAccount": "CSG and NSF payable",
+        "about": "2.5% of basic salary, up to MUR 29,710 a month."
+      },
+      {
+        "id": "mu-training-levy",
+        "name": "Training levy (HRDC) (employer)",
+        "kind": "employer_contribution",
+        "calculation": "bands",
+        "rules": {
+          "base": "basic",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 1.5
+            }
+          ]
+        },
+        "expenseAccount": "Employer payroll taxes",
+        "payableAccount": "CSG and NSF payable",
+        "about": "1.5% of basic salary."
+      },
+      {
+        "id": "mu-prgf",
+        "name": "Portable retirement gratuity fund (PRGF) (employer)",
+        "kind": "employer_contribution",
+        "calculation": "variable",
+        "expenseAccount": "Employer payroll taxes",
+        "payableAccount": "PRGF payable",
+        "about": "Typed into each run."
+      }
+    ]
+  }
+}

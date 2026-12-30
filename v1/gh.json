@@ -1,0 +1,253 @@
+{
+  "schemaVersion": 1,
+  "id": "GH",
+  "version": 1,
+  "lastReviewed": "2026-12-30",
+  "label": "Ghana",
+  "description": "VAT 15% with NHIL 2.5% and GETFund 2.5%, together 20%, zero-rated and exempt. The E-VAT system is not included yet.",
+  "settings": {
+    "currencyCode": "GHS",
+    "currencyName": "Ghanaian Cedi",
+    "numberLocale": "en-GH",
+    "currencyStyle": "symbol",
+    "dateFormat": "dd/MM/yyyy",
+    "financialYearEnd": "12-31",
+    "taxIdLabel": "TIN",
+    "salesTaxName": "VAT",
+    "paperSize": "a4",
+    "weeklyOff": [
+      0,
+      6
+    ]
+  },
+  "labels": {
+    "phoneCode": "+233",
+    "registration": "Registration No.",
+    "bankCode": "Sort code",
+    "regions": [
+      "Ahafo",
+      "Ashanti",
+      "Bono",
+      "Bono East",
+      "Central",
+      "Eastern",
+      "Greater Accra",
+      "North East",
+      "Northern",
+      "Oti",
+      "Savannah",
+      "Upper East",
+      "Upper West",
+      "Volta",
+      "Western",
+      "Western North"
+    ]
+  },
+  "documents": {
+    "taxInvoiceTitle": "Tax Invoice",
+    "taxCreditNoteTitle": "Credit Note",
+    "itemCodeLabel": null,
+    "regionLabel": "Region",
+    "amountInWords": {
+      "one": "Cedi",
+      "many": "Cedis",
+      "hundredth": "Pesewa",
+      "hundredths": "Pesewas",
+      "grouping": "western"
+    }
+  },
+  "accountRenames": {
+    "1600": "Input VAT recoverable",
+    "2340": "Output VAT payable",
+    "6365": "Non-recoverable VAT expense"
+  },
+  "accounts": [
+    {
+      "code": "1545",
+      "name": "MTN MoMo, Telecel Cash and AT Money",
+      "nature": "Assets",
+      "group": "Current assets",
+      "subGroup": "Cash and cash equivalents"
+    }
+  ],
+  "taxRates": [
+    {
+      "name": "VAT, NHIL and GETFund 20%",
+      "rate": 20,
+      "tag": "standard",
+      "parts": [
+        {
+          "name": "VAT",
+          "rate": 15
+        },
+        {
+          "name": "NHIL",
+          "rate": 2.5
+        },
+        {
+          "name": "GETFund",
+          "rate": 2.5
+        }
+      ]
+    },
+    {
+      "name": "VAT Zero-rated",
+      "rate": 0,
+      "tag": "zero"
+    },
+    {
+      "name": "VAT Exempt",
+      "rate": 0,
+      "tag": "exempt"
+    }
+  ],
+  "legalForms": [
+    {
+      "id": "proprietorship",
+      "label": "Sole proprietorship",
+      "chart": "proprietorship"
+    },
+    {
+      "id": "partnership",
+      "label": "Incorporated partnership",
+      "chart": "partnership"
+    },
+    {
+      "id": "company",
+      "label": "Private company limited by shares (LTD)",
+      "chart": "company"
+    },
+    {
+      "id": "public-company",
+      "label": "Public company limited by shares (PLC)",
+      "chart": "company"
+    },
+    {
+      "id": "cooperative",
+      "label": "Co-operative society",
+      "chart": "cooperative"
+    },
+    {
+      "id": "nonprofit",
+      "label": "Company limited by guarantee, NGO or church",
+      "chart": "nonprofit"
+    },
+    {
+      "id": "branch",
+      "label": "External company",
+      "chart": "branch"
+    }
+  ],
+  "payroll": {
+    "ratesFrom": "January 2026",
+    "note": "For a resident without other reliefs. SSNIT also has a ceiling that changes each year. Of the 18.5%, 13.5% goes to SSNIT and 5% to the second tier fund.",
+    "leaveTypes": [
+      {
+        "name": "Annual leave",
+        "code": "AL",
+        "daysAYear": 15,
+        "isMonthly": true,
+        "about": "15 working days, after a year of work."
+      }
+    ],
+    "components": [
+      {
+        "id": "basic",
+        "name": "Basic salary",
+        "kind": "earning",
+        "calculation": "fixed",
+        "isBasic": true,
+        "expenseAccount": "Wages and salaries",
+        "about": "The fixed pay each employee has. The other rules follow it."
+      },
+      {
+        "id": "transport",
+        "name": "Transport allowance",
+        "kind": "earning",
+        "calculation": "fixed",
+        "expenseAccount": "Wages and salaries",
+        "about": "A fixed amount for each employee."
+      },
+      {
+        "id": "gh-ssnit-employee",
+        "name": "SSNIT and tier 2",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "basic",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 5.5
+            }
+          ]
+        },
+        "payableAccount": "SSNIT payable",
+        "about": "5.5% of basic salary.",
+        "outsideTax": true
+      },
+      {
+        "id": "gh-ssnit-employer",
+        "name": "SSNIT and tier 2 (employer)",
+        "kind": "employer_contribution",
+        "calculation": "bands",
+        "rules": {
+          "base": "basic",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 13
+            }
+          ]
+        },
+        "expenseAccount": "Pension/retirement contributions",
+        "payableAccount": "SSNIT payable",
+        "about": "13% of basic salary."
+      },
+      {
+        "id": "gh-paye",
+        "name": "PAYE",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "taxable",
+          "per": "year",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 0
+            },
+            {
+              "from": 7056,
+              "percent": 5
+            },
+            {
+              "from": 8016,
+              "percent": 10
+            },
+            {
+              "from": 9216,
+              "percent": 17.5
+            },
+            {
+              "from": 44016,
+              "percent": 25
+            },
+            {
+              "from": 236016,
+              "percent": 30
+            },
+            {
+              "from": 600000,
+              "percent": 35
+            }
+          ]
+        },
+        "payableAccount": "PAYE payable",
+        "about": "Nothing on the first GHS 588 a month, then 5% to 35% after SSNIT."
+      }
+    ]
+  }
+}

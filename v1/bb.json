@@ -1,0 +1,272 @@
+{
+  "schemaVersion": 1,
+  "id": "BB",
+  "version": 1,
+  "lastReviewed": "2026-12-30",
+  "label": "Barbados",
+  "description": "VAT 17.5% standard, 10% on hotels and tourism, 22% on mobile services, zero-rated and exempt.",
+  "settings": {
+    "currencyCode": "BBD",
+    "currencyName": "Barbadian Dollar",
+    "numberLocale": "en-BB",
+    "currencyStyle": "code",
+    "dateFormat": "dd/MM/yyyy",
+    "financialYearEnd": "12-31",
+    "taxIdLabel": "TIN",
+    "salesTaxName": "VAT",
+    "paperSize": "letter",
+    "weeklyOff": [
+      0,
+      6
+    ]
+  },
+  "labels": {
+    "phoneCode": "+1",
+    "registration": "Company No.",
+    "regions": [
+      "Christ Church",
+      "Saint Andrew",
+      "Saint George",
+      "Saint James",
+      "Saint John",
+      "Saint Joseph",
+      "Saint Lucy",
+      "Saint Michael",
+      "Saint Peter",
+      "Saint Philip",
+      "Saint Thomas"
+    ]
+  },
+  "documents": {
+    "taxInvoiceTitle": "Tax Invoice",
+    "taxCreditNoteTitle": "Credit Note",
+    "itemCodeLabel": null,
+    "regionLabel": "Parish",
+    "amountInWords": {
+      "one": "Dollar",
+      "many": "Dollars",
+      "hundredth": "Cent",
+      "hundredths": "Cents",
+      "grouping": "western"
+    }
+  },
+  "accountRenames": {
+    "1600": "Input VAT recoverable",
+    "2340": "Output VAT payable",
+    "6365": "Non-recoverable VAT expense"
+  },
+  "accounts": [],
+  "taxRates": [
+    {
+      "name": "VAT 17.5%",
+      "rate": 17.5,
+      "tag": "standard"
+    },
+    {
+      "name": "VAT 10% (hotels and tourism)",
+      "rate": 10,
+      "tag": "reduced"
+    },
+    {
+      "name": "VAT 22% (mobile services)",
+      "rate": 22,
+      "tag": "high"
+    },
+    {
+      "name": "VAT Zero-rated",
+      "rate": 0,
+      "tag": "zero"
+    },
+    {
+      "name": "VAT Exempt",
+      "rate": 0,
+      "tag": "exempt"
+    }
+  ],
+  "legalForms": [
+    {
+      "id": "proprietorship",
+      "label": "Sole trader",
+      "chart": "proprietorship"
+    },
+    {
+      "id": "partnership",
+      "label": "Partnership",
+      "chart": "partnership"
+    },
+    {
+      "id": "company",
+      "label": "Limited company (Ltd)",
+      "chart": "company"
+    },
+    {
+      "id": "srl",
+      "label": "Society with restricted liability (SRL)",
+      "chart": "company"
+    },
+    {
+      "id": "cooperative",
+      "label": "Co-operative society or credit union",
+      "chart": "cooperative"
+    },
+    {
+      "id": "nonprofit",
+      "label": "Charity or non-profit company",
+      "chart": "nonprofit"
+    },
+    {
+      "id": "trust",
+      "label": "Trust",
+      "chart": "trust",
+      "description": "Settled sum, distributions to beneficiaries and undistributed income.",
+      "accountRenames": {
+        "3100": "Settled sum"
+      }
+    },
+    {
+      "id": "branch",
+      "label": "External company",
+      "chart": "branch"
+    }
+  ],
+  "payroll": {
+    "ratesFrom": "January 2026",
+    "note": "The ceiling of national insurance (BBD 5,360 a month) is that of 2026. The health service contribution of the employer is part of its 12.75%.",
+    "leaveTypes": [
+      {
+        "name": "Annual leave",
+        "code": "AL",
+        "daysAYear": 15,
+        "isMonthly": true,
+        "about": "Three weeks a year, four after five years."
+      }
+    ],
+    "components": [
+      {
+        "id": "basic",
+        "name": "Basic salary",
+        "kind": "earning",
+        "calculation": "fixed",
+        "isBasic": true,
+        "expenseAccount": "Wages and salaries",
+        "about": "The fixed pay each employee has. The other rules follow it."
+      },
+      {
+        "id": "allowance",
+        "name": "Allowances",
+        "kind": "earning",
+        "calculation": "fixed",
+        "expenseAccount": "Wages and salaries",
+        "about": "A fixed amount for each employee."
+      },
+      {
+        "id": "bb-nis-employee",
+        "name": "National insurance (NIS)",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 11
+            },
+            {
+              "from": 5360,
+              "percent": 0
+            }
+          ]
+        },
+        "payableAccount": "NIS payable",
+        "about": "11% of gross, up to BBD 5,360 a month."
+      },
+      {
+        "id": "bb-resilience-employee",
+        "name": "Resilience and regeneration fund",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 0.25
+            }
+          ]
+        },
+        "payableAccount": "NIS payable",
+        "about": "0.25% of gross."
+      },
+      {
+        "id": "bb-paye",
+        "name": "PAYE",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "year",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 0
+            },
+            {
+              "from": 25000,
+              "percent": 11.5
+            },
+            {
+              "from": 75000,
+              "percent": 27.5
+            }
+          ]
+        },
+        "payableAccount": "PAYE payable",
+        "about": "11.5% after BBD 25,000 a year, and 27.5% on what is above BBD 50,000 of that."
+      },
+      {
+        "id": "bb-nis-employer",
+        "name": "National insurance (NIS) (employer)",
+        "kind": "employer_contribution",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 12.75
+            },
+            {
+              "from": 5360,
+              "percent": 0
+            }
+          ]
+        },
+        "expenseAccount": "Pension/retirement contributions",
+        "payableAccount": "NIS payable",
+        "about": "12.75% of gross, up to BBD 5,360 a month."
+      },
+      {
+        "id": "bb-resilience-employer",
+        "name": "Resilience and regeneration fund (employer)",
+        "kind": "employer_contribution",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 0.25
+            }
+          ]
+        },
+        "expenseAccount": "Employer payroll taxes",
+        "payableAccount": "NIS payable",
+        "about": "0.25% of gross."
+      }
+    ]
+  }
+}

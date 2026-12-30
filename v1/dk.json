@@ -1,0 +1,223 @@
+{
+  "schemaVersion": 1,
+  "id": "DK",
+  "version": 1,
+  "lastReviewed": "2026-12-30",
+  "label": "Denmark",
+  "description": "VAT (moms) 25%, exports and sales to other EU countries at 0%, and exempt.",
+  "settings": {
+    "currencyCode": "DKK",
+    "currencyName": "Danish Krone",
+    "numberLocale": "da-DK",
+    "currencyStyle": "symbol",
+    "dateFormat": "dd.MM.yyyy",
+    "financialYearEnd": "12-31",
+    "taxIdLabel": "CVR No.",
+    "salesTaxName": "Moms",
+    "paperSize": "a4",
+    "weeklyOff": [
+      0,
+      6
+    ]
+  },
+  "labels": {
+    "phoneCode": "+45",
+    "bankCode": "Reg. No."
+  },
+  "documents": {
+    "taxInvoiceTitle": "Invoice",
+    "taxCreditNoteTitle": "Credit Note",
+    "itemCodeLabel": null,
+    "regionLabel": "Region",
+    "amountInWords": {
+      "one": "Krone",
+      "many": "Kroner",
+      "hundredth": "Øre",
+      "hundredths": "Øre",
+      "grouping": "western"
+    }
+  },
+  "accountRenames": {
+    "1600": "Input VAT (moms) recoverable",
+    "2340": "Output VAT (moms) payable",
+    "6365": "Non-recoverable VAT (moms) expense"
+  },
+  "accounts": [
+    {
+      "code": "1545",
+      "name": "MobilePay",
+      "nature": "Assets",
+      "group": "Current assets",
+      "subGroup": "Cash and cash equivalents"
+    },
+    {
+      "code": "2135",
+      "name": "Holiday pay provision",
+      "nature": "Liabilities",
+      "group": "Non-current liabilities",
+      "subGroup": "Provisions"
+    },
+    {
+      "code": "6125",
+      "name": "Holiday pay expense",
+      "nature": "Expenses",
+      "group": "Operating expenses",
+      "subGroup": "Salaries and employee benefits"
+    }
+  ],
+  "taxRates": [
+    {
+      "name": "Moms 25%",
+      "rate": 25,
+      "tag": "standard"
+    },
+    {
+      "name": "Moms 0%",
+      "rate": 0,
+      "tag": "zero"
+    },
+    {
+      "name": "Moms Exempt",
+      "rate": 0,
+      "tag": "exempt"
+    }
+  ],
+  "legalForms": [
+    {
+      "id": "proprietorship",
+      "label": "Sole proprietorship (Enkeltmandsvirksomhed)",
+      "chart": "proprietorship"
+    },
+    {
+      "id": "partnership",
+      "label": "Partnership (I/S)",
+      "chart": "partnership"
+    },
+    {
+      "id": "ks",
+      "label": "Limited partnership (K/S)",
+      "chart": "partnership"
+    },
+    {
+      "id": "ps",
+      "label": "Partnership company (P/S)",
+      "chart": "partnership"
+    },
+    {
+      "id": "company",
+      "label": "Private limited company (ApS)",
+      "chart": "company"
+    },
+    {
+      "id": "as",
+      "label": "Public limited company (A/S)",
+      "chart": "company"
+    },
+    {
+      "id": "cooperative",
+      "label": "Cooperative (A.m.b.a.)",
+      "chart": "cooperative"
+    },
+    {
+      "id": "nonprofit",
+      "label": "Association or foundation (Forening / Fond)",
+      "chart": "nonprofit"
+    },
+    {
+      "id": "branch",
+      "label": "Branch of a foreign company (Filial)",
+      "chart": "branch"
+    }
+  ],
+  "payroll": {
+    "ratesFrom": "January 2026",
+    "note": "The A-tax follows each person's tax card (eSkattekort), so enter it in the run. ATP is for those who are paid by the month and work at least 117 hours. Other funds (AUB, maternity, holiday) are billed by ATP and depend on the agreement.",
+    "leaveTypes": [
+      {
+        "name": "Annual leave",
+        "code": "AL",
+        "daysAYear": 25,
+        "isMonthly": true,
+        "about": "25 days a year, 2.08 a month, for a five-day week."
+      }
+    ],
+    "components": [
+      {
+        "id": "basic",
+        "name": "Basic salary",
+        "kind": "earning",
+        "calculation": "fixed",
+        "isBasic": true,
+        "expenseAccount": "Wages and salaries",
+        "about": "The fixed pay each employee has. The other rules follow it."
+      },
+      {
+        "id": "dk-atp-employee",
+        "name": "ATP",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 0,
+              "amount": 99
+            }
+          ]
+        },
+        "payableAccount": "ATP payable",
+        "about": "DKK 99 a month.",
+        "outsideTax": true
+      },
+      {
+        "id": "dk-atp-employer",
+        "name": "ATP (employer)",
+        "kind": "employer_contribution",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 0,
+              "amount": 198
+            }
+          ]
+        },
+        "expenseAccount": "Pension/retirement contributions",
+        "payableAccount": "ATP payable",
+        "about": "DKK 198 a month."
+      },
+      {
+        "id": "dk-am",
+        "name": "Labour market contribution (AM-bidrag)",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "taxable",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 8
+            }
+          ]
+        },
+        "payableAccount": "A-tax and AM contribution payable",
+        "about": "8% of the pay after ATP and pension.",
+        "outsideTax": true
+      },
+      {
+        "id": "dk-a-tax",
+        "name": "A-tax",
+        "kind": "deduction",
+        "calculation": "variable",
+        "payableAccount": "A-tax and AM contribution payable",
+        "about": "Typed into each run."
+      }
+    ]
+  }
+}

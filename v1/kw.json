@@ -1,17 +1,37 @@
 {
   "schemaVersion": 1,
   "id": "KW",
-  "version": 1,
-  "lastReviewed": "2026-12-29",
+  "version": 2,
+  "lastReviewed": "2026-12-30",
   "label": "Kuwait",
-  "description": "No VAT yet, so no taxes are added. January to December financial year.",
+  "description": "No VAT yet, so no taxes are added.",
   "settings": {
     "currencyCode": "KWD",
     "currencyName": "Kuwaiti Dinar",
-    "numberLocale": "en-US",
+    "numberLocale": "en-KW",
+    "currencyStyle": "code",
     "dateFormat": "dd/MM/yyyy",
     "financialYearEnd": "12-31",
-    "taxIdLabel": "Licence No."
+    "taxIdLabel": "Licence No.",
+    "salesTaxName": null,
+    "paperSize": "a4",
+    "weeklyOff": [
+      5,
+      6
+    ]
+  },
+  "labels": {
+    "phoneCode": "+965",
+    "registration": "CR No.",
+    "accountNumber": "IBAN",
+    "regions": [
+      "Ahmadi",
+      "Capital",
+      "Farwaniya",
+      "Hawalli",
+      "Jahra",
+      "Mubarak Al-Kabeer"
+    ]
   },
   "documents": {
     "taxInvoiceTitle": "Invoice",
@@ -27,9 +47,34 @@
     }
   },
   "accountRenames": {},
-  "accounts": [],
+  "accounts": [
+    {
+      "code": "3151",
+      "name": "Statutory reserve",
+      "nature": "Equity",
+      "group": "Equity",
+      "subGroup": "Reserves",
+      "onlyFor": [
+        "company"
+      ]
+    },
+    {
+      "code": "2135",
+      "name": "End of service benefits provision",
+      "nature": "Liabilities",
+      "group": "Non-current liabilities",
+      "subGroup": "Provisions"
+    },
+    {
+      "code": "6125",
+      "name": "End of service benefits expense",
+      "nature": "Expenses",
+      "group": "Operating expenses",
+      "subGroup": "Salaries and employee benefits"
+    }
+  ],
   "taxRates": [],
-  "businessTypes": [
+  "legalForms": [
     {
       "id": "proprietorship",
       "label": "Sole proprietorship",
@@ -54,6 +99,16 @@
       "id": "joint-stock",
       "label": "Closed joint stock company (KSCC)",
       "chart": "company"
+    },
+    {
+      "id": "nonprofit",
+      "label": "Society or charity",
+      "chart": "nonprofit"
+    },
+    {
+      "id": "branch",
+      "label": "Foreign company through an agent or branch",
+      "chart": "branch"
     }
   ],
   "payroll": {

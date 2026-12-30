@@ -1,0 +1,311 @@
+{
+  "schemaVersion": 1,
+  "id": "EG",
+  "version": 1,
+  "lastReviewed": "2026-12-30",
+  "label": "Egypt",
+  "description": "VAT 14% standard, 5% on machinery, zero-rated exports and exempt. E-invoicing (ETA) is not included yet.",
+  "settings": {
+    "currencyCode": "EGP",
+    "currencyName": "Egyptian Pound",
+    "numberLocale": "en-EG",
+    "currencyStyle": "code",
+    "dateFormat": "dd/MM/yyyy",
+    "financialYearEnd": "12-31",
+    "taxIdLabel": "Tax registration No.",
+    "salesTaxName": "VAT",
+    "paperSize": "a4",
+    "weeklyOff": [
+      5,
+      6
+    ]
+  },
+  "labels": {
+    "phoneCode": "+20",
+    "registration": "Commercial register No.",
+    "accountNumber": "IBAN",
+    "regions": [
+      "Alexandria",
+      "Aswan",
+      "Asyut",
+      "Beheira",
+      "Beni Suef",
+      "Cairo",
+      "Dakahlia",
+      "Damietta",
+      "Faiyum",
+      "Gharbia",
+      "Giza",
+      "Ismailia",
+      "Kafr El Sheikh",
+      "Luxor",
+      "Matrouh",
+      "Minya",
+      "Monufia",
+      "New Valley",
+      "North Sinai",
+      "Port Said",
+      "Qalyubia",
+      "Qena",
+      "Red Sea",
+      "Sharqia",
+      "Sohag",
+      "South Sinai",
+      "Suez"
+    ]
+  },
+  "documents": {
+    "taxInvoiceTitle": "Tax Invoice",
+    "taxCreditNoteTitle": "Credit Note",
+    "itemCodeLabel": null,
+    "regionLabel": "Governorate",
+    "amountInWords": {
+      "one": "Pound",
+      "many": "Pounds",
+      "hundredth": "Piastre",
+      "hundredths": "Piastres",
+      "grouping": "western"
+    }
+  },
+  "accountRenames": {
+    "1600": "Input VAT recoverable",
+    "2340": "Output VAT payable",
+    "6365": "Non-recoverable VAT expense"
+  },
+  "accounts": [
+    {
+      "code": "2319",
+      "name": "Employees' profit share payable",
+      "nature": "Liabilities",
+      "group": "Current liabilities",
+      "subGroup": "Other Payables",
+      "onlyFor": [
+        "company"
+      ]
+    },
+    {
+      "code": "3151",
+      "name": "Legal reserve",
+      "nature": "Equity",
+      "group": "Equity",
+      "subGroup": "Reserves",
+      "onlyFor": [
+        "company"
+      ]
+    },
+    {
+      "code": "1545",
+      "name": "Vodafone Cash and other mobile wallets",
+      "nature": "Assets",
+      "group": "Current assets",
+      "subGroup": "Cash and cash equivalents"
+    }
+  ],
+  "taxRates": [
+    {
+      "name": "VAT 14%",
+      "rate": 14,
+      "tag": "standard"
+    },
+    {
+      "name": "VAT 5%",
+      "rate": 5,
+      "tag": "reduced"
+    },
+    {
+      "name": "VAT Zero-rated",
+      "rate": 0,
+      "tag": "zero"
+    },
+    {
+      "name": "VAT Exempt",
+      "rate": 0,
+      "tag": "exempt"
+    }
+  ],
+  "legalForms": [
+    {
+      "id": "proprietorship",
+      "label": "Sole proprietorship",
+      "chart": "proprietorship"
+    },
+    {
+      "id": "partnership",
+      "label": "General partnership",
+      "chart": "partnership"
+    },
+    {
+      "id": "lp",
+      "label": "Limited partnership",
+      "chart": "partnership"
+    },
+    {
+      "id": "company",
+      "label": "Limited liability company (LLC)",
+      "chart": "company"
+    },
+    {
+      "id": "one-person",
+      "label": "One-person company",
+      "chart": "company"
+    },
+    {
+      "id": "joint-stock",
+      "label": "Joint stock company (SAE)",
+      "chart": "company"
+    },
+    {
+      "id": "cooperative",
+      "label": "Cooperative",
+      "chart": "cooperative"
+    },
+    {
+      "id": "nonprofit",
+      "label": "Association or NGO",
+      "chart": "nonprofit"
+    },
+    {
+      "id": "branch",
+      "label": "Branch or representative office of a foreign company",
+      "chart": "branch"
+    }
+  ],
+  "payroll": {
+    "ratesFrom": "January 2027",
+    "note": "Social insurance is worked out on the insured wage: at least EGP 3,200 and at most EGP 19,300 a month in 2027. The tax is for a year below EGP 600,000: above it the lowest bands fall away step by step, so enter the tax of those people in the run. The health insurance of the new system (4% and 1%) is only for some governorates.",
+    "leaveTypes": [
+      {
+        "name": "Annual leave",
+        "code": "AL",
+        "daysAYear": 21,
+        "isMonthly": true,
+        "about": "21 days a year; 30 after ten years or from the age of 50."
+      }
+    ],
+    "components": [
+      {
+        "id": "basic",
+        "name": "Basic salary",
+        "kind": "earning",
+        "calculation": "fixed",
+        "isBasic": true,
+        "expenseAccount": "Wages and salaries",
+        "about": "The fixed pay each employee has. The other rules follow it."
+      },
+      {
+        "id": "transport",
+        "name": "Transport allowance",
+        "kind": "earning",
+        "calculation": "fixed",
+        "expenseAccount": "Wages and salaries",
+        "about": "A fixed amount for each employee."
+      },
+      {
+        "id": "eg-sio-employee",
+        "name": "Social insurance",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 11
+            },
+            {
+              "from": 19300,
+              "percent": 0
+            }
+          ]
+        },
+        "payableAccount": "Social insurance payable",
+        "about": "11% of gross, up to EGP 19,300 a month.",
+        "outsideTax": true
+      },
+      {
+        "id": "eg-sio-employer",
+        "name": "Social insurance (employer)",
+        "kind": "employer_contribution",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 18.75
+            },
+            {
+              "from": 19300,
+              "percent": 0
+            }
+          ]
+        },
+        "expenseAccount": "Pension/retirement contributions",
+        "payableAccount": "Social insurance payable",
+        "about": "18.75% of gross, up to EGP 19,300 a month."
+      },
+      {
+        "id": "eg-martyrs",
+        "name": "Martyrs' families fund",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 0.05
+            }
+          ]
+        },
+        "payableAccount": "Other payroll deductions payable",
+        "about": "0.05% of gross."
+      },
+      {
+        "id": "eg-tax",
+        "name": "Income tax",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "taxable",
+          "per": "year",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 0
+            },
+            {
+              "from": 60000,
+              "percent": 10
+            },
+            {
+              "from": 75000,
+              "percent": 15
+            },
+            {
+              "from": 90000,
+              "percent": 20
+            },
+            {
+              "from": 220000,
+              "percent": 22.5
+            },
+            {
+              "from": 420000,
+              "percent": 25
+            },
+            {
+              "from": 1220000,
+              "percent": 27.5
+            }
+          ]
+        },
+        "payableAccount": "Wage tax payable",
+        "about": "Nothing on the first EGP 60,000 a year (40,000 and the personal exemption of 20,000), then 10% to 27.5%."
+      }
+    ]
+  }
+}

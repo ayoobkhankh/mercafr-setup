@@ -1,0 +1,293 @@
+{
+  "schemaVersion": 1,
+  "id": "TZ",
+  "version": 1,
+  "lastReviewed": "2026-12-30",
+  "label": "Tanzania",
+  "description": "VAT 18% standard, zero-rated and exempt. Fiscal receipts (EFD) and withholding tax are not included.",
+  "settings": {
+    "currencyCode": "TZS",
+    "currencyName": "Tanzanian Shilling",
+    "numberLocale": "en-TZ",
+    "currencyStyle": "symbol",
+    "dateFormat": "dd/MM/yyyy",
+    "financialYearEnd": "12-31",
+    "taxIdLabel": "TIN / VRN",
+    "salesTaxName": "VAT",
+    "paperSize": "a4",
+    "weeklyOff": [
+      0,
+      6
+    ]
+  },
+  "labels": {
+    "phoneCode": "+255",
+    "registration": "Incorporation No.",
+    "bankCode": "Branch code",
+    "regions": [
+      "Arusha",
+      "Dar es Salaam",
+      "Dodoma",
+      "Geita",
+      "Iringa",
+      "Kagera",
+      "Katavi",
+      "Kigoma",
+      "Kilimanjaro",
+      "Lindi",
+      "Manyara",
+      "Mara",
+      "Mbeya",
+      "Morogoro",
+      "Mtwara",
+      "Mwanza",
+      "Njombe",
+      "Pemba North",
+      "Pemba South",
+      "Pwani",
+      "Rukwa",
+      "Ruvuma",
+      "Shinyanga",
+      "Simiyu",
+      "Singida",
+      "Songwe",
+      "Tabora",
+      "Tanga",
+      "Zanzibar North",
+      "Zanzibar South",
+      "Zanzibar Urban West"
+    ]
+  },
+  "documents": {
+    "taxInvoiceTitle": "Tax Invoice",
+    "taxCreditNoteTitle": "Credit Note",
+    "itemCodeLabel": null,
+    "regionLabel": "Region",
+    "amountInWords": {
+      "one": "Shilling",
+      "many": "Shillings",
+      "hundredth": "Cent",
+      "hundredths": "Cents",
+      "grouping": "western"
+    }
+  },
+  "accountRenames": {
+    "1600": "Input VAT recoverable",
+    "2340": "Output VAT payable",
+    "6365": "Non-recoverable VAT expense"
+  },
+  "accounts": [
+    {
+      "code": "1545",
+      "name": "M-Pesa, Mixx by Yas, Airtel Money and HaloPesa",
+      "nature": "Assets",
+      "group": "Current assets",
+      "subGroup": "Cash and cash equivalents"
+    }
+  ],
+  "taxRates": [
+    {
+      "name": "VAT 18%",
+      "rate": 18,
+      "tag": "standard"
+    },
+    {
+      "name": "VAT Zero-rated",
+      "rate": 0,
+      "tag": "zero"
+    },
+    {
+      "name": "VAT Exempt",
+      "rate": 0,
+      "tag": "exempt"
+    }
+  ],
+  "legalForms": [
+    {
+      "id": "proprietorship",
+      "label": "Sole proprietorship",
+      "chart": "proprietorship"
+    },
+    {
+      "id": "partnership",
+      "label": "Partnership",
+      "chart": "partnership"
+    },
+    {
+      "id": "company",
+      "label": "Private company limited by shares",
+      "chart": "company"
+    },
+    {
+      "id": "public-company",
+      "label": "Public company",
+      "chart": "company"
+    },
+    {
+      "id": "cooperative",
+      "label": "Co-operative society (SACCOS / AMCOS)",
+      "chart": "cooperative"
+    },
+    {
+      "id": "nonprofit",
+      "label": "NGO, society or company limited by guarantee",
+      "chart": "nonprofit"
+    },
+    {
+      "id": "trust",
+      "label": "Trust",
+      "chart": "trust",
+      "description": "Settled sum, distributions to beneficiaries and undistributed income.",
+      "accountRenames": {
+        "3100": "Settled sum"
+      }
+    },
+    {
+      "id": "branch",
+      "label": "Branch of a foreign company",
+      "chart": "branch"
+    }
+  ],
+  "payroll": {
+    "ratesFrom": "July 2026",
+    "note": "For the mainland; Zanzibar has its own fund (ZSSF) and levy. SDL is only for those with ten or more employees. Employees who are members of PSSSF have other shares.",
+    "leaveTypes": [
+      {
+        "name": "Annual leave",
+        "code": "AL",
+        "daysAYear": 28,
+        "isMonthly": true,
+        "about": "28 days in a row a year, Saturdays and Sundays counted."
+      }
+    ],
+    "components": [
+      {
+        "id": "basic",
+        "name": "Basic salary",
+        "kind": "earning",
+        "calculation": "fixed",
+        "isBasic": true,
+        "expenseAccount": "Wages and salaries",
+        "about": "The fixed pay each employee has. The other rules follow it."
+      },
+      {
+        "id": "transport",
+        "name": "Transport allowance",
+        "kind": "earning",
+        "calculation": "fixed",
+        "expenseAccount": "Wages and salaries",
+        "about": "A fixed amount for each employee."
+      },
+      {
+        "id": "tz-nssf-employee",
+        "name": "NSSF",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 10
+            }
+          ]
+        },
+        "payableAccount": "NSSF payable",
+        "about": "10% of gross.",
+        "outsideTax": true
+      },
+      {
+        "id": "tz-nssf-employer",
+        "name": "NSSF (employer)",
+        "kind": "employer_contribution",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 10
+            }
+          ]
+        },
+        "expenseAccount": "Pension/retirement contributions",
+        "payableAccount": "NSSF payable",
+        "about": "10% of gross."
+      },
+      {
+        "id": "tz-paye",
+        "name": "PAYE",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "taxable",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 0
+            },
+            {
+              "from": 270000,
+              "percent": 8
+            },
+            {
+              "from": 520000,
+              "percent": 20
+            },
+            {
+              "from": 760000,
+              "percent": 25
+            },
+            {
+              "from": 1000000,
+              "percent": 30
+            }
+          ]
+        },
+        "payableAccount": "PAYE payable",
+        "about": "8% to 30% above TZS 270,000 a month, after NSSF."
+      },
+      {
+        "id": "tz-sdl",
+        "name": "Skills development levy (SDL) (employer)",
+        "kind": "employer_contribution",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 3.5
+            }
+          ]
+        },
+        "expenseAccount": "Employer payroll taxes",
+        "payableAccount": "SDL payable",
+        "about": "3.5% of gross."
+      },
+      {
+        "id": "tz-wcf",
+        "name": "Workers compensation fund (WCF) (employer)",
+        "kind": "employer_contribution",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 0.5
+            }
+          ]
+        },
+        "expenseAccount": "Employer payroll taxes",
+        "payableAccount": "WCF payable",
+        "about": "0.5% of gross."
+      }
+    ]
+  }
+}

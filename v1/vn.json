@@ -1,0 +1,720 @@
+{
+  "schemaVersion": 1,
+  "id": "VN",
+  "version": 1,
+  "lastReviewed": "2026-12-30",
+  "label": "Vietnam",
+  "description": "VAT 10% standard (the cut to 8% ends on 31 December 2026), 5% reduced, 0% on exports and not subject. E-invoicing is not included yet.",
+  "settings": {
+    "currencyCode": "VND",
+    "currencyName": "Vietnamese Dong",
+    "numberLocale": "vi-VN",
+    "currencyStyle": "symbol",
+    "dateFormat": "dd/MM/yyyy",
+    "financialYearEnd": "12-31",
+    "taxIdLabel": "Tax code (MST)",
+    "salesTaxName": "VAT",
+    "paperSize": "a4",
+    "weeklyOff": [
+      0
+    ]
+  },
+  "labels": {
+    "phoneCode": "+84",
+    "registration": "Enterprise code",
+    "regions": [
+      "An Giang",
+      "Bac Ninh",
+      "Ca Mau",
+      "Can Tho",
+      "Cao Bang",
+      "Da Nang",
+      "Dak Lak",
+      "Dien Bien",
+      "Dong Nai",
+      "Dong Thap",
+      "Gia Lai",
+      "Ha Tinh",
+      "Hai Phong",
+      "Hanoi",
+      "Ho Chi Minh City",
+      "Hue",
+      "Hung Yen",
+      "Khanh Hoa",
+      "Lai Chau",
+      "Lam Dong",
+      "Lang Son",
+      "Lao Cai",
+      "Nghe An",
+      "Ninh Binh",
+      "Phu Tho",
+      "Quang Ngai",
+      "Quang Ninh",
+      "Quang Tri",
+      "Son La",
+      "Tay Ninh",
+      "Thai Nguyen",
+      "Thanh Hoa",
+      "Tuyen Quang",
+      "Vinh Long"
+    ]
+  },
+  "documents": {
+    "taxInvoiceTitle": "VAT Invoice",
+    "taxCreditNoteTitle": "Credit Note",
+    "itemCodeLabel": null,
+    "regionLabel": "Province",
+    "amountInWords": {
+      "one": "Dong",
+      "many": "Dong",
+      "hundredth": "Xu",
+      "hundredths": "Xu",
+      "grouping": "western"
+    }
+  },
+  "accountRenames": {
+    "1600": "Input VAT recoverable",
+    "2340": "Output VAT payable",
+    "6365": "Non-recoverable VAT expense"
+  },
+  "accounts": [
+    {
+      "code": "3151",
+      "name": "Development investment fund",
+      "nature": "Equity",
+      "group": "Equity",
+      "subGroup": "Reserves",
+      "onlyFor": [
+        "company"
+      ]
+    },
+    {
+      "code": "2319",
+      "name": "Bonus and welfare fund",
+      "nature": "Liabilities",
+      "group": "Current liabilities",
+      "subGroup": "Other Payables",
+      "onlyFor": [
+        "company"
+      ]
+    },
+    {
+      "code": "1545",
+      "name": "MoMo, ZaloPay and other e-wallets",
+      "nature": "Assets",
+      "group": "Current assets",
+      "subGroup": "Cash and cash equivalents"
+    }
+  ],
+  "accountNumbers": [
+    {
+      "id": "vas",
+      "label": "Hệ thống tài khoản kế toán (TT 99/2025)",
+      "digits": 0,
+      "numbers": {
+        "Accounts Payable": "331",
+        "Accounts Receivable": "131",
+        "Accrued expenses": "335",
+        "Accumulated amortisation - Software": "2143",
+        "Accumulated depreciation - Buildings": "2141",
+        "Accumulated depreciation - Computer equipment": "2141",
+        "Accumulated depreciation - Furniture and fittings": "2141",
+        "Accumulated depreciation - Leasehold improvements": "2141",
+        "Accumulated depreciation - Machinery and equipment": "2141",
+        "Accumulated depreciation - Motor vehicles": "2141",
+        "Accumulated depreciation - Moulds, dies and tools": "2141",
+        "Accumulated depreciation - Office equipment": "2141",
+        "Accumulated depreciation - ROU asset": "2141",
+        "Accumulated depreciation - Rental equipment": "2141",
+        "Accumulated general fund": "4211",
+        "Advances for coming events": "331",
+        "Advances for projects": "331",
+        "Advances to airlines and hotels": "331",
+        "Advances to drivers": "141",
+        "Advances to subcontractors": "331",
+        "Advertising": "6417",
+        "Amortisation - Software": "6424",
+        "App store and payment fees": "6417",
+        "Assets held for sale": "2112",
+        "Bad debts expense": "6426",
+        "Bank charges": "6427",
+        "Bonus and welfare fund": "338",
+        "Booking site commission": "6417",
+        "Building insurance": "6427",
+        "Buildings": "2111",
+        "Cash at bank": "112",
+        "Cash on hand": "111",
+        "Cleaning and security": "6427",
+        "Cleaning materials and supplies": "621",
+        "Client money held": "112",
+        "Closing inventory (for cost of sales)": "632",
+        "Commission to stylists and trainers": "6417",
+        "Computer consumables/peripherals": "6423",
+        "Computer equipment": "2114",
+        "Consumables and loose tools": "627",
+        "Contract labour (non-direct)": "6427",
+        "Cost of goods sold": "632",
+        "Credit card payable": "338",
+        "Current portion of long-term loan": "341",
+        "Current year income/(loss)": "4212",
+        "Current year profit/(loss)": "4212",
+        "Current year surplus/(deficit)": "4212",
+        "Customer deposits / unearned revenue": "131",
+        "Customer entertainment": "6418",
+        "Customers' security deposits": "131",
+        "Customs and import duties": "632",
+        "Cybersecurity": "6427",
+        "Deferred income - non-current": "3387",
+        "Deferred tax asset": "243",
+        "Deferred tax liability": "347",
+        "Delivery / shipping income": "5113",
+        "Delivery and distribution (outbound)": "6417",
+        "Delivery app commission": "6417",
+        "Deposits paid (utilities/rent etc.)": "244",
+        "Depreciation - Buildings": "6424",
+        "Depreciation - Computer equipment": "6424",
+        "Depreciation - Factory": "627",
+        "Depreciation - Furniture and fittings": "6424",
+        "Depreciation - Leasehold improvements": "6424",
+        "Depreciation - Machinery and equipment": "6424",
+        "Depreciation - Motor vehicles": "6424",
+        "Depreciation - Office equipment": "6424",
+        "Depreciation - ROU asset": "6424",
+        "Depreciation - Rental equipment": "6424",
+        "Designated funds": "418",
+        "Development investment fund": "418",
+        "Digital marketing": "6417",
+        "Direct labour": "622",
+        "Discounts given": "521",
+        "Distributions payable to beneficiaries": "332",
+        "Distributions to beneficiaries": "4211",
+        "Dividends and refunds to members": "4211",
+        "Dividends declared": "4211",
+        "Dividends payable": "332",
+        "Dividends payable to members": "332",
+        "Donations": "711",
+        "Drivers' allowances and trip expenses": "6428",
+        "Drivers' wages": "6421",
+        "Education and welfare fund": "418",
+        "Employee benefits": "6421",
+        "Employee leave payable": "334",
+        "Employee/owner advances receivable": "141",
+        "Employer payroll taxes": "6421",
+        "Endowment fund": "418",
+        "Evaporation and dip losses": "632",
+        "Events and trade shows": "6417",
+        "Expired medicines": "632",
+        "Export incentives and duty refunds": "711",
+        "Facility insurance": "6427",
+        "Factory power and fuel": "627",
+        "Factory rent": "627",
+        "Factory repairs and maintenance": "627",
+        "Factory supervision and indirect labour": "627",
+        "Farm labour": "6421",
+        "Foreign exchange gain/(loss)": "515",
+        "Founding capital": "4111",
+        "Freight and carriage inwards": "632",
+        "Fuel": "6427",
+        "Fundraising costs": "6417",
+        "Fundraising income": "711",
+        "Further contributions": "4111",
+        "Gain/(loss) on disposal of assets": "711",
+        "General reserve": "418",
+        "Goodwill": "2135",
+        "Grants and donations given": "6427",
+        "Grants received": "711",
+        "Grants received in advance": "131",
+        "Head office account": "3361",
+        "Head office charges": "6427",
+        "Hire of tools and equipment": "6427",
+        "Hired vehicles": "6427",
+        "Hosting and cloud services": "6427",
+        "IT support and maintenance": "6427",
+        "Impairment - PPE/intangibles": "811",
+        "Impairment - receivables": "6426",
+        "Import duty and clearing advances": "331",
+        "Income tax expense": "821",
+        "Income tax payable": "3334",
+        "Input tax receivable": "133",
+        "Insurance - general": "6427",
+        "Intangible assets - Software": "2135",
+        "Interest expense": "635",
+        "Interest income - bank": "515",
+        "Interest income - other": "515",
+        "Interest payable": "335",
+        "Interest receivable": "138",
+        "Internet and telephone": "6427",
+        "Inventory - Finished goods": "155",
+        "Inventory - Goods for resale": "156",
+        "Inventory - Materials and supplies": "153",
+        "Inventory - Raw materials": "152",
+        "Inventory - Stores and spare parts": "153",
+        "Inventory adjustments / shrinkage": "632",
+        "Inventory write-down / obsolescence": "632",
+        "Investment property": "2111",
+        "Job work charges": "632",
+        "Kitchen gas and fuel": "6427",
+        "Kitchen gas and supplies": "621",
+        "Kitchen wastage and staff meals": "632",
+        "Land": "2131",
+        "Laundry and linen": "6427",
+        "Laundry and towels": "6427",
+        "Lease liability - current": "3412",
+        "Lease liability - non-current": "3412",
+        "Leasehold improvements": "2111",
+        "Letting agents' fees": "6417",
+        "Licences and permits": "6425",
+        "Loan fees and charges": "635",
+        "Loan receivable - long term": "128",
+        "Long-term deposits": "244",
+        "Long-term investments": "228",
+        "Long-term loan": "341",
+        "Machinery and equipment": "2112",
+        "Marketing materials and printing": "6417",
+        "Marketplace fees": "6417",
+        "Materials at site": "152",
+        "Materials with job workers": "152",
+        "Meals and entertainment": "6418",
+        "Members' entrance fees": "4112",
+        "Members' share capital": "4111",
+        "Membership fees": "711",
+        "Merchant/processing fees": "6427",
+        "MoMo, ZaloPay and other e-wallets": "113",
+        "Motor vehicle expenses": "6427",
+        "Motor vehicles": "2113",
+        "Moulds, dies and tools": "2112",
+        "Non-creditable tax expense": "6425",
+        "Office equipment": "2114",
+        "Office furniture and fittings": "2114",
+        "Office supplies": "6423",
+        "Opening inventory (for cost of sales)": "632",
+        "Other comprehensive income": "412",
+        "Other income - Government grants": "711",
+        "Other income - Insurance recoveries": "711",
+        "Other income - Rebates": "711",
+        "Other income - Rental income": "5117",
+        "Other non-current assets": "128",
+        "Other payables": "338",
+        "Other receivables": "138",
+        "Other taxes payable": "3339",
+        "Other taxes receivable": "138",
+        "Output tax payable": "3331",
+        "Owner's capital": "4111",
+        "Owner's drawings": "4111",
+        "Owner's income tax paid": "4111",
+        "Packaging (direct)": "632",
+        "Parking and tolls": "6427",
+        "Partner A - capital": "4111",
+        "Partner A - current account": "338",
+        "Partner A - drawings": "4111",
+        "Partner B - capital": "4111",
+        "Partner B - current account": "338",
+        "Partner B - drawings": "4111",
+        "Payable to head office": "338",
+        "Payment processor clearing (Stripe/PayPal etc.)": "113",
+        "Payroll taxes payable": "3383",
+        "Pension/retirement contributions": "6421",
+        "Petty cash": "111",
+        "Plant and equipment hire": "6427",
+        "Postage and courier": "6427",
+        "Premiums held for insurers": "112",
+        "Prepaid expenses": "242",
+        "Printing and stationery": "6423",
+        "Product development": "6427",
+        "Products used in treatments": "621",
+        "Professional fees - accounting": "6427",
+        "Professional fees - consulting": "6427",
+        "Professional fees - legal": "6427",
+        "Professional indemnity insurance": "6427",
+        "Profits sent to head office": "4211",
+        "Promotions and samples": "6417",
+        "Property rates / municipal charges": "6425",
+        "Property repairs and maintenance": "6427",
+        "Property taxes and ground rent": "6425",
+        "Prototyping and testing": "6427",
+        "Provisions - current": "352",
+        "Provisions - non-current": "352",
+        "Pump maintenance and calibration": "6427",
+        "Purchase returns and allowances": "632",
+        "Purchases - inventory/stock": "632",
+        "R&D contractors": "6427",
+        "R&D tools and materials": "6427",
+        "Raw materials consumed": "621",
+        "Recruitment expenses": "6427",
+        "Related party loan payable": "338",
+        "Rent - office/shop": "6427",
+        "Rental equipment": "2112",
+        "Repairs and maintenance": "6427",
+        "Repairs of machines and equipment": "6427",
+        "Repairs of rental equipment": "6427",
+        "Research expenses": "6427",
+        "Restricted funds": "418",
+        "Retained earnings": "4211",
+        "Retained earnings / prior years": "4211",
+        "Retained surplus": "4211",
+        "Returns handling": "6417",
+        "Right-of-use asset - Premises": "2111",
+        "Room supplies and amenities": "621",
+        "Royalties and licence fees on production": "627",
+        "Sales - Commissions / fees": "5113",
+        "Sales - Products": "5111",
+        "Sales - Services": "5113",
+        "Sales commissions": "6417",
+        "Sales returns and allowances": "521",
+        "Sales software / CRM": "6427",
+        "Scrap and by-product sales": "5111",
+        "Security deposits": "244",
+        "Share capital": "4111",
+        "Share premium": "4112",
+        "Shift cash differences": "6428",
+        "Shipping to customers": "6417",
+        "Short-term investments": "121",
+        "Short-term loan": "341",
+        "Site staff wages": "6421",
+        "Site transport and fuel": "6427",
+        "Site wages": "6421",
+        "Small tools and equipment (expensed)": "6423",
+        "Software subscriptions": "6427",
+        "Staff training and development": "6421",
+        "Staff transport and accommodation": "6428",
+        "Staff welfare": "6421",
+        "Statutory reserve fund": "418",
+        "Student deposits": "131",
+        "Sub-agents' commission": "6417",
+        "Subcontractors / job costs": "632",
+        "Subscriptions and memberships": "6427",
+        "Sundry expenses": "6428",
+        "Suspense / clearing (credit)": "3381",
+        "Suspense / clearing (debit)": "1381",
+        "Takeaway packaging and disposables": "632",
+        "Teaching materials": "621",
+        "Tenants' deposits": "131",
+        "Tender deposits and bid bonds": "244",
+        "Till differences": "6428",
+        "Tips and service charge payable to staff": "334",
+        "Tips payable to staff": "334",
+        "Tolls and road permits": "6427",
+        "Travel and accommodation": "6428",
+        "Trust capital": "4111",
+        "Trust reserves": "418",
+        "Tyres": "6427",
+        "Undeposited funds": "113",
+        "Undistributed income": "4211",
+        "Undistributed profit / prior years": "4211",
+        "Unrealised gain/(loss) on investments": "515",
+        "Utilities - electricity": "6427",
+        "Utilities - gas": "6427",
+        "Utilities - water": "6427",
+        "Utilities of common areas": "6427",
+        "Van running costs": "6427",
+        "Vehicle insurance and licences": "6427",
+        "Vehicle repairs and servicing": "6427",
+        "Venue hire": "6427",
+        "Visiting doctors' fees": "6427",
+        "Wages and salaries": "6421",
+        "Wages payable": "334",
+        "Warehouse handling and labour": "6427",
+        "Warehouse rent and storage": "6427",
+        "Waste disposal": "6427",
+        "Website hosting and domains": "6427",
+        "Withholding payable (contractors)": "3335",
+        "Work in progress": "154"
+      }
+    }
+  ],
+  "taxRates": [
+    {
+      "name": "VAT 10%",
+      "rate": 10,
+      "tag": "standard"
+    },
+    {
+      "name": "VAT 5%",
+      "rate": 5,
+      "tag": "reduced"
+    },
+    {
+      "name": "VAT 0%",
+      "rate": 0,
+      "tag": "zero"
+    },
+    {
+      "name": "VAT Not subject",
+      "rate": 0,
+      "tag": "exempt"
+    }
+  ],
+  "legalForms": [
+    {
+      "id": "household",
+      "label": "Business household (Hộ kinh doanh)",
+      "chart": "proprietorship"
+    },
+    {
+      "id": "proprietorship",
+      "label": "Private enterprise (Doanh nghiệp tư nhân)",
+      "chart": "proprietorship"
+    },
+    {
+      "id": "partnership",
+      "label": "Partnership (Công ty hợp danh)",
+      "chart": "partnership"
+    },
+    {
+      "id": "company",
+      "label": "Limited liability company (Công ty TNHH)",
+      "chart": "company"
+    },
+    {
+      "id": "joint-stock",
+      "label": "Joint stock company (Công ty cổ phần)",
+      "chart": "company"
+    },
+    {
+      "id": "cooperative",
+      "label": "Cooperative (Hợp tác xã)",
+      "chart": "cooperative"
+    },
+    {
+      "id": "nonprofit",
+      "label": "Association, fund or NGO",
+      "chart": "nonprofit"
+    },
+    {
+      "id": "branch",
+      "label": "Branch or representative office of a foreign trader",
+      "chart": "branch"
+    }
+  ],
+  "payroll": {
+    "ratesFrom": "July 2026",
+    "note": "For a Vietnamese employee without dependants: each registered dependant frees another VND 6.2 million a month. The ceiling of social and health insurance is 20 times the reference level of VND 2.53 million; that of unemployment insurance is for region I. Trade union fees of members are not included.",
+    "leaveTypes": [
+      {
+        "name": "Annual leave",
+        "code": "AL",
+        "daysAYear": 12,
+        "isMonthly": true,
+        "about": "12 working days a year, and one more for every five years."
+      }
+    ],
+    "components": [
+      {
+        "id": "basic",
+        "name": "Basic salary",
+        "kind": "earning",
+        "calculation": "fixed",
+        "isBasic": true,
+        "expenseAccount": "Wages and salaries",
+        "about": "The fixed pay each employee has. The other rules follow it."
+      },
+      {
+        "id": "lunch",
+        "name": "Lunch allowance",
+        "kind": "earning",
+        "calculation": "fixed",
+        "expenseAccount": "Wages and salaries",
+        "about": "A fixed amount for each employee."
+      },
+      {
+        "id": "vn-si-employee",
+        "name": "Social insurance",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 8
+            },
+            {
+              "from": 50600000,
+              "percent": 0
+            }
+          ]
+        },
+        "payableAccount": "Social insurance payable",
+        "about": "8% of gross, up to VND 50,600,000 a month.",
+        "outsideTax": true
+      },
+      {
+        "id": "vn-si-employer",
+        "name": "Social insurance (employer)",
+        "kind": "employer_contribution",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 17.5
+            },
+            {
+              "from": 50600000,
+              "percent": 0
+            }
+          ]
+        },
+        "expenseAccount": "Pension/retirement contributions",
+        "payableAccount": "Social insurance payable",
+        "about": "17.5% of gross, up to VND 50,600,000 a month."
+      },
+      {
+        "id": "vn-hi-employee",
+        "name": "Health insurance",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 1.5
+            },
+            {
+              "from": 50600000,
+              "percent": 0
+            }
+          ]
+        },
+        "payableAccount": "Social insurance payable",
+        "about": "1.5% of gross, up to VND 50,600,000 a month.",
+        "outsideTax": true
+      },
+      {
+        "id": "vn-hi-employer",
+        "name": "Health insurance (employer)",
+        "kind": "employer_contribution",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 3
+            },
+            {
+              "from": 50600000,
+              "percent": 0
+            }
+          ]
+        },
+        "expenseAccount": "Employer payroll taxes",
+        "payableAccount": "Social insurance payable",
+        "about": "3% of gross, up to VND 50,600,000 a month."
+      },
+      {
+        "id": "vn-ui-employee",
+        "name": "Unemployment insurance",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 1
+            },
+            {
+              "from": 106200000,
+              "percent": 0
+            }
+          ]
+        },
+        "payableAccount": "Social insurance payable",
+        "about": "1% of gross, up to VND 106,200,000 a month.",
+        "outsideTax": true
+      },
+      {
+        "id": "vn-ui-employer",
+        "name": "Unemployment insurance (employer)",
+        "kind": "employer_contribution",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 1
+            },
+            {
+              "from": 106200000,
+              "percent": 0
+            }
+          ]
+        },
+        "expenseAccount": "Employer payroll taxes",
+        "payableAccount": "Social insurance payable",
+        "about": "1% of gross, up to VND 106,200,000 a month."
+      },
+      {
+        "id": "vn-union",
+        "name": "Trade union fund (employer)",
+        "kind": "employer_contribution",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 2
+            },
+            {
+              "from": 50600000,
+              "percent": 0
+            }
+          ]
+        },
+        "expenseAccount": "Employer payroll taxes",
+        "payableAccount": "Trade union fund payable",
+        "about": "2% of gross, up to VND 50,600,000 a month."
+      },
+      {
+        "id": "vn-tax",
+        "name": "Personal income tax (PIT)",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "taxable",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 0
+            },
+            {
+              "from": 15500000,
+              "percent": 5
+            },
+            {
+              "from": 25500000,
+              "percent": 10
+            },
+            {
+              "from": 45500000,
+              "percent": 20
+            },
+            {
+              "from": 75500000,
+              "percent": 30
+            },
+            {
+              "from": 115500000,
+              "percent": 35
+            }
+          ]
+        },
+        "payableAccount": "PIT payable",
+        "about": "5% to 35% above VND 15.5 million a month, after insurance."
+      }
+    ]
+  }
+}

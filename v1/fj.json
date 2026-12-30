@@ -1,0 +1,257 @@
+{
+  "schemaVersion": 1,
+  "id": "FJ",
+  "version": 1,
+  "lastReviewed": "2026-12-30",
+  "label": "Fiji",
+  "description": "VAT 12.5% standard, zero-rated and exempt.",
+  "settings": {
+    "currencyCode": "FJD",
+    "currencyName": "Fijian Dollar",
+    "numberLocale": "en-FJ",
+    "currencyStyle": "symbol",
+    "dateFormat": "dd/MM/yyyy",
+    "financialYearEnd": "12-31",
+    "taxIdLabel": "TIN",
+    "salesTaxName": "VAT",
+    "paperSize": "a4",
+    "weeklyOff": [
+      0,
+      6
+    ]
+  },
+  "labels": {
+    "phoneCode": "+679",
+    "registration": "Business registration No.",
+    "regions": [
+      "Ba",
+      "Bua",
+      "Cakaudrove",
+      "Kadavu",
+      "Lau",
+      "Lomaiviti",
+      "Macuata",
+      "Nadroga-Navosa",
+      "Naitasiri",
+      "Namosi",
+      "Ra",
+      "Rewa",
+      "Rotuma",
+      "Serua",
+      "Tailevu"
+    ]
+  },
+  "documents": {
+    "taxInvoiceTitle": "Tax Invoice",
+    "taxCreditNoteTitle": "Credit Note",
+    "itemCodeLabel": null,
+    "regionLabel": "Province",
+    "amountInWords": {
+      "one": "Dollar",
+      "many": "Dollars",
+      "hundredth": "Cent",
+      "hundredths": "Cents",
+      "grouping": "western"
+    }
+  },
+  "accountRenames": {
+    "1600": "Input VAT recoverable",
+    "2340": "Output VAT payable",
+    "6365": "Non-recoverable VAT expense"
+  },
+  "accounts": [
+    {
+      "code": "1545",
+      "name": "M-PAiSA, MyCash and other wallets",
+      "nature": "Assets",
+      "group": "Current assets",
+      "subGroup": "Cash and cash equivalents"
+    }
+  ],
+  "taxRates": [
+    {
+      "name": "VAT 12.5%",
+      "rate": 12.5,
+      "tag": "standard"
+    },
+    {
+      "name": "VAT Zero-rated",
+      "rate": 0,
+      "tag": "zero"
+    },
+    {
+      "name": "VAT Exempt",
+      "rate": 0,
+      "tag": "exempt"
+    }
+  ],
+  "legalForms": [
+    {
+      "id": "proprietorship",
+      "label": "Sole trader",
+      "chart": "proprietorship"
+    },
+    {
+      "id": "partnership",
+      "label": "Partnership",
+      "chart": "partnership"
+    },
+    {
+      "id": "company",
+      "label": "Private company (Pte Ltd)",
+      "chart": "company"
+    },
+    {
+      "id": "public-company",
+      "label": "Public company",
+      "chart": "company"
+    },
+    {
+      "id": "cooperative",
+      "label": "Co-operative",
+      "chart": "cooperative"
+    },
+    {
+      "id": "nonprofit",
+      "label": "Charitable trust or association",
+      "chart": "nonprofit"
+    },
+    {
+      "id": "trust",
+      "label": "Trust",
+      "chart": "trust",
+      "description": "Settled sum, distributions to beneficiaries and undistributed income.",
+      "accountRenames": {
+        "3100": "Settled sum"
+      }
+    },
+    {
+      "id": "branch",
+      "label": "Foreign company",
+      "chart": "branch"
+    }
+  ],
+  "payroll": {
+    "ratesFrom": "August 2026",
+    "note": "The employer pays 8% FNPF from August 2026 to July 2027: it goes back to 10% after that, so change it then.",
+    "leaveTypes": [
+      {
+        "name": "Annual leave",
+        "code": "AL",
+        "daysAYear": 10,
+        "isMonthly": true,
+        "about": "10 working days a year, after a year of work."
+      }
+    ],
+    "components": [
+      {
+        "id": "basic",
+        "name": "Basic salary",
+        "kind": "earning",
+        "calculation": "fixed",
+        "isBasic": true,
+        "expenseAccount": "Wages and salaries",
+        "about": "The fixed pay each employee has. The other rules follow it."
+      },
+      {
+        "id": "allowance",
+        "name": "Allowances",
+        "kind": "earning",
+        "calculation": "fixed",
+        "expenseAccount": "Wages and salaries",
+        "about": "A fixed amount for each employee."
+      },
+      {
+        "id": "fj-tax",
+        "name": "PAYE",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "year",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 0
+            },
+            {
+              "from": 30000,
+              "percent": 18
+            },
+            {
+              "from": 50000,
+              "percent": 20
+            },
+            {
+              "from": 270000,
+              "percent": 33
+            },
+            {
+              "from": 300000,
+              "percent": 34
+            },
+            {
+              "from": 350000,
+              "percent": 35
+            },
+            {
+              "from": 400000,
+              "percent": 36
+            },
+            {
+              "from": 450000,
+              "percent": 37
+            },
+            {
+              "from": 500000,
+              "percent": 38
+            },
+            {
+              "from": 1000000,
+              "percent": 39
+            }
+          ]
+        },
+        "payableAccount": "PAYE payable",
+        "about": "Nothing up to FJD 30,000 a year, 18% up to 50,000, 20% up to 270,000 and 33% to 39% above."
+      },
+      {
+        "id": "fj-fnpf-employee",
+        "name": "FNPF",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 8
+            }
+          ]
+        },
+        "payableAccount": "FNPF payable",
+        "about": "8% of gross."
+      },
+      {
+        "id": "fj-fnpf-employer",
+        "name": "FNPF (employer)",
+        "kind": "employer_contribution",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 8
+            }
+          ]
+        },
+        "expenseAccount": "Pension/retirement contributions",
+        "payableAccount": "FNPF payable",
+        "about": "8% of gross."
+      }
+    ]
+  }
+}

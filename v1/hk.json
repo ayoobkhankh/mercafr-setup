@@ -1,0 +1,210 @@
+{
+  "schemaVersion": 1,
+  "id": "HK",
+  "version": 1,
+  "lastReviewed": "2026-12-30",
+  "label": "Hong Kong",
+  "description": "No VAT or sales tax, so no taxes are added.",
+  "settings": {
+    "currencyCode": "HKD",
+    "currencyName": "Hong Kong Dollar",
+    "numberLocale": "en-HK",
+    "currencyStyle": "symbol",
+    "dateFormat": "dd/MM/yyyy",
+    "financialYearEnd": "03-31",
+    "taxIdLabel": "BR No.",
+    "salesTaxName": null,
+    "paperSize": "a4",
+    "weeklyOff": [
+      0,
+      6
+    ]
+  },
+  "labels": {
+    "phoneCode": "+852",
+    "registration": "Company No. (CR)",
+    "bankCode": "Bank and branch code",
+    "regions": [
+      "Central and Western",
+      "Eastern",
+      "Islands",
+      "Kowloon City",
+      "Kwai Tsing",
+      "Kwun Tong",
+      "North",
+      "Sai Kung",
+      "Sha Tin",
+      "Sham Shui Po",
+      "Southern",
+      "Tai Po",
+      "Tsuen Wan",
+      "Tuen Mun",
+      "Wan Chai",
+      "Wong Tai Sin",
+      "Yau Tsim Mong",
+      "Yuen Long"
+    ]
+  },
+  "documents": {
+    "taxInvoiceTitle": "Invoice",
+    "taxCreditNoteTitle": "Credit Note",
+    "itemCodeLabel": null,
+    "regionLabel": "District",
+    "amountInWords": {
+      "one": "Dollar",
+      "many": "Dollars",
+      "hundredth": "Cent",
+      "hundredths": "Cents",
+      "grouping": "western"
+    }
+  },
+  "accountRenames": {
+    "2350": "Profits tax payable",
+    "6900": "Profits tax expense"
+  },
+  "accounts": [
+    {
+      "code": "1545",
+      "name": "AlipayHK, PayMe and Octopus",
+      "nature": "Assets",
+      "group": "Current assets",
+      "subGroup": "Cash and cash equivalents"
+    },
+    {
+      "code": "2135",
+      "name": "Long service payment provision",
+      "nature": "Liabilities",
+      "group": "Non-current liabilities",
+      "subGroup": "Provisions"
+    },
+    {
+      "code": "6125",
+      "name": "Long service payment expense",
+      "nature": "Expenses",
+      "group": "Operating expenses",
+      "subGroup": "Salaries and employee benefits"
+    }
+  ],
+  "taxRates": [],
+  "legalForms": [
+    {
+      "id": "proprietorship",
+      "label": "Sole proprietorship",
+      "chart": "proprietorship"
+    },
+    {
+      "id": "partnership",
+      "label": "Partnership",
+      "chart": "partnership"
+    },
+    {
+      "id": "lp",
+      "label": "Limited partnership",
+      "chart": "partnership"
+    },
+    {
+      "id": "company",
+      "label": "Private company limited by shares (Ltd)",
+      "chart": "company"
+    },
+    {
+      "id": "public-company",
+      "label": "Public company",
+      "chart": "company"
+    },
+    {
+      "id": "cooperative",
+      "label": "Co-operative society",
+      "chart": "cooperative"
+    },
+    {
+      "id": "nonprofit",
+      "label": "Company limited by guarantee, society or charity",
+      "chart": "nonprofit"
+    },
+    {
+      "id": "trust",
+      "label": "Trust",
+      "chart": "trust",
+      "description": "Settled sum, distributions to beneficiaries and undistributed income.",
+      "accountRenames": {
+        "3100": "Settled sum"
+      }
+    },
+    {
+      "id": "branch",
+      "label": "Registered non-Hong Kong company",
+      "chart": "branch"
+    }
+  ],
+  "payroll": {
+    "ratesFrom": "January 2026",
+    "note": "An employer does not take salaries tax off the pay: each person pays it to the Inland Revenue Department. The first 30 days of a new employee are free of the employee part. The employer reports pay with form IR56B.",
+    "leaveTypes": [
+      {
+        "name": "Annual leave",
+        "code": "AL",
+        "daysAYear": 7,
+        "isMonthly": false,
+        "about": "7 days in the first two years, then one more a year up to 14."
+      }
+    ],
+    "components": [
+      {
+        "id": "basic",
+        "name": "Basic salary",
+        "kind": "earning",
+        "calculation": "fixed",
+        "isBasic": true,
+        "expenseAccount": "Wages and salaries",
+        "about": "The fixed pay each employee has. The other rules follow it."
+      },
+      {
+        "id": "hk-mpf-employee",
+        "name": "MPF",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 5
+            },
+            {
+              "from": 30000,
+              "percent": 0
+            }
+          ],
+          "payOver": 7099.99
+        },
+        "payableAccount": "MPF payable",
+        "about": "5% up to HKD 30,000 a month; nothing for those who earn less than HKD 7,100."
+      },
+      {
+        "id": "hk-mpf-employer",
+        "name": "MPF (employer)",
+        "kind": "employer_contribution",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 5
+            },
+            {
+              "from": 30000,
+              "percent": 0
+            }
+          ]
+        },
+        "expenseAccount": "Pension/retirement contributions",
+        "payableAccount": "MPF payable",
+        "about": "5% of gross, up to HKD 30,000 a month."
+      }
+    ]
+  }
+}

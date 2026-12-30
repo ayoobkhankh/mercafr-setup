@@ -1,0 +1,268 @@
+{
+  "schemaVersion": 1,
+  "id": "NI",
+  "version": 1,
+  "lastReviewed": "2026-12-30",
+  "label": "Nicaragua",
+  "description": "VAT (IVA) 15% standard, 0% on exports and exempt. Withholding tax and the town tax are not included.",
+  "settings": {
+    "currencyCode": "NIO",
+    "currencyName": "Nicaraguan Córdoba",
+    "numberLocale": "es-NI",
+    "currencyStyle": "symbol",
+    "dateFormat": "dd/MM/yyyy",
+    "financialYearEnd": "12-31",
+    "taxIdLabel": "RUC",
+    "salesTaxName": "IVA",
+    "paperSize": "letter",
+    "weeklyOff": [
+      0,
+      6
+    ]
+  },
+  "labels": {
+    "phoneCode": "+505",
+    "registration": "Registro mercantil",
+    "accountNumber": "IBAN / account No.",
+    "regions": [
+      "Boaco",
+      "Carazo",
+      "Chinandega",
+      "Chontales",
+      "Costa Caribe Norte",
+      "Costa Caribe Sur",
+      "Estelí",
+      "Granada",
+      "Jinotega",
+      "León",
+      "Madriz",
+      "Managua",
+      "Masaya",
+      "Matagalpa",
+      "Nueva Segovia",
+      "Río San Juan",
+      "Rivas"
+    ]
+  },
+  "documents": {
+    "taxInvoiceTitle": "Invoice",
+    "taxCreditNoteTitle": "Credit Note",
+    "itemCodeLabel": null,
+    "regionLabel": "Department",
+    "amountInWords": {
+      "one": "Córdoba",
+      "many": "Córdobas",
+      "hundredth": "Centavo",
+      "hundredths": "Centavos",
+      "grouping": "western"
+    }
+  },
+  "accountRenames": {
+    "1600": "Input IVA recoverable",
+    "2340": "Output IVA payable",
+    "6365": "Non-recoverable IVA expense"
+  },
+  "accounts": [
+    {
+      "code": "3151",
+      "name": "Legal reserve (Reserva legal)",
+      "nature": "Equity",
+      "group": "Equity",
+      "subGroup": "Reserves",
+      "onlyFor": [
+        "company"
+      ]
+    },
+    {
+      "code": "2135",
+      "name": "Bonus and severance provision (Aguinaldo, indemnización)",
+      "nature": "Liabilities",
+      "group": "Non-current liabilities",
+      "subGroup": "Provisions"
+    },
+    {
+      "code": "6125",
+      "name": "Bonus and severance expense (Aguinaldo, indemnización)",
+      "nature": "Expenses",
+      "group": "Operating expenses",
+      "subGroup": "Salaries and employee benefits"
+    }
+  ],
+  "taxRates": [
+    {
+      "name": "IVA 15%",
+      "rate": 15,
+      "tag": "standard"
+    },
+    {
+      "name": "IVA 0%",
+      "rate": 0,
+      "tag": "zero"
+    },
+    {
+      "name": "IVA Exempt",
+      "rate": 0,
+      "tag": "exempt"
+    }
+  ],
+  "legalForms": [
+    {
+      "id": "proprietorship",
+      "label": "Sole trader (Comerciante individual)",
+      "chart": "proprietorship"
+    },
+    {
+      "id": "partnership",
+      "label": "General partnership (Sociedad en nombre colectivo)",
+      "chart": "partnership"
+    },
+    {
+      "id": "company",
+      "label": "Limited liability company (S.R.L.)",
+      "chart": "company"
+    },
+    {
+      "id": "sa",
+      "label": "Corporation (S.A.)",
+      "chart": "company"
+    },
+    {
+      "id": "cooperative",
+      "label": "Cooperative (Cooperativa)",
+      "chart": "cooperative"
+    },
+    {
+      "id": "nonprofit",
+      "label": "Association or foundation (Asociación / Fundación)",
+      "chart": "nonprofit"
+    },
+    {
+      "id": "branch",
+      "label": "Branch of a foreign company (Sucursal)",
+      "chart": "branch"
+    }
+  ],
+  "payroll": {
+    "ratesFrom": "January 2026",
+    "note": "The employer rate is for up to 50 employees: with more it is 22.5%. The 13th month and severance are earned with each month: set them aside with a journal entry or rules of your own.",
+    "leaveTypes": [
+      {
+        "name": "Annual leave",
+        "code": "AL",
+        "daysAYear": 30,
+        "isMonthly": true,
+        "about": "15 days for every six months of work."
+      }
+    ],
+    "components": [
+      {
+        "id": "basic",
+        "name": "Basic salary",
+        "kind": "earning",
+        "calculation": "fixed",
+        "isBasic": true,
+        "expenseAccount": "Wages and salaries",
+        "about": "The fixed pay each employee has. The other rules follow it."
+      },
+      {
+        "id": "allowance",
+        "name": "Allowances",
+        "kind": "earning",
+        "calculation": "fixed",
+        "expenseAccount": "Wages and salaries",
+        "about": "A fixed amount for each employee."
+      },
+      {
+        "id": "ni-inss-employee",
+        "name": "INSS",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 7
+            }
+          ]
+        },
+        "payableAccount": "INSS payable",
+        "about": "7% of gross.",
+        "outsideTax": true
+      },
+      {
+        "id": "ni-ir",
+        "name": "Income tax (IR)",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "taxable",
+          "per": "year",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 0
+            },
+            {
+              "from": 100000,
+              "percent": 15
+            },
+            {
+              "from": 200000,
+              "percent": 20
+            },
+            {
+              "from": 350000,
+              "percent": 25
+            },
+            {
+              "from": 500000,
+              "percent": 30
+            }
+          ]
+        },
+        "payableAccount": "Wage tax payable",
+        "about": "Nothing up to NIO 100,000 a year after INSS, then 15% to 30%."
+      },
+      {
+        "id": "ni-inss-employer",
+        "name": "INSS (employer)",
+        "kind": "employer_contribution",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 21.5
+            }
+          ]
+        },
+        "expenseAccount": "Pension/retirement contributions",
+        "payableAccount": "INSS payable",
+        "about": "21.5% of gross."
+      },
+      {
+        "id": "ni-inatec",
+        "name": "Training institute (INATEC) (employer)",
+        "kind": "employer_contribution",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 2
+            }
+          ]
+        },
+        "expenseAccount": "Employer payroll taxes",
+        "payableAccount": "INATEC payable",
+        "about": "2% of gross."
+      }
+    ]
+  }
+}

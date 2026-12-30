@@ -1,17 +1,42 @@
 {
   "schemaVersion": 1,
   "id": "ZA",
-  "version": 2,
-  "lastReviewed": "2026-12-29",
+  "version": 3,
+  "lastReviewed": "2026-12-30",
   "label": "South Africa",
-  "description": "VAT 15% standard, zero-rated and exempt. January to December financial year: change it in Settings if yours ends in another month.",
+  "description": "VAT 15% standard, zero-rated and exempt.",
   "settings": {
     "currencyCode": "ZAR",
     "currencyName": "South African Rand",
-    "numberLocale": "en-US",
+    "numberLocale": "en-ZA",
+    "currencyStyle": "symbol",
     "dateFormat": "yyyy/MM/dd",
-    "financialYearEnd": "12-31",
-    "taxIdLabel": "VAT No."
+    "financialYearEnd": "02-29",
+    "taxIdLabel": "VAT No.",
+    "salesTaxName": "VAT",
+    "paperSize": "a4",
+    "weeklyOff": [
+      0,
+      6
+    ]
+  },
+  "labels": {
+    "phoneCode": "+27",
+    "registration": "Registration No.",
+    "bankCode": "Branch code",
+    "incomeTax": "Income tax No.",
+    "postcode": "Postal code",
+    "regions": [
+      "Eastern Cape",
+      "Free State",
+      "Gauteng",
+      "KwaZulu-Natal",
+      "Limpopo",
+      "Mpumalanga",
+      "Northern Cape",
+      "North West",
+      "Western Cape"
+    ]
   },
   "documents": {
     "taxInvoiceTitle": "Tax Invoice",
@@ -49,7 +74,7 @@
       "tag": "exempt"
     }
   ],
-  "businessTypes": [
+  "legalForms": [
     {
       "id": "proprietorship",
       "label": "Sole proprietorship",
@@ -63,12 +88,10 @@
     {
       "id": "trust",
       "label": "Trust",
-      "chart": "proprietorship",
+      "chart": "trust",
       "description": "Settled sum, distributions to beneficiaries and undistributed income.",
       "accountRenames": {
-        "3100": "Settled sum",
-        "3120": "Distributions to beneficiaries",
-        "3130": "Undistributed income / prior years"
+        "3100": "Settled sum"
       }
     },
     {
@@ -91,6 +114,26 @@
       "id": "public-company",
       "label": "Public company (Ltd)",
       "chart": "company"
+    },
+    {
+      "id": "personal-liability",
+      "label": "Personal liability company (Inc.)",
+      "chart": "company"
+    },
+    {
+      "id": "cooperative",
+      "label": "Co-operative",
+      "chart": "cooperative"
+    },
+    {
+      "id": "nonprofit",
+      "label": "Non-profit company (NPC) or voluntary association",
+      "chart": "nonprofit"
+    },
+    {
+      "id": "branch",
+      "label": "External company (branch)",
+      "chart": "branch"
     }
   ],
   "payroll": {

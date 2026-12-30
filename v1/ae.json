@@ -1,17 +1,39 @@
 {
   "schemaVersion": 1,
   "id": "AE",
-  "version": 2,
-  "lastReviewed": "2026-12-29",
+  "version": 3,
+  "lastReviewed": "2026-12-30",
   "label": "United Arab Emirates",
-  "description": "VAT 5% standard, zero-rated and exempt; corporate tax payable. January to December financial year.",
+  "description": "VAT 5% standard, zero-rated and exempt; corporate tax payable.",
   "settings": {
     "currencyCode": "AED",
     "currencyName": "UAE Dirham",
     "numberLocale": "en-AE",
+    "currencyStyle": "code",
     "dateFormat": "dd/MM/yyyy",
     "financialYearEnd": "12-31",
-    "taxIdLabel": "TRN"
+    "taxIdLabel": "TRN",
+    "salesTaxName": "VAT",
+    "paperSize": "a4",
+    "weeklyOff": [
+      0,
+      6
+    ]
+  },
+  "labels": {
+    "phoneCode": "+971",
+    "registration": "Trade licence No.",
+    "accountNumber": "IBAN",
+    "incomeTax": "Corporate tax TRN",
+    "regions": [
+      "Abu Dhabi",
+      "Ajman",
+      "Dubai",
+      "Fujairah",
+      "Ras Al Khaimah",
+      "Sharjah",
+      "Umm Al Quwain"
+    ]
   },
   "documents": {
     "taxInvoiceTitle": "Tax Invoice",
@@ -47,6 +69,16 @@
       "nature": "Expenses",
       "group": "Operating expenses",
       "subGroup": "Salaries and employee benefits"
+    },
+    {
+      "code": "3151",
+      "name": "Statutory reserve",
+      "nature": "Equity",
+      "group": "Equity",
+      "subGroup": "Reserves",
+      "onlyFor": [
+        "company"
+      ]
     }
   ],
   "taxRates": [
@@ -66,7 +98,7 @@
       "tag": "exempt"
     }
   ],
-  "businessTypes": [
+  "legalForms": [
     {
       "id": "proprietorship",
       "label": "Sole establishment",
@@ -86,6 +118,26 @@
       "id": "free-zone",
       "label": "Free zone company (FZE / FZCO / FZ-LLC)",
       "chart": "company"
+    },
+    {
+      "id": "sole-llc",
+      "label": "One-person company (LLC SOC)",
+      "chart": "company"
+    },
+    {
+      "id": "joint-stock",
+      "label": "Joint stock company (PJSC / PrJSC)",
+      "chart": "company"
+    },
+    {
+      "id": "nonprofit",
+      "label": "Non-profit or association",
+      "chart": "nonprofit"
+    },
+    {
+      "id": "branch",
+      "label": "Branch of a foreign company",
+      "chart": "branch"
     }
   ],
   "payroll": {

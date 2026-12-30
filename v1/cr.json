@@ -1,0 +1,274 @@
+{
+  "schemaVersion": 1,
+  "id": "CR",
+  "version": 1,
+  "lastReviewed": "2026-12-30",
+  "label": "Costa Rica",
+  "description": "VAT (IVA) 13% standard, 4% on private health and flights, 2% on medicines and insurance, 1% on basic food, 0% and exempt. Hacienda e-invoicing is not included yet.",
+  "settings": {
+    "currencyCode": "CRC",
+    "currencyName": "Costa Rican Colón",
+    "numberLocale": "es-CR",
+    "currencyStyle": "symbol",
+    "dateFormat": "dd/MM/yyyy",
+    "financialYearEnd": "12-31",
+    "taxIdLabel": "Cédula jurídica",
+    "salesTaxName": "IVA",
+    "paperSize": "letter",
+    "weeklyOff": [
+      0,
+      6
+    ]
+  },
+  "labels": {
+    "phoneCode": "+506",
+    "registration": "Registro mercantil",
+    "accountNumber": "IBAN",
+    "regions": [
+      "Alajuela",
+      "Cartago",
+      "Guanacaste",
+      "Heredia",
+      "Limón",
+      "Puntarenas",
+      "San José"
+    ]
+  },
+  "documents": {
+    "taxInvoiceTitle": "Invoice",
+    "taxCreditNoteTitle": "Credit Note",
+    "itemCodeLabel": null,
+    "regionLabel": "Province",
+    "amountInWords": {
+      "one": "Colón",
+      "many": "Colones",
+      "hundredth": "Céntimo",
+      "hundredths": "Céntimos",
+      "grouping": "western"
+    }
+  },
+  "accountRenames": {
+    "1600": "Input IVA recoverable",
+    "2340": "Output IVA payable",
+    "6365": "Non-recoverable IVA expense"
+  },
+  "accounts": [
+    {
+      "code": "3151",
+      "name": "Legal reserve (Reserva legal)",
+      "nature": "Equity",
+      "group": "Equity",
+      "subGroup": "Reserves",
+      "onlyFor": [
+        "company"
+      ]
+    },
+    {
+      "code": "1545",
+      "name": "SINPE Móvil",
+      "nature": "Assets",
+      "group": "Current assets",
+      "subGroup": "Cash and cash equivalents"
+    },
+    {
+      "code": "2135",
+      "name": "Bonus and severance provision (Aguinaldo, cesantía)",
+      "nature": "Liabilities",
+      "group": "Non-current liabilities",
+      "subGroup": "Provisions"
+    },
+    {
+      "code": "6125",
+      "name": "Bonus and severance expense (Aguinaldo, cesantía)",
+      "nature": "Expenses",
+      "group": "Operating expenses",
+      "subGroup": "Salaries and employee benefits"
+    }
+  ],
+  "taxRates": [
+    {
+      "name": "IVA 13%",
+      "rate": 13,
+      "tag": "standard"
+    },
+    {
+      "name": "IVA 4%",
+      "rate": 4,
+      "tag": "reduced"
+    },
+    {
+      "name": "IVA 2%",
+      "rate": 2,
+      "tag": "reduced"
+    },
+    {
+      "name": "IVA 1%",
+      "rate": 1,
+      "tag": "reduced"
+    },
+    {
+      "name": "IVA 0%",
+      "rate": 0,
+      "tag": "zero"
+    },
+    {
+      "name": "IVA Exempt",
+      "rate": 0,
+      "tag": "exempt"
+    }
+  ],
+  "legalForms": [
+    {
+      "id": "proprietorship",
+      "label": "Individual with a business (Persona física)",
+      "chart": "proprietorship"
+    },
+    {
+      "id": "partnership",
+      "label": "General partnership (Sociedad en nombre colectivo)",
+      "chart": "partnership"
+    },
+    {
+      "id": "eirl",
+      "label": "Individual limited enterprise (E.I.R.L.)",
+      "chart": "proprietorship"
+    },
+    {
+      "id": "company",
+      "label": "Limited liability company (S.R.L.)",
+      "chart": "company"
+    },
+    {
+      "id": "sa",
+      "label": "Corporation (S.A.)",
+      "chart": "company"
+    },
+    {
+      "id": "cooperative",
+      "label": "Cooperative (Cooperativa)",
+      "chart": "cooperative"
+    },
+    {
+      "id": "nonprofit",
+      "label": "Association or foundation (Asociación / Fundación)",
+      "chart": "nonprofit"
+    },
+    {
+      "id": "branch",
+      "label": "Branch of a foreign company (Sucursal)",
+      "chart": "branch"
+    }
+  ],
+  "payroll": {
+    "ratesFrom": "January 2027",
+    "note": "The tax credits for children and a spouse are not included, so lower the tax in the run. The insurance for work risks (INS) goes by the trade. The Christmas bonus, holidays and severance are earned with each month: set them aside with a journal entry or rules of your own.",
+    "leaveTypes": [
+      {
+        "name": "Annual leave",
+        "code": "AL",
+        "daysAYear": 14,
+        "isMonthly": true,
+        "about": "Two weeks for every 50 weeks of work."
+      }
+    ],
+    "components": [
+      {
+        "id": "basic",
+        "name": "Basic salary",
+        "kind": "earning",
+        "calculation": "fixed",
+        "isBasic": true,
+        "expenseAccount": "Wages and salaries",
+        "about": "The fixed pay each employee has. The other rules follow it."
+      },
+      {
+        "id": "allowance",
+        "name": "Allowances",
+        "kind": "earning",
+        "calculation": "fixed",
+        "expenseAccount": "Wages and salaries",
+        "about": "A fixed amount for each employee."
+      },
+      {
+        "id": "cr-ccss-employee",
+        "name": "Social security (CCSS)",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 10.83
+            }
+          ]
+        },
+        "payableAccount": "CCSS payable",
+        "about": "10.83% of gross (sickness 5.5%, pension 4.33%, Banco Popular 1%)."
+      },
+      {
+        "id": "cr-tax",
+        "name": "Income tax on salaries",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 0
+            },
+            {
+              "from": 923000,
+              "percent": 10
+            },
+            {
+              "from": 1354000,
+              "percent": 15
+            },
+            {
+              "from": 2377000,
+              "percent": 20
+            },
+            {
+              "from": 4753000,
+              "percent": 25
+            }
+          ]
+        },
+        "payableAccount": "Wage tax payable",
+        "about": "Nothing up to CRC 923,000 a month, then 10% to 25%."
+      },
+      {
+        "id": "cr-ccss-employer",
+        "name": "Social security (CCSS) (employer)",
+        "kind": "employer_contribution",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 26.83
+            }
+          ]
+        },
+        "expenseAccount": "Pension/retirement contributions",
+        "payableAccount": "CCSS payable",
+        "about": "26.83% of gross."
+      },
+      {
+        "id": "cr-ins",
+        "name": "Work risk insurance (INS) (employer)",
+        "kind": "employer_contribution",
+        "calculation": "variable",
+        "expenseAccount": "Employer payroll taxes",
+        "payableAccount": "Work risk insurance payable",
+        "about": "Typed into each run."
+      }
+    ]
+  }
+}

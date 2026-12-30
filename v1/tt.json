@@ -1,0 +1,258 @@
+{
+  "schemaVersion": 1,
+  "id": "TT",
+  "version": 1,
+  "lastReviewed": "2026-12-30",
+  "label": "Trinidad and Tobago",
+  "description": "VAT 12.5% standard, zero-rated and exempt.",
+  "settings": {
+    "currencyCode": "TTD",
+    "currencyName": "Trinidad and Tobago Dollar",
+    "numberLocale": "en-TT",
+    "currencyStyle": "code",
+    "dateFormat": "dd/MM/yyyy",
+    "financialYearEnd": "12-31",
+    "taxIdLabel": "VAT Reg. No.",
+    "salesTaxName": "VAT",
+    "paperSize": "letter",
+    "weeklyOff": [
+      0,
+      6
+    ]
+  },
+  "labels": {
+    "phoneCode": "+1",
+    "registration": "Company No.",
+    "incomeTax": "BIR No.",
+    "regions": [
+      "Arima",
+      "Chaguanas",
+      "Couva-Tabaquite-Talparo",
+      "Diego Martin",
+      "Mayaro-Rio Claro",
+      "Penal-Debe",
+      "Point Fortin",
+      "Port of Spain",
+      "Princes Town",
+      "San Fernando",
+      "San Juan-Laventille",
+      "Sangre Grande",
+      "Siparia",
+      "Tobago",
+      "Tunapuna-Piarco"
+    ]
+  },
+  "documents": {
+    "taxInvoiceTitle": "Tax Invoice",
+    "taxCreditNoteTitle": "Credit Note",
+    "itemCodeLabel": null,
+    "regionLabel": "Region",
+    "amountInWords": {
+      "one": "Dollar",
+      "many": "Dollars",
+      "hundredth": "Cent",
+      "hundredths": "Cents",
+      "grouping": "western"
+    }
+  },
+  "accountRenames": {
+    "1600": "Input VAT recoverable",
+    "2340": "Output VAT payable",
+    "6365": "Non-recoverable VAT expense"
+  },
+  "accounts": [],
+  "taxRates": [
+    {
+      "name": "VAT 12.5%",
+      "rate": 12.5,
+      "tag": "standard"
+    },
+    {
+      "name": "VAT Zero-rated",
+      "rate": 0,
+      "tag": "zero"
+    },
+    {
+      "name": "VAT Exempt",
+      "rate": 0,
+      "tag": "exempt"
+    }
+  ],
+  "legalForms": [
+    {
+      "id": "proprietorship",
+      "label": "Sole trader",
+      "chart": "proprietorship"
+    },
+    {
+      "id": "partnership",
+      "label": "Partnership",
+      "chart": "partnership"
+    },
+    {
+      "id": "company",
+      "label": "Limited liability company (Ltd)",
+      "chart": "company"
+    },
+    {
+      "id": "plc",
+      "label": "Public company",
+      "chart": "company"
+    },
+    {
+      "id": "cooperative",
+      "label": "Co-operative society or credit union",
+      "chart": "cooperative"
+    },
+    {
+      "id": "nonprofit",
+      "label": "Non-profit organisation",
+      "chart": "nonprofit"
+    },
+    {
+      "id": "trust",
+      "label": "Trust",
+      "chart": "trust",
+      "description": "Settled sum, distributions to beneficiaries and undistributed income.",
+      "accountRenames": {
+        "3100": "Settled sum"
+      }
+    },
+    {
+      "id": "branch",
+      "label": "External company",
+      "chart": "branch"
+    }
+  ],
+  "payroll": {
+    "ratesFrom": "January 2027",
+    "note": "National insurance goes by a table of pay classes. Here it is 6.4% and 12.8% of the pay, so change it in the run to the amount of the table. The tax takes off 70% of it. The green fund and business levy are not payroll taxes.",
+    "leaveTypes": [
+      {
+        "name": "Annual leave",
+        "code": "AL",
+        "daysAYear": 14,
+        "isMonthly": true,
+        "about": "14 days a year in many agreements."
+      }
+    ],
+    "components": [
+      {
+        "id": "basic",
+        "name": "Basic salary",
+        "kind": "earning",
+        "calculation": "fixed",
+        "isBasic": true,
+        "expenseAccount": "Wages and salaries",
+        "about": "The fixed pay each employee has. The other rules follow it."
+      },
+      {
+        "id": "allowance",
+        "name": "Allowances",
+        "kind": "earning",
+        "calculation": "fixed",
+        "expenseAccount": "Wages and salaries",
+        "about": "A fixed amount for each employee."
+      },
+      {
+        "id": "tt-nis-employee",
+        "name": "National insurance (NIS)",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 6.4
+            },
+            {
+              "from": 13600,
+              "percent": 0
+            }
+          ]
+        },
+        "payableAccount": "NIS payable",
+        "about": "About 6.4% of gross by the table of classes, at most TTD 200.80 a week."
+      },
+      {
+        "id": "tt-health",
+        "name": "Health surcharge",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 0,
+              "amount": 20.8
+            },
+            {
+              "from": 469.99,
+              "percent": 0,
+              "amount": 35.75
+            }
+          ]
+        },
+        "payableAccount": "Health surcharge payable",
+        "about": "TTD 8.25 a week, and TTD 4.80 for pay below TTD 470 a month."
+      },
+      {
+        "id": "tt-paye",
+        "name": "PAYE",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "year",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 0
+            },
+            {
+              "from": 94221.11,
+              "percent": 23.88
+            },
+            {
+              "from": 163200,
+              "percent": 25
+            },
+            {
+              "from": 1097311.36,
+              "percent": 30
+            }
+          ]
+        },
+        "payableAccount": "PAYE payable",
+        "about": "Nothing on the first TTD 90,000 a year, 25% up to 1 million and 30% above."
+      },
+      {
+        "id": "tt-nis-employer",
+        "name": "National insurance (NIS) (employer)",
+        "kind": "employer_contribution",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 12.8
+            },
+            {
+              "from": 13600,
+              "percent": 0
+            }
+          ]
+        },
+        "expenseAccount": "Pension/retirement contributions",
+        "payableAccount": "NIS payable",
+        "about": "Twice the employee's share, at most TTD 401.60 a week."
+      }
+    ]
+  }
+}

@@ -1,0 +1,2050 @@
+{
+  "schemaVersion": 1,
+  "industries": [
+    {
+      "id": "shop",
+      "label": "Shop or supermarket",
+      "hint": "Tills, gift vouchers and till differences.",
+      "sells": [
+        "goods"
+      ],
+      "accounts": [
+        {
+          "code": "1501",
+          "name": "Tills and floats",
+          "nature": "Assets",
+          "group": "Current assets",
+          "subGroup": "Cash on hand"
+        },
+        {
+          "code": "1541",
+          "name": "Card machine clearing",
+          "nature": "Assets",
+          "group": "Current assets",
+          "subGroup": "Cash and cash equivalents"
+        },
+        {
+          "code": "2381",
+          "name": "Gift vouchers and store credit",
+          "nature": "Liabilities",
+          "group": "Current liabilities",
+          "subGroup": "Deferred income"
+        },
+        {
+          "code": "5192",
+          "name": "Till differences",
+          "nature": "Expenses",
+          "group": "Cost of sales",
+          "subGroup": "Cost of sales"
+        },
+        {
+          "code": "6281",
+          "name": "Shop supplies and carrier bags",
+          "nature": "Expenses",
+          "group": "Operating expenses",
+          "subGroup": "Rent and facility costs"
+        }
+      ]
+    },
+    {
+      "id": "wholesale",
+      "label": "Wholesale and distribution",
+      "hint": "Trade discounts, supplier rebates and warehouse costs.",
+      "sells": [
+        "goods"
+      ],
+      "accounts": [
+        {
+          "code": "4141",
+          "name": "Trade discounts and rebates given",
+          "nature": "Income",
+          "group": "Revenue",
+          "subGroup": "Revenue"
+        },
+        {
+          "code": "5121",
+          "name": "Supplier rebates received",
+          "nature": "Expenses",
+          "group": "Cost of sales",
+          "subGroup": "Cost of sales"
+        },
+        {
+          "code": "6241",
+          "name": "Warehouse rent and storage",
+          "nature": "Expenses",
+          "group": "Operating expenses",
+          "subGroup": "Rent and facility costs"
+        },
+        {
+          "code": "6242",
+          "name": "Warehouse handling and labour",
+          "nature": "Expenses",
+          "group": "Operating expenses",
+          "subGroup": "Rent and facility costs"
+        }
+      ]
+    },
+    {
+      "id": "online",
+      "label": "Online store",
+      "hint": "Marketplaces, couriers and returns.",
+      "sells": [
+        "goods"
+      ],
+      "accounts": [
+        {
+          "code": "1541",
+          "name": "Marketplace clearing (Amazon, eBay etc.)",
+          "nature": "Assets",
+          "group": "Current assets",
+          "subGroup": "Cash and cash equivalents"
+        },
+        {
+          "code": "1571",
+          "name": "Cash on delivery due from couriers",
+          "nature": "Assets",
+          "group": "Current assets",
+          "subGroup": "Other receivables"
+        },
+        {
+          "code": "6681",
+          "name": "Marketplace fees",
+          "nature": "Expenses",
+          "group": "Operating expenses",
+          "subGroup": "Sales and marketing expenses"
+        },
+        {
+          "code": "6682",
+          "name": "Shipping to customers",
+          "nature": "Expenses",
+          "group": "Operating expenses",
+          "subGroup": "Sales and marketing expenses"
+        },
+        {
+          "code": "6683",
+          "name": "Returns handling",
+          "nature": "Expenses",
+          "group": "Operating expenses",
+          "subGroup": "Sales and marketing expenses"
+        }
+      ]
+    },
+    {
+      "id": "import-export",
+      "label": "Import and export",
+      "hint": "Export sales, clearing, port charges and trade finance.",
+      "sells": [
+        "goods"
+      ],
+      "accounts": [
+        {
+          "code": "4111",
+          "name": "Export sales",
+          "nature": "Income",
+          "group": "Revenue",
+          "subGroup": "Revenue"
+        },
+        {
+          "code": "1571",
+          "name": "Export incentives receivable",
+          "nature": "Assets",
+          "group": "Current assets",
+          "subGroup": "Other receivables"
+        },
+        {
+          "code": "1591",
+          "name": "Import duty and clearing advances",
+          "nature": "Assets",
+          "group": "Current assets",
+          "subGroup": "Prepayments and other current assets"
+        },
+        {
+          "code": "2361",
+          "name": "Trust receipts and import loans",
+          "nature": "Liabilities",
+          "group": "Current liabilities",
+          "subGroup": "Borrowings"
+        },
+        {
+          "code": "4201",
+          "name": "Export incentives and duty refunds",
+          "nature": "Income",
+          "group": "Other income",
+          "subGroup": "Other income"
+        },
+        {
+          "code": "5141",
+          "name": "Clearing and forwarding",
+          "nature": "Expenses",
+          "group": "Cost of sales",
+          "subGroup": "Cost of sales"
+        },
+        {
+          "code": "5142",
+          "name": "Marine and transit insurance",
+          "nature": "Expenses",
+          "group": "Cost of sales",
+          "subGroup": "Cost of sales"
+        },
+        {
+          "code": "5143",
+          "name": "Port and demurrage charges",
+          "nature": "Expenses",
+          "group": "Cost of sales",
+          "subGroup": "Cost of sales"
+        },
+        {
+          "code": "6811",
+          "name": "Letter of credit and guarantee charges",
+          "nature": "Expenses",
+          "group": "Finance",
+          "subGroup": "Finance costs"
+        }
+      ]
+    },
+    {
+      "id": "restaurant",
+      "label": "Restaurant, café or bakery",
+      "hint": "Food and drinks, delivery apps, tips and kitchen costs.",
+      "sells": [
+        "goods"
+      ],
+      "accountRenames": {
+        "4100": "Food sales",
+        "5105": "Cost of food",
+        "1610": "Inventory - Food and beverages"
+      },
+      "accounts": [
+        {
+          "code": "1501",
+          "name": "Tills and floats",
+          "nature": "Assets",
+          "group": "Current assets",
+          "subGroup": "Cash on hand"
+        },
+        {
+          "code": "2336",
+          "name": "Tips payable to staff",
+          "nature": "Liabilities",
+          "group": "Current liabilities",
+          "subGroup": "Employee benefits"
+        },
+        {
+          "code": "4101",
+          "name": "Beverage sales",
+          "nature": "Income",
+          "group": "Revenue",
+          "subGroup": "Revenue"
+        },
+        {
+          "code": "4102",
+          "name": "Delivery app sales",
+          "nature": "Income",
+          "group": "Revenue",
+          "subGroup": "Revenue"
+        },
+        {
+          "code": "4103",
+          "name": "Catering and events",
+          "nature": "Income",
+          "group": "Revenue",
+          "subGroup": "Revenue"
+        },
+        {
+          "code": "4121",
+          "name": "Service charge",
+          "nature": "Income",
+          "group": "Revenue",
+          "subGroup": "Revenue"
+        },
+        {
+          "code": "5106",
+          "name": "Cost of beverages",
+          "nature": "Expenses",
+          "group": "Cost of sales",
+          "subGroup": "Cost of sales"
+        },
+        {
+          "code": "5171",
+          "name": "Takeaway packaging and disposables",
+          "nature": "Expenses",
+          "group": "Cost of sales",
+          "subGroup": "Cost of sales"
+        },
+        {
+          "code": "5192",
+          "name": "Till differences",
+          "nature": "Expenses",
+          "group": "Cost of sales",
+          "subGroup": "Cost of sales"
+        },
+        {
+          "code": "5193",
+          "name": "Kitchen wastage and staff meals",
+          "nature": "Expenses",
+          "group": "Cost of sales",
+          "subGroup": "Cost of sales"
+        },
+        {
+          "code": "6281",
+          "name": "Kitchen gas and fuel",
+          "nature": "Expenses",
+          "group": "Operating expenses",
+          "subGroup": "Rent and facility costs"
+        },
+        {
+          "code": "6282",
+          "name": "Crockery, cutlery and linen",
+          "nature": "Expenses",
+          "group": "Operating expenses",
+          "subGroup": "Rent and facility costs"
+        },
+        {
+          "code": "6681",
+          "name": "Delivery app commission",
+          "nature": "Expenses",
+          "group": "Operating expenses",
+          "subGroup": "Sales and marketing expenses"
+        }
+      ]
+    },
+    {
+      "id": "hotel",
+      "label": "Hotel or guest house",
+      "hint": "Rooms, food and guest services, with bookings paid ahead.",
+      "sells": [
+        "goods",
+        "services"
+      ],
+      "accountRenames": {
+        "4100": "Food and beverage sales",
+        "5105": "Cost of food and beverages",
+        "1610": "Inventory - Food and beverages"
+      },
+      "accounts": [
+        {
+          "code": "2336",
+          "name": "Tips and service charge payable to staff",
+          "nature": "Liabilities",
+          "group": "Current liabilities",
+          "subGroup": "Employee benefits"
+        },
+        {
+          "code": "2359",
+          "name": "Tourism and city tax payable",
+          "nature": "Liabilities",
+          "group": "Current liabilities",
+          "subGroup": "Tax payables"
+        },
+        {
+          "code": "2383",
+          "name": "Room bookings paid ahead",
+          "nature": "Liabilities",
+          "group": "Current liabilities",
+          "subGroup": "Deferred income"
+        },
+        {
+          "code": "4111",
+          "name": "Room revenue",
+          "nature": "Income",
+          "group": "Revenue",
+          "subGroup": "Revenue"
+        },
+        {
+          "code": "4112",
+          "name": "Banquets and events",
+          "nature": "Income",
+          "group": "Revenue",
+          "subGroup": "Revenue"
+        },
+        {
+          "code": "4113",
+          "name": "Laundry, spa and other guest services",
+          "nature": "Income",
+          "group": "Revenue",
+          "subGroup": "Revenue"
+        },
+        {
+          "code": "5162",
+          "name": "Room supplies and amenities",
+          "nature": "Expenses",
+          "group": "Cost of sales",
+          "subGroup": "Cost of sales"
+        },
+        {
+          "code": "5163",
+          "name": "Laundry and linen",
+          "nature": "Expenses",
+          "group": "Cost of sales",
+          "subGroup": "Cost of sales"
+        },
+        {
+          "code": "5164",
+          "name": "Kitchen gas and supplies",
+          "nature": "Expenses",
+          "group": "Cost of sales",
+          "subGroup": "Cost of sales"
+        },
+        {
+          "code": "6681",
+          "name": "Booking site commission",
+          "nature": "Expenses",
+          "group": "Operating expenses",
+          "subGroup": "Sales and marketing expenses"
+        }
+      ]
+    },
+    {
+      "id": "factory",
+      "label": "Factory",
+      "hint": "Goods made from raw materials, with moulds, job work and testing.",
+      "sells": [
+        "manufacturing"
+      ],
+      "accounts": [
+        {
+          "code": "1131",
+          "name": "Moulds, dies and tools",
+          "nature": "Assets",
+          "group": "Non-current assets",
+          "subGroup": "Property, plant and equipment"
+        },
+        {
+          "code": "1196",
+          "name": "Accumulated depreciation - Moulds, dies and tools",
+          "nature": "Assets",
+          "group": "Non-current assets",
+          "subGroup": "Property, plant and equipment"
+        },
+        {
+          "code": "4114",
+          "name": "Job work income",
+          "nature": "Income",
+          "group": "Revenue",
+          "subGroup": "Revenue"
+        },
+        {
+          "code": "6776",
+          "name": "Quality control and testing",
+          "nature": "Expenses",
+          "group": "Operating expenses",
+          "subGroup": "Product development / R&D"
+        }
+      ]
+    },
+    {
+      "id": "construction",
+      "label": "Construction and contracting",
+      "hint": "Contracts, retention, sites and subcontractors.",
+      "sells": [
+        "services"
+      ],
+      "accounts": [
+        {
+          "code": "1572",
+          "name": "Retention receivable",
+          "nature": "Assets",
+          "group": "Current assets",
+          "subGroup": "Other receivables"
+        },
+        {
+          "code": "1592",
+          "name": "Advances to subcontractors",
+          "nature": "Assets",
+          "group": "Current assets",
+          "subGroup": "Prepayments and other current assets"
+        },
+        {
+          "code": "1593",
+          "name": "Tender deposits and bid bonds",
+          "nature": "Assets",
+          "group": "Current assets",
+          "subGroup": "Prepayments and other current assets"
+        },
+        {
+          "code": "1621",
+          "name": "Materials at site",
+          "nature": "Assets",
+          "group": "Current assets",
+          "subGroup": "Inventories"
+        },
+        {
+          "code": "2311",
+          "name": "Retention payable to subcontractors",
+          "nature": "Liabilities",
+          "group": "Current liabilities",
+          "subGroup": "Other Payables"
+        },
+        {
+          "code": "2326",
+          "name": "Provision for defects and warranty",
+          "nature": "Liabilities",
+          "group": "Current liabilities",
+          "subGroup": "Accruals and provisions"
+        },
+        {
+          "code": "2384",
+          "name": "Customers' advances on contracts",
+          "nature": "Liabilities",
+          "group": "Current liabilities",
+          "subGroup": "Deferred income"
+        },
+        {
+          "code": "2385",
+          "name": "Contracts billed ahead of the work",
+          "nature": "Liabilities",
+          "group": "Current liabilities",
+          "subGroup": "Deferred income"
+        },
+        {
+          "code": "4111",
+          "name": "Contract revenue",
+          "nature": "Income",
+          "group": "Revenue",
+          "subGroup": "Revenue"
+        },
+        {
+          "code": "4112",
+          "name": "Variations and extra works",
+          "nature": "Income",
+          "group": "Revenue",
+          "subGroup": "Revenue"
+        },
+        {
+          "code": "5112",
+          "name": "Construction materials",
+          "nature": "Expenses",
+          "group": "Cost of sales",
+          "subGroup": "Cost of sales"
+        },
+        {
+          "code": "5162",
+          "name": "Plant and equipment hire",
+          "nature": "Expenses",
+          "group": "Cost of sales",
+          "subGroup": "Cost of sales"
+        },
+        {
+          "code": "5163",
+          "name": "Site wages",
+          "nature": "Expenses",
+          "group": "Cost of sales",
+          "subGroup": "Cost of sales"
+        },
+        {
+          "code": "5164",
+          "name": "Site overheads",
+          "nature": "Expenses",
+          "group": "Cost of sales",
+          "subGroup": "Cost of sales"
+        },
+        {
+          "code": "5165",
+          "name": "Site transport and fuel",
+          "nature": "Expenses",
+          "group": "Cost of sales",
+          "subGroup": "Cost of sales"
+        },
+        {
+          "code": "6361",
+          "name": "Tender fees and building permits",
+          "nature": "Expenses",
+          "group": "Operating expenses",
+          "subGroup": "Office and administrative expenses"
+        }
+      ]
+    },
+    {
+      "id": "trades",
+      "label": "Plumbing, electrical and other trades",
+      "hint": "Jobs with parts and labour, call-outs and maintenance contracts.",
+      "sells": [
+        "goods",
+        "services"
+      ],
+      "accountRenames": {
+        "4100": "Parts and materials sold"
+      },
+      "accounts": [
+        {
+          "code": "2383",
+          "name": "Maintenance contracts billed ahead",
+          "nature": "Liabilities",
+          "group": "Current liabilities",
+          "subGroup": "Deferred income"
+        },
+        {
+          "code": "4111",
+          "name": "Installation and repair income",
+          "nature": "Income",
+          "group": "Revenue",
+          "subGroup": "Revenue"
+        },
+        {
+          "code": "4112",
+          "name": "Call-out charges",
+          "nature": "Income",
+          "group": "Revenue",
+          "subGroup": "Revenue"
+        },
+        {
+          "code": "4113",
+          "name": "Maintenance contracts",
+          "nature": "Income",
+          "group": "Revenue",
+          "subGroup": "Revenue"
+        },
+        {
+          "code": "5162",
+          "name": "Hire of tools and equipment",
+          "nature": "Expenses",
+          "group": "Cost of sales",
+          "subGroup": "Cost of sales"
+        },
+        {
+          "code": "6281",
+          "name": "Protective clothing and safety gear",
+          "nature": "Expenses",
+          "group": "Operating expenses",
+          "subGroup": "Rent and facility costs"
+        },
+        {
+          "code": "6391",
+          "name": "Van running costs",
+          "nature": "Expenses",
+          "group": "Operating expenses",
+          "subGroup": "Office and administrative expenses"
+        }
+      ]
+    },
+    {
+      "id": "transport",
+      "label": "Transport and logistics",
+      "hint": "Freight, fuel, drivers and vehicles.",
+      "sells": [
+        "services"
+      ],
+      "accounts": [
+        {
+          "code": "1573",
+          "name": "Advances to drivers",
+          "nature": "Assets",
+          "group": "Current assets",
+          "subGroup": "Other receivables"
+        },
+        {
+          "code": "4111",
+          "name": "Freight income",
+          "nature": "Income",
+          "group": "Revenue",
+          "subGroup": "Revenue"
+        },
+        {
+          "code": "4112",
+          "name": "Storage and handling income",
+          "nature": "Income",
+          "group": "Revenue",
+          "subGroup": "Revenue"
+        },
+        {
+          "code": "4113",
+          "name": "Vehicle hire income",
+          "nature": "Income",
+          "group": "Revenue",
+          "subGroup": "Revenue"
+        },
+        {
+          "code": "5162",
+          "name": "Fuel",
+          "nature": "Expenses",
+          "group": "Cost of sales",
+          "subGroup": "Cost of sales"
+        },
+        {
+          "code": "5163",
+          "name": "Drivers' wages",
+          "nature": "Expenses",
+          "group": "Cost of sales",
+          "subGroup": "Cost of sales"
+        },
+        {
+          "code": "5164",
+          "name": "Drivers' allowances and trip expenses",
+          "nature": "Expenses",
+          "group": "Cost of sales",
+          "subGroup": "Cost of sales"
+        },
+        {
+          "code": "5165",
+          "name": "Tolls and road permits",
+          "nature": "Expenses",
+          "group": "Cost of sales",
+          "subGroup": "Cost of sales"
+        },
+        {
+          "code": "5166",
+          "name": "Tyres",
+          "nature": "Expenses",
+          "group": "Cost of sales",
+          "subGroup": "Cost of sales"
+        },
+        {
+          "code": "5167",
+          "name": "Vehicle repairs and servicing",
+          "nature": "Expenses",
+          "group": "Cost of sales",
+          "subGroup": "Cost of sales"
+        },
+        {
+          "code": "5168",
+          "name": "Vehicle insurance and licences",
+          "nature": "Expenses",
+          "group": "Cost of sales",
+          "subGroup": "Cost of sales"
+        },
+        {
+          "code": "5169",
+          "name": "Hired vehicles",
+          "nature": "Expenses",
+          "group": "Cost of sales",
+          "subGroup": "Cost of sales"
+        },
+        {
+          "code": "5172",
+          "name": "Cargo claims",
+          "nature": "Expenses",
+          "group": "Cost of sales",
+          "subGroup": "Cost of sales"
+        }
+      ]
+    },
+    {
+      "id": "vehicles",
+      "label": "Vehicle workshop or dealer",
+      "hint": "Vehicles, spare parts and workshop labour.",
+      "sells": [
+        "goods",
+        "services"
+      ],
+      "accountRenames": {
+        "4100": "Spare parts sales",
+        "5105": "Cost of spare parts",
+        "1610": "Inventory - Spare parts"
+      },
+      "accounts": [
+        {
+          "code": "1611",
+          "name": "Inventory - Vehicles",
+          "nature": "Assets",
+          "group": "Current assets",
+          "subGroup": "Inventories"
+        },
+        {
+          "code": "2326",
+          "name": "Provision for warranty",
+          "nature": "Liabilities",
+          "group": "Current liabilities",
+          "subGroup": "Accruals and provisions"
+        },
+        {
+          "code": "4101",
+          "name": "Vehicle sales",
+          "nature": "Income",
+          "group": "Revenue",
+          "subGroup": "Revenue"
+        },
+        {
+          "code": "4111",
+          "name": "Workshop labour",
+          "nature": "Income",
+          "group": "Revenue",
+          "subGroup": "Revenue"
+        },
+        {
+          "code": "4121",
+          "name": "Finance and insurance commission",
+          "nature": "Income",
+          "group": "Revenue",
+          "subGroup": "Revenue"
+        },
+        {
+          "code": "5106",
+          "name": "Cost of vehicles sold",
+          "nature": "Expenses",
+          "group": "Cost of sales",
+          "subGroup": "Cost of sales"
+        },
+        {
+          "code": "5162",
+          "name": "Work done by other workshops",
+          "nature": "Expenses",
+          "group": "Cost of sales",
+          "subGroup": "Cost of sales"
+        }
+      ]
+    },
+    {
+      "id": "fuel",
+      "label": "Fuel station",
+      "hint": "Fuel, lubricants, shop and shift cash.",
+      "sells": [
+        "goods"
+      ],
+      "accountRenames": {
+        "4100": "Petrol sales",
+        "5105": "Cost of fuel",
+        "1610": "Inventory - Fuel"
+      },
+      "accounts": [
+        {
+          "code": "1501",
+          "name": "Shift cash",
+          "nature": "Assets",
+          "group": "Current assets",
+          "subGroup": "Cash on hand"
+        },
+        {
+          "code": "1541",
+          "name": "Card and fuel card clearing",
+          "nature": "Assets",
+          "group": "Current assets",
+          "subGroup": "Cash and cash equivalents"
+        },
+        {
+          "code": "1611",
+          "name": "Inventory - Shop goods and lubricants",
+          "nature": "Assets",
+          "group": "Current assets",
+          "subGroup": "Inventories"
+        },
+        {
+          "code": "4101",
+          "name": "Diesel sales",
+          "nature": "Income",
+          "group": "Revenue",
+          "subGroup": "Revenue"
+        },
+        {
+          "code": "4102",
+          "name": "Gas sales (LPG, CNG)",
+          "nature": "Income",
+          "group": "Revenue",
+          "subGroup": "Revenue"
+        },
+        {
+          "code": "4103",
+          "name": "Shop and lubricant sales",
+          "nature": "Income",
+          "group": "Revenue",
+          "subGroup": "Revenue"
+        },
+        {
+          "code": "4121",
+          "name": "Dealer commission",
+          "nature": "Income",
+          "group": "Revenue",
+          "subGroup": "Revenue"
+        },
+        {
+          "code": "5106",
+          "name": "Cost of shop goods and lubricants",
+          "nature": "Expenses",
+          "group": "Cost of sales",
+          "subGroup": "Cost of sales"
+        },
+        {
+          "code": "5192",
+          "name": "Shift cash differences",
+          "nature": "Expenses",
+          "group": "Cost of sales",
+          "subGroup": "Cost of sales"
+        },
+        {
+          "code": "5193",
+          "name": "Evaporation and dip losses",
+          "nature": "Expenses",
+          "group": "Cost of sales",
+          "subGroup": "Cost of sales"
+        },
+        {
+          "code": "6281",
+          "name": "Pump maintenance and calibration",
+          "nature": "Expenses",
+          "group": "Operating expenses",
+          "subGroup": "Rent and facility costs"
+        }
+      ]
+    },
+    {
+      "id": "clinic",
+      "label": "Clinic, hospital or laboratory",
+      "hint": "Consultations, treatment, insurers and visiting doctors.",
+      "sells": [
+        "services"
+      ],
+      "accounts": [
+        {
+          "code": "1572",
+          "name": "Insurance claims receivable",
+          "nature": "Assets",
+          "group": "Current assets",
+          "subGroup": "Other receivables"
+        },
+        {
+          "code": "2383",
+          "name": "Patients' deposits",
+          "nature": "Liabilities",
+          "group": "Current liabilities",
+          "subGroup": "Deferred income"
+        },
+        {
+          "code": "4111",
+          "name": "Consultation fees",
+          "nature": "Income",
+          "group": "Revenue",
+          "subGroup": "Revenue"
+        },
+        {
+          "code": "4112",
+          "name": "Procedures and treatment",
+          "nature": "Income",
+          "group": "Revenue",
+          "subGroup": "Revenue"
+        },
+        {
+          "code": "4113",
+          "name": "Laboratory and imaging",
+          "nature": "Income",
+          "group": "Revenue",
+          "subGroup": "Revenue"
+        },
+        {
+          "code": "4114",
+          "name": "Medicines and consumables charged",
+          "nature": "Income",
+          "group": "Revenue",
+          "subGroup": "Revenue"
+        },
+        {
+          "code": "4142",
+          "name": "Insurance claims rejected",
+          "nature": "Income",
+          "group": "Revenue",
+          "subGroup": "Revenue"
+        },
+        {
+          "code": "5112",
+          "name": "Medicines and consumables used",
+          "nature": "Expenses",
+          "group": "Cost of sales",
+          "subGroup": "Cost of sales"
+        },
+        {
+          "code": "5162",
+          "name": "Outside laboratory fees",
+          "nature": "Expenses",
+          "group": "Cost of sales",
+          "subGroup": "Cost of sales"
+        },
+        {
+          "code": "5163",
+          "name": "Visiting doctors' fees",
+          "nature": "Expenses",
+          "group": "Cost of sales",
+          "subGroup": "Cost of sales"
+        },
+        {
+          "code": "6271",
+          "name": "Medical waste disposal",
+          "nature": "Expenses",
+          "group": "Operating expenses",
+          "subGroup": "Rent and facility costs"
+        }
+      ]
+    },
+    {
+      "id": "pharmacy",
+      "label": "Pharmacy",
+      "hint": "Prescriptions, insurers and expired stock.",
+      "sells": [
+        "goods"
+      ],
+      "accountRenames": {
+        "4100": "Prescription medicine sales",
+        "5105": "Cost of medicines and goods sold",
+        "1610": "Inventory - Medicines and goods"
+      },
+      "accounts": [
+        {
+          "code": "1501",
+          "name": "Tills and floats",
+          "nature": "Assets",
+          "group": "Current assets",
+          "subGroup": "Cash on hand"
+        },
+        {
+          "code": "1572",
+          "name": "Insurance claims receivable",
+          "nature": "Assets",
+          "group": "Current assets",
+          "subGroup": "Other receivables"
+        },
+        {
+          "code": "4101",
+          "name": "Over-the-counter and other sales",
+          "nature": "Income",
+          "group": "Revenue",
+          "subGroup": "Revenue"
+        },
+        {
+          "code": "4142",
+          "name": "Insurance claims rejected",
+          "nature": "Income",
+          "group": "Revenue",
+          "subGroup": "Revenue"
+        },
+        {
+          "code": "5192",
+          "name": "Till differences",
+          "nature": "Expenses",
+          "group": "Cost of sales",
+          "subGroup": "Cost of sales"
+        },
+        {
+          "code": "5193",
+          "name": "Expired medicines",
+          "nature": "Expenses",
+          "group": "Cost of sales",
+          "subGroup": "Cost of sales"
+        }
+      ]
+    },
+    {
+      "id": "school",
+      "label": "School, college or training centre",
+      "hint": "Fees, deposits and scholarships.",
+      "sells": [
+        "services"
+      ],
+      "accounts": [
+        {
+          "code": "2313",
+          "name": "Student deposits",
+          "nature": "Liabilities",
+          "group": "Current liabilities",
+          "subGroup": "Other Payables"
+        },
+        {
+          "code": "2383",
+          "name": "Fees received in advance",
+          "nature": "Liabilities",
+          "group": "Current liabilities",
+          "subGroup": "Deferred income"
+        },
+        {
+          "code": "4111",
+          "name": "Tuition fees",
+          "nature": "Income",
+          "group": "Revenue",
+          "subGroup": "Revenue"
+        },
+        {
+          "code": "4112",
+          "name": "Admission and registration fees",
+          "nature": "Income",
+          "group": "Revenue",
+          "subGroup": "Revenue"
+        },
+        {
+          "code": "4113",
+          "name": "Examination fees",
+          "nature": "Income",
+          "group": "Revenue",
+          "subGroup": "Revenue"
+        },
+        {
+          "code": "4114",
+          "name": "Transport fees",
+          "nature": "Income",
+          "group": "Revenue",
+          "subGroup": "Revenue"
+        },
+        {
+          "code": "4115",
+          "name": "Hostel and meals",
+          "nature": "Income",
+          "group": "Revenue",
+          "subGroup": "Revenue"
+        },
+        {
+          "code": "4116",
+          "name": "Books and uniforms",
+          "nature": "Income",
+          "group": "Revenue",
+          "subGroup": "Revenue"
+        },
+        {
+          "code": "4143",
+          "name": "Scholarships and fee concessions",
+          "nature": "Income",
+          "group": "Revenue",
+          "subGroup": "Revenue"
+        },
+        {
+          "code": "5162",
+          "name": "Teaching materials",
+          "nature": "Expenses",
+          "group": "Cost of sales",
+          "subGroup": "Cost of sales"
+        },
+        {
+          "code": "5163",
+          "name": "Examination costs",
+          "nature": "Expenses",
+          "group": "Cost of sales",
+          "subGroup": "Cost of sales"
+        },
+        {
+          "code": "6421",
+          "name": "Student activities and events",
+          "nature": "Expenses",
+          "group": "Operating expenses",
+          "subGroup": "Office and administrative expenses"
+        }
+      ]
+    },
+    {
+      "id": "salon",
+      "label": "Salon, spa or gym",
+      "hint": "Appointments, memberships and product sales.",
+      "sells": [
+        "goods",
+        "services"
+      ],
+      "accountRenames": {
+        "4100": "Product sales"
+      },
+      "accounts": [
+        {
+          "code": "2336",
+          "name": "Tips payable to staff",
+          "nature": "Liabilities",
+          "group": "Current liabilities",
+          "subGroup": "Employee benefits"
+        },
+        {
+          "code": "2383",
+          "name": "Memberships and packages paid ahead",
+          "nature": "Liabilities",
+          "group": "Current liabilities",
+          "subGroup": "Deferred income"
+        },
+        {
+          "code": "4111",
+          "name": "Treatments and appointments",
+          "nature": "Income",
+          "group": "Revenue",
+          "subGroup": "Revenue"
+        },
+        {
+          "code": "4112",
+          "name": "Memberships",
+          "nature": "Income",
+          "group": "Revenue",
+          "subGroup": "Revenue"
+        },
+        {
+          "code": "5162",
+          "name": "Products used in treatments",
+          "nature": "Expenses",
+          "group": "Cost of sales",
+          "subGroup": "Cost of sales"
+        },
+        {
+          "code": "5163",
+          "name": "Commission to stylists and trainers",
+          "nature": "Expenses",
+          "group": "Cost of sales",
+          "subGroup": "Cost of sales"
+        },
+        {
+          "code": "6281",
+          "name": "Laundry and towels",
+          "nature": "Expenses",
+          "group": "Operating expenses",
+          "subGroup": "Rent and facility costs"
+        }
+      ]
+    },
+    {
+      "id": "professional",
+      "label": "Professional firm (accounting, law, consulting, design)",
+      "hint": "Fees, retainers and money held for clients.",
+      "sells": [
+        "services"
+      ],
+      "accounts": [
+        {
+          "code": "1531",
+          "name": "Client money held",
+          "nature": "Assets",
+          "group": "Current assets",
+          "subGroup": "Cash and cash equivalents"
+        },
+        {
+          "code": "2314",
+          "name": "Client money owed",
+          "nature": "Liabilities",
+          "group": "Current liabilities",
+          "subGroup": "Other Payables"
+        },
+        {
+          "code": "2383",
+          "name": "Retainers received in advance",
+          "nature": "Liabilities",
+          "group": "Current liabilities",
+          "subGroup": "Deferred income"
+        },
+        {
+          "code": "4111",
+          "name": "Professional fees",
+          "nature": "Income",
+          "group": "Revenue",
+          "subGroup": "Revenue"
+        },
+        {
+          "code": "4112",
+          "name": "Expenses recharged to clients",
+          "nature": "Income",
+          "group": "Revenue",
+          "subGroup": "Revenue"
+        },
+        {
+          "code": "5162",
+          "name": "Expenses paid for clients",
+          "nature": "Expenses",
+          "group": "Cost of sales",
+          "subGroup": "Cost of sales"
+        },
+        {
+          "code": "6351",
+          "name": "Professional indemnity insurance",
+          "nature": "Expenses",
+          "group": "Operating expenses",
+          "subGroup": "Office and administrative expenses"
+        },
+        {
+          "code": "6371",
+          "name": "Professional body fees",
+          "nature": "Expenses",
+          "group": "Operating expenses",
+          "subGroup": "Office and administrative expenses"
+        }
+      ]
+    },
+    {
+      "id": "software",
+      "label": "Software and IT services",
+      "hint": "Subscriptions, licences and hosting.",
+      "sells": [
+        "services"
+      ],
+      "accounts": [
+        {
+          "code": "1211",
+          "name": "Intangible assets - Development costs",
+          "nature": "Assets",
+          "group": "Non-current assets",
+          "subGroup": "Intangible assets"
+        },
+        {
+          "code": "1216",
+          "name": "Accumulated amortisation - Development costs",
+          "nature": "Assets",
+          "group": "Non-current assets",
+          "subGroup": "Intangible assets"
+        },
+        {
+          "code": "2383",
+          "name": "Subscriptions billed ahead",
+          "nature": "Liabilities",
+          "group": "Current liabilities",
+          "subGroup": "Deferred income"
+        },
+        {
+          "code": "4111",
+          "name": "Subscriptions",
+          "nature": "Income",
+          "group": "Revenue",
+          "subGroup": "Revenue"
+        },
+        {
+          "code": "4112",
+          "name": "Licences",
+          "nature": "Income",
+          "group": "Revenue",
+          "subGroup": "Revenue"
+        },
+        {
+          "code": "4113",
+          "name": "Implementation and support",
+          "nature": "Income",
+          "group": "Revenue",
+          "subGroup": "Revenue"
+        },
+        {
+          "code": "5162",
+          "name": "Hosting and cloud services",
+          "nature": "Expenses",
+          "group": "Cost of sales",
+          "subGroup": "Cost of sales"
+        },
+        {
+          "code": "5163",
+          "name": "Licences bought for customers",
+          "nature": "Expenses",
+          "group": "Cost of sales",
+          "subGroup": "Cost of sales"
+        },
+        {
+          "code": "5164",
+          "name": "App store and payment fees",
+          "nature": "Expenses",
+          "group": "Cost of sales",
+          "subGroup": "Cost of sales"
+        },
+        {
+          "code": "6736",
+          "name": "Amortisation - Development costs",
+          "nature": "Expenses",
+          "group": "Operating expenses",
+          "subGroup": "Depreciation and amortisation"
+        }
+      ]
+    },
+    {
+      "id": "agency",
+      "label": "Marketing, design or media agency",
+      "hint": "Fees, media bought for clients and freelancers.",
+      "sells": [
+        "services"
+      ],
+      "accounts": [
+        {
+          "code": "2383",
+          "name": "Clients' advances for media",
+          "nature": "Liabilities",
+          "group": "Current liabilities",
+          "subGroup": "Deferred income"
+        },
+        {
+          "code": "4111",
+          "name": "Creative and campaign fees",
+          "nature": "Income",
+          "group": "Revenue",
+          "subGroup": "Revenue"
+        },
+        {
+          "code": "4112",
+          "name": "Media recharged to clients",
+          "nature": "Income",
+          "group": "Revenue",
+          "subGroup": "Revenue"
+        },
+        {
+          "code": "5162",
+          "name": "Media bought for clients",
+          "nature": "Expenses",
+          "group": "Cost of sales",
+          "subGroup": "Cost of sales"
+        },
+        {
+          "code": "5163",
+          "name": "Freelancers",
+          "nature": "Expenses",
+          "group": "Cost of sales",
+          "subGroup": "Cost of sales"
+        },
+        {
+          "code": "5164",
+          "name": "Production, images and fonts",
+          "nature": "Expenses",
+          "group": "Cost of sales",
+          "subGroup": "Cost of sales"
+        }
+      ]
+    },
+    {
+      "id": "travel",
+      "label": "Travel agency or tour operator",
+      "hint": "Commission, packages and airline settlements.",
+      "sells": [
+        "services"
+      ],
+      "accounts": [
+        {
+          "code": "1573",
+          "name": "Refunds due from airlines",
+          "nature": "Assets",
+          "group": "Current assets",
+          "subGroup": "Other receivables"
+        },
+        {
+          "code": "1592",
+          "name": "Advances to airlines and hotels",
+          "nature": "Assets",
+          "group": "Current assets",
+          "subGroup": "Prepayments and other current assets"
+        },
+        {
+          "code": "2314",
+          "name": "Airline settlement (BSP) payable",
+          "nature": "Liabilities",
+          "group": "Current liabilities",
+          "subGroup": "Other Payables"
+        },
+        {
+          "code": "2383",
+          "name": "Customers' advances for bookings",
+          "nature": "Liabilities",
+          "group": "Current liabilities",
+          "subGroup": "Deferred income"
+        },
+        {
+          "code": "4111",
+          "name": "Ticket commission",
+          "nature": "Income",
+          "group": "Revenue",
+          "subGroup": "Revenue"
+        },
+        {
+          "code": "4112",
+          "name": "Tour packages",
+          "nature": "Income",
+          "group": "Revenue",
+          "subGroup": "Revenue"
+        },
+        {
+          "code": "4113",
+          "name": "Visa and service fees",
+          "nature": "Income",
+          "group": "Revenue",
+          "subGroup": "Revenue"
+        },
+        {
+          "code": "4114",
+          "name": "Airline incentives",
+          "nature": "Income",
+          "group": "Revenue",
+          "subGroup": "Revenue"
+        },
+        {
+          "code": "5162",
+          "name": "Hotels and tour operators",
+          "nature": "Expenses",
+          "group": "Cost of sales",
+          "subGroup": "Cost of sales"
+        },
+        {
+          "code": "5163",
+          "name": "Tickets for packages",
+          "nature": "Expenses",
+          "group": "Cost of sales",
+          "subGroup": "Cost of sales"
+        }
+      ]
+    },
+    {
+      "id": "property",
+      "label": "Property rental and management",
+      "hint": "Rent, service charges and tenants' deposits.",
+      "sells": [
+        "services"
+      ],
+      "accounts": [
+        {
+          "code": "2313",
+          "name": "Tenants' deposits",
+          "nature": "Liabilities",
+          "group": "Current liabilities",
+          "subGroup": "Other Payables"
+        },
+        {
+          "code": "2383",
+          "name": "Rent received in advance",
+          "nature": "Liabilities",
+          "group": "Current liabilities",
+          "subGroup": "Deferred income"
+        },
+        {
+          "code": "4111",
+          "name": "Rental income",
+          "nature": "Income",
+          "group": "Revenue",
+          "subGroup": "Revenue"
+        },
+        {
+          "code": "4112",
+          "name": "Service charges",
+          "nature": "Income",
+          "group": "Revenue",
+          "subGroup": "Revenue"
+        },
+        {
+          "code": "4113",
+          "name": "Property management fees",
+          "nature": "Income",
+          "group": "Revenue",
+          "subGroup": "Revenue"
+        },
+        {
+          "code": "4114",
+          "name": "Commission on sales and lettings",
+          "nature": "Income",
+          "group": "Revenue",
+          "subGroup": "Revenue"
+        },
+        {
+          "code": "5162",
+          "name": "Property repairs and maintenance",
+          "nature": "Expenses",
+          "group": "Cost of sales",
+          "subGroup": "Cost of sales"
+        },
+        {
+          "code": "5163",
+          "name": "Property taxes and ground rent",
+          "nature": "Expenses",
+          "group": "Cost of sales",
+          "subGroup": "Cost of sales"
+        },
+        {
+          "code": "5164",
+          "name": "Letting agents' fees",
+          "nature": "Expenses",
+          "group": "Cost of sales",
+          "subGroup": "Cost of sales"
+        },
+        {
+          "code": "5165",
+          "name": "Building insurance",
+          "nature": "Expenses",
+          "group": "Cost of sales",
+          "subGroup": "Cost of sales"
+        },
+        {
+          "code": "5166",
+          "name": "Utilities of common areas",
+          "nature": "Expenses",
+          "group": "Cost of sales",
+          "subGroup": "Cost of sales"
+        }
+      ]
+    },
+    {
+      "id": "rental",
+      "label": "Equipment or vehicle rental",
+      "hint": "Hire income, deposits and the equipment itself.",
+      "sells": [
+        "services"
+      ],
+      "accounts": [
+        {
+          "code": "1161",
+          "name": "Rental equipment",
+          "nature": "Assets",
+          "group": "Non-current assets",
+          "subGroup": "Property, plant and equipment"
+        },
+        {
+          "code": "1196",
+          "name": "Accumulated depreciation - Rental equipment",
+          "nature": "Assets",
+          "group": "Non-current assets",
+          "subGroup": "Property, plant and equipment"
+        },
+        {
+          "code": "2313",
+          "name": "Customers' security deposits",
+          "nature": "Liabilities",
+          "group": "Current liabilities",
+          "subGroup": "Other Payables"
+        },
+        {
+          "code": "2383",
+          "name": "Hire paid in advance",
+          "nature": "Liabilities",
+          "group": "Current liabilities",
+          "subGroup": "Deferred income"
+        },
+        {
+          "code": "4111",
+          "name": "Hire income",
+          "nature": "Income",
+          "group": "Revenue",
+          "subGroup": "Revenue"
+        },
+        {
+          "code": "4112",
+          "name": "Damage and late return charges",
+          "nature": "Income",
+          "group": "Revenue",
+          "subGroup": "Revenue"
+        },
+        {
+          "code": "4113",
+          "name": "Delivery and set-up",
+          "nature": "Income",
+          "group": "Revenue",
+          "subGroup": "Revenue"
+        },
+        {
+          "code": "5162",
+          "name": "Repairs of rental equipment",
+          "nature": "Expenses",
+          "group": "Cost of sales",
+          "subGroup": "Cost of sales"
+        },
+        {
+          "code": "5163",
+          "name": "Depreciation - Rental equipment",
+          "nature": "Expenses",
+          "group": "Cost of sales",
+          "subGroup": "Cost of sales"
+        }
+      ]
+    },
+    {
+      "id": "farming",
+      "label": "Farming and livestock",
+      "hint": "Crops, animals, seeds and feed.",
+      "sells": [
+        "goods"
+      ],
+      "accountRenames": {
+        "4100": "Crop sales",
+        "1610": "Inventory - Harvested produce"
+      },
+      "accounts": [
+        {
+          "code": "1256",
+          "name": "Livestock and orchards",
+          "nature": "Assets",
+          "group": "Non-current assets",
+          "subGroup": "Other non-current assets"
+        },
+        {
+          "code": "1614",
+          "name": "Inventory - Seeds, feed and fertiliser",
+          "nature": "Assets",
+          "group": "Current assets",
+          "subGroup": "Inventories"
+        },
+        {
+          "code": "1622",
+          "name": "Growing crops",
+          "nature": "Assets",
+          "group": "Current assets",
+          "subGroup": "Inventories"
+        },
+        {
+          "code": "4101",
+          "name": "Livestock sales",
+          "nature": "Income",
+          "group": "Revenue",
+          "subGroup": "Revenue"
+        },
+        {
+          "code": "4102",
+          "name": "Milk and egg sales",
+          "nature": "Income",
+          "group": "Revenue",
+          "subGroup": "Revenue"
+        },
+        {
+          "code": "4211",
+          "name": "Farm subsidies",
+          "nature": "Income",
+          "group": "Other income",
+          "subGroup": "Other income"
+        },
+        {
+          "code": "4241",
+          "name": "Change in value of livestock and crops",
+          "nature": "Income",
+          "group": "Other income",
+          "subGroup": "Gains and losses"
+        },
+        {
+          "code": "5112",
+          "name": "Seeds and plants",
+          "nature": "Expenses",
+          "group": "Cost of sales",
+          "subGroup": "Cost of sales"
+        },
+        {
+          "code": "5113",
+          "name": "Fertiliser and pesticides",
+          "nature": "Expenses",
+          "group": "Cost of sales",
+          "subGroup": "Cost of sales"
+        },
+        {
+          "code": "5114",
+          "name": "Animal feed",
+          "nature": "Expenses",
+          "group": "Cost of sales",
+          "subGroup": "Cost of sales"
+        },
+        {
+          "code": "5162",
+          "name": "Veterinary costs",
+          "nature": "Expenses",
+          "group": "Cost of sales",
+          "subGroup": "Cost of sales"
+        },
+        {
+          "code": "5163",
+          "name": "Farm labour",
+          "nature": "Expenses",
+          "group": "Cost of sales",
+          "subGroup": "Cost of sales"
+        },
+        {
+          "code": "5164",
+          "name": "Irrigation, fuel and machinery hire",
+          "nature": "Expenses",
+          "group": "Cost of sales",
+          "subGroup": "Cost of sales"
+        }
+      ]
+    },
+    {
+      "id": "jewellery",
+      "label": "Jewellery",
+      "hint": "Metal, stones, making charges and savings schemes.",
+      "sells": [
+        "goods"
+      ],
+      "accountRenames": {
+        "4100": "Gold and silver sales",
+        "1610": "Inventory - Gold"
+      },
+      "accounts": [
+        {
+          "code": "1611",
+          "name": "Inventory - Silver",
+          "nature": "Assets",
+          "group": "Current assets",
+          "subGroup": "Inventories"
+        },
+        {
+          "code": "1612",
+          "name": "Inventory - Diamonds and stones",
+          "nature": "Assets",
+          "group": "Current assets",
+          "subGroup": "Inventories"
+        },
+        {
+          "code": "1619",
+          "name": "Metal with goldsmiths",
+          "nature": "Assets",
+          "group": "Current assets",
+          "subGroup": "Inventories"
+        },
+        {
+          "code": "2383",
+          "name": "Savings schemes and customers' advances",
+          "nature": "Liabilities",
+          "group": "Current liabilities",
+          "subGroup": "Deferred income"
+        },
+        {
+          "code": "4101",
+          "name": "Diamond and stone sales",
+          "nature": "Income",
+          "group": "Revenue",
+          "subGroup": "Revenue"
+        },
+        {
+          "code": "4102",
+          "name": "Making charges",
+          "nature": "Income",
+          "group": "Revenue",
+          "subGroup": "Revenue"
+        },
+        {
+          "code": "4241",
+          "name": "Gain/(loss) on metal prices",
+          "nature": "Income",
+          "group": "Other income",
+          "subGroup": "Gains and losses"
+        },
+        {
+          "code": "5112",
+          "name": "Old gold bought from customers",
+          "nature": "Expenses",
+          "group": "Cost of sales",
+          "subGroup": "Cost of sales"
+        },
+        {
+          "code": "5162",
+          "name": "Goldsmiths' charges",
+          "nature": "Expenses",
+          "group": "Cost of sales",
+          "subGroup": "Cost of sales"
+        },
+        {
+          "code": "5163",
+          "name": "Hallmarking and certification",
+          "nature": "Expenses",
+          "group": "Cost of sales",
+          "subGroup": "Cost of sales"
+        }
+      ]
+    },
+    {
+      "id": "events",
+      "label": "Events, media and entertainment",
+      "hint": "Tickets, sponsors, venues and artists.",
+      "sells": [
+        "services"
+      ],
+      "accounts": [
+        {
+          "code": "1592",
+          "name": "Advances for coming events",
+          "nature": "Assets",
+          "group": "Current assets",
+          "subGroup": "Prepayments and other current assets"
+        },
+        {
+          "code": "2383",
+          "name": "Tickets sold ahead",
+          "nature": "Liabilities",
+          "group": "Current liabilities",
+          "subGroup": "Deferred income"
+        },
+        {
+          "code": "4111",
+          "name": "Ticket sales",
+          "nature": "Income",
+          "group": "Revenue",
+          "subGroup": "Revenue"
+        },
+        {
+          "code": "4112",
+          "name": "Event management fees",
+          "nature": "Income",
+          "group": "Revenue",
+          "subGroup": "Revenue"
+        },
+        {
+          "code": "4113",
+          "name": "Sponsorship",
+          "nature": "Income",
+          "group": "Revenue",
+          "subGroup": "Revenue"
+        },
+        {
+          "code": "4114",
+          "name": "Advertising and royalties",
+          "nature": "Income",
+          "group": "Revenue",
+          "subGroup": "Revenue"
+        },
+        {
+          "code": "5162",
+          "name": "Venue hire",
+          "nature": "Expenses",
+          "group": "Cost of sales",
+          "subGroup": "Cost of sales"
+        },
+        {
+          "code": "5163",
+          "name": "Artists and performers",
+          "nature": "Expenses",
+          "group": "Cost of sales",
+          "subGroup": "Cost of sales"
+        },
+        {
+          "code": "5164",
+          "name": "Sound, lights and staging",
+          "nature": "Expenses",
+          "group": "Cost of sales",
+          "subGroup": "Cost of sales"
+        },
+        {
+          "code": "5165",
+          "name": "Event catering",
+          "nature": "Expenses",
+          "group": "Cost of sales",
+          "subGroup": "Cost of sales"
+        }
+      ]
+    },
+    {
+      "id": "facility",
+      "label": "Cleaning, security and facility services",
+      "hint": "Contracts with staff at the customers' sites.",
+      "sells": [
+        "services"
+      ],
+      "accounts": [
+        {
+          "code": "4111",
+          "name": "Service contracts",
+          "nature": "Income",
+          "group": "Revenue",
+          "subGroup": "Revenue"
+        },
+        {
+          "code": "4112",
+          "name": "One-off jobs",
+          "nature": "Income",
+          "group": "Revenue",
+          "subGroup": "Revenue"
+        },
+        {
+          "code": "5162",
+          "name": "Cleaning materials and supplies",
+          "nature": "Expenses",
+          "group": "Cost of sales",
+          "subGroup": "Cost of sales"
+        },
+        {
+          "code": "5163",
+          "name": "Site staff wages",
+          "nature": "Expenses",
+          "group": "Cost of sales",
+          "subGroup": "Cost of sales"
+        },
+        {
+          "code": "5164",
+          "name": "Uniforms",
+          "nature": "Expenses",
+          "group": "Cost of sales",
+          "subGroup": "Cost of sales"
+        },
+        {
+          "code": "5165",
+          "name": "Staff transport and accommodation",
+          "nature": "Expenses",
+          "group": "Cost of sales",
+          "subGroup": "Cost of sales"
+        },
+        {
+          "code": "6281",
+          "name": "Repairs of machines and equipment",
+          "nature": "Expenses",
+          "group": "Operating expenses",
+          "subGroup": "Rent and facility costs"
+        }
+      ]
+    },
+    {
+      "id": "insurance",
+      "label": "Insurance or finance agent",
+      "hint": "Commission and premiums held for insurers.",
+      "sells": [
+        "services"
+      ],
+      "accounts": [
+        {
+          "code": "1531",
+          "name": "Premiums held for insurers",
+          "nature": "Assets",
+          "group": "Current assets",
+          "subGroup": "Cash and cash equivalents"
+        },
+        {
+          "code": "2314",
+          "name": "Premiums due to insurers",
+          "nature": "Liabilities",
+          "group": "Current liabilities",
+          "subGroup": "Other Payables"
+        },
+        {
+          "code": "2326",
+          "name": "Provision for returned commission",
+          "nature": "Liabilities",
+          "group": "Current liabilities",
+          "subGroup": "Accruals and provisions"
+        },
+        {
+          "code": "4111",
+          "name": "Commission",
+          "nature": "Income",
+          "group": "Revenue",
+          "subGroup": "Revenue"
+        },
+        {
+          "code": "4112",
+          "name": "Renewal commission",
+          "nature": "Income",
+          "group": "Revenue",
+          "subGroup": "Revenue"
+        },
+        {
+          "code": "4113",
+          "name": "Fees from clients",
+          "nature": "Income",
+          "group": "Revenue",
+          "subGroup": "Revenue"
+        },
+        {
+          "code": "5163",
+          "name": "Sub-agents' commission",
+          "nature": "Expenses",
+          "group": "Cost of sales",
+          "subGroup": "Cost of sales"
+        }
+      ]
+    },
+    {
+      "id": "charity",
+      "label": "Charity, association or club",
+      "hint": "Events, activities and support for members.",
+      "sells": [
+        "services"
+      ],
+      "accounts": [
+        {
+          "code": "1594",
+          "name": "Advances for projects",
+          "nature": "Assets",
+          "group": "Current assets",
+          "subGroup": "Prepayments and other current assets"
+        },
+        {
+          "code": "4111",
+          "name": "Event and activity income",
+          "nature": "Income",
+          "group": "Revenue",
+          "subGroup": "Revenue"
+        },
+        {
+          "code": "4112",
+          "name": "Sale of donated goods",
+          "nature": "Income",
+          "group": "Revenue",
+          "subGroup": "Revenue"
+        },
+        {
+          "code": "5162",
+          "name": "Project costs",
+          "nature": "Expenses",
+          "group": "Cost of sales",
+          "subGroup": "Cost of sales"
+        },
+        {
+          "code": "5163",
+          "name": "Support for beneficiaries",
+          "nature": "Expenses",
+          "group": "Cost of sales",
+          "subGroup": "Cost of sales"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,281 @@
+{
+  "schemaVersion": 1,
+  "id": "GR",
+  "version": 1,
+  "lastReviewed": "2026-12-30",
+  "label": "Greece",
+  "description": "VAT (ΦΠΑ) 24% standard, 13% and 6% reduced, exports and exempt; some islands have 17%, 9% and 4%. myDATA reporting is not included yet.",
+  "settings": {
+    "currencyCode": "EUR",
+    "currencyName": "Euro",
+    "numberLocale": "el-GR",
+    "currencyStyle": "symbol",
+    "dateFormat": "dd/MM/yyyy",
+    "financialYearEnd": "12-31",
+    "taxIdLabel": "AFM (ΑΦΜ)",
+    "salesTaxName": "ΦΠΑ",
+    "paperSize": "a4",
+    "weeklyOff": [
+      0,
+      6
+    ]
+  },
+  "labels": {
+    "phoneCode": "+30",
+    "registration": "GEMI No.",
+    "accountNumber": "IBAN",
+    "regions": [
+      "Attica",
+      "Central Greece",
+      "Central Macedonia",
+      "Crete",
+      "Eastern Macedonia and Thrace",
+      "Epirus",
+      "Ionian Islands",
+      "North Aegean",
+      "Peloponnese",
+      "South Aegean",
+      "Thessaly",
+      "Western Greece",
+      "Western Macedonia"
+    ]
+  },
+  "documents": {
+    "taxInvoiceTitle": "Invoice",
+    "taxCreditNoteTitle": "Credit Note",
+    "itemCodeLabel": null,
+    "regionLabel": "Region",
+    "amountInWords": {
+      "one": "Euro",
+      "many": "Euros",
+      "hundredth": "Cent",
+      "hundredths": "Cents",
+      "grouping": "western"
+    }
+  },
+  "accountRenames": {
+    "1600": "Input VAT (ΦΠΑ) recoverable",
+    "2340": "Output VAT (ΦΠΑ) payable",
+    "6365": "Non-recoverable VAT (ΦΠΑ) expense"
+  },
+  "accounts": [
+    {
+      "code": "3151",
+      "name": "Statutory reserve (Taktiko apothematiko)",
+      "nature": "Equity",
+      "group": "Equity",
+      "subGroup": "Reserves",
+      "onlyFor": [
+        "company"
+      ]
+    },
+    {
+      "code": "2135",
+      "name": "Staff retirement compensation provision",
+      "nature": "Liabilities",
+      "group": "Non-current liabilities",
+      "subGroup": "Provisions"
+    },
+    {
+      "code": "6125",
+      "name": "Staff retirement compensation expense",
+      "nature": "Expenses",
+      "group": "Operating expenses",
+      "subGroup": "Salaries and employee benefits"
+    }
+  ],
+  "taxRates": [
+    {
+      "name": "ΦΠΑ 24%",
+      "rate": 24,
+      "tag": "standard"
+    },
+    {
+      "name": "ΦΠΑ 13%",
+      "rate": 13,
+      "tag": "reduced"
+    },
+    {
+      "name": "ΦΠΑ 6%",
+      "rate": 6,
+      "tag": "reduced"
+    },
+    {
+      "name": "ΦΠΑ 0%",
+      "rate": 0,
+      "tag": "zero"
+    },
+    {
+      "name": "ΦΠΑ Exempt",
+      "rate": 0,
+      "tag": "exempt"
+    }
+  ],
+  "legalForms": [
+    {
+      "id": "proprietorship",
+      "label": "Sole proprietorship (Atomiki)",
+      "chart": "proprietorship"
+    },
+    {
+      "id": "partnership",
+      "label": "General partnership (OE)",
+      "chart": "partnership"
+    },
+    {
+      "id": "ee",
+      "label": "Limited partnership (EE)",
+      "chart": "partnership"
+    },
+    {
+      "id": "company",
+      "label": "Private company (IKE)",
+      "chart": "company"
+    },
+    {
+      "id": "epe",
+      "label": "Limited liability company (EPE)",
+      "chart": "company"
+    },
+    {
+      "id": "ae",
+      "label": "Société anonyme (AE)",
+      "chart": "company"
+    },
+    {
+      "id": "cooperative",
+      "label": "Cooperative or social enterprise (KoinSEp)",
+      "chart": "cooperative"
+    },
+    {
+      "id": "nonprofit",
+      "label": "Non-profit civil company, association or foundation (AMKE)",
+      "chart": "nonprofit"
+    },
+    {
+      "id": "branch",
+      "label": "Branch of a foreign company",
+      "chart": "branch"
+    }
+  ],
+  "payroll": {
+    "ratesFrom": "January 2026",
+    "note": "The tax is that of 14 salaries a year for a person without children: with children the rates are lower and the reduction is higher. The Christmas, Easter and holiday pay is taxed the same way when it is paid. A cut of the employee contribution by 0.5% is planned for April 2027.",
+    "leaveTypes": [
+      {
+        "name": "Annual leave",
+        "code": "AL",
+        "daysAYear": 20,
+        "isMonthly": true,
+        "about": "20 days for a five-day week, 21 in the second year and 22 from the third."
+      }
+    ],
+    "components": [
+      {
+        "id": "basic",
+        "name": "Basic salary",
+        "kind": "earning",
+        "calculation": "fixed",
+        "isBasic": true,
+        "expenseAccount": "Wages and salaries",
+        "about": "The fixed pay each employee has. The other rules follow it."
+      },
+      {
+        "id": "gr-efka-employee",
+        "name": "EFKA",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 13.37
+            },
+            {
+              "from": 7761.94,
+              "percent": 0
+            }
+          ]
+        },
+        "payableAccount": "EFKA payable",
+        "about": "13.37% of gross, up to EUR 7,761.94 a month.",
+        "outsideTax": true
+      },
+      {
+        "id": "gr-efka-employer",
+        "name": "EFKA (employer)",
+        "kind": "employer_contribution",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 21.79
+            },
+            {
+              "from": 7761.94,
+              "percent": 0
+            }
+          ]
+        },
+        "expenseAccount": "Pension/retirement contributions",
+        "payableAccount": "EFKA payable",
+        "about": "21.79% of gross, up to EUR 7,761.94 a month."
+      },
+      {
+        "id": "gr-tax",
+        "name": "Income tax withheld",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "taxable",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 0
+            },
+            {
+              "from": 616.67,
+              "percent": 9
+            },
+            {
+              "from": 714.29,
+              "percent": 20
+            },
+            {
+              "from": 857.14,
+              "percent": 22
+            },
+            {
+              "from": 1428.57,
+              "percent": 28
+            },
+            {
+              "from": 2142.86,
+              "percent": 36
+            },
+            {
+              "from": 2857.14,
+              "percent": 41
+            },
+            {
+              "from": 3632.14,
+              "percent": 39
+            },
+            {
+              "from": 4285.71,
+              "percent": 44
+            }
+          ]
+        },
+        "payableAccount": "Wage tax payable",
+        "about": "9% to 44% of 14 salaries, less EUR 777 a year that goes down from an income of EUR 12,000."
+      }
+    ]
+  }
+}

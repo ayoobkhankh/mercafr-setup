@@ -1,0 +1,246 @@
+{
+  "schemaVersion": 1,
+  "id": "BO",
+  "version": 1,
+  "lastReviewed": "2026-12-30",
+  "label": "Bolivia",
+  "description": "VAT (IVA) 13%, which is part of the price it is worked out on (14.94% on top), 0%, exports and exempt. The transactions tax (IT 3%) and SIAT invoicing are not included yet.",
+  "settings": {
+    "currencyCode": "BOB",
+    "currencyName": "Bolivian Boliviano",
+    "numberLocale": "es-BO",
+    "currencyStyle": "symbol",
+    "dateFormat": "dd/MM/yyyy",
+    "financialYearEnd": "12-31",
+    "taxIdLabel": "NIT",
+    "salesTaxName": "IVA",
+    "paperSize": "letter",
+    "weeklyOff": [
+      0
+    ]
+  },
+  "labels": {
+    "phoneCode": "+591",
+    "registration": "Matrícula de comercio (SEPREC)",
+    "regions": [
+      "Beni",
+      "Chuquisaca",
+      "Cochabamba",
+      "La Paz",
+      "Oruro",
+      "Pando",
+      "Potosí",
+      "Santa Cruz",
+      "Tarija"
+    ]
+  },
+  "documents": {
+    "taxInvoiceTitle": "Invoice",
+    "taxCreditNoteTitle": "Credit Note",
+    "itemCodeLabel": null,
+    "regionLabel": "Department",
+    "amountInWords": {
+      "one": "Boliviano",
+      "many": "Bolivianos",
+      "hundredth": "Centavo",
+      "hundredths": "Centavos",
+      "grouping": "western"
+    }
+  },
+  "accountRenames": {
+    "1600": "Input IVA recoverable",
+    "2340": "Output IVA payable",
+    "6365": "Non-recoverable IVA expense"
+  },
+  "accounts": [
+    {
+      "code": "3151",
+      "name": "Legal reserve (Reserva legal)",
+      "nature": "Equity",
+      "group": "Equity",
+      "subGroup": "Reserves",
+      "onlyFor": [
+        "company"
+      ]
+    },
+    {
+      "code": "1545",
+      "name": "Tigo Money and other wallets",
+      "nature": "Assets",
+      "group": "Current assets",
+      "subGroup": "Cash and cash equivalents"
+    },
+    {
+      "code": "2135",
+      "name": "Severance and bonus provision (Indemnización, aguinaldo)",
+      "nature": "Liabilities",
+      "group": "Non-current liabilities",
+      "subGroup": "Provisions"
+    },
+    {
+      "code": "6125",
+      "name": "Severance and bonus expense (Indemnización, aguinaldo)",
+      "nature": "Expenses",
+      "group": "Operating expenses",
+      "subGroup": "Salaries and employee benefits"
+    }
+  ],
+  "taxRates": [
+    {
+      "name": "IVA 13%",
+      "rate": 13,
+      "tag": "standard"
+    },
+    {
+      "name": "IVA 0% and export",
+      "rate": 0,
+      "tag": "zero"
+    },
+    {
+      "name": "IVA Exempt",
+      "rate": 0,
+      "tag": "exempt"
+    }
+  ],
+  "legalForms": [
+    {
+      "id": "proprietorship",
+      "label": "Sole trader (Empresa unipersonal)",
+      "chart": "proprietorship"
+    },
+    {
+      "id": "partnership",
+      "label": "General partnership (Sociedad colectiva)",
+      "chart": "partnership"
+    },
+    {
+      "id": "company",
+      "label": "Limited liability company (S.R.L.)",
+      "chart": "company"
+    },
+    {
+      "id": "sa",
+      "label": "Corporation (S.A.)",
+      "chart": "company"
+    },
+    {
+      "id": "cooperative",
+      "label": "Cooperative (Cooperativa)",
+      "chart": "cooperative"
+    },
+    {
+      "id": "nonprofit",
+      "label": "Association or foundation (Asociación / Fundación)",
+      "chart": "nonprofit"
+    },
+    {
+      "id": "branch",
+      "label": "Branch of a foreign company (Sucursal)",
+      "chart": "branch"
+    }
+  ],
+  "payroll": {
+    "ratesFrom": "January 2026",
+    "note": "The tax on salaries (RC-IVA) takes off minimum wages and the 13% of each person's invoices, and the solidarity contribution starts at BOB 13,000 a month, so enter both in the run. The two bonuses (aguinaldo) and the severance (8.33%) are earned with each month: set them aside with a journal entry or rules of your own.",
+    "leaveTypes": [
+      {
+        "name": "Annual leave",
+        "code": "AL",
+        "daysAYear": 15,
+        "isMonthly": true,
+        "about": "15 working days up to five years of work, 20 up to ten and 30 after them."
+      }
+    ],
+    "components": [
+      {
+        "id": "basic",
+        "name": "Basic salary",
+        "kind": "earning",
+        "calculation": "fixed",
+        "isBasic": true,
+        "expenseAccount": "Wages and salaries",
+        "about": "The fixed pay each employee has. The other rules follow it."
+      },
+      {
+        "id": "seniority",
+        "name": "Seniority bonus (Bono de antigüedad)",
+        "kind": "earning",
+        "calculation": "fixed",
+        "expenseAccount": "Wages and salaries",
+        "about": "A fixed amount for each employee."
+      },
+      {
+        "id": "bo-gestora-employee",
+        "name": "Pension contributions (Gestora)",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 12.71
+            }
+          ]
+        },
+        "payableAccount": "Pension contributions payable",
+        "about": "12.71% of gross (pension 10%, common risk 1.71%, commission 0.5%, solidarity 0.5%)."
+      },
+      {
+        "id": "bo-solidarity",
+        "name": "Solidarity contribution",
+        "kind": "deduction",
+        "calculation": "variable",
+        "payableAccount": "Pension contributions payable",
+        "about": "Typed into each run."
+      },
+      {
+        "id": "bo-rc-iva",
+        "name": "Tax on salaries (RC-IVA)",
+        "kind": "deduction",
+        "calculation": "variable",
+        "payableAccount": "Wage tax payable",
+        "about": "Typed into each run."
+      },
+      {
+        "id": "bo-health",
+        "name": "Health fund (Caja de salud) (employer)",
+        "kind": "employer_contribution",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 10
+            }
+          ]
+        },
+        "expenseAccount": "Employer payroll taxes",
+        "payableAccount": "Health fund payable",
+        "about": "10% of gross."
+      },
+      {
+        "id": "bo-gestora-employer",
+        "name": "Pension contributions (Gestora) (employer)",
+        "kind": "employer_contribution",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 7.21
+            }
+          ]
+        },
+        "expenseAccount": "Pension/retirement contributions",
+        "payableAccount": "Pension contributions payable",
+        "about": "7.21% of gross (work risk 1.71%, housing 2%, solidarity 3.5%)."
+      }
+    ]
+  }
+}

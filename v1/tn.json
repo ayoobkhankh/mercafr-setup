@@ -1,0 +1,655 @@
+{
+  "schemaVersion": 1,
+  "id": "TN",
+  "version": 1,
+  "lastReviewed": "2026-12-30",
+  "label": "Tunisia",
+  "description": "VAT (TVA) 19% standard, 13% and 7% reduced, exports and exempt. The stamp on invoices (timbre fiscal), FODEC, withholding tax and El Fatoora are not included.",
+  "settings": {
+    "currencyCode": "TND",
+    "currencyName": "Tunisian Dinar",
+    "numberLocale": "fr-TN",
+    "currencyStyle": "symbol",
+    "dateFormat": "dd/MM/yyyy",
+    "financialYearEnd": "12-31",
+    "taxIdLabel": "Matricule fiscal",
+    "salesTaxName": "TVA",
+    "paperSize": "a4",
+    "weeklyOff": [
+      0,
+      6
+    ]
+  },
+  "labels": {
+    "phoneCode": "+216",
+    "registration": "RNE No.",
+    "accountNumber": "RIB / IBAN",
+    "regions": [
+      "Ariana",
+      "Béja",
+      "Ben Arous",
+      "Bizerte",
+      "Gabès",
+      "Gafsa",
+      "Jendouba",
+      "Kairouan",
+      "Kasserine",
+      "Kébili",
+      "Kef",
+      "Mahdia",
+      "Manouba",
+      "Médenine",
+      "Monastir",
+      "Nabeul",
+      "Sfax",
+      "Sidi Bouzid",
+      "Siliana",
+      "Sousse",
+      "Tataouine",
+      "Tozeur",
+      "Tunis",
+      "Zaghouan"
+    ]
+  },
+  "documents": {
+    "taxInvoiceTitle": "Invoice",
+    "taxCreditNoteTitle": "Credit Note",
+    "itemCodeLabel": null,
+    "regionLabel": "Governorate",
+    "amountInWords": {
+      "one": "Dinar",
+      "many": "Dinars",
+      "hundredth": "Millime",
+      "hundredths": "Millimes",
+      "grouping": "western"
+    }
+  },
+  "accountRenames": {
+    "1600": "Input VAT (TVA) recoverable",
+    "2340": "Output VAT (TVA) payable",
+    "6365": "Non-recoverable VAT (TVA) expense"
+  },
+  "accounts": [
+    {
+      "code": "3151",
+      "name": "Legal reserve (Réserve légale)",
+      "nature": "Equity",
+      "group": "Equity",
+      "subGroup": "Reserves",
+      "onlyFor": [
+        "company"
+      ]
+    },
+    {
+      "code": "1545",
+      "name": "D17, Flouci and other wallets",
+      "nature": "Assets",
+      "group": "Current assets",
+      "subGroup": "Cash and cash equivalents"
+    }
+  ],
+  "accountNumbers": [
+    {
+      "id": "sce",
+      "label": "Système comptable des entreprises",
+      "digits": 6,
+      "numbers": {
+        "Accounts Payable": "401",
+        "Accounts Receivable": "411",
+        "Accrued expenses": "408",
+        "Accumulated amortisation - Software": "2813",
+        "Accumulated depreciation - Buildings": "2822",
+        "Accumulated depreciation - Computer equipment": "2828",
+        "Accumulated depreciation - Furniture and fittings": "2828",
+        "Accumulated depreciation - Leasehold improvements": "2822",
+        "Accumulated depreciation - Machinery and equipment": "2823",
+        "Accumulated depreciation - Motor vehicles": "2824",
+        "Accumulated depreciation - Moulds, dies and tools": "2823",
+        "Accumulated depreciation - Office equipment": "2828",
+        "Accumulated depreciation - ROU asset": "2822",
+        "Accumulated depreciation - Rental equipment": "2823",
+        "Accumulated general fund": "121",
+        "Advances for coming events": "409",
+        "Advances for projects": "409",
+        "Advances to airlines and hotels": "409",
+        "Advances to drivers": "421",
+        "Advances to subcontractors": "409",
+        "Advertising": "623",
+        "Amortisation - Software": "68111",
+        "App store and payment fees": "622",
+        "Assets held for sale": "223",
+        "Bad debts expense": "634",
+        "Bank charges": "627",
+        "Booking site commission": "622",
+        "Building insurance": "616",
+        "Buildings": "222",
+        "Cash at bank": "532",
+        "Cash on hand": "541",
+        "Cleaning and security": "615",
+        "Cleaning materials and supplies": "6031",
+        "Client money held": "532",
+        "Closing inventory (for cost of sales)": "6037",
+        "Commission to stylists and trainers": "622",
+        "Computer consumables/peripherals": "606",
+        "Computer equipment": "2282",
+        "Consumables and loose tools": "606",
+        "Contract labour (non-direct)": "621",
+        "Cost of goods sold": "6037",
+        "Credit card payable": "457",
+        "Current portion of long-term loan": "162",
+        "Current year income/(loss)": "131",
+        "Current year profit/(loss)": "131",
+        "Current year surplus/(deficit)": "131",
+        "Customer deposits / unearned revenue": "419",
+        "Customer entertainment": "6257",
+        "Customers' security deposits": "419",
+        "Customs and import duties": "6241",
+        "Cybersecurity": "622",
+        "D17, Flouci and other wallets": "531",
+        "Deferred income - non-current": "472",
+        "Deferred tax asset": "437",
+        "Deferred tax liability": "155",
+        "Delivery / shipping income": "706",
+        "Delivery and distribution (outbound)": "6242",
+        "Delivery app commission": "622",
+        "Deposits paid (utilities/rent etc.)": "265",
+        "Depreciation - Buildings": "68112",
+        "Depreciation - Computer equipment": "68112",
+        "Depreciation - Factory": "68112",
+        "Depreciation - Furniture and fittings": "68112",
+        "Depreciation - Leasehold improvements": "68112",
+        "Depreciation - Machinery and equipment": "68112",
+        "Depreciation - Motor vehicles": "68112",
+        "Depreciation - Office equipment": "68112",
+        "Depreciation - ROU asset": "68112",
+        "Depreciation - Rental equipment": "68112",
+        "Designated funds": "118",
+        "Digital marketing": "623",
+        "Direct labour": "640",
+        "Discounts given": "709",
+        "Distributions payable to beneficiaries": "447",
+        "Distributions to beneficiaries": "121",
+        "Dividends and refunds to members": "121",
+        "Dividends declared": "121",
+        "Dividends payable": "447",
+        "Dividends payable to members": "447",
+        "Donations": "74",
+        "Drivers' allowances and trip expenses": "6251",
+        "Drivers' wages": "640",
+        "Education and welfare fund": "118",
+        "Employee benefits": "649",
+        "Employee leave payable": "4282",
+        "Employee/owner advances receivable": "421",
+        "Employer payroll taxes": "647",
+        "Endowment fund": "118",
+        "Evaporation and dip losses": "6037",
+        "Events and trade shows": "623",
+        "Expired medicines": "6037",
+        "Export incentives and duty refunds": "74",
+        "Facility insurance": "616",
+        "Factory power and fuel": "606",
+        "Factory rent": "613",
+        "Factory repairs and maintenance": "615",
+        "Factory supervision and indirect labour": "640",
+        "Farm labour": "640",
+        "Foreign exchange gain/(loss)": "756",
+        "Founding capital": "101",
+        "Freight and carriage inwards": "6241",
+        "Fuel": "606",
+        "Fundraising costs": "623",
+        "Fundraising income": "73",
+        "Further contributions": "101",
+        "Gain/(loss) on disposal of assets": "736",
+        "General reserve": "118",
+        "Goodwill": "214",
+        "Grants and donations given": "617",
+        "Grants received": "74",
+        "Grants received in advance": "419",
+        "Head office account": "171",
+        "Head office charges": "622",
+        "Hire of tools and equipment": "613",
+        "Hired vehicles": "613",
+        "Hosting and cloud services": "622",
+        "IT support and maintenance": "615",
+        "Impairment - PPE/intangibles": "68162",
+        "Impairment - receivables": "68174",
+        "Import duty and clearing advances": "409",
+        "Income tax expense": "691",
+        "Income tax payable": "434",
+        "Input tax receivable": "4366",
+        "Insurance - general": "616",
+        "Intangible assets - Software": "213",
+        "Interest expense": "651",
+        "Interest income - bank": "753",
+        "Interest income - other": "753",
+        "Interest payable": "508",
+        "Interest receivable": "457",
+        "Internet and telephone": "626",
+        "Inventory - Finished goods": "355",
+        "Inventory - Goods for resale": "37",
+        "Inventory - Materials and supplies": "32",
+        "Inventory - Raw materials": "31",
+        "Inventory - Stores and spare parts": "32",
+        "Inventory adjustments / shrinkage": "6037",
+        "Inventory write-down / obsolescence": "68173",
+        "Investment property": "222",
+        "Job work charges": "611",
+        "Kitchen gas and fuel": "606",
+        "Kitchen gas and supplies": "6031",
+        "Kitchen wastage and staff meals": "6037",
+        "Land": "2213",
+        "Laundry and linen": "615",
+        "Laundry and towels": "615",
+        "Lease liability - current": "162",
+        "Lease liability - non-current": "162",
+        "Leasehold improvements": "2225",
+        "Legal reserve (Réserve légale)": "111",
+        "Letting agents' fees": "622",
+        "Licences and permits": "6654",
+        "Loan fees and charges": "651",
+        "Loan receivable - long term": "264",
+        "Long-term deposits": "265",
+        "Long-term investments": "251",
+        "Long-term loan": "162",
+        "Machinery and equipment": "223",
+        "Marketing materials and printing": "623",
+        "Marketplace fees": "622",
+        "Materials at site": "31",
+        "Materials with job workers": "31",
+        "Meals and entertainment": "6257",
+        "Members' entrance fees": "117",
+        "Members' share capital": "101",
+        "Membership fees": "73",
+        "Merchant/processing fees": "627",
+        "Motor vehicle expenses": "606",
+        "Motor vehicles": "224",
+        "Moulds, dies and tools": "223",
+        "Non-creditable tax expense": "6654",
+        "Office equipment": "2281",
+        "Office furniture and fittings": "2281",
+        "Office supplies": "606",
+        "Opening inventory (for cost of sales)": "6037",
+        "Other comprehensive income": "144",
+        "Other income - Government grants": "74",
+        "Other income - Insurance recoveries": "73",
+        "Other income - Rebates": "73",
+        "Other income - Rental income": "732",
+        "Other non-current assets": "264",
+        "Other payables": "457",
+        "Other receivables": "457",
+        "Other taxes payable": "437",
+        "Other taxes receivable": "437",
+        "Output tax payable": "4367",
+        "Owner's capital": "101",
+        "Owner's drawings": "108",
+        "Owner's income tax paid": "108",
+        "Packaging (direct)": "6026",
+        "Parking and tolls": "606",
+        "Partner A - capital": "101",
+        "Partner A - current account": "4481",
+        "Partner A - drawings": "108",
+        "Partner B - capital": "101",
+        "Partner B - current account": "4481",
+        "Partner B - drawings": "108",
+        "Payable to head office": "457",
+        "Payment processor clearing (Stripe/PayPal etc.)": "531",
+        "Payroll taxes payable": "453",
+        "Pension/retirement contributions": "647",
+        "Petty cash": "541",
+        "Plant and equipment hire": "613",
+        "Postage and courier": "626",
+        "Premiums held for insurers": "532",
+        "Prepaid expenses": "471",
+        "Printing and stationery": "606",
+        "Product development": "617",
+        "Products used in treatments": "6031",
+        "Professional fees - accounting": "622",
+        "Professional fees - consulting": "622",
+        "Professional fees - legal": "622",
+        "Professional indemnity insurance": "616",
+        "Profits sent to head office": "121",
+        "Promotions and samples": "623",
+        "Property rates / municipal charges": "665",
+        "Property repairs and maintenance": "615",
+        "Property taxes and ground rent": "665",
+        "Prototyping and testing": "617",
+        "Provisions - current": "158",
+        "Provisions - non-current": "158",
+        "Pump maintenance and calibration": "615",
+        "Purchase returns and allowances": "609",
+        "Purchases - inventory/stock": "607",
+        "R&D contractors": "617",
+        "R&D tools and materials": "617",
+        "Raw materials consumed": "6031",
+        "Recruitment expenses": "622",
+        "Related party loan payable": "4481",
+        "Rent - office/shop": "613",
+        "Rental equipment": "223",
+        "Repairs and maintenance": "615",
+        "Repairs of machines and equipment": "615",
+        "Repairs of rental equipment": "615",
+        "Research expenses": "617",
+        "Restricted funds": "118",
+        "Retained earnings": "121",
+        "Retained earnings / prior years": "121",
+        "Retained surplus": "121",
+        "Returns handling": "6242",
+        "Right-of-use asset - Premises": "222",
+        "Room supplies and amenities": "6031",
+        "Royalties and licence fees on production": "631",
+        "Sales - Commissions / fees": "706",
+        "Sales - Products": "707",
+        "Sales - Services": "705",
+        "Sales commissions": "622",
+        "Sales returns and allowances": "709",
+        "Sales software / CRM": "622",
+        "Scrap and by-product sales": "703",
+        "Security deposits": "265",
+        "Share capital": "101",
+        "Share premium": "117",
+        "Shift cash differences": "63",
+        "Shipping to customers": "6242",
+        "Short-term investments": "52",
+        "Short-term loan": "506",
+        "Site staff wages": "640",
+        "Site transport and fuel": "606",
+        "Site wages": "640",
+        "Small tools and equipment (expensed)": "606",
+        "Software subscriptions": "622",
+        "Staff training and development": "649",
+        "Staff transport and accommodation": "6251",
+        "Staff welfare": "649",
+        "Statutory reserve fund": "111",
+        "Student deposits": "419",
+        "Sub-agents' commission": "622",
+        "Subcontractors / job costs": "611",
+        "Subscriptions and memberships": "617",
+        "Sundry expenses": "63",
+        "Suspense / clearing (credit)": "461",
+        "Suspense / clearing (debit)": "461",
+        "Takeaway packaging and disposables": "6026",
+        "Teaching materials": "6031",
+        "Tenants' deposits": "419",
+        "Tender deposits and bid bonds": "265",
+        "Till differences": "63",
+        "Tips and service charge payable to staff": "425",
+        "Tips payable to staff": "425",
+        "Tolls and road permits": "606",
+        "Travel and accommodation": "6251",
+        "Trust capital": "101",
+        "Trust reserves": "118",
+        "Tyres": "606",
+        "Undeposited funds": "531",
+        "Undistributed income": "121",
+        "Undistributed profit / prior years": "121",
+        "Unrealised gain/(loss) on investments": "757",
+        "Utilities - electricity": "606",
+        "Utilities - gas": "606",
+        "Utilities - water": "606",
+        "Utilities of common areas": "606",
+        "Van running costs": "606",
+        "Vehicle insurance and licences": "616",
+        "Vehicle repairs and servicing": "615",
+        "Venue hire": "613",
+        "Visiting doctors' fees": "622",
+        "Wages and salaries": "640",
+        "Wages payable": "425",
+        "Warehouse handling and labour": "621",
+        "Warehouse rent and storage": "613",
+        "Waste disposal": "615",
+        "Website hosting and domains": "622",
+        "Withholding payable (contractors)": "432",
+        "Work in progress": "33"
+      }
+    }
+  ],
+  "taxRates": [
+    {
+      "name": "TVA 19%",
+      "rate": 19,
+      "tag": "standard"
+    },
+    {
+      "name": "TVA 13%",
+      "rate": 13,
+      "tag": "reduced"
+    },
+    {
+      "name": "TVA 7%",
+      "rate": 7,
+      "tag": "reduced"
+    },
+    {
+      "name": "TVA Zero-rated",
+      "rate": 0,
+      "tag": "zero"
+    },
+    {
+      "name": "TVA Exempt",
+      "rate": 0,
+      "tag": "exempt"
+    }
+  ],
+  "legalForms": [
+    {
+      "id": "proprietorship",
+      "label": "Sole trader (Entreprise individuelle)",
+      "chart": "proprietorship"
+    },
+    {
+      "id": "partnership",
+      "label": "General partnership (SNC)",
+      "chart": "partnership"
+    },
+    {
+      "id": "scs",
+      "label": "Limited partnership (SCS)",
+      "chart": "partnership"
+    },
+    {
+      "id": "company",
+      "label": "Limited liability company (SARL)",
+      "chart": "company"
+    },
+    {
+      "id": "suarl",
+      "label": "Single-member company (SUARL)",
+      "chart": "company"
+    },
+    {
+      "id": "sa",
+      "label": "Public limited company (SA)",
+      "chart": "company"
+    },
+    {
+      "id": "cooperative",
+      "label": "Cooperative or mutual (Mutuelle)",
+      "chart": "cooperative"
+    },
+    {
+      "id": "nonprofit",
+      "label": "Association",
+      "chart": "nonprofit"
+    },
+    {
+      "id": "branch",
+      "label": "Branch of a foreign company (Succursale)",
+      "chart": "branch"
+    }
+  ],
+  "payroll": {
+    "ratesFrom": "January 2027",
+    "note": "The tax is for a single person and holds the solidarity contribution (CSS) of 1%, the rate from January 2027. A head of family and children free more, so lower the tax in the run. The work accident rate (0.4% to 4%) goes by the trade, so it is typed. The vocational training tax is 1% in industry.",
+    "leaveTypes": [
+      {
+        "name": "Annual leave",
+        "code": "AL",
+        "daysAYear": 12,
+        "isMonthly": true,
+        "about": "One working day a month; many agreements give more."
+      }
+    ],
+    "components": [
+      {
+        "id": "basic",
+        "name": "Basic salary",
+        "kind": "earning",
+        "calculation": "fixed",
+        "isBasic": true,
+        "expenseAccount": "Wages and salaries",
+        "about": "The fixed pay each employee has. The other rules follow it."
+      },
+      {
+        "id": "transport",
+        "name": "Transport and attendance bonus",
+        "kind": "earning",
+        "calculation": "fixed",
+        "expenseAccount": "Wages and salaries",
+        "about": "A fixed amount for each employee."
+      },
+      {
+        "id": "tn-cnss-employee",
+        "name": "CNSS",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 9.68
+            }
+          ]
+        },
+        "payableAccount": "CNSS payable",
+        "about": "9.68% of gross.",
+        "outsideTax": true
+      },
+      {
+        "id": "tn-irpp",
+        "name": "Income tax and CSS",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "taxable",
+          "per": "year",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 0
+            },
+            {
+              "from": 5555.55,
+              "percent": 14.4,
+              "amount": 50
+            },
+            {
+              "from": 11111.11,
+              "percent": 23.4,
+              "amount": 50
+            },
+            {
+              "from": 20000,
+              "percent": 26,
+              "amount": 50
+            },
+            {
+              "from": 22000,
+              "percent": 31,
+              "amount": 50
+            },
+            {
+              "from": 32000,
+              "percent": 34,
+              "amount": 50
+            },
+            {
+              "from": 42000,
+              "percent": 37,
+              "amount": 50
+            },
+            {
+              "from": 52000,
+              "percent": 39,
+              "amount": 50
+            },
+            {
+              "from": 72000,
+              "percent": 41,
+              "amount": 50
+            }
+          ]
+        },
+        "payableAccount": "Wage tax payable",
+        "about": "16% to 41% above TND 5,000 a year, after CNSS and 10% for work costs (at most TND 2,000)."
+      },
+      {
+        "id": "tn-cnss-employer",
+        "name": "CNSS (employer)",
+        "kind": "employer_contribution",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 17.07
+            }
+          ]
+        },
+        "expenseAccount": "Pension/retirement contributions",
+        "payableAccount": "CNSS payable",
+        "about": "17.07% of gross."
+      },
+      {
+        "id": "tn-accident",
+        "name": "CNSS work accidents (employer)",
+        "kind": "employer_contribution",
+        "calculation": "variable",
+        "expenseAccount": "Employer payroll taxes",
+        "payableAccount": "CNSS payable",
+        "about": "0.4% to 4% of gross by the trade, typed into each run."
+      },
+      {
+        "id": "tn-tfp",
+        "name": "Vocational training tax (TFP) (employer)",
+        "kind": "employer_contribution",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 2
+            }
+          ]
+        },
+        "expenseAccount": "Employer payroll taxes",
+        "payableAccount": "Other payroll taxes payable",
+        "about": "2% of gross."
+      },
+      {
+        "id": "tn-foprolos",
+        "name": "Housing fund (FOPROLOS) (employer)",
+        "kind": "employer_contribution",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 1
+            }
+          ]
+        },
+        "expenseAccount": "Employer payroll taxes",
+        "payableAccount": "Other payroll taxes payable",
+        "about": "1% of gross."
+      }
+    ]
+  }
+}

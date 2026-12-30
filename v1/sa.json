@@ -1,17 +1,45 @@
 {
   "schemaVersion": 1,
   "id": "SA",
-  "version": 2,
-  "lastReviewed": "2026-12-29",
+  "version": 3,
+  "lastReviewed": "2026-12-30",
   "label": "Saudi Arabia",
-  "description": "VAT 15% standard, zero-rated and exempt; zakat and income tax payable. January to December financial year. E-invoicing (Fatoora) is not included yet.",
+  "description": "VAT 15% standard, zero-rated and exempt; zakat and income tax payable. E-invoicing (Fatoora) is not included yet.",
   "settings": {
     "currencyCode": "SAR",
     "currencyName": "Saudi Riyal",
-    "numberLocale": "en-US",
+    "numberLocale": "en-SA",
+    "currencyStyle": "code",
     "dateFormat": "dd/MM/yyyy",
     "financialYearEnd": "12-31",
-    "taxIdLabel": "VAT No."
+    "taxIdLabel": "VAT No.",
+    "salesTaxName": "VAT",
+    "paperSize": "a4",
+    "weeklyOff": [
+      5,
+      6
+    ]
+  },
+  "labels": {
+    "phoneCode": "+966",
+    "registration": "CR No.",
+    "accountNumber": "IBAN",
+    "incomeTax": "Zakat and tax No.",
+    "regions": [
+      "Al Bahah",
+      "Al Jawf",
+      "Al Madinah",
+      "Al Qassim",
+      "Aseer",
+      "Eastern Province",
+      "Hail",
+      "Jazan",
+      "Makkah",
+      "Najran",
+      "Northern Borders",
+      "Riyadh",
+      "Tabuk"
+    ]
   },
   "documents": {
     "taxInvoiceTitle": "Tax Invoice",
@@ -33,7 +61,22 @@
     "2350": "Zakat and income tax payable",
     "6900": "Zakat and income tax expense"
   },
-  "accounts": [],
+  "accounts": [
+    {
+      "code": "2135",
+      "name": "End of service benefits provision",
+      "nature": "Liabilities",
+      "group": "Non-current liabilities",
+      "subGroup": "Provisions"
+    },
+    {
+      "code": "6125",
+      "name": "End of service benefits expense",
+      "nature": "Expenses",
+      "group": "Operating expenses",
+      "subGroup": "Salaries and employee benefits"
+    }
+  ],
   "taxRates": [
     {
       "name": "VAT 15%",
@@ -51,7 +94,7 @@
       "tag": "exempt"
     }
   ],
-  "businessTypes": [
+  "legalForms": [
     {
       "id": "proprietorship",
       "label": "Sole establishment",
@@ -76,6 +119,31 @@
       "id": "joint-stock",
       "label": "Joint stock company (JSC)",
       "chart": "company"
+    },
+    {
+      "id": "single-person",
+      "label": "Single person company (LLC)",
+      "chart": "company"
+    },
+    {
+      "id": "professional",
+      "label": "Professional company",
+      "chart": "partnership"
+    },
+    {
+      "id": "cooperative",
+      "label": "Cooperative society",
+      "chart": "cooperative"
+    },
+    {
+      "id": "nonprofit",
+      "label": "Association or endowment (Waqf)",
+      "chart": "nonprofit"
+    },
+    {
+      "id": "branch",
+      "label": "Branch of a foreign company",
+      "chart": "branch"
     }
   ],
   "payroll": {

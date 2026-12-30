@@ -1,0 +1,290 @@
+{
+  "schemaVersion": 1,
+  "id": "AL",
+  "version": 1,
+  "lastReviewed": "2026-12-30",
+  "label": "Albania",
+  "description": "VAT (TVSH) 20% standard, 10% and 6% reduced, 0% and exempt. Fiscalisation is not included yet.",
+  "settings": {
+    "currencyCode": "ALL",
+    "currencyName": "Albanian Lek",
+    "numberLocale": "sq-AL",
+    "currencyStyle": "symbol",
+    "dateFormat": "dd.MM.yyyy",
+    "financialYearEnd": "12-31",
+    "taxIdLabel": "NIPT / NUIS",
+    "salesTaxName": "TVSH",
+    "paperSize": "a4",
+    "weeklyOff": [
+      0,
+      6
+    ]
+  },
+  "labels": {
+    "phoneCode": "+355",
+    "registration": "QKB No.",
+    "accountNumber": "IBAN",
+    "regions": [
+      "Berat",
+      "Dibër",
+      "Durrës",
+      "Elbasan",
+      "Fier",
+      "Gjirokastër",
+      "Korçë",
+      "Kukës",
+      "Lezhë",
+      "Shkodër",
+      "Tiranë",
+      "Vlorë"
+    ]
+  },
+  "documents": {
+    "taxInvoiceTitle": "Tax Invoice",
+    "taxCreditNoteTitle": "Credit Note",
+    "itemCodeLabel": null,
+    "regionLabel": "County",
+    "amountInWords": {
+      "one": "Lek",
+      "many": "Lekë",
+      "hundredth": "Qindarkë",
+      "hundredths": "Qindarka",
+      "grouping": "western"
+    }
+  },
+  "accountRenames": {
+    "1600": "Input VAT (TVSH) recoverable",
+    "2340": "Output VAT (TVSH) payable",
+    "6365": "Non-recoverable VAT (TVSH) expense"
+  },
+  "accounts": [
+    {
+      "code": "3151",
+      "name": "Legal reserve (Rezerva ligjore)",
+      "nature": "Equity",
+      "group": "Equity",
+      "subGroup": "Reserves",
+      "onlyFor": [
+        "company"
+      ]
+    }
+  ],
+  "taxRates": [
+    {
+      "name": "TVSH 20%",
+      "rate": 20,
+      "tag": "standard"
+    },
+    {
+      "name": "TVSH 10%",
+      "rate": 10,
+      "tag": "reduced"
+    },
+    {
+      "name": "TVSH 6%",
+      "rate": 6,
+      "tag": "reduced"
+    },
+    {
+      "name": "TVSH 0%",
+      "rate": 0,
+      "tag": "zero"
+    },
+    {
+      "name": "TVSH Exempt",
+      "rate": 0,
+      "tag": "exempt"
+    }
+  ],
+  "legalForms": [
+    {
+      "id": "proprietorship",
+      "label": "Natural person merchant (Person fizik)",
+      "chart": "proprietorship"
+    },
+    {
+      "id": "partnership",
+      "label": "General partnership (Shoqëri kolektive)",
+      "chart": "partnership"
+    },
+    {
+      "id": "komandite",
+      "label": "Limited partnership (Shoqëri komandite)",
+      "chart": "partnership"
+    },
+    {
+      "id": "company",
+      "label": "Limited liability company (Sh.p.k.)",
+      "chart": "company"
+    },
+    {
+      "id": "sha",
+      "label": "Joint stock company (Sh.a.)",
+      "chart": "company"
+    },
+    {
+      "id": "cooperative",
+      "label": "Agricultural cooperation company (Sh.b.b.)",
+      "chart": "cooperative"
+    },
+    {
+      "id": "nonprofit",
+      "label": "Association, foundation or centre (OJF)",
+      "chart": "nonprofit"
+    },
+    {
+      "id": "branch",
+      "label": "Branch of a foreign company (Degë)",
+      "chart": "branch"
+    }
+  ],
+  "payroll": {
+    "ratesFrom": "January 2026",
+    "note": "Social insurance is worked out on at least ALL 50,000 and at most ALL 186,416 a month. The free amount is for one employer. Deductions for children are taken in the yearly return.",
+    "leaveTypes": [
+      {
+        "name": "Annual leave",
+        "code": "AL",
+        "daysAYear": 28,
+        "isMonthly": true,
+        "about": "At least 28 calendar days a year."
+      }
+    ],
+    "components": [
+      {
+        "id": "basic",
+        "name": "Basic salary",
+        "kind": "earning",
+        "calculation": "fixed",
+        "isBasic": true,
+        "expenseAccount": "Wages and salaries",
+        "about": "The fixed pay each employee has. The other rules follow it."
+      },
+      {
+        "id": "allowance",
+        "name": "Allowances",
+        "kind": "earning",
+        "calculation": "fixed",
+        "expenseAccount": "Wages and salaries",
+        "about": "A fixed amount for each employee."
+      },
+      {
+        "id": "al-social-employee",
+        "name": "Social insurance",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 9.5
+            },
+            {
+              "from": 186416,
+              "percent": 0
+            }
+          ]
+        },
+        "payableAccount": "Social insurance payable",
+        "about": "9.5% of gross, up to ALL 186,416 a month.",
+        "outsideTax": true
+      },
+      {
+        "id": "al-health-employee",
+        "name": "Health insurance",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 1.7
+            }
+          ]
+        },
+        "payableAccount": "Health insurance payable",
+        "about": "1.7% of gross.",
+        "outsideTax": true
+      },
+      {
+        "id": "al-tax",
+        "name": "Income tax on employment (TAP)",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "taxable",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 0
+            },
+            {
+              "from": 50000,
+              "percent": 13,
+              "amount": 1950
+            },
+            {
+              "from": 60000,
+              "percent": 13,
+              "amount": 2600
+            },
+            {
+              "from": 200000,
+              "percent": 23,
+              "amount": 2600
+            }
+          ]
+        },
+        "payableAccount": "Wage tax payable",
+        "about": "Nothing up to ALL 50,000 a month. Above it 13% after ALL 35,000 (30,000 from ALL 60,000 of pay), and 23% on what is above ALL 170,000 of that."
+      },
+      {
+        "id": "al-social-employer",
+        "name": "Social insurance (employer)",
+        "kind": "employer_contribution",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 15
+            },
+            {
+              "from": 186416,
+              "percent": 0
+            }
+          ]
+        },
+        "expenseAccount": "Pension/retirement contributions",
+        "payableAccount": "Social insurance payable",
+        "about": "15% of gross, up to ALL 186,416 a month."
+      },
+      {
+        "id": "al-health-employer",
+        "name": "Health insurance (employer)",
+        "kind": "employer_contribution",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 1.7
+            }
+          ]
+        },
+        "expenseAccount": "Employer payroll taxes",
+        "payableAccount": "Health insurance payable",
+        "about": "1.7% of gross."
+      }
+    ]
+  }
+}

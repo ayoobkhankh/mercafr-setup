@@ -1,0 +1,424 @@
+{
+  "schemaVersion": 1,
+  "id": "JP",
+  "version": 1,
+  "lastReviewed": "2026-12-30",
+  "label": "Japan",
+  "description": "Consumption tax 10% standard, 8% on food and newspapers, exports and exempt.",
+  "settings": {
+    "currencyCode": "JPY",
+    "currencyName": "Japanese Yen",
+    "numberLocale": "ja-JP",
+    "currencyStyle": "symbol",
+    "dateFormat": "yyyy/MM/dd",
+    "financialYearEnd": "03-31",
+    "taxIdLabel": "Registration No. (T-number)",
+    "salesTaxName": "Consumption tax",
+    "paperSize": "a4",
+    "weeklyOff": [
+      0,
+      6
+    ]
+  },
+  "labels": {
+    "phoneCode": "+81",
+    "registration": "Corporate No.",
+    "bankCode": "Bank and branch code",
+    "regions": [
+      "Aichi",
+      "Akita",
+      "Aomori",
+      "Chiba",
+      "Ehime",
+      "Fukui",
+      "Fukuoka",
+      "Fukushima",
+      "Gifu",
+      "Gunma",
+      "Hiroshima",
+      "Hokkaido",
+      "Hyogo",
+      "Ibaraki",
+      "Ishikawa",
+      "Iwate",
+      "Kagawa",
+      "Kagoshima",
+      "Kanagawa",
+      "Kochi",
+      "Kumamoto",
+      "Kyoto",
+      "Mie",
+      "Miyagi",
+      "Miyazaki",
+      "Nagano",
+      "Nagasaki",
+      "Nara",
+      "Niigata",
+      "Oita",
+      "Okayama",
+      "Okinawa",
+      "Osaka",
+      "Saga",
+      "Saitama",
+      "Shiga",
+      "Shimane",
+      "Shizuoka",
+      "Tochigi",
+      "Tokushima",
+      "Tokyo",
+      "Tottori",
+      "Toyama",
+      "Wakayama",
+      "Yamagata",
+      "Yamaguchi",
+      "Yamanashi"
+    ]
+  },
+  "documents": {
+    "taxInvoiceTitle": "Qualified Invoice",
+    "taxCreditNoteTitle": "Qualified Return Invoice",
+    "itemCodeLabel": null,
+    "regionLabel": "Prefecture",
+    "amountInWords": {
+      "one": "Yen",
+      "many": "Yen",
+      "hundredth": "Sen",
+      "hundredths": "Sen",
+      "grouping": "western"
+    }
+  },
+  "accountRenames": {
+    "1600": "Input consumption tax recoverable",
+    "2340": "Output consumption tax payable",
+    "6365": "Non-recoverable consumption tax expense"
+  },
+  "accounts": [
+    {
+      "code": "3151",
+      "name": "Legal retained earnings reserve",
+      "nature": "Equity",
+      "group": "Equity",
+      "subGroup": "Reserves",
+      "onlyFor": [
+        "company"
+      ]
+    },
+    {
+      "code": "1545",
+      "name": "PayPay and other e-money",
+      "nature": "Assets",
+      "group": "Current assets",
+      "subGroup": "Cash and cash equivalents"
+    },
+    {
+      "code": "2135",
+      "name": "Retirement benefits provision",
+      "nature": "Liabilities",
+      "group": "Non-current liabilities",
+      "subGroup": "Provisions"
+    },
+    {
+      "code": "6125",
+      "name": "Retirement benefits expense",
+      "nature": "Expenses",
+      "group": "Operating expenses",
+      "subGroup": "Salaries and employee benefits"
+    }
+  ],
+  "taxRates": [
+    {
+      "name": "Consumption tax 10%",
+      "rate": 10,
+      "tag": "standard"
+    },
+    {
+      "name": "Consumption tax 8%",
+      "rate": 8,
+      "tag": "reduced"
+    },
+    {
+      "name": "Consumption tax Export",
+      "rate": 0,
+      "tag": "zero"
+    },
+    {
+      "name": "Consumption tax Exempt",
+      "rate": 0,
+      "tag": "exempt"
+    }
+  ],
+  "legalForms": [
+    {
+      "id": "proprietorship",
+      "label": "Sole proprietor (Kojin jigyo)",
+      "chart": "proprietorship"
+    },
+    {
+      "id": "partnership",
+      "label": "General partnership company (Gomei kaisha)",
+      "chart": "partnership"
+    },
+    {
+      "id": "goshi",
+      "label": "Limited partnership company (Goshi kaisha)",
+      "chart": "partnership"
+    },
+    {
+      "id": "company",
+      "label": "Stock company (Kabushiki kaisha, KK)",
+      "chart": "company"
+    },
+    {
+      "id": "gk",
+      "label": "Limited liability company (Godo kaisha, GK)",
+      "chart": "company"
+    },
+    {
+      "id": "cooperative",
+      "label": "Cooperative (Kyodo kumiai)",
+      "chart": "cooperative"
+    },
+    {
+      "id": "nonprofit",
+      "label": "General incorporated association, NPO or foundation",
+      "chart": "nonprofit"
+    },
+    {
+      "id": "branch",
+      "label": "Branch of a foreign company",
+      "chart": "branch"
+    }
+  ],
+  "payroll": {
+    "ratesFrom": "April 2026",
+    "note": "Health and pension insurance are worked out on the standard monthly pay, which goes up in steps, so an amount can differ a little. The health rate is that of Kyokai Kenpo in Tokyo: change it to your prefecture or society. Those from 40 to 64 also pay care insurance. The withheld income tax follows the tables and each person's dependants, and the inhabitant tax is set by the city, so enter both in the run. Workers' accident insurance depends on the kind of work.",
+    "leaveTypes": [
+      {
+        "name": "Annual leave",
+        "code": "AL",
+        "daysAYear": 10,
+        "isMonthly": false,
+        "about": "10 days after the first six months, then more each year up to 20."
+      }
+    ],
+    "components": [
+      {
+        "id": "basic",
+        "name": "Basic salary",
+        "kind": "earning",
+        "calculation": "fixed",
+        "isBasic": true,
+        "expenseAccount": "Wages and salaries",
+        "about": "The fixed pay each employee has. The other rules follow it."
+      },
+      {
+        "id": "commuting",
+        "name": "Commuting allowance",
+        "kind": "earning",
+        "calculation": "fixed",
+        "expenseAccount": "Wages and salaries",
+        "about": "Free of tax up to JPY 150,000 a month."
+      },
+      {
+        "id": "jp-health-employee",
+        "name": "Health insurance",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 4.925
+            },
+            {
+              "from": 1390000,
+              "percent": 0
+            }
+          ],
+          "rounding": "nearest"
+        },
+        "payableAccount": "Social insurance payable",
+        "about": "4.925% of gross, up to JPY 1,390,000 a month.",
+        "outsideTax": true
+      },
+      {
+        "id": "jp-health-employer",
+        "name": "Health insurance (employer)",
+        "kind": "employer_contribution",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 4.925
+            },
+            {
+              "from": 1390000,
+              "percent": 0
+            }
+          ],
+          "rounding": "nearest"
+        },
+        "expenseAccount": "Employer payroll taxes",
+        "payableAccount": "Social insurance payable",
+        "about": "4.925% of gross, up to JPY 1,390,000 a month."
+      },
+      {
+        "id": "jp-childcare-employee",
+        "name": "Child support contribution",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 0.115
+            },
+            {
+              "from": 1390000,
+              "percent": 0
+            }
+          ],
+          "rounding": "nearest"
+        },
+        "payableAccount": "Social insurance payable",
+        "about": "0.115% of gross, up to JPY 1,390,000 a month.",
+        "outsideTax": true
+      },
+      {
+        "id": "jp-childcare-employer",
+        "name": "Child support contribution (employer)",
+        "kind": "employer_contribution",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 0.115
+            },
+            {
+              "from": 1390000,
+              "percent": 0
+            }
+          ],
+          "rounding": "nearest"
+        },
+        "expenseAccount": "Employer payroll taxes",
+        "payableAccount": "Social insurance payable",
+        "about": "0.115% of gross, up to JPY 1,390,000 a month."
+      },
+      {
+        "id": "jp-pension-employee",
+        "name": "Employees' pension insurance",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 9.15
+            },
+            {
+              "from": 650000,
+              "percent": 0
+            }
+          ],
+          "rounding": "nearest"
+        },
+        "payableAccount": "Social insurance payable",
+        "about": "9.15% of gross, up to JPY 650,000 a month.",
+        "outsideTax": true
+      },
+      {
+        "id": "jp-pension-employer",
+        "name": "Employees' pension insurance (employer)",
+        "kind": "employer_contribution",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 9.15
+            },
+            {
+              "from": 650000,
+              "percent": 0
+            }
+          ],
+          "rounding": "nearest"
+        },
+        "expenseAccount": "Pension/retirement contributions",
+        "payableAccount": "Social insurance payable",
+        "about": "9.15% of gross, up to JPY 650,000 a month."
+      },
+      {
+        "id": "jp-employment-employee",
+        "name": "Employment insurance",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 0.5
+            }
+          ],
+          "rounding": "nearest"
+        },
+        "payableAccount": "Labour insurance payable",
+        "about": "0.5% of gross.",
+        "outsideTax": true
+      },
+      {
+        "id": "jp-employment-employer",
+        "name": "Employment insurance (employer)",
+        "kind": "employer_contribution",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 0.85
+            }
+          ],
+          "rounding": "nearest"
+        },
+        "expenseAccount": "Employer payroll taxes",
+        "payableAccount": "Labour insurance payable",
+        "about": "0.85% of gross."
+      },
+      {
+        "id": "jp-income-tax",
+        "name": "Income tax withheld",
+        "kind": "deduction",
+        "calculation": "variable",
+        "payableAccount": "Withholding income tax payable",
+        "about": "Typed into each run."
+      },
+      {
+        "id": "jp-inhabitant-tax",
+        "name": "Inhabitant tax",
+        "kind": "deduction",
+        "calculation": "variable",
+        "payableAccount": "Inhabitant tax payable",
+        "about": "Typed into each run."
+      }
+    ]
+  }
+}

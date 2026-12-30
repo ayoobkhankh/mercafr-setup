@@ -1,0 +1,460 @@
+{
+  "schemaVersion": 1,
+  "id": "CN",
+  "version": 1,
+  "lastReviewed": "2026-12-30",
+  "label": "China",
+  "description": "VAT 13% on goods, 9% and 6% on services, zero-rated and exempt; 3% for small-scale taxpayers, 1% until the end of 2027. Fully digitalised e-fapiao is not included.",
+  "settings": {
+    "currencyCode": "CNY",
+    "currencyName": "Chinese Yuan",
+    "numberLocale": "zh-CN",
+    "currencyStyle": "symbol",
+    "dateFormat": "yyyy-MM-dd",
+    "financialYearEnd": "12-31",
+    "taxIdLabel": "Unified social credit code",
+    "salesTaxName": "VAT",
+    "paperSize": "a4",
+    "weeklyOff": [
+      0,
+      6
+    ]
+  },
+  "labels": {
+    "phoneCode": "+86",
+    "bankCode": "CNAPS code",
+    "regions": [
+      "Anhui",
+      "Beijing",
+      "Chongqing",
+      "Fujian",
+      "Gansu",
+      "Guangdong",
+      "Guangxi",
+      "Guizhou",
+      "Hainan",
+      "Hebei",
+      "Heilongjiang",
+      "Henan",
+      "Hubei",
+      "Hunan",
+      "Inner Mongolia",
+      "Jiangsu",
+      "Jiangxi",
+      "Jilin",
+      "Liaoning",
+      "Ningxia",
+      "Qinghai",
+      "Shaanxi",
+      "Shandong",
+      "Shanghai",
+      "Shanxi",
+      "Sichuan",
+      "Tianjin",
+      "Tibet",
+      "Xinjiang",
+      "Yunnan",
+      "Zhejiang"
+    ]
+  },
+  "documents": {
+    "taxInvoiceTitle": "VAT Invoice",
+    "taxCreditNoteTitle": "Red-letter Invoice",
+    "itemCodeLabel": null,
+    "regionLabel": "Province",
+    "amountInWords": {
+      "one": "Yuan",
+      "many": "Yuan",
+      "hundredth": "Fen",
+      "hundredths": "Fen",
+      "grouping": "western"
+    }
+  },
+  "accountRenames": {
+    "1600": "Input VAT recoverable",
+    "2340": "Output VAT payable",
+    "6365": "Non-recoverable VAT expense"
+  },
+  "accounts": [
+    {
+      "code": "3151",
+      "name": "Statutory surplus reserve",
+      "nature": "Equity",
+      "group": "Equity",
+      "subGroup": "Reserves",
+      "onlyFor": [
+        "company"
+      ]
+    },
+    {
+      "code": "1545",
+      "name": "Alipay and WeChat Pay",
+      "nature": "Assets",
+      "group": "Current assets",
+      "subGroup": "Cash and cash equivalents"
+    }
+  ],
+  "taxRates": [
+    {
+      "name": "VAT 13%",
+      "rate": 13,
+      "tag": "standard"
+    },
+    {
+      "name": "VAT 9%",
+      "rate": 9,
+      "tag": "reduced"
+    },
+    {
+      "name": "VAT 6%",
+      "rate": 6,
+      "tag": "reduced"
+    },
+    {
+      "name": "VAT 3%",
+      "rate": 3,
+      "tag": "other",
+      "salesOnly": true
+    },
+    {
+      "name": "VAT 1%",
+      "rate": 1,
+      "tag": "other",
+      "salesOnly": true
+    },
+    {
+      "name": "VAT Zero-rated",
+      "rate": 0,
+      "tag": "zero"
+    },
+    {
+      "name": "VAT Exempt",
+      "rate": 0,
+      "tag": "exempt"
+    }
+  ],
+  "legalForms": [
+    {
+      "id": "proprietorship",
+      "label": "Individual business (Getihu)",
+      "chart": "proprietorship"
+    },
+    {
+      "id": "sole-enterprise",
+      "label": "Sole proprietorship enterprise",
+      "chart": "proprietorship"
+    },
+    {
+      "id": "partnership",
+      "label": "Partnership enterprise",
+      "chart": "partnership"
+    },
+    {
+      "id": "company",
+      "label": "Limited liability company",
+      "chart": "company"
+    },
+    {
+      "id": "joint-stock",
+      "label": "Company limited by shares",
+      "chart": "company"
+    },
+    {
+      "id": "foreign-invested",
+      "label": "Foreign-invested company (WFOE / JV)",
+      "chart": "company"
+    },
+    {
+      "id": "cooperative",
+      "label": "Farmers' cooperative",
+      "chart": "cooperative"
+    },
+    {
+      "id": "nonprofit",
+      "label": "Social organisation, foundation or private non-enterprise unit",
+      "chart": "nonprofit"
+    },
+    {
+      "id": "branch",
+      "label": "Branch or representative office of a foreign company",
+      "chart": "branch"
+    }
+  ],
+  "payroll": {
+    "ratesFrom": "January 2026",
+    "note": "The rates of social insurance and the housing fund are those of Shanghai, on at most CNY 37,731 a month: change them to your city. The tax is the tax of the whole year spread evenly; the cumulative method takes less at the start of the year and more at its end. Special additional deductions (children, rent, parents) are not known.",
+    "leaveTypes": [
+      {
+        "name": "Annual leave",
+        "code": "AL",
+        "daysAYear": 5,
+        "isMonthly": false,
+        "about": "5 days after the first year of work, 10 after ten years, 15 after twenty."
+      }
+    ],
+    "components": [
+      {
+        "id": "basic",
+        "name": "Basic salary",
+        "kind": "earning",
+        "calculation": "fixed",
+        "isBasic": true,
+        "expenseAccount": "Wages and salaries",
+        "about": "The fixed pay each employee has. The other rules follow it."
+      },
+      {
+        "id": "cn-pension-employee",
+        "name": "Pension insurance",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 8
+            },
+            {
+              "from": 37731,
+              "percent": 0
+            }
+          ]
+        },
+        "payableAccount": "Social insurance payable",
+        "about": "8% of gross, up to CNY 37,731 a month.",
+        "outsideTax": true
+      },
+      {
+        "id": "cn-pension-employer",
+        "name": "Pension insurance (employer)",
+        "kind": "employer_contribution",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 16
+            },
+            {
+              "from": 37731,
+              "percent": 0
+            }
+          ]
+        },
+        "expenseAccount": "Pension/retirement contributions",
+        "payableAccount": "Social insurance payable",
+        "about": "16% of gross, up to CNY 37,731 a month."
+      },
+      {
+        "id": "cn-medical-employee",
+        "name": "Medical insurance",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 2
+            },
+            {
+              "from": 37731,
+              "percent": 0
+            }
+          ]
+        },
+        "payableAccount": "Social insurance payable",
+        "about": "2% of gross, up to CNY 37,731 a month.",
+        "outsideTax": true
+      },
+      {
+        "id": "cn-medical-employer",
+        "name": "Medical insurance (employer)",
+        "kind": "employer_contribution",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 9
+            },
+            {
+              "from": 37731,
+              "percent": 0
+            }
+          ]
+        },
+        "expenseAccount": "Employer payroll taxes",
+        "payableAccount": "Social insurance payable",
+        "about": "9% of gross, up to CNY 37,731 a month."
+      },
+      {
+        "id": "cn-unemployment-employee",
+        "name": "Unemployment insurance",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 0.5
+            },
+            {
+              "from": 37731,
+              "percent": 0
+            }
+          ]
+        },
+        "payableAccount": "Social insurance payable",
+        "about": "0.5% of gross, up to CNY 37,731 a month.",
+        "outsideTax": true
+      },
+      {
+        "id": "cn-unemployment-employer",
+        "name": "Unemployment insurance (employer)",
+        "kind": "employer_contribution",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 0.5
+            },
+            {
+              "from": 37731,
+              "percent": 0
+            }
+          ]
+        },
+        "expenseAccount": "Employer payroll taxes",
+        "payableAccount": "Social insurance payable",
+        "about": "0.5% of gross, up to CNY 37,731 a month."
+      },
+      {
+        "id": "cn-injury",
+        "name": "Work injury insurance (employer)",
+        "kind": "employer_contribution",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 0.2
+            },
+            {
+              "from": 37731,
+              "percent": 0
+            }
+          ]
+        },
+        "expenseAccount": "Employer payroll taxes",
+        "payableAccount": "Social insurance payable",
+        "about": "0.2% of gross for the lowest risk, up to CNY 37,731 a month; up to 1.9%."
+      },
+      {
+        "id": "cn-housing-employee",
+        "name": "Housing fund",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 7
+            },
+            {
+              "from": 37731,
+              "percent": 0
+            }
+          ]
+        },
+        "payableAccount": "Housing fund payable",
+        "about": "7% of gross, up to CNY 37,731 a month; 5% to 12% by city and company.",
+        "outsideTax": true
+      },
+      {
+        "id": "cn-housing-employer",
+        "name": "Housing fund (employer)",
+        "kind": "employer_contribution",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 7
+            },
+            {
+              "from": 37731,
+              "percent": 0
+            }
+          ]
+        },
+        "expenseAccount": "Employer payroll taxes",
+        "payableAccount": "Housing fund payable",
+        "about": "The same as the employee pays."
+      },
+      {
+        "id": "cn-tax",
+        "name": "Individual income tax (IIT)",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "taxable",
+          "per": "year",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 0
+            },
+            {
+              "from": 60000,
+              "percent": 3
+            },
+            {
+              "from": 96000,
+              "percent": 10
+            },
+            {
+              "from": 204000,
+              "percent": 20
+            },
+            {
+              "from": 360000,
+              "percent": 25
+            },
+            {
+              "from": 480000,
+              "percent": 30
+            },
+            {
+              "from": 720000,
+              "percent": 35
+            },
+            {
+              "from": 1020000,
+              "percent": 45
+            }
+          ]
+        },
+        "payableAccount": "IIT payable",
+        "about": "3% to 45% above CNY 60,000 a year, after social insurance and the housing fund."
+      }
+    ]
+  }
+}

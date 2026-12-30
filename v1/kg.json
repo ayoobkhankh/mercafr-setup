@@ -1,0 +1,216 @@
+{
+  "schemaVersion": 1,
+  "id": "KG",
+  "version": 1,
+  "lastReviewed": "2026-12-30",
+  "label": "Kyrgyzstan",
+  "description": "VAT 12% standard, zero-rated exports and exempt. The sales tax of 1% to 3% on turnover is not included: add it under Masters → Taxes if you pay it.",
+  "settings": {
+    "currencyCode": "KGS",
+    "currencyName": "Kyrgyzstani Som",
+    "numberLocale": "ru-KG",
+    "currencyStyle": "code",
+    "dateFormat": "dd.MM.yyyy",
+    "financialYearEnd": "12-31",
+    "taxIdLabel": "INN",
+    "salesTaxName": "VAT",
+    "paperSize": "a4",
+    "weeklyOff": [
+      0,
+      6
+    ]
+  },
+  "labels": {
+    "phoneCode": "+996",
+    "registration": "OKPO",
+    "bankCode": "BIK",
+    "regions": [
+      "Batken",
+      "Bishkek",
+      "Chüy",
+      "Issyk-Kul",
+      "Jalal-Abad",
+      "Naryn",
+      "Osh",
+      "Osh City",
+      "Talas"
+    ]
+  },
+  "documents": {
+    "taxInvoiceTitle": "Tax Invoice",
+    "taxCreditNoteTitle": "Credit Note",
+    "itemCodeLabel": null,
+    "regionLabel": "Region",
+    "amountInWords": {
+      "one": "Som",
+      "many": "Som",
+      "hundredth": "Tyiyn",
+      "hundredths": "Tyiyn",
+      "grouping": "western"
+    }
+  },
+  "accountRenames": {
+    "1600": "Input VAT recoverable",
+    "2340": "Output VAT payable",
+    "6365": "Non-recoverable VAT expense"
+  },
+  "accounts": [
+    {
+      "code": "1545",
+      "name": "MBank, O!Dengi and other wallets",
+      "nature": "Assets",
+      "group": "Current assets",
+      "subGroup": "Cash and cash equivalents"
+    }
+  ],
+  "taxRates": [
+    {
+      "name": "VAT 12%",
+      "rate": 12,
+      "tag": "standard"
+    },
+    {
+      "name": "VAT Zero-rated",
+      "rate": 0,
+      "tag": "zero"
+    },
+    {
+      "name": "VAT Exempt",
+      "rate": 0,
+      "tag": "exempt"
+    }
+  ],
+  "legalForms": [
+    {
+      "id": "proprietorship",
+      "label": "Individual entrepreneur (IP)",
+      "chart": "proprietorship"
+    },
+    {
+      "id": "partnership",
+      "label": "Full partnership",
+      "chart": "partnership"
+    },
+    {
+      "id": "company",
+      "label": "Limited liability company (OsOO)",
+      "chart": "company"
+    },
+    {
+      "id": "joint-stock",
+      "label": "Joint stock company (OAO / ZAO)",
+      "chart": "company"
+    },
+    {
+      "id": "cooperative",
+      "label": "Cooperative",
+      "chart": "cooperative"
+    },
+    {
+      "id": "nonprofit",
+      "label": "Public association or foundation",
+      "chart": "nonprofit"
+    },
+    {
+      "id": "branch",
+      "label": "Branch or representative office of a foreign company",
+      "chart": "branch"
+    }
+  ],
+  "payroll": {
+    "ratesFrom": "January 2026",
+    "note": "The ceiling of the Social Fund is that of 2026 and changes each year. Many small businesses and some industries pay 2.25% instead of 17.25%: change the rate of the employer if you are one of them. Personal deductions are small and not included.",
+    "leaveTypes": [
+      {
+        "name": "Annual leave",
+        "code": "AL",
+        "daysAYear": 28,
+        "isMonthly": true,
+        "about": "28 calendar days a year."
+      }
+    ],
+    "components": [
+      {
+        "id": "basic",
+        "name": "Basic salary",
+        "kind": "earning",
+        "calculation": "fixed",
+        "isBasic": true,
+        "expenseAccount": "Wages and salaries",
+        "about": "The fixed pay each employee has. The other rules follow it."
+      },
+      {
+        "id": "bonus",
+        "name": "Bonus",
+        "kind": "earning",
+        "calculation": "fixed",
+        "expenseAccount": "Wages and salaries",
+        "about": "A fixed amount for each employee."
+      },
+      {
+        "id": "kg-social-employee",
+        "name": "Social Fund",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 10
+            },
+            {
+              "from": 720940,
+              "percent": 0
+            }
+          ]
+        },
+        "payableAccount": "Social Fund payable",
+        "about": "10% of gross, up to KGS 720,940 a month.",
+        "outsideTax": true
+      },
+      {
+        "id": "kg-social-employer",
+        "name": "Social Fund (employer)",
+        "kind": "employer_contribution",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 17.25
+            },
+            {
+              "from": 720940,
+              "percent": 0
+            }
+          ]
+        },
+        "expenseAccount": "Pension/retirement contributions",
+        "payableAccount": "Social Fund payable",
+        "about": "17.25% of gross, up to KGS 720,940 a month."
+      },
+      {
+        "id": "kg-tax",
+        "name": "Income tax",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "taxable",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 10
+            }
+          ]
+        },
+        "payableAccount": "Wage tax payable",
+        "about": "10% of what is left after the Social Fund."
+      }
+    ]
+  }
+}

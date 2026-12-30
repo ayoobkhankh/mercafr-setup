@@ -1,0 +1,282 @@
+{
+  "schemaVersion": 1,
+  "id": "NA",
+  "version": 1,
+  "lastReviewed": "2026-12-30",
+  "label": "Namibia",
+  "description": "VAT 15% standard, zero-rated and exempt. The South African rand is worth the same and also used.",
+  "settings": {
+    "currencyCode": "NAD",
+    "currencyName": "Namibian Dollar",
+    "numberLocale": "en-NA",
+    "currencyStyle": "symbol",
+    "dateFormat": "dd/MM/yyyy",
+    "financialYearEnd": "02-29",
+    "taxIdLabel": "VAT No.",
+    "salesTaxName": "VAT",
+    "paperSize": "a4",
+    "weeklyOff": [
+      0,
+      6
+    ]
+  },
+  "labels": {
+    "phoneCode": "+264",
+    "registration": "Registration No. (BIPA)",
+    "bankCode": "Branch code",
+    "incomeTax": "TIN",
+    "regions": [
+      "Erongo",
+      "Hardap",
+      "Kavango East",
+      "Kavango West",
+      "Khomas",
+      "Kunene",
+      "Ohangwena",
+      "Omaheke",
+      "Omusati",
+      "Oshana",
+      "Oshikoto",
+      "Otjozondjupa",
+      "ǁKaras",
+      "Zambezi"
+    ]
+  },
+  "documents": {
+    "taxInvoiceTitle": "Tax Invoice",
+    "taxCreditNoteTitle": "Credit Note",
+    "itemCodeLabel": null,
+    "regionLabel": "Region",
+    "amountInWords": {
+      "one": "Dollar",
+      "many": "Dollars",
+      "hundredth": "Cent",
+      "hundredths": "Cents",
+      "grouping": "western"
+    }
+  },
+  "accountRenames": {
+    "1600": "Input VAT recoverable",
+    "2340": "Output VAT payable",
+    "6365": "Non-recoverable VAT expense"
+  },
+  "accounts": [
+    {
+      "code": "1545",
+      "name": "eWallet, PayToday and other wallets",
+      "nature": "Assets",
+      "group": "Current assets",
+      "subGroup": "Cash and cash equivalents"
+    },
+    {
+      "code": "2135",
+      "name": "Leave and severance provision",
+      "nature": "Liabilities",
+      "group": "Non-current liabilities",
+      "subGroup": "Provisions"
+    },
+    {
+      "code": "6125",
+      "name": "Leave and severance expense",
+      "nature": "Expenses",
+      "group": "Operating expenses",
+      "subGroup": "Salaries and employee benefits"
+    }
+  ],
+  "taxRates": [
+    {
+      "name": "VAT 15%",
+      "rate": 15,
+      "tag": "standard"
+    },
+    {
+      "name": "VAT Zero-rated",
+      "rate": 0,
+      "tag": "zero"
+    },
+    {
+      "name": "VAT Exempt",
+      "rate": 0,
+      "tag": "exempt"
+    }
+  ],
+  "legalForms": [
+    {
+      "id": "proprietorship",
+      "label": "Sole trader",
+      "chart": "proprietorship"
+    },
+    {
+      "id": "partnership",
+      "label": "Partnership",
+      "chart": "partnership"
+    },
+    {
+      "id": "close-corporation",
+      "label": "Close corporation (CC)",
+      "chart": "company"
+    },
+    {
+      "id": "company",
+      "label": "Private company (Pty) Ltd",
+      "chart": "company"
+    },
+    {
+      "id": "plc",
+      "label": "Public company (Ltd)",
+      "chart": "company"
+    },
+    {
+      "id": "cooperative",
+      "label": "Co-operative",
+      "chart": "cooperative"
+    },
+    {
+      "id": "nonprofit",
+      "label": "Section 21 company or association",
+      "chart": "nonprofit"
+    },
+    {
+      "id": "trust",
+      "label": "Trust",
+      "chart": "trust",
+      "description": "Settled sum, distributions to beneficiaries and undistributed income.",
+      "accountRenames": {
+        "3100": "Settled sum"
+      }
+    },
+    {
+      "id": "branch",
+      "label": "Foreign company",
+      "chart": "branch"
+    }
+  ],
+  "payroll": {
+    "ratesFrom": "September 2026",
+    "note": "From 1 March 2027 the ceiling of social security goes up to NAD 14,000 a month: change it then. The training levy (VET) is for employers with a yearly payroll of NAD 1 million or more.",
+    "leaveTypes": [
+      {
+        "name": "Annual leave",
+        "code": "AL",
+        "daysAYear": 20,
+        "isMonthly": true,
+        "about": "Four weeks: 20 days for a five-day week, 24 for six days."
+      }
+    ],
+    "components": [
+      {
+        "id": "basic",
+        "name": "Basic salary",
+        "kind": "earning",
+        "calculation": "fixed",
+        "isBasic": true,
+        "expenseAccount": "Wages and salaries",
+        "about": "The fixed pay each employee has. The other rules follow it."
+      },
+      {
+        "id": "housing",
+        "name": "Housing and transport",
+        "kind": "earning",
+        "calculation": "fixed",
+        "expenseAccount": "Wages and salaries",
+        "about": "A fixed amount for each employee."
+      },
+      {
+        "id": "na-paye",
+        "name": "PAYE",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "year",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 0
+            },
+            {
+              "from": 100000,
+              "percent": 18
+            },
+            {
+              "from": 150000,
+              "percent": 25
+            },
+            {
+              "from": 350000,
+              "percent": 28
+            },
+            {
+              "from": 550000,
+              "percent": 30
+            },
+            {
+              "from": 850000,
+              "percent": 32
+            },
+            {
+              "from": 1550000,
+              "percent": 37
+            }
+          ]
+        },
+        "payableAccount": "PAYE payable",
+        "about": "Nothing up to NAD 100,000 a year, then 18% to 37%."
+      },
+      {
+        "id": "na-ssc-employee",
+        "name": "Social security (SSC)",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "basic",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 0.9
+            },
+            {
+              "from": 12500,
+              "percent": 0
+            }
+          ]
+        },
+        "payableAccount": "SSC payable",
+        "about": "0.9% of basic salary, up to NAD 12,500 a month."
+      },
+      {
+        "id": "na-ssc-employer",
+        "name": "Social security (SSC) (employer)",
+        "kind": "employer_contribution",
+        "calculation": "bands",
+        "rules": {
+          "base": "basic",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 0.9
+            },
+            {
+              "from": 12500,
+              "percent": 0
+            }
+          ]
+        },
+        "expenseAccount": "Employer payroll taxes",
+        "payableAccount": "SSC payable",
+        "about": "0.9% of basic salary, up to NAD 12,500 a month."
+      },
+      {
+        "id": "na-vet",
+        "name": "Training levy (VET) (employer)",
+        "kind": "employer_contribution",
+        "calculation": "variable",
+        "expenseAccount": "Employer payroll taxes",
+        "payableAccount": "VET levy payable",
+        "about": "Typed into each run."
+      }
+    ]
+  }
+}

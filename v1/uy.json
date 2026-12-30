@@ -1,0 +1,351 @@
+{
+  "schemaVersion": 1,
+  "id": "UY",
+  "version": 1,
+  "lastReviewed": "2026-12-30",
+  "label": "Uruguay",
+  "description": "VAT (IVA) 22% standard, 10% reduced, exports and exempt. Electronic invoices (CFE) are not included yet.",
+  "settings": {
+    "currencyCode": "UYU",
+    "currencyName": "Uruguayan Peso",
+    "numberLocale": "es-UY",
+    "currencyStyle": "symbol",
+    "dateFormat": "dd/MM/yyyy",
+    "financialYearEnd": "12-31",
+    "taxIdLabel": "RUT",
+    "salesTaxName": "IVA",
+    "paperSize": "a4",
+    "weeklyOff": [
+      0,
+      6
+    ]
+  },
+  "labels": {
+    "phoneCode": "+598",
+    "registration": "BPS No.",
+    "regions": [
+      "Artigas",
+      "Canelones",
+      "Cerro Largo",
+      "Colonia",
+      "Durazno",
+      "Flores",
+      "Florida",
+      "Lavalleja",
+      "Maldonado",
+      "Montevideo",
+      "Paysandú",
+      "Río Negro",
+      "Rivera",
+      "Rocha",
+      "Salto",
+      "San José",
+      "Soriano",
+      "Tacuarembó",
+      "Treinta y Tres"
+    ]
+  },
+  "documents": {
+    "taxInvoiceTitle": "Invoice",
+    "taxCreditNoteTitle": "Credit Note",
+    "itemCodeLabel": null,
+    "regionLabel": "Department",
+    "amountInWords": {
+      "one": "Peso",
+      "many": "Pesos",
+      "hundredth": "Centésimo",
+      "hundredths": "Centésimos",
+      "grouping": "western"
+    }
+  },
+  "accountRenames": {
+    "1600": "Input IVA recoverable",
+    "2340": "Output IVA payable",
+    "6365": "Non-recoverable IVA expense"
+  },
+  "accounts": [
+    {
+      "code": "3151",
+      "name": "Legal reserve (Reserva legal)",
+      "nature": "Equity",
+      "group": "Equity",
+      "subGroup": "Reserves",
+      "onlyFor": [
+        "company"
+      ]
+    },
+    {
+      "code": "1545",
+      "name": "Mercado Pago, Prex and other wallets",
+      "nature": "Assets",
+      "group": "Current assets",
+      "subGroup": "Cash and cash equivalents"
+    },
+    {
+      "code": "2135",
+      "name": "Holiday and bonus provision (Aguinaldo, licencia)",
+      "nature": "Liabilities",
+      "group": "Non-current liabilities",
+      "subGroup": "Provisions"
+    },
+    {
+      "code": "6125",
+      "name": "Holiday and bonus expense (Aguinaldo, licencia)",
+      "nature": "Expenses",
+      "group": "Operating expenses",
+      "subGroup": "Salaries and employee benefits"
+    }
+  ],
+  "taxRates": [
+    {
+      "name": "IVA 22%",
+      "rate": 22,
+      "tag": "standard"
+    },
+    {
+      "name": "IVA 10%",
+      "rate": 10,
+      "tag": "reduced"
+    },
+    {
+      "name": "IVA Export",
+      "rate": 0,
+      "tag": "zero"
+    },
+    {
+      "name": "IVA Exempt",
+      "rate": 0,
+      "tag": "exempt"
+    }
+  ],
+  "legalForms": [
+    {
+      "id": "proprietorship",
+      "label": "Sole trader (Unipersonal)",
+      "chart": "proprietorship"
+    },
+    {
+      "id": "monotributo",
+      "label": "Small taxpayer (Monotributo)",
+      "chart": "proprietorship"
+    },
+    {
+      "id": "partnership",
+      "label": "Partnership (Sociedad de hecho)",
+      "chart": "partnership"
+    },
+    {
+      "id": "company",
+      "label": "Limited liability company (S.R.L.)",
+      "chart": "company"
+    },
+    {
+      "id": "sas",
+      "label": "Simplified stock company (S.A.S.)",
+      "chart": "company"
+    },
+    {
+      "id": "sa",
+      "label": "Corporation (S.A.)",
+      "chart": "company"
+    },
+    {
+      "id": "cooperative",
+      "label": "Cooperative (Cooperativa)",
+      "chart": "cooperative"
+    },
+    {
+      "id": "nonprofit",
+      "label": "Association or foundation (Asociación / Fundación)",
+      "chart": "nonprofit"
+    },
+    {
+      "id": "branch",
+      "label": "Branch of a foreign company (Sucursal)",
+      "chart": "branch"
+    }
+  ],
+  "payroll": {
+    "ratesFrom": "January 2026",
+    "note": "The BPC is that of 2026 (UYU 6,864); it, the ceiling and the bands change every January. FONASA is for a person without children or spouse in the scheme: 6% with children and 2% more with a spouse. The income tax (IRPF) depends on the deductions of each person, so enter it in the run.",
+    "leaveTypes": [
+      {
+        "name": "Annual leave",
+        "code": "AL",
+        "daysAYear": 20,
+        "isMonthly": true,
+        "about": "20 working days a year, and one more for every four years after the fifth."
+      }
+    ],
+    "components": [
+      {
+        "id": "basic",
+        "name": "Basic salary",
+        "kind": "earning",
+        "calculation": "fixed",
+        "isBasic": true,
+        "expenseAccount": "Wages and salaries",
+        "about": "The fixed pay each employee has. The other rules follow it."
+      },
+      {
+        "id": "allowance",
+        "name": "Allowances",
+        "kind": "earning",
+        "calculation": "fixed",
+        "expenseAccount": "Wages and salaries",
+        "about": "A fixed amount for each employee."
+      },
+      {
+        "id": "uy-retirement-employee",
+        "name": "Retirement (BPS)",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 15
+            },
+            {
+              "from": 288836,
+              "percent": 0
+            }
+          ]
+        },
+        "payableAccount": "BPS payable",
+        "about": "15% of gross, up to UYU 288,836 a month."
+      },
+      {
+        "id": "uy-fonasa-employee",
+        "name": "Health insurance (FONASA)",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 3
+            },
+            {
+              "from": 17160,
+              "percent": 4.5,
+              "amount": 257.4
+            }
+          ]
+        },
+        "payableAccount": "BPS payable",
+        "about": "3% of gross, and 4.5% of all of it above 2.5 BPC (UYU 17,160) a month."
+      },
+      {
+        "id": "uy-frl-employee",
+        "name": "Labour retraining fund (FRL)",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 0.1
+            }
+          ]
+        },
+        "payableAccount": "BPS payable",
+        "about": "0.1% of gross."
+      },
+      {
+        "id": "uy-irpf",
+        "name": "Income tax (IRPF)",
+        "kind": "deduction",
+        "calculation": "variable",
+        "payableAccount": "IRPF payable",
+        "about": "Typed into each run."
+      },
+      {
+        "id": "uy-retirement-employer",
+        "name": "Retirement (BPS) (employer)",
+        "kind": "employer_contribution",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 7.5
+            },
+            {
+              "from": 288836,
+              "percent": 0
+            }
+          ]
+        },
+        "expenseAccount": "Pension/retirement contributions",
+        "payableAccount": "BPS payable",
+        "about": "7.5% of gross, up to UYU 288,836 a month."
+      },
+      {
+        "id": "uy-fonasa-employer",
+        "name": "Health insurance (FONASA) (employer)",
+        "kind": "employer_contribution",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 5
+            }
+          ]
+        },
+        "expenseAccount": "Employer payroll taxes",
+        "payableAccount": "BPS payable",
+        "about": "5% of gross."
+      },
+      {
+        "id": "uy-frl-employer",
+        "name": "Labour retraining fund (FRL) (employer)",
+        "kind": "employer_contribution",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 0.1
+            }
+          ]
+        },
+        "expenseAccount": "Employer payroll taxes",
+        "payableAccount": "BPS payable",
+        "about": "0.1% of gross."
+      },
+      {
+        "id": "uy-guarantee",
+        "name": "Wage guarantee fund (FGCL) (employer)",
+        "kind": "employer_contribution",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 0.025
+            }
+          ]
+        },
+        "expenseAccount": "Employer payroll taxes",
+        "payableAccount": "BPS payable",
+        "about": "0.025% of gross."
+      }
+    ]
+  }
+}

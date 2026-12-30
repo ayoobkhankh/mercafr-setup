@@ -1,17 +1,40 @@
 {
   "schemaVersion": 1,
   "id": "AU",
-  "version": 2,
-  "lastReviewed": "2026-12-29",
+  "version": 3,
+  "lastReviewed": "2026-12-30",
   "label": "Australia",
-  "description": "GST 10%, GST-free and input-taxed supplies. July to June financial year.",
+  "description": "GST 10%, GST-free and input-taxed supplies.",
   "settings": {
     "currencyCode": "AUD",
     "currencyName": "Australian Dollar",
     "numberLocale": "en-AU",
+    "currencyStyle": "symbol",
     "dateFormat": "dd/MM/yyyy",
     "financialYearEnd": "06-30",
-    "taxIdLabel": "ABN"
+    "taxIdLabel": "ABN",
+    "salesTaxName": "GST",
+    "paperSize": "a4",
+    "weeklyOff": [
+      0,
+      6
+    ]
+  },
+  "labels": {
+    "phoneCode": "+61",
+    "registration": "ACN",
+    "bankCode": "BSB",
+    "incomeTax": "TFN",
+    "regions": [
+      "Australian Capital Territory",
+      "New South Wales",
+      "Northern Territory",
+      "Queensland",
+      "South Australia",
+      "Tasmania",
+      "Victoria",
+      "Western Australia"
+    ]
   },
   "documents": {
     "taxInvoiceTitle": "Tax Invoice",
@@ -49,7 +72,7 @@
       "tag": "exempt"
     }
   ],
-  "businessTypes": [
+  "legalForms": [
     {
       "id": "proprietorship",
       "label": "Sole trader",
@@ -63,12 +86,10 @@
     {
       "id": "trust",
       "label": "Trust",
-      "chart": "proprietorship",
+      "chart": "trust",
       "description": "Settled sum, distributions to beneficiaries and undistributed income.",
       "accountRenames": {
-        "3100": "Settled sum",
-        "3120": "Distributions to beneficiaries",
-        "3130": "Undistributed income / prior years"
+        "3100": "Settled sum"
       }
     },
     {
@@ -80,6 +101,21 @@
       "id": "public-company",
       "label": "Public company (Ltd)",
       "chart": "company"
+    },
+    {
+      "id": "cooperative",
+      "label": "Co-operative",
+      "chart": "cooperative"
+    },
+    {
+      "id": "nonprofit",
+      "label": "Incorporated association or charity",
+      "chart": "nonprofit"
+    },
+    {
+      "id": "branch",
+      "label": "Branch of a foreign company (ARBN)",
+      "chart": "branch"
     }
   ],
   "payroll": {

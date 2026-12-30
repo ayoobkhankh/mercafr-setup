@@ -1,0 +1,274 @@
+{
+  "schemaVersion": 1,
+  "id": "LT",
+  "version": 1,
+  "lastReviewed": "2026-12-30",
+  "label": "Lithuania",
+  "description": "VAT (PVM) 21% standard, 12% and 5% reduced, 0% and exempt. The i.MAS registers are not included.",
+  "settings": {
+    "currencyCode": "EUR",
+    "currencyName": "Euro",
+    "numberLocale": "lt-LT",
+    "currencyStyle": "symbol",
+    "dateFormat": "yyyy-MM-dd",
+    "financialYearEnd": "12-31",
+    "taxIdLabel": "PVM code",
+    "salesTaxName": "PVM",
+    "paperSize": "a4",
+    "weeklyOff": [
+      0,
+      6
+    ]
+  },
+  "labels": {
+    "phoneCode": "+370",
+    "registration": "Company code",
+    "accountNumber": "IBAN",
+    "regions": [
+      "Alytaus",
+      "Kauno",
+      "Klaipėdos",
+      "Marijampolės",
+      "Panevėžio",
+      "Šiaulių",
+      "Tauragės",
+      "Telšių",
+      "Utenos",
+      "Vilniaus"
+    ]
+  },
+  "documents": {
+    "taxInvoiceTitle": "Invoice",
+    "taxCreditNoteTitle": "Credit Note",
+    "itemCodeLabel": null,
+    "regionLabel": "County",
+    "amountInWords": {
+      "one": "Euro",
+      "many": "Euros",
+      "hundredth": "Cent",
+      "hundredths": "Cents",
+      "grouping": "western"
+    }
+  },
+  "accountRenames": {
+    "1600": "Input VAT (PVM) recoverable",
+    "2340": "Output VAT (PVM) payable",
+    "6365": "Non-recoverable VAT (PVM) expense"
+  },
+  "accounts": [
+    {
+      "code": "3151",
+      "name": "Legal reserve (Privalomasis rezervas)",
+      "nature": "Equity",
+      "group": "Equity",
+      "subGroup": "Reserves",
+      "onlyFor": [
+        "company"
+      ]
+    },
+    {
+      "code": "2135",
+      "name": "Holiday pay accrual (Atostogų kaupiniai)",
+      "nature": "Liabilities",
+      "group": "Non-current liabilities",
+      "subGroup": "Provisions"
+    },
+    {
+      "code": "6125",
+      "name": "Holiday pay expense",
+      "nature": "Expenses",
+      "group": "Operating expenses",
+      "subGroup": "Salaries and employee benefits"
+    }
+  ],
+  "taxRates": [
+    {
+      "name": "PVM 21%",
+      "rate": 21,
+      "tag": "standard"
+    },
+    {
+      "name": "PVM 12%",
+      "rate": 12,
+      "tag": "reduced"
+    },
+    {
+      "name": "PVM 5%",
+      "rate": 5,
+      "tag": "reduced"
+    },
+    {
+      "name": "PVM 0%",
+      "rate": 0,
+      "tag": "zero"
+    },
+    {
+      "name": "PVM Exempt",
+      "rate": 0,
+      "tag": "exempt"
+    }
+  ],
+  "legalForms": [
+    {
+      "id": "proprietorship",
+      "label": "Self-employed person (Individuali veikla)",
+      "chart": "proprietorship"
+    },
+    {
+      "id": "individual-enterprise",
+      "label": "Individual enterprise (IĮ)",
+      "chart": "proprietorship"
+    },
+    {
+      "id": "partnership",
+      "label": "Small partnership (MB)",
+      "chart": "partnership"
+    },
+    {
+      "id": "tub",
+      "label": "General partnership (TŪB)",
+      "chart": "partnership"
+    },
+    {
+      "id": "kub",
+      "label": "Limited partnership (KŪB)",
+      "chart": "partnership"
+    },
+    {
+      "id": "company",
+      "label": "Private limited company (UAB)",
+      "chart": "company"
+    },
+    {
+      "id": "ab",
+      "label": "Public limited company (AB)",
+      "chart": "company"
+    },
+    {
+      "id": "cooperative",
+      "label": "Cooperative (Kooperatyvas)",
+      "chart": "cooperative"
+    },
+    {
+      "id": "nonprofit",
+      "label": "Association or public institution (Asociacija / VšĮ)",
+      "chart": "nonprofit"
+    },
+    {
+      "id": "branch",
+      "label": "Branch of a foreign company (Filialas)",
+      "chart": "branch"
+    }
+  ],
+  "payroll": {
+    "ratesFrom": "January 2027",
+    "note": "The bands use the average wage (VDU) of EUR 2,522.15 expected for 2027. The free amount (NPD) is the general one: people with a disability have more. Those who save in the second pension pillar pay 3% more. Accident insurance is for the lowest group, and a fixed-term contract costs the employer 2.49%.",
+    "leaveTypes": [
+      {
+        "name": "Annual leave",
+        "code": "AL",
+        "daysAYear": 20,
+        "isMonthly": true,
+        "about": "20 working days a year."
+      }
+    ],
+    "components": [
+      {
+        "id": "basic",
+        "name": "Basic salary",
+        "kind": "earning",
+        "calculation": "fixed",
+        "isBasic": true,
+        "expenseAccount": "Wages and salaries",
+        "about": "The fixed pay each employee has. The other rules follow it."
+      },
+      {
+        "id": "allowance",
+        "name": "Allowances",
+        "kind": "earning",
+        "calculation": "fixed",
+        "expenseAccount": "Wages and salaries",
+        "about": "A fixed amount for each employee."
+      },
+      {
+        "id": "lt-sodra-employee",
+        "name": "Social insurance (Sodra)",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "year",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 19.5
+            },
+            {
+              "from": 151329,
+              "percent": 6.98
+            }
+          ]
+        },
+        "payableAccount": "Social insurance payable",
+        "about": "19.5% of gross; from EUR 151,329 a year only the 6.98% of health insurance."
+      },
+      {
+        "id": "lt-tax",
+        "name": "Income tax (GPM)",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 0
+            },
+            {
+              "from": 747,
+              "percent": 20
+            },
+            {
+              "from": 1245,
+              "percent": 29.8
+            },
+            {
+              "from": 2769.49,
+              "percent": 20
+            },
+            {
+              "from": 7566.45,
+              "percent": 25
+            },
+            {
+              "from": 12610.75,
+              "percent": 32
+            }
+          ]
+        },
+        "payableAccount": "Wage tax payable",
+        "about": "20% after the free amount of EUR 747 a month, which gets smaller above EUR 1,245 of pay; 25% and 32% on high pay."
+      },
+      {
+        "id": "lt-sodra-employer",
+        "name": "Social insurance (Sodra) (employer)",
+        "kind": "employer_contribution",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 1.77
+            }
+          ]
+        },
+        "expenseAccount": "Employer payroll taxes",
+        "payableAccount": "Social insurance payable",
+        "about": "1.77% of gross."
+      }
+    ]
+  }
+}

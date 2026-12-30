@@ -1,0 +1,786 @@
+{
+  "schemaVersion": 1,
+  "id": "CO",
+  "version": 1,
+  "lastReviewed": "2026-12-30",
+  "label": "Colombia",
+  "description": "VAT (IVA) 19% standard, 5% reduced, 0%, excluded, and the consumption tax of 8% of restaurants. DIAN e-invoicing and tax withheld are not included.",
+  "settings": {
+    "currencyCode": "COP",
+    "currencyName": "Colombian Peso",
+    "numberLocale": "es-CO",
+    "currencyStyle": "symbol",
+    "dateFormat": "dd/MM/yyyy",
+    "financialYearEnd": "12-31",
+    "taxIdLabel": "NIT",
+    "salesTaxName": "IVA",
+    "paperSize": "letter",
+    "weeklyOff": [
+      0
+    ]
+  },
+  "labels": {
+    "phoneCode": "+57",
+    "registration": "Matrícula mercantil",
+    "regions": [
+      "Amazonas",
+      "Antioquia",
+      "Arauca",
+      "Atlántico",
+      "Bogotá D.C.",
+      "Bolívar",
+      "Boyacá",
+      "Caldas",
+      "Caquetá",
+      "Casanare",
+      "Cauca",
+      "Cesar",
+      "Chocó",
+      "Córdoba",
+      "Cundinamarca",
+      "Guainía",
+      "Guaviare",
+      "Huila",
+      "La Guajira",
+      "Magdalena",
+      "Meta",
+      "Nariño",
+      "Norte de Santander",
+      "Putumayo",
+      "Quindío",
+      "Risaralda",
+      "San Andrés y Providencia",
+      "Santander",
+      "Sucre",
+      "Tolima",
+      "Valle del Cauca",
+      "Vaupés",
+      "Vichada"
+    ]
+  },
+  "documents": {
+    "taxInvoiceTitle": "Sales Invoice",
+    "taxCreditNoteTitle": "Credit Note",
+    "itemCodeLabel": null,
+    "regionLabel": "Department",
+    "amountInWords": {
+      "one": "Peso",
+      "many": "Pesos",
+      "hundredth": "Centavo",
+      "hundredths": "Centavos",
+      "grouping": "western"
+    }
+  },
+  "accountRenames": {
+    "1600": "Input IVA recoverable",
+    "2340": "Output IVA payable",
+    "6365": "Non-recoverable IVA expense"
+  },
+  "accounts": [
+    {
+      "code": "3151",
+      "name": "Legal reserve (Reserva legal)",
+      "nature": "Equity",
+      "group": "Equity",
+      "subGroup": "Reserves",
+      "onlyFor": [
+        "company"
+      ]
+    },
+    {
+      "code": "1545",
+      "name": "Nequi and Daviplata",
+      "nature": "Assets",
+      "group": "Current assets",
+      "subGroup": "Cash and cash equivalents"
+    },
+    {
+      "code": "2135",
+      "name": "Employee benefits provision (Prestaciones sociales)",
+      "nature": "Liabilities",
+      "group": "Non-current liabilities",
+      "subGroup": "Provisions"
+    },
+    {
+      "code": "6125",
+      "name": "Employee benefits expense (Prestaciones sociales)",
+      "nature": "Expenses",
+      "group": "Operating expenses",
+      "subGroup": "Salaries and employee benefits"
+    }
+  ],
+  "accountNumbers": [
+    {
+      "id": "puc",
+      "label": "Plan Único de Cuentas (PUC)",
+      "digits": 6,
+      "numbers": {
+        "Accounts Payable": "2205",
+        "Accounts Receivable": "1305",
+        "Accrued expenses": "2335",
+        "Accumulated amortisation - Software": "1698",
+        "Accumulated depreciation - Buildings": "1592",
+        "Accumulated depreciation - Computer equipment": "1592",
+        "Accumulated depreciation - Furniture and fittings": "1592",
+        "Accumulated depreciation - Leasehold improvements": "1592",
+        "Accumulated depreciation - Machinery and equipment": "1592",
+        "Accumulated depreciation - Motor vehicles": "1592",
+        "Accumulated depreciation - Moulds, dies and tools": "1592",
+        "Accumulated depreciation - Office equipment": "1592",
+        "Accumulated depreciation - ROU asset": "1592",
+        "Accumulated depreciation - Rental equipment": "1592",
+        "Accumulated general fund": "3705",
+        "Advances for coming events": "1330",
+        "Advances for projects": "1330",
+        "Advances to airlines and hotels": "1330",
+        "Advances to drivers": "1365",
+        "Advances to subcontractors": "1330",
+        "Advertising": "5235",
+        "Amortisation - Software": "5165",
+        "App store and payment fees": "5235",
+        "Assets held for sale": "1520",
+        "Bad debts expense": "5199",
+        "Bank charges": "5305",
+        "Booking site commission": "5235",
+        "Building insurance": "5130",
+        "Buildings": "1516",
+        "Cash at bank": "1110",
+        "Cash on hand": "1105",
+        "Cleaning and security": "5135",
+        "Cleaning materials and supplies": "6210",
+        "Client money held": "1110",
+        "Closing inventory (for cost of sales)": "6135",
+        "Commission to stylists and trainers": "5235",
+        "Computer consumables/peripherals": "5195",
+        "Computer equipment": "1528",
+        "Consumables and loose tools": "7305",
+        "Contract labour (non-direct)": "5135",
+        "Cost of goods sold": "6135",
+        "Credit card payable": "2380",
+        "Current portion of long-term loan": "2105",
+        "Current year income/(loss)": "3605",
+        "Current year profit/(loss)": "3605",
+        "Current year surplus/(deficit)": "3605",
+        "Customer deposits / unearned revenue": "2805",
+        "Customer entertainment": "5195",
+        "Customers' security deposits": "2805",
+        "Customs and import duties": "6205",
+        "Cybersecurity": "5135",
+        "Deferred income - non-current": "2705",
+        "Deferred tax asset": "1355",
+        "Deferred tax liability": "2725",
+        "Delivery / shipping income": "4155",
+        "Delivery and distribution (outbound)": "5235",
+        "Delivery app commission": "5235",
+        "Deposits paid (utilities/rent etc.)": "1335",
+        "Depreciation - Buildings": "5160",
+        "Depreciation - Computer equipment": "5160",
+        "Depreciation - Factory": "7305",
+        "Depreciation - Furniture and fittings": "5160",
+        "Depreciation - Leasehold improvements": "5160",
+        "Depreciation - Machinery and equipment": "5160",
+        "Depreciation - Motor vehicles": "5160",
+        "Depreciation - Office equipment": "5160",
+        "Depreciation - ROU asset": "5160",
+        "Depreciation - Rental equipment": "5160",
+        "Designated funds": "3315",
+        "Digital marketing": "5235",
+        "Direct labour": "7205",
+        "Discounts given": "4175",
+        "Distributions payable to beneficiaries": "2360",
+        "Distributions to beneficiaries": "3705",
+        "Dividends and refunds to members": "3705",
+        "Dividends declared": "3705",
+        "Dividends payable": "2360",
+        "Dividends payable to members": "2360",
+        "Donations": "4295",
+        "Drivers' allowances and trip expenses": "5155",
+        "Drivers' wages": "5105",
+        "Education and welfare fund": "3315",
+        "Employee benefits": "5105",
+        "Employee benefits expense (Prestaciones sociales)": "5105",
+        "Employee benefits provision (Prestaciones sociales)": "2610",
+        "Employee leave payable": "2525",
+        "Employee/owner advances receivable": "1365",
+        "Employer payroll taxes": "5105",
+        "Endowment fund": "3315",
+        "Evaporation and dip losses": "6135",
+        "Events and trade shows": "5235",
+        "Expired medicines": "6135",
+        "Export incentives and duty refunds": "4295",
+        "Facility insurance": "5130",
+        "Factory power and fuel": "7305",
+        "Factory rent": "7305",
+        "Factory repairs and maintenance": "7305",
+        "Factory supervision and indirect labour": "7305",
+        "Farm labour": "5105",
+        "Foreign exchange gain/(loss)": "4210",
+        "Founding capital": "3105",
+        "Freight and carriage inwards": "6205",
+        "Fuel": "5195",
+        "Fundraising costs": "5235",
+        "Fundraising income": "4295",
+        "Further contributions": "3105",
+        "Gain/(loss) on disposal of assets": "4245",
+        "General reserve": "3315",
+        "Goodwill": "1605",
+        "Grants and donations given": "5125",
+        "Grants received": "4295",
+        "Grants received in advance": "2805",
+        "Head office account": "2355",
+        "Head office charges": "5110",
+        "Hire of tools and equipment": "5120",
+        "Hired vehicles": "5120",
+        "Hosting and cloud services": "5135",
+        "IT support and maintenance": "5145",
+        "Impairment - PPE/intangibles": "5199",
+        "Impairment - receivables": "5199",
+        "Import duty and clearing advances": "1330",
+        "Income tax expense": "5405",
+        "Income tax payable": "2404",
+        "Input tax receivable": "2408",
+        "Insurance - general": "5130",
+        "Intangible assets - Software": "1635",
+        "Interest expense": "5305",
+        "Interest income - bank": "4210",
+        "Interest income - other": "4210",
+        "Interest payable": "2335",
+        "Interest receivable": "1380",
+        "Internet and telephone": "5135",
+        "Inventory - Finished goods": "1430",
+        "Inventory - Goods for resale": "1435",
+        "Inventory - Materials and supplies": "1455",
+        "Inventory - Raw materials": "1405",
+        "Inventory - Stores and spare parts": "1455",
+        "Inventory adjustments / shrinkage": "6135",
+        "Inventory write-down / obsolescence": "5199",
+        "Investment property": "1516",
+        "Job work charges": "7405",
+        "Kitchen gas and fuel": "5135",
+        "Kitchen gas and supplies": "6210",
+        "Kitchen wastage and staff meals": "6135",
+        "Land": "1504",
+        "Laundry and linen": "5135",
+        "Laundry and towels": "5135",
+        "Lease liability - current": "2105",
+        "Lease liability - non-current": "2105",
+        "Leasehold improvements": "1516",
+        "Legal reserve (Reserva legal)": "3305",
+        "Letting agents' fees": "5235",
+        "Licences and permits": "5140",
+        "Loan fees and charges": "5305",
+        "Loan receivable - long term": "1370",
+        "Long-term deposits": "1335",
+        "Long-term investments": "1205",
+        "Long-term loan": "2105",
+        "Machinery and equipment": "1520",
+        "Marketing materials and printing": "5235",
+        "Marketplace fees": "5235",
+        "Materials at site": "1405",
+        "Materials with job workers": "1405",
+        "Meals and entertainment": "5195",
+        "Members' entrance fees": "3205",
+        "Members' share capital": "3105",
+        "Membership fees": "4295",
+        "Merchant/processing fees": "5305",
+        "Motor vehicle expenses": "5195",
+        "Motor vehicles": "1540",
+        "Moulds, dies and tools": "1520",
+        "Nequi and Daviplata": "1115",
+        "Non-creditable tax expense": "5115",
+        "Office equipment": "1524",
+        "Office furniture and fittings": "1524",
+        "Office supplies": "5195",
+        "Opening inventory (for cost of sales)": "6135",
+        "Other comprehensive income": "3810",
+        "Other income - Government grants": "4295",
+        "Other income - Insurance recoveries": "4255",
+        "Other income - Rebates": "4295",
+        "Other income - Rental income": "4220",
+        "Other non-current assets": "1370",
+        "Other payables": "2380",
+        "Other receivables": "1380",
+        "Other taxes payable": "2495",
+        "Other taxes receivable": "1355",
+        "Output tax payable": "2408",
+        "Owner's capital": "3130",
+        "Owner's drawings": "3130",
+        "Owner's income tax paid": "3130",
+        "Packaging (direct)": "6205",
+        "Parking and tolls": "5195",
+        "Partner A - capital": "3130",
+        "Partner A - current account": "2355",
+        "Partner A - drawings": "3130",
+        "Partner B - capital": "3130",
+        "Partner B - current account": "2355",
+        "Partner B - drawings": "3130",
+        "Payable to head office": "2380",
+        "Payment processor clearing (Stripe/PayPal etc.)": "1115",
+        "Payroll taxes payable": "2370",
+        "Pension/retirement contributions": "5105",
+        "Petty cash": "110510",
+        "Plant and equipment hire": "5120",
+        "Postage and courier": "5135",
+        "Premiums held for insurers": "1110",
+        "Prepaid expenses": "1705",
+        "Printing and stationery": "5195",
+        "Product development": "5110",
+        "Products used in treatments": "6210",
+        "Professional fees - accounting": "5110",
+        "Professional fees - consulting": "5110",
+        "Professional fees - legal": "5110",
+        "Professional indemnity insurance": "5130",
+        "Profits sent to head office": "3705",
+        "Promotions and samples": "5235",
+        "Property rates / municipal charges": "5115",
+        "Property repairs and maintenance": "5145",
+        "Property taxes and ground rent": "5115",
+        "Prototyping and testing": "5110",
+        "Provisions - current": "2695",
+        "Provisions - non-current": "2695",
+        "Pump maintenance and calibration": "5145",
+        "Purchase returns and allowances": "6225",
+        "Purchases - inventory/stock": "6205",
+        "R&D contractors": "5110",
+        "R&D tools and materials": "5110",
+        "Raw materials consumed": "6210",
+        "Recruitment expenses": "5110",
+        "Related party loan payable": "2355",
+        "Rent - office/shop": "5120",
+        "Rental equipment": "1520",
+        "Repairs and maintenance": "5145",
+        "Repairs of machines and equipment": "5145",
+        "Repairs of rental equipment": "5145",
+        "Research expenses": "5110",
+        "Restricted funds": "3315",
+        "Retained earnings": "3705",
+        "Retained earnings / prior years": "3705",
+        "Retained surplus": "3705",
+        "Returns handling": "5235",
+        "Right-of-use asset - Premises": "1516",
+        "Room supplies and amenities": "6210",
+        "Royalties and licence fees on production": "7305",
+        "Sales - Commissions / fees": "4225",
+        "Sales - Products": "4135",
+        "Sales - Services": "4155",
+        "Sales commissions": "5235",
+        "Sales returns and allowances": "4175",
+        "Sales software / CRM": "5135",
+        "Scrap and by-product sales": "4135",
+        "Security deposits": "1335",
+        "Share capital": "3105",
+        "Share premium": "3205",
+        "Shift cash differences": "5195",
+        "Shipping to customers": "5235",
+        "Short-term investments": "1225",
+        "Short-term loan": "2105",
+        "Site staff wages": "5105",
+        "Site transport and fuel": "5195",
+        "Site wages": "5105",
+        "Small tools and equipment (expensed)": "5195",
+        "Software subscriptions": "5135",
+        "Staff training and development": "5105",
+        "Staff transport and accommodation": "5155",
+        "Staff welfare": "5105",
+        "Statutory reserve fund": "3305",
+        "Student deposits": "2805",
+        "Sub-agents' commission": "5235",
+        "Subcontractors / job costs": "7405",
+        "Subscriptions and memberships": "5125",
+        "Sundry expenses": "5195",
+        "Suspense / clearing (credit)": "1380",
+        "Suspense / clearing (debit)": "1380",
+        "Takeaway packaging and disposables": "6205",
+        "Teaching materials": "6210",
+        "Tenants' deposits": "2805",
+        "Tender deposits and bid bonds": "1335",
+        "Till differences": "5195",
+        "Tips and service charge payable to staff": "2505",
+        "Tips payable to staff": "2505",
+        "Tolls and road permits": "5195",
+        "Travel and accommodation": "5155",
+        "Trust capital": "3105",
+        "Trust reserves": "3315",
+        "Tyres": "5195",
+        "Undeposited funds": "1115",
+        "Undistributed income": "3705",
+        "Undistributed profit / prior years": "3705",
+        "Unrealised gain/(loss) on investments": "4240",
+        "Utilities - electricity": "5135",
+        "Utilities - gas": "5135",
+        "Utilities - water": "5135",
+        "Utilities of common areas": "5135",
+        "Van running costs": "5195",
+        "Vehicle insurance and licences": "5130",
+        "Vehicle repairs and servicing": "5145",
+        "Venue hire": "5120",
+        "Visiting doctors' fees": "5110",
+        "Wages and salaries": "5105",
+        "Wages payable": "2505",
+        "Warehouse handling and labour": "5135",
+        "Warehouse rent and storage": "5120",
+        "Waste disposal": "5135",
+        "Website hosting and domains": "5135",
+        "Withholding payable (contractors)": "2365",
+        "Work in progress": "1410"
+      }
+    }
+  ],
+  "taxRates": [
+    {
+      "name": "IVA 19%",
+      "rate": 19,
+      "tag": "standard"
+    },
+    {
+      "name": "IVA 5%",
+      "rate": 5,
+      "tag": "reduced"
+    },
+    {
+      "name": "IVA 0%",
+      "rate": 0,
+      "tag": "zero"
+    },
+    {
+      "name": "IVA Excluded",
+      "rate": 0,
+      "tag": "exempt"
+    },
+    {
+      "name": "Consumption tax (INC) 8%",
+      "rate": 8,
+      "tag": "other",
+      "salesOnly": true
+    }
+  ],
+  "legalForms": [
+    {
+      "id": "proprietorship",
+      "label": "Merchant individual (Persona natural comerciante)",
+      "chart": "proprietorship"
+    },
+    {
+      "id": "partnership",
+      "label": "General partnership (Ltda. y colectiva)",
+      "chart": "partnership"
+    },
+    {
+      "id": "company",
+      "label": "Simplified stock company (S.A.S.)",
+      "chart": "company"
+    },
+    {
+      "id": "ltda",
+      "label": "Limited liability company (Ltda.)",
+      "chart": "company"
+    },
+    {
+      "id": "sa",
+      "label": "Corporation (S.A.)",
+      "chart": "company"
+    },
+    {
+      "id": "cooperative",
+      "label": "Cooperative (Cooperativa)",
+      "chart": "cooperative"
+    },
+    {
+      "id": "nonprofit",
+      "label": "Non-profit entity (ESAL)",
+      "chart": "nonprofit"
+    },
+    {
+      "id": "branch",
+      "label": "Branch of a foreign company (Sucursal)",
+      "chart": "branch"
+    }
+  ],
+  "payroll": {
+    "ratesFrom": "January 2027",
+    "note": "For a company that need not pay health, SENA and ICBF for those below ten minimum wages. Dependants, home loan interest and voluntary pension lower the tax, so change it in the run. The service bonus (prima), severance (cesantías) with its interest and holidays are set aside with a journal entry or rules of your own: together about 21.8% of the pay.",
+    "leaveTypes": [
+      {
+        "name": "Annual leave",
+        "code": "AL",
+        "daysAYear": 15,
+        "isMonthly": true,
+        "about": "15 working days a year."
+      }
+    ],
+    "components": [
+      {
+        "id": "basic",
+        "name": "Basic salary",
+        "kind": "earning",
+        "calculation": "fixed",
+        "isBasic": true,
+        "expenseAccount": "Wages and salaries",
+        "about": "The fixed pay each employee has. The other rules follow it."
+      },
+      {
+        "id": "transport",
+        "name": "Transport allowance",
+        "kind": "earning",
+        "calculation": "fixed",
+        "expenseAccount": "Wages and salaries",
+        "about": "COP 294,254 a month for those who earn up to two minimum wages."
+      },
+      {
+        "id": "co-health-employee",
+        "name": "Health (EPS)",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 4
+            },
+            {
+              "from": 48193650,
+              "percent": 0
+            }
+          ]
+        },
+        "payableAccount": "Health and pension payable",
+        "about": "4% of gross, up to COP 48,193,650 a month.",
+        "outsideTax": true
+      },
+      {
+        "id": "co-health-employer",
+        "name": "Health (EPS) (employer)",
+        "kind": "employer_contribution",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 8.5
+            },
+            {
+              "from": 48193650,
+              "percent": 0
+            }
+          ],
+          "payOver": 19277459.99
+        },
+        "expenseAccount": "Employer payroll taxes",
+        "payableAccount": "Health and pension payable",
+        "about": "8.5% of gross, only for those who earn ten minimum wages or more."
+      },
+      {
+        "id": "co-pension-employee",
+        "name": "Pension",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 4
+            },
+            {
+              "from": 48193650,
+              "percent": 0
+            }
+          ]
+        },
+        "payableAccount": "Health and pension payable",
+        "about": "4% of gross, up to COP 48,193,650 a month.",
+        "outsideTax": true
+      },
+      {
+        "id": "co-pension-employer",
+        "name": "Pension (employer)",
+        "kind": "employer_contribution",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 12
+            },
+            {
+              "from": 48193650,
+              "percent": 0
+            }
+          ]
+        },
+        "expenseAccount": "Pension/retirement contributions",
+        "payableAccount": "Health and pension payable",
+        "about": "12% of gross, up to COP 48,193,650 a month."
+      },
+      {
+        "id": "co-solidarity",
+        "name": "Pension solidarity fund",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 0
+            },
+            {
+              "from": 7710984,
+              "percent": 1,
+              "amount": 77109.84
+            },
+            {
+              "from": 30843936,
+              "percent": 1.2,
+              "amount": 138797.71
+            },
+            {
+              "from": 32771682,
+              "percent": 1.4,
+              "amount": 204341.08
+            },
+            {
+              "from": 34699428,
+              "percent": 1.6,
+              "amount": 273739.93
+            },
+            {
+              "from": 36627174,
+              "percent": 1.8,
+              "amount": 346994.28
+            },
+            {
+              "from": 38554920,
+              "percent": 2,
+              "amount": 424104.12
+            },
+            {
+              "from": 48193650,
+              "percent": 0,
+              "amount": 424104.12
+            }
+          ]
+        },
+        "payableAccount": "Health and pension payable",
+        "about": "1% from four minimum wages, up to 2% above twenty.",
+        "outsideTax": true
+      },
+      {
+        "id": "co-arl",
+        "name": "Work risk insurance (ARL) (employer)",
+        "kind": "employer_contribution",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 0.522
+            },
+            {
+              "from": 48193650,
+              "percent": 0
+            }
+          ]
+        },
+        "expenseAccount": "Employer payroll taxes",
+        "payableAccount": "Health and pension payable",
+        "about": "0.522% for risk class I; up to 6.96%."
+      },
+      {
+        "id": "co-family",
+        "name": "Family compensation fund (employer)",
+        "kind": "employer_contribution",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 4
+            }
+          ]
+        },
+        "expenseAccount": "Employer payroll taxes",
+        "payableAccount": "Payroll contributions payable",
+        "about": "4% of gross."
+      },
+      {
+        "id": "co-sena-icbf",
+        "name": "SENA and ICBF (employer)",
+        "kind": "employer_contribution",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 5
+            }
+          ],
+          "payOver": 19277459.99
+        },
+        "expenseAccount": "Employer payroll taxes",
+        "payableAccount": "Payroll contributions payable",
+        "about": "5% of gross, only for those who earn ten minimum wages or more."
+      },
+      {
+        "id": "co-withholding",
+        "name": "Income tax withheld (Retención en la fuente)",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "taxable",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 0
+            },
+            {
+              "from": 7051913.33,
+              "percent": 14.25
+            },
+            {
+              "from": 11134600,
+              "percent": 21
+            },
+            {
+              "from": 14660556.67,
+              "percent": 28
+            },
+            {
+              "from": 23707419.17,
+              "percent": 33
+            },
+            {
+              "from": 39295859.17,
+              "percent": 35
+            },
+            {
+              "from": 56276124.17,
+              "percent": 37
+            },
+            {
+              "from": 131713039.17,
+              "percent": 39
+            }
+          ]
+        },
+        "payableAccount": "Withholding tax payable",
+        "about": "19% to 39% above 95 UVT a month, after health, pension and the 25% that is free."
+      }
+    ]
+  }
+}

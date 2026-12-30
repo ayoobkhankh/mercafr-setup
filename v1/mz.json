@@ -1,0 +1,219 @@
+{
+  "schemaVersion": 1,
+  "id": "MZ",
+  "version": 1,
+  "lastReviewed": "2026-12-30",
+  "label": "Mozambique",
+  "description": "VAT (IVA) 16% standard, 5% on private health and education, zero-rated exports and exempt.",
+  "settings": {
+    "currencyCode": "MZN",
+    "currencyName": "Mozambican Metical",
+    "numberLocale": "pt-MZ",
+    "currencyStyle": "symbol",
+    "dateFormat": "dd/MM/yyyy",
+    "financialYearEnd": "12-31",
+    "taxIdLabel": "NUIT",
+    "salesTaxName": "IVA",
+    "paperSize": "a4",
+    "weeklyOff": [
+      0,
+      6
+    ]
+  },
+  "labels": {
+    "phoneCode": "+258",
+    "registration": "NUEL",
+    "accountNumber": "NIB",
+    "regions": [
+      "Cabo Delgado",
+      "Gaza",
+      "Inhambane",
+      "Manica",
+      "Maputo",
+      "Maputo City",
+      "Nampula",
+      "Niassa",
+      "Sofala",
+      "Tete",
+      "Zambezia"
+    ]
+  },
+  "documents": {
+    "taxInvoiceTitle": "Invoice",
+    "taxCreditNoteTitle": "Credit Note",
+    "itemCodeLabel": null,
+    "regionLabel": "Province",
+    "amountInWords": {
+      "one": "Metical",
+      "many": "Meticais",
+      "hundredth": "Centavo",
+      "hundredths": "Centavos",
+      "grouping": "western"
+    }
+  },
+  "accountRenames": {
+    "1600": "Input IVA recoverable",
+    "2340": "Output IVA payable",
+    "6365": "Non-recoverable IVA expense"
+  },
+  "accounts": [
+    {
+      "code": "3151",
+      "name": "Legal reserve (Reserva legal)",
+      "nature": "Equity",
+      "group": "Equity",
+      "subGroup": "Reserves",
+      "onlyFor": [
+        "company"
+      ]
+    },
+    {
+      "code": "1545",
+      "name": "M-Pesa, e-Mola and mKesh",
+      "nature": "Assets",
+      "group": "Current assets",
+      "subGroup": "Cash and cash equivalents"
+    }
+  ],
+  "taxRates": [
+    {
+      "name": "IVA 16%",
+      "rate": 16,
+      "tag": "standard"
+    },
+    {
+      "name": "IVA 5%",
+      "rate": 5,
+      "tag": "reduced"
+    },
+    {
+      "name": "IVA Zero-rated",
+      "rate": 0,
+      "tag": "zero"
+    },
+    {
+      "name": "IVA Exempt",
+      "rate": 0,
+      "tag": "exempt"
+    }
+  ],
+  "legalForms": [
+    {
+      "id": "proprietorship",
+      "label": "Sole trader (Empresário em nome individual)",
+      "chart": "proprietorship"
+    },
+    {
+      "id": "partnership",
+      "label": "General partnership (Sociedade em nome colectivo)",
+      "chart": "partnership"
+    },
+    {
+      "id": "company",
+      "label": "Private limited company (Lda.)",
+      "chart": "company"
+    },
+    {
+      "id": "unipessoal",
+      "label": "Single-member company (Sociedade unipessoal)",
+      "chart": "company"
+    },
+    {
+      "id": "sa",
+      "label": "Public limited company (S.A.)",
+      "chart": "company"
+    },
+    {
+      "id": "cooperative",
+      "label": "Cooperative (Cooperativa)",
+      "chart": "cooperative"
+    },
+    {
+      "id": "nonprofit",
+      "label": "Association or foundation (Associação)",
+      "chart": "nonprofit"
+    },
+    {
+      "id": "branch",
+      "label": "Branch of a foreign company (Sucursal)",
+      "chart": "branch"
+    }
+  ],
+  "payroll": {
+    "ratesFrom": "January 2026",
+    "note": "The tax withheld (IRPS) follows the monthly table of the tax authority by pay and dependants; the published tables did not agree, so enter it in the run.",
+    "leaveTypes": [
+      {
+        "name": "Annual leave",
+        "code": "AL",
+        "daysAYear": 24,
+        "isMonthly": true,
+        "about": "12 days in the first year, 24 in the second and 30 after it."
+      }
+    ],
+    "components": [
+      {
+        "id": "basic",
+        "name": "Basic salary",
+        "kind": "earning",
+        "calculation": "fixed",
+        "isBasic": true,
+        "expenseAccount": "Wages and salaries",
+        "about": "The fixed pay each employee has. The other rules follow it."
+      },
+      {
+        "id": "allowance",
+        "name": "Allowances",
+        "kind": "earning",
+        "calculation": "fixed",
+        "expenseAccount": "Wages and salaries",
+        "about": "A fixed amount for each employee."
+      },
+      {
+        "id": "mz-inss-employee",
+        "name": "INSS",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 3
+            }
+          ]
+        },
+        "payableAccount": "INSS payable",
+        "about": "3% of gross."
+      },
+      {
+        "id": "mz-irps",
+        "name": "Income tax withheld (IRPS)",
+        "kind": "deduction",
+        "calculation": "variable",
+        "payableAccount": "IRPS payable",
+        "about": "By the monthly table, typed into each run."
+      },
+      {
+        "id": "mz-inss-employer",
+        "name": "INSS (employer)",
+        "kind": "employer_contribution",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 4
+            }
+          ]
+        },
+        "expenseAccount": "Pension/retirement contributions",
+        "payableAccount": "INSS payable",
+        "about": "4% of gross."
+      }
+    ]
+  }
+}

@@ -1,0 +1,310 @@
+{
+  "schemaVersion": 1,
+  "id": "AZ",
+  "version": 1,
+  "lastReviewed": "2026-12-30",
+  "label": "Azerbaijan",
+  "description": "VAT (ƏDV) 18% standard, zero-rated and exempt. Electronic invoices (e-qaimə) are not included yet.",
+  "settings": {
+    "currencyCode": "AZN",
+    "currencyName": "Azerbaijani Manat",
+    "numberLocale": "az-AZ",
+    "currencyStyle": "symbol",
+    "dateFormat": "dd.MM.yyyy",
+    "financialYearEnd": "12-31",
+    "taxIdLabel": "VÖEN",
+    "salesTaxName": "VAT (ƏDV)",
+    "paperSize": "a4",
+    "weeklyOff": [
+      0,
+      6
+    ]
+  },
+  "labels": {
+    "phoneCode": "+994",
+    "accountNumber": "IBAN",
+    "regions": [
+      "Absheron-Khizi",
+      "Baku",
+      "Central Aran",
+      "East Zangezur",
+      "Ganja-Dashkasan",
+      "Gazakh-Tovuz",
+      "Guba-Khachmaz",
+      "Karabakh",
+      "Lankaran-Astara",
+      "Mil-Mughan",
+      "Mountainous Shirvan",
+      "Nakhchivan",
+      "Shaki-Zagatala",
+      "Shirvan-Salyan"
+    ]
+  },
+  "documents": {
+    "taxInvoiceTitle": "Tax Invoice",
+    "taxCreditNoteTitle": "Credit Note",
+    "itemCodeLabel": null,
+    "regionLabel": "Region",
+    "amountInWords": {
+      "one": "Manat",
+      "many": "Manats",
+      "hundredth": "Gapik",
+      "hundredths": "Gapiks",
+      "grouping": "western"
+    }
+  },
+  "accountRenames": {
+    "1600": "Input ƏDV recoverable",
+    "2340": "Output ƏDV payable",
+    "6365": "Non-recoverable ƏDV expense"
+  },
+  "accounts": [],
+  "taxRates": [
+    {
+      "name": "ƏDV 18%",
+      "rate": 18,
+      "tag": "standard"
+    },
+    {
+      "name": "ƏDV Zero-rated",
+      "rate": 0,
+      "tag": "zero"
+    },
+    {
+      "name": "ƏDV Exempt",
+      "rate": 0,
+      "tag": "exempt"
+    }
+  ],
+  "legalForms": [
+    {
+      "id": "proprietorship",
+      "label": "Individual entrepreneur",
+      "chart": "proprietorship"
+    },
+    {
+      "id": "partnership",
+      "label": "Full partnership",
+      "chart": "partnership"
+    },
+    {
+      "id": "lp",
+      "label": "Limited partnership",
+      "chart": "partnership"
+    },
+    {
+      "id": "company",
+      "label": "Limited liability company (MMC)",
+      "chart": "company"
+    },
+    {
+      "id": "joint-stock",
+      "label": "Joint stock company (ASC / QSC)",
+      "chart": "company"
+    },
+    {
+      "id": "cooperative",
+      "label": "Cooperative",
+      "chart": "cooperative"
+    },
+    {
+      "id": "nonprofit",
+      "label": "Public association or foundation",
+      "chart": "nonprofit"
+    },
+    {
+      "id": "branch",
+      "label": "Branch or representative office of a foreign company",
+      "chart": "branch"
+    }
+  ],
+  "payroll": {
+    "ratesFrom": "January 2027",
+    "note": "For businesses outside oil and gas and the public sector: those pay 14% and 25% income tax and 22% social insurance. The income tax goes up again in 2028.",
+    "leaveTypes": [
+      {
+        "name": "Annual leave",
+        "code": "AL",
+        "daysAYear": 21,
+        "isMonthly": true,
+        "about": "21 calendar days a year; 30 for some kinds of work."
+      }
+    ],
+    "components": [
+      {
+        "id": "basic",
+        "name": "Basic salary",
+        "kind": "earning",
+        "calculation": "fixed",
+        "isBasic": true,
+        "expenseAccount": "Wages and salaries",
+        "about": "The fixed pay each employee has. The other rules follow it."
+      },
+      {
+        "id": "bonus",
+        "name": "Bonus",
+        "kind": "earning",
+        "calculation": "fixed",
+        "expenseAccount": "Wages and salaries",
+        "about": "A fixed amount for each employee."
+      },
+      {
+        "id": "az-tax",
+        "name": "Income tax",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 5
+            },
+            {
+              "from": 2500,
+              "percent": 10
+            },
+            {
+              "from": 8000,
+              "percent": 14
+            }
+          ]
+        },
+        "payableAccount": "Wage tax payable",
+        "about": "5% up to AZN 2,500 a month, 10% up to 8,000 and 14% above."
+      },
+      {
+        "id": "az-social-employee",
+        "name": "Social insurance",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 3
+            },
+            {
+              "from": 200,
+              "percent": 10
+            }
+          ]
+        },
+        "payableAccount": "Social insurance payable",
+        "about": "3% up to AZN 200 a month and 10% above."
+      },
+      {
+        "id": "az-social-employer",
+        "name": "Social insurance (employer)",
+        "kind": "employer_contribution",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 22
+            },
+            {
+              "from": 200,
+              "percent": 15
+            },
+            {
+              "from": 8000,
+              "percent": 11
+            }
+          ]
+        },
+        "expenseAccount": "Pension/retirement contributions",
+        "payableAccount": "Social insurance payable",
+        "about": "22% up to AZN 200 a month, 15% up to 8,000 and 11% above."
+      },
+      {
+        "id": "az-unemployment-employee",
+        "name": "Unemployment insurance",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 0.5
+            }
+          ]
+        },
+        "payableAccount": "Unemployment insurance payable",
+        "about": "0.5% of gross."
+      },
+      {
+        "id": "az-unemployment-employer",
+        "name": "Unemployment insurance (employer)",
+        "kind": "employer_contribution",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 0.5
+            }
+          ]
+        },
+        "expenseAccount": "Employer payroll taxes",
+        "payableAccount": "Unemployment insurance payable",
+        "about": "0.5% of gross."
+      },
+      {
+        "id": "az-medical-employee",
+        "name": "Medical insurance",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 2
+            },
+            {
+              "from": 2500,
+              "percent": 0.5
+            }
+          ]
+        },
+        "payableAccount": "Medical insurance payable",
+        "about": "2% up to AZN 2,500 a month and 0.5% above."
+      },
+      {
+        "id": "az-medical-employer",
+        "name": "Medical insurance (employer)",
+        "kind": "employer_contribution",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 2
+            },
+            {
+              "from": 2500,
+              "percent": 0.5
+            }
+          ]
+        },
+        "expenseAccount": "Employer payroll taxes",
+        "payableAccount": "Medical insurance payable",
+        "about": "2% up to AZN 2,500 a month and 0.5% above."
+      }
+    ]
+  }
+}

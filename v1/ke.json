@@ -1,17 +1,78 @@
 {
   "schemaVersion": 1,
   "id": "KE",
-  "version": 2,
-  "lastReviewed": "2026-12-29",
+  "version": 3,
+  "lastReviewed": "2026-12-30",
   "label": "Kenya",
-  "description": "VAT 16% standard, 8% on fuel, zero-rated and exempt. January to December financial year. eTIMS invoicing is not included yet.",
+  "description": "VAT 16% standard, 8% on fuel, zero-rated and exempt. eTIMS invoicing is not included yet.",
   "settings": {
     "currencyCode": "KES",
     "currencyName": "Kenyan Shilling",
     "numberLocale": "en-KE",
+    "currencyStyle": "code",
     "dateFormat": "dd/MM/yyyy",
     "financialYearEnd": "12-31",
-    "taxIdLabel": "KRA PIN"
+    "taxIdLabel": "KRA PIN",
+    "salesTaxName": "VAT",
+    "paperSize": "a4",
+    "weeklyOff": [
+      0,
+      6
+    ]
+  },
+  "labels": {
+    "phoneCode": "+254",
+    "registration": "Registration No.",
+    "bankCode": "Bank and branch code",
+    "regions": [
+      "Baringo",
+      "Bomet",
+      "Bungoma",
+      "Busia",
+      "Elgeyo-Marakwet",
+      "Embu",
+      "Garissa",
+      "Homa Bay",
+      "Isiolo",
+      "Kajiado",
+      "Kakamega",
+      "Kericho",
+      "Kiambu",
+      "Kilifi",
+      "Kirinyaga",
+      "Kisii",
+      "Kisumu",
+      "Kitui",
+      "Kwale",
+      "Laikipia",
+      "Lamu",
+      "Machakos",
+      "Makueni",
+      "Mandera",
+      "Marsabit",
+      "Meru",
+      "Migori",
+      "Mombasa",
+      "Murang'a",
+      "Nairobi",
+      "Nakuru",
+      "Nandi",
+      "Narok",
+      "Nyamira",
+      "Nyandarua",
+      "Nyeri",
+      "Samburu",
+      "Siaya",
+      "Taita-Taveta",
+      "Tana River",
+      "Tharaka-Nithi",
+      "Trans Nzoia",
+      "Turkana",
+      "Uasin Gishu",
+      "Vihiga",
+      "Wajir",
+      "West Pokot"
+    ]
   },
   "documents": {
     "taxInvoiceTitle": "Tax Invoice",
@@ -31,7 +92,15 @@
     "2340": "Output VAT payable",
     "6365": "Non-recoverable VAT expense"
   },
-  "accounts": [],
+  "accounts": [
+    {
+      "code": "1545",
+      "name": "M-Pesa and other mobile money",
+      "nature": "Assets",
+      "group": "Current assets",
+      "subGroup": "Cash and cash equivalents"
+    }
+  ],
   "taxRates": [
     {
       "name": "VAT 16%",
@@ -54,7 +123,7 @@
       "tag": "exempt"
     }
   ],
-  "businessTypes": [
+  "legalForms": [
     {
       "id": "proprietorship",
       "label": "Sole proprietorship",
@@ -84,6 +153,26 @@
       "id": "public-company",
       "label": "Public limited company (PLC)",
       "chart": "company"
+    },
+    {
+      "id": "cooperative",
+      "label": "Cooperative society or SACCO",
+      "chart": "cooperative"
+    },
+    {
+      "id": "nonprofit",
+      "label": "NGO, society or company limited by guarantee",
+      "chart": "nonprofit"
+    },
+    {
+      "id": "trust",
+      "label": "Trust",
+      "chart": "trust"
+    },
+    {
+      "id": "branch",
+      "label": "Branch of a foreign company",
+      "chart": "branch"
     }
   ],
   "payroll": {

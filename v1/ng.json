@@ -1,17 +1,67 @@
 {
   "schemaVersion": 1,
   "id": "NG",
-  "version": 2,
-  "lastReviewed": "2026-12-29",
+  "version": 3,
+  "lastReviewed": "2026-12-30",
   "label": "Nigeria",
-  "description": "VAT 7.5% standard, zero-rated and exempt. January to December financial year.",
+  "description": "VAT 7.5% standard, zero-rated and exempt.",
   "settings": {
     "currencyCode": "NGN",
     "currencyName": "Nigerian Naira",
     "numberLocale": "en-NG",
+    "currencyStyle": "symbol",
     "dateFormat": "dd/MM/yyyy",
     "financialYearEnd": "12-31",
-    "taxIdLabel": "TIN"
+    "taxIdLabel": "TIN",
+    "salesTaxName": "VAT",
+    "paperSize": "a4",
+    "weeklyOff": [
+      0,
+      6
+    ]
+  },
+  "labels": {
+    "phoneCode": "+234",
+    "registration": "RC No.",
+    "regions": [
+      "Abia",
+      "Abuja FCT",
+      "Adamawa",
+      "Akwa Ibom",
+      "Anambra",
+      "Bauchi",
+      "Bayelsa",
+      "Benue",
+      "Borno",
+      "Cross River",
+      "Delta",
+      "Ebonyi",
+      "Edo",
+      "Ekiti",
+      "Enugu",
+      "Gombe",
+      "Imo",
+      "Jigawa",
+      "Kaduna",
+      "Kano",
+      "Katsina",
+      "Kebbi",
+      "Kogi",
+      "Kwara",
+      "Lagos",
+      "Nasarawa",
+      "Niger",
+      "Ogun",
+      "Ondo",
+      "Osun",
+      "Oyo",
+      "Plateau",
+      "Rivers",
+      "Sokoto",
+      "Taraba",
+      "Yobe",
+      "Zamfara"
+    ]
   },
   "documents": {
     "taxInvoiceTitle": "Tax Invoice",
@@ -49,7 +99,7 @@
       "tag": "exempt"
     }
   ],
-  "businessTypes": [
+  "legalForms": [
     {
       "id": "proprietorship",
       "label": "Business name (sole proprietor)",
@@ -79,6 +129,21 @@
       "id": "public-company",
       "label": "Public limited company (PLC)",
       "chart": "company"
+    },
+    {
+      "id": "lp",
+      "label": "Limited partnership (LP)",
+      "chart": "partnership"
+    },
+    {
+      "id": "cooperative",
+      "label": "Cooperative society",
+      "chart": "cooperative"
+    },
+    {
+      "id": "nonprofit",
+      "label": "Incorporated trustees (NGO, church, club)",
+      "chart": "nonprofit"
     }
   ],
   "payroll": {

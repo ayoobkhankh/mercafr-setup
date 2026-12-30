@@ -1,0 +1,285 @@
+{
+  "schemaVersion": 1,
+  "id": "SI",
+  "version": 1,
+  "lastReviewed": "2026-12-30",
+  "label": "Slovenia",
+  "description": "VAT (DDV) 22% standard, 9.5% and 5% reduced, 0% and exempt. Fiscal cash registers are not included.",
+  "settings": {
+    "currencyCode": "EUR",
+    "currencyName": "Euro",
+    "numberLocale": "sl-SI",
+    "currencyStyle": "symbol",
+    "dateFormat": "dd.MM.yyyy",
+    "financialYearEnd": "12-31",
+    "taxIdLabel": "ID za DDV",
+    "salesTaxName": "DDV",
+    "paperSize": "a4",
+    "weeklyOff": [
+      0,
+      6
+    ]
+  },
+  "labels": {
+    "phoneCode": "+386",
+    "registration": "Matična številka",
+    "accountNumber": "IBAN",
+    "incomeTax": "Davčna številka",
+    "regions": [
+      "Gorenjska",
+      "Goriška",
+      "Jugovzhodna Slovenija",
+      "Koroška",
+      "Obalno-kraška",
+      "Osrednjeslovenska",
+      "Podravska",
+      "Pomurska",
+      "Posavska",
+      "Primorsko-notranjska",
+      "Savinjska",
+      "Zasavska"
+    ]
+  },
+  "documents": {
+    "taxInvoiceTitle": "Invoice",
+    "taxCreditNoteTitle": "Credit Note",
+    "itemCodeLabel": null,
+    "regionLabel": "Region",
+    "amountInWords": {
+      "one": "Euro",
+      "many": "Euros",
+      "hundredth": "Cent",
+      "hundredths": "Cents",
+      "grouping": "western"
+    }
+  },
+  "accountRenames": {
+    "1600": "Input VAT (DDV) recoverable",
+    "2340": "Output VAT (DDV) payable",
+    "6365": "Non-recoverable VAT (DDV) expense"
+  },
+  "accounts": [
+    {
+      "code": "3151",
+      "name": "Legal reserves (Zakonske rezerve)",
+      "nature": "Equity",
+      "group": "Equity",
+      "subGroup": "Reserves",
+      "onlyFor": [
+        "company"
+      ]
+    },
+    {
+      "code": "1545",
+      "name": "Flik and other wallets",
+      "nature": "Assets",
+      "group": "Current assets",
+      "subGroup": "Cash and cash equivalents"
+    },
+    {
+      "code": "2135",
+      "name": "Holiday allowance provision (Regres)",
+      "nature": "Liabilities",
+      "group": "Non-current liabilities",
+      "subGroup": "Provisions"
+    },
+    {
+      "code": "6125",
+      "name": "Holiday allowance (Regres)",
+      "nature": "Expenses",
+      "group": "Operating expenses",
+      "subGroup": "Salaries and employee benefits"
+    }
+  ],
+  "taxRates": [
+    {
+      "name": "DDV 22%",
+      "rate": 22,
+      "tag": "standard"
+    },
+    {
+      "name": "DDV 9.5%",
+      "rate": 9.5,
+      "tag": "reduced"
+    },
+    {
+      "name": "DDV 5%",
+      "rate": 5,
+      "tag": "reduced"
+    },
+    {
+      "name": "DDV 0%",
+      "rate": 0,
+      "tag": "zero"
+    },
+    {
+      "name": "DDV Exempt",
+      "rate": 0,
+      "tag": "exempt"
+    }
+  ],
+  "legalForms": [
+    {
+      "id": "proprietorship",
+      "label": "Sole proprietor (s.p.)",
+      "chart": "proprietorship"
+    },
+    {
+      "id": "partnership",
+      "label": "General partnership (d.n.o.)",
+      "chart": "partnership"
+    },
+    {
+      "id": "kd",
+      "label": "Limited partnership (k.d.)",
+      "chart": "partnership"
+    },
+    {
+      "id": "company",
+      "label": "Limited liability company (d.o.o.)",
+      "chart": "company"
+    },
+    {
+      "id": "dd",
+      "label": "Joint stock company (d.d.)",
+      "chart": "company"
+    },
+    {
+      "id": "cooperative",
+      "label": "Cooperative (Zadruga)",
+      "chart": "cooperative"
+    },
+    {
+      "id": "nonprofit",
+      "label": "Association or institute (Društvo / Zavod)",
+      "chart": "nonprofit"
+    },
+    {
+      "id": "branch",
+      "label": "Branch of a foreign company (Podružnica)",
+      "chart": "branch"
+    }
+  ],
+  "payroll": {
+    "ratesFrom": "January 2027",
+    "note": "The tax is with the general allowance and its extra part for low pay; allowances for children are not included, so lower the tax in the run. The fixed health contribution changes in March 2027. Meals and travel to work are free of tax up to the limits of the decree.",
+    "leaveTypes": [
+      {
+        "name": "Annual leave",
+        "code": "AL",
+        "daysAYear": 20,
+        "isMonthly": true,
+        "about": "At least four weeks a year; more by age and agreement."
+      }
+    ],
+    "components": [
+      {
+        "id": "basic",
+        "name": "Basic salary",
+        "kind": "earning",
+        "calculation": "fixed",
+        "isBasic": true,
+        "expenseAccount": "Wages and salaries",
+        "about": "The fixed pay each employee has. The other rules follow it."
+      },
+      {
+        "id": "si-social-employee",
+        "name": "Social contributions",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 23.1
+            }
+          ]
+        },
+        "payableAccount": "Social contributions payable",
+        "about": "23.10% of gross (pension 15.5%, health 6.36%, long-term care 1%, unemployment 0.14%, parental 0.1%)."
+      },
+      {
+        "id": "si-health-fixed",
+        "name": "Fixed health contribution (OZP)",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 0,
+              "amount": 39.36
+            }
+          ]
+        },
+        "payableAccount": "Social contributions payable",
+        "about": "EUR 39.36 a month, up to February 2027."
+      },
+      {
+        "id": "si-tax",
+        "name": "Income tax advance (dohodnina)",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "year",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 0
+            },
+            {
+              "from": 14434.95,
+              "percent": 31.06544
+            },
+            {
+              "from": 18872.08,
+              "percent": 12.304
+            },
+            {
+              "from": 21097.7,
+              "percent": 19.994
+            },
+            {
+              "from": 47164.97,
+              "percent": 25.377
+            },
+            {
+              "from": 86660.83,
+              "percent": 29.991
+            },
+            {
+              "from": 121417.19,
+              "percent": 38.45
+            }
+          ]
+        },
+        "payableAccount": "Wage tax payable",
+        "about": "16% to 50% of what is left after the contributions and the allowance."
+      },
+      {
+        "id": "si-social-employer",
+        "name": "Social contributions (employer)",
+        "kind": "employer_contribution",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 17.1
+            }
+          ]
+        },
+        "expenseAccount": "Pension/retirement contributions",
+        "payableAccount": "Social contributions payable",
+        "about": "17.10% of gross (pension 8.85%, health 6.56%, long-term care 1%, accidents 0.53%, parental 0.1%, unemployment 0.06%)."
+      }
+    ]
+  }
+}

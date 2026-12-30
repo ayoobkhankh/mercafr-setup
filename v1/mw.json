@@ -1,0 +1,270 @@
+{
+  "schemaVersion": 1,
+  "id": "MW",
+  "version": 1,
+  "lastReviewed": "2026-12-30",
+  "label": "Malawi",
+  "description": "VAT 17.5% standard (since January 2026), zero-rated and exempt. Electronic invoicing is not included.",
+  "settings": {
+    "currencyCode": "MWK",
+    "currencyName": "Malawian Kwacha",
+    "numberLocale": "en-MW",
+    "currencyStyle": "symbol",
+    "dateFormat": "dd/MM/yyyy",
+    "financialYearEnd": "12-31",
+    "taxIdLabel": "TPIN",
+    "salesTaxName": "VAT",
+    "paperSize": "a4",
+    "weeklyOff": [
+      0,
+      6
+    ]
+  },
+  "labels": {
+    "phoneCode": "+265",
+    "registration": "Registration No.",
+    "regions": [
+      "Balaka",
+      "Blantyre",
+      "Chikwawa",
+      "Chiradzulu",
+      "Chitipa",
+      "Dedza",
+      "Dowa",
+      "Karonga",
+      "Kasungu",
+      "Likoma",
+      "Lilongwe",
+      "Machinga",
+      "Mangochi",
+      "Mchinji",
+      "Mulanje",
+      "Mwanza",
+      "Mzimba",
+      "Neno",
+      "Nkhata Bay",
+      "Nkhotakota",
+      "Nsanje",
+      "Ntcheu",
+      "Ntchisi",
+      "Phalombe",
+      "Rumphi",
+      "Salima",
+      "Thyolo",
+      "Zomba"
+    ]
+  },
+  "documents": {
+    "taxInvoiceTitle": "Tax Invoice",
+    "taxCreditNoteTitle": "Credit Note",
+    "itemCodeLabel": null,
+    "regionLabel": "District",
+    "amountInWords": {
+      "one": "Kwacha",
+      "many": "Kwacha",
+      "hundredth": "Tambala",
+      "hundredths": "Tambala",
+      "grouping": "western"
+    }
+  },
+  "accountRenames": {
+    "1600": "Input VAT recoverable",
+    "2340": "Output VAT payable",
+    "6365": "Non-recoverable VAT expense"
+  },
+  "accounts": [
+    {
+      "code": "1545",
+      "name": "Airtel Money and TNM Mpamba",
+      "nature": "Assets",
+      "group": "Current assets",
+      "subGroup": "Cash and cash equivalents"
+    },
+    {
+      "code": "2135",
+      "name": "Severance provision",
+      "nature": "Liabilities",
+      "group": "Non-current liabilities",
+      "subGroup": "Provisions"
+    },
+    {
+      "code": "6125",
+      "name": "Severance expense",
+      "nature": "Expenses",
+      "group": "Operating expenses",
+      "subGroup": "Salaries and employee benefits"
+    }
+  ],
+  "taxRates": [
+    {
+      "name": "VAT 17.5%",
+      "rate": 17.5,
+      "tag": "standard"
+    },
+    {
+      "name": "VAT Zero-rated",
+      "rate": 0,
+      "tag": "zero"
+    },
+    {
+      "name": "VAT Exempt",
+      "rate": 0,
+      "tag": "exempt"
+    }
+  ],
+  "legalForms": [
+    {
+      "id": "proprietorship",
+      "label": "Sole trader",
+      "chart": "proprietorship"
+    },
+    {
+      "id": "partnership",
+      "label": "Partnership",
+      "chart": "partnership"
+    },
+    {
+      "id": "company",
+      "label": "Private limited company (Ltd)",
+      "chart": "company"
+    },
+    {
+      "id": "plc",
+      "label": "Public limited company (Plc)",
+      "chart": "company"
+    },
+    {
+      "id": "cooperative",
+      "label": "Co-operative society",
+      "chart": "cooperative"
+    },
+    {
+      "id": "nonprofit",
+      "label": "NGO or company limited by guarantee",
+      "chart": "nonprofit"
+    },
+    {
+      "id": "trust",
+      "label": "Trust",
+      "chart": "trust",
+      "description": "Settled sum, distributions to beneficiaries and undistributed income.",
+      "accountRenames": {
+        "3100": "Settled sum"
+      }
+    },
+    {
+      "id": "branch",
+      "label": "Foreign company",
+      "chart": "branch"
+    }
+  ],
+  "payroll": {
+    "ratesFrom": "January 2026",
+    "note": "The pension of the employee is taken off before the tax. The training levy (TEVET) of 1% of the basic payroll is typed.",
+    "leaveTypes": [
+      {
+        "name": "Annual leave",
+        "code": "AL",
+        "daysAYear": 18,
+        "isMonthly": true,
+        "about": "18 working days a year for a six-day week, 15 for five days."
+      }
+    ],
+    "components": [
+      {
+        "id": "basic",
+        "name": "Basic salary",
+        "kind": "earning",
+        "calculation": "fixed",
+        "isBasic": true,
+        "expenseAccount": "Wages and salaries",
+        "about": "The fixed pay each employee has. The other rules follow it."
+      },
+      {
+        "id": "housing",
+        "name": "Housing and other allowances",
+        "kind": "earning",
+        "calculation": "fixed",
+        "expenseAccount": "Wages and salaries",
+        "about": "A fixed amount for each employee."
+      },
+      {
+        "id": "mw-pension-employee",
+        "name": "Pension",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 5
+            }
+          ]
+        },
+        "payableAccount": "Pension payable",
+        "about": "5% of gross.",
+        "outsideTax": true
+      },
+      {
+        "id": "mw-paye",
+        "name": "PAYE",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "taxable",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 0
+            },
+            {
+              "from": 170000,
+              "percent": 30
+            },
+            {
+              "from": 1570000,
+              "percent": 35
+            },
+            {
+              "from": 10000000,
+              "percent": 40
+            }
+          ]
+        },
+        "payableAccount": "PAYE payable",
+        "about": "Nothing up to MWK 170,000 a month, 30% up to 1,570,000, 35% up to 10 million and 40% above."
+      },
+      {
+        "id": "mw-pension-employer",
+        "name": "Pension (employer)",
+        "kind": "employer_contribution",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 10
+            }
+          ]
+        },
+        "expenseAccount": "Pension/retirement contributions",
+        "payableAccount": "Pension payable",
+        "about": "10% of gross."
+      },
+      {
+        "id": "mw-tevet",
+        "name": "Training levy (TEVET) (employer)",
+        "kind": "employer_contribution",
+        "calculation": "variable",
+        "expenseAccount": "Employer payroll taxes",
+        "payableAccount": "TEVET levy payable",
+        "about": "Typed into each run."
+      }
+    ]
+  }
+}

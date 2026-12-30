@@ -1,0 +1,254 @@
+{
+  "schemaVersion": 1,
+  "id": "MT",
+  "version": 1,
+  "lastReviewed": "2026-12-30",
+  "label": "Malta",
+  "description": "VAT 18% standard, 12%, 7% and 5% reduced, exempt with credit (0%) and exempt without credit.",
+  "settings": {
+    "currencyCode": "EUR",
+    "currencyName": "Euro",
+    "numberLocale": "en-MT",
+    "currencyStyle": "symbol",
+    "dateFormat": "dd/MM/yyyy",
+    "financialYearEnd": "12-31",
+    "taxIdLabel": "VAT No.",
+    "salesTaxName": "VAT",
+    "paperSize": "a4",
+    "weeklyOff": [
+      0,
+      6
+    ]
+  },
+  "labels": {
+    "phoneCode": "+356",
+    "registration": "Company No. (C)",
+    "accountNumber": "IBAN",
+    "regions": [
+      "Eastern",
+      "Gozo",
+      "Northern",
+      "Port",
+      "Southern",
+      "Western"
+    ]
+  },
+  "documents": {
+    "taxInvoiceTitle": "Invoice",
+    "taxCreditNoteTitle": "Credit Note",
+    "itemCodeLabel": null,
+    "regionLabel": "Region",
+    "amountInWords": {
+      "one": "Euro",
+      "many": "Euros",
+      "hundredth": "Cent",
+      "hundredths": "Cents",
+      "grouping": "western"
+    }
+  },
+  "accountRenames": {
+    "1600": "Input VAT recoverable",
+    "2340": "Output VAT payable",
+    "6365": "Non-recoverable VAT expense"
+  },
+  "accounts": [
+    {
+      "code": "1545",
+      "name": "Revolut and other wallets",
+      "nature": "Assets",
+      "group": "Current assets",
+      "subGroup": "Cash and cash equivalents"
+    }
+  ],
+  "taxRates": [
+    {
+      "name": "VAT 18%",
+      "rate": 18,
+      "tag": "standard"
+    },
+    {
+      "name": "VAT 12%",
+      "rate": 12,
+      "tag": "reduced"
+    },
+    {
+      "name": "VAT 7%",
+      "rate": 7,
+      "tag": "reduced"
+    },
+    {
+      "name": "VAT 5%",
+      "rate": 5,
+      "tag": "reduced"
+    },
+    {
+      "name": "VAT Exempt with credit (0%)",
+      "rate": 0,
+      "tag": "zero"
+    },
+    {
+      "name": "VAT Exempt without credit",
+      "rate": 0,
+      "tag": "exempt"
+    }
+  ],
+  "legalForms": [
+    {
+      "id": "proprietorship",
+      "label": "Self-employed person",
+      "chart": "proprietorship"
+    },
+    {
+      "id": "partnership",
+      "label": "Partnership en nom collectif",
+      "chart": "partnership"
+    },
+    {
+      "id": "commandite",
+      "label": "Partnership en commandite",
+      "chart": "partnership"
+    },
+    {
+      "id": "company",
+      "label": "Private limited liability company (Ltd)",
+      "chart": "company"
+    },
+    {
+      "id": "plc",
+      "label": "Public limited liability company (p.l.c.)",
+      "chart": "company"
+    },
+    {
+      "id": "cooperative",
+      "label": "Co-operative society",
+      "chart": "cooperative"
+    },
+    {
+      "id": "nonprofit",
+      "label": "Association or foundation",
+      "chart": "nonprofit"
+    },
+    {
+      "id": "trust",
+      "label": "Trust",
+      "chart": "trust",
+      "description": "Settled sum, distributions to beneficiaries and undistributed income.",
+      "accountRenames": {
+        "3100": "Settled sum"
+      }
+    },
+    {
+      "id": "branch",
+      "label": "Overseas company (branch)",
+      "chart": "branch"
+    }
+  ],
+  "payroll": {
+    "ratesFrom": "January 2027",
+    "note": "The tax is the single rate; the married and parent rates are lower, so lower the tax in the run. Social security is paid for each Monday of the month and its ceiling (EUR 559.30 a week) is that of 2026: here it is shared evenly over the year. The maternity fund (0.3% of the employer) and the statutory bonuses are not included.",
+    "leaveTypes": [
+      {
+        "name": "Annual leave",
+        "code": "AL",
+        "daysAYear": 27,
+        "isMonthly": true,
+        "about": "216 hours a year for a week of 40 hours, and more when holidays fall on a weekend."
+      }
+    ],
+    "components": [
+      {
+        "id": "basic",
+        "name": "Basic salary",
+        "kind": "earning",
+        "calculation": "fixed",
+        "isBasic": true,
+        "expenseAccount": "Wages and salaries",
+        "about": "The fixed pay each employee has. The other rules follow it."
+      },
+      {
+        "id": "allowance",
+        "name": "Allowances",
+        "kind": "earning",
+        "calculation": "fixed",
+        "expenseAccount": "Wages and salaries",
+        "about": "A fixed amount for each employee."
+      },
+      {
+        "id": "mt-tax",
+        "name": "Income tax (FSS)",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "year",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 0
+            },
+            {
+              "from": 12000,
+              "percent": 15
+            },
+            {
+              "from": 16000,
+              "percent": 25
+            },
+            {
+              "from": 60000,
+              "percent": 35
+            }
+          ],
+          "rounding": "nearest"
+        },
+        "payableAccount": "FSS payable",
+        "about": "Nothing up to EUR 12,000 a year, 15% up to 16,000, 25% up to 60,000 and 35% above."
+      },
+      {
+        "id": "mt-ssc-employee",
+        "name": "Social security (SSC)",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "year",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 10
+            },
+            {
+              "from": 29083.6,
+              "percent": 0
+            }
+          ]
+        },
+        "payableAccount": "SSC payable",
+        "about": "10% of gross, up to EUR 55.93 a week."
+      },
+      {
+        "id": "mt-ssc-employer",
+        "name": "Social security (SSC) (employer)",
+        "kind": "employer_contribution",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "year",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 10
+            },
+            {
+              "from": 29083.6,
+              "percent": 0
+            }
+          ]
+        },
+        "expenseAccount": "Employer payroll taxes",
+        "payableAccount": "SSC payable",
+        "about": "10% of gross, up to EUR 55.93 a week."
+      }
+    ]
+  }
+}

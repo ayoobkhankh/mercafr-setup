@@ -1,0 +1,331 @@
+{
+  "schemaVersion": 1,
+  "id": "KR",
+  "version": 1,
+  "lastReviewed": "2026-12-30",
+  "label": "South Korea",
+  "description": "VAT 10% standard, zero-rated and exempt. Electronic tax invoices (Hometax) are not included yet.",
+  "settings": {
+    "currencyCode": "KRW",
+    "currencyName": "South Korean Won",
+    "numberLocale": "ko-KR",
+    "currencyStyle": "symbol",
+    "dateFormat": "yyyy-MM-dd",
+    "financialYearEnd": "12-31",
+    "taxIdLabel": "Business registration No.",
+    "salesTaxName": "VAT",
+    "paperSize": "a4",
+    "weeklyOff": [
+      0,
+      6
+    ]
+  },
+  "labels": {
+    "phoneCode": "+82",
+    "registration": "Corporate registration No.",
+    "bankCode": "Bank code",
+    "regions": [
+      "Busan",
+      "Daegu",
+      "Daejeon",
+      "Gangwon",
+      "Gwangju",
+      "Gyeonggi",
+      "Incheon",
+      "Jeju",
+      "North Chungcheong",
+      "North Gyeongsang",
+      "North Jeolla",
+      "Sejong",
+      "Seoul",
+      "South Chungcheong",
+      "South Gyeongsang",
+      "South Jeolla",
+      "Ulsan"
+    ]
+  },
+  "documents": {
+    "taxInvoiceTitle": "Tax Invoice",
+    "taxCreditNoteTitle": "Credit Note",
+    "itemCodeLabel": null,
+    "regionLabel": "Province",
+    "amountInWords": {
+      "one": "Won",
+      "many": "Won",
+      "hundredth": "Jeon",
+      "hundredths": "Jeon",
+      "grouping": "western"
+    }
+  },
+  "accountRenames": {
+    "1600": "Input VAT recoverable",
+    "2340": "Output VAT payable",
+    "6365": "Non-recoverable VAT expense"
+  },
+  "accounts": [
+    {
+      "code": "3151",
+      "name": "Legal reserve (Earned surplus reserve)",
+      "nature": "Equity",
+      "group": "Equity",
+      "subGroup": "Reserves",
+      "onlyFor": [
+        "company"
+      ]
+    },
+    {
+      "code": "1545",
+      "name": "Kakao Pay, Naver Pay and other e-money",
+      "nature": "Assets",
+      "group": "Current assets",
+      "subGroup": "Cash and cash equivalents"
+    },
+    {
+      "code": "2135",
+      "name": "Retirement benefits provision",
+      "nature": "Liabilities",
+      "group": "Non-current liabilities",
+      "subGroup": "Provisions"
+    },
+    {
+      "code": "6125",
+      "name": "Retirement benefits expense",
+      "nature": "Expenses",
+      "group": "Operating expenses",
+      "subGroup": "Salaries and employee benefits"
+    }
+  ],
+  "taxRates": [
+    {
+      "name": "VAT 10%",
+      "rate": 10,
+      "tag": "standard"
+    },
+    {
+      "name": "VAT Zero-rated",
+      "rate": 0,
+      "tag": "zero"
+    },
+    {
+      "name": "VAT Exempt",
+      "rate": 0,
+      "tag": "exempt"
+    }
+  ],
+  "legalForms": [
+    {
+      "id": "proprietorship",
+      "label": "Sole proprietorship (Gaein saeopja)",
+      "chart": "proprietorship"
+    },
+    {
+      "id": "partnership",
+      "label": "General partnership company (Hapmyeong hoesa)",
+      "chart": "partnership"
+    },
+    {
+      "id": "hapja",
+      "label": "Limited partnership company (Hapja hoesa)",
+      "chart": "partnership"
+    },
+    {
+      "id": "company",
+      "label": "Stock company (Jusik hoesa)",
+      "chart": "company"
+    },
+    {
+      "id": "yuhan",
+      "label": "Limited company (Yuhan hoesa)",
+      "chart": "company"
+    },
+    {
+      "id": "cooperative",
+      "label": "Cooperative (Hyeopdong johap)",
+      "chart": "cooperative"
+    },
+    {
+      "id": "nonprofit",
+      "label": "Non-profit corporation or association",
+      "chart": "nonprofit"
+    },
+    {
+      "id": "branch",
+      "label": "Branch or liaison office of a foreign company",
+      "chart": "branch"
+    }
+  ],
+  "payroll": {
+    "ratesFrom": "January 2027",
+    "note": "The long-term care rate is that of 2026 and the rise of employment insurance to 2.0% was not final when this was made. The withheld income tax follows the simplified tax table and each person's dependants, so enter it with its 10% local tax in the run. Industrial accident insurance depends on the business.",
+    "leaveTypes": [
+      {
+        "name": "Annual leave",
+        "code": "AL",
+        "daysAYear": 15,
+        "isMonthly": false,
+        "about": "15 days after the first year, one more for every two years, up to 25."
+      }
+    ],
+    "components": [
+      {
+        "id": "basic",
+        "name": "Basic salary",
+        "kind": "earning",
+        "calculation": "fixed",
+        "isBasic": true,
+        "expenseAccount": "Wages and salaries",
+        "about": "The fixed pay each employee has. The other rules follow it."
+      },
+      {
+        "id": "meal",
+        "name": "Meal allowance",
+        "kind": "earning",
+        "calculation": "fixed",
+        "expenseAccount": "Wages and salaries",
+        "about": "Free of tax up to KRW 200,000 a month."
+      },
+      {
+        "id": "kr-np-employee",
+        "name": "National Pension",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 5
+            },
+            {
+              "from": 6590000,
+              "percent": 0
+            }
+          ],
+          "rounding": "nearest"
+        },
+        "payableAccount": "Social insurance payable",
+        "about": "5% of gross, up to KRW 6,590,000 a month."
+      },
+      {
+        "id": "kr-np-employer",
+        "name": "National Pension (employer)",
+        "kind": "employer_contribution",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 5
+            },
+            {
+              "from": 6590000,
+              "percent": 0
+            }
+          ],
+          "rounding": "nearest"
+        },
+        "expenseAccount": "Pension/retirement contributions",
+        "payableAccount": "Social insurance payable",
+        "about": "5% of gross, up to KRW 6,590,000 a month."
+      },
+      {
+        "id": "kr-health-employee",
+        "name": "Health insurance and long-term care",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 4.0674
+            }
+          ],
+          "rounding": "nearest"
+        },
+        "payableAccount": "Social insurance payable",
+        "about": "3.595% health insurance and 13.14% of it for long-term care."
+      },
+      {
+        "id": "kr-health-employer",
+        "name": "Health insurance and long-term care (employer)",
+        "kind": "employer_contribution",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 4.0674
+            }
+          ],
+          "rounding": "nearest"
+        },
+        "expenseAccount": "Employer payroll taxes",
+        "payableAccount": "Social insurance payable",
+        "about": "The same as the employee pays."
+      },
+      {
+        "id": "kr-employment-employee",
+        "name": "Employment insurance",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 0.9
+            }
+          ],
+          "rounding": "nearest"
+        },
+        "payableAccount": "Social insurance payable",
+        "about": "0.9% of gross."
+      },
+      {
+        "id": "kr-employment-employer",
+        "name": "Employment insurance (employer)",
+        "kind": "employer_contribution",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 1.15
+            }
+          ],
+          "rounding": "nearest"
+        },
+        "expenseAccount": "Employer payroll taxes",
+        "payableAccount": "Social insurance payable",
+        "about": "1.15% of gross for fewer than 150 employees; up to 1.75% for larger companies."
+      },
+      {
+        "id": "kr-accident",
+        "name": "Industrial accident insurance (employer)",
+        "kind": "employer_contribution",
+        "calculation": "variable",
+        "expenseAccount": "Employer payroll taxes",
+        "payableAccount": "Social insurance payable",
+        "about": "0.56% to 18.56% by the business, typed into each run."
+      },
+      {
+        "id": "kr-income-tax",
+        "name": "Income tax and local income tax",
+        "kind": "deduction",
+        "calculation": "variable",
+        "payableAccount": "Withholding tax payable",
+        "about": "Typed into each run."
+      }
+    ]
+  }
+}

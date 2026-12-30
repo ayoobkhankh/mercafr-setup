@@ -1,0 +1,441 @@
+{
+  "schemaVersion": 1,
+  "id": "PH",
+  "version": 1,
+  "lastReviewed": "2026-12-30",
+  "label": "Philippines",
+  "description": "VAT 12% standard, zero-rated and exempt. The percentage tax of those not registered for VAT and the creditable withholding tax are not included.",
+  "settings": {
+    "currencyCode": "PHP",
+    "currencyName": "Philippine Peso",
+    "numberLocale": "en-PH",
+    "currencyStyle": "symbol",
+    "dateFormat": "MM/dd/yyyy",
+    "financialYearEnd": "12-31",
+    "taxIdLabel": "TIN",
+    "salesTaxName": "VAT",
+    "paperSize": "a4",
+    "weeklyOff": [
+      0
+    ]
+  },
+  "labels": {
+    "phoneCode": "+63",
+    "registration": "SEC / DTI No.",
+    "bankCode": "BRSTN",
+    "postcode": "ZIP code",
+    "regions": [
+      "Abra",
+      "Agusan del Norte",
+      "Agusan del Sur",
+      "Aklan",
+      "Albay",
+      "Antique",
+      "Apayao",
+      "Aurora",
+      "Basilan",
+      "Bataan",
+      "Batanes",
+      "Batangas",
+      "Benguet",
+      "Biliran",
+      "Bohol",
+      "Bukidnon",
+      "Bulacan",
+      "Cagayan",
+      "Camarines Norte",
+      "Camarines Sur",
+      "Camiguin",
+      "Capiz",
+      "Catanduanes",
+      "Cavite",
+      "Cebu",
+      "Cotabato",
+      "Davao de Oro",
+      "Davao del Norte",
+      "Davao del Sur",
+      "Davao Occidental",
+      "Davao Oriental",
+      "Dinagat Islands",
+      "Eastern Samar",
+      "Guimaras",
+      "Ifugao",
+      "Ilocos Norte",
+      "Ilocos Sur",
+      "Iloilo",
+      "Isabela",
+      "Kalinga",
+      "La Union",
+      "Laguna",
+      "Lanao del Norte",
+      "Lanao del Sur",
+      "Leyte",
+      "Maguindanao del Norte",
+      "Maguindanao del Sur",
+      "Marinduque",
+      "Masbate",
+      "Metro Manila",
+      "Misamis Occidental",
+      "Misamis Oriental",
+      "Mountain Province",
+      "Negros Occidental",
+      "Negros Oriental",
+      "Northern Samar",
+      "Nueva Ecija",
+      "Nueva Vizcaya",
+      "Occidental Mindoro",
+      "Oriental Mindoro",
+      "Palawan",
+      "Pampanga",
+      "Pangasinan",
+      "Quezon",
+      "Quirino",
+      "Rizal",
+      "Romblon",
+      "Samar",
+      "Sarangani",
+      "Siquijor",
+      "Sorsogon",
+      "South Cotabato",
+      "Southern Leyte",
+      "Sultan Kudarat",
+      "Sulu",
+      "Surigao del Norte",
+      "Surigao del Sur",
+      "Tarlac",
+      "Tawi-Tawi",
+      "Zambales",
+      "Zamboanga del Norte",
+      "Zamboanga del Sur",
+      "Zamboanga Sibugay"
+    ]
+  },
+  "documents": {
+    "taxInvoiceTitle": "Invoice",
+    "taxCreditNoteTitle": "Credit Memo",
+    "itemCodeLabel": null,
+    "regionLabel": "Province",
+    "amountInWords": {
+      "one": "Peso",
+      "many": "Pesos",
+      "hundredth": "Centavo",
+      "hundredths": "Centavos",
+      "grouping": "western"
+    }
+  },
+  "accountRenames": {
+    "1600": "Input VAT recoverable",
+    "2340": "Output VAT payable",
+    "6365": "Non-creditable VAT expense"
+  },
+  "accounts": [
+    {
+      "code": "1545",
+      "name": "GCash, Maya and other e-wallets",
+      "nature": "Assets",
+      "group": "Current assets",
+      "subGroup": "Cash and cash equivalents"
+    },
+    {
+      "code": "2135",
+      "name": "13th month and retirement pay provision",
+      "nature": "Liabilities",
+      "group": "Non-current liabilities",
+      "subGroup": "Provisions"
+    },
+    {
+      "code": "6125",
+      "name": "13th month and retirement pay expense",
+      "nature": "Expenses",
+      "group": "Operating expenses",
+      "subGroup": "Salaries and employee benefits"
+    }
+  ],
+  "taxRates": [
+    {
+      "name": "VAT 12%",
+      "rate": 12,
+      "tag": "standard"
+    },
+    {
+      "name": "VAT Zero-rated",
+      "rate": 0,
+      "tag": "zero"
+    },
+    {
+      "name": "VAT Exempt",
+      "rate": 0,
+      "tag": "exempt"
+    }
+  ],
+  "legalForms": [
+    {
+      "id": "proprietorship",
+      "label": "Sole proprietorship",
+      "chart": "proprietorship"
+    },
+    {
+      "id": "partnership",
+      "label": "Partnership",
+      "chart": "partnership"
+    },
+    {
+      "id": "company",
+      "label": "Corporation (Inc. / Corp.)",
+      "chart": "company"
+    },
+    {
+      "id": "opc",
+      "label": "One Person Corporation (OPC)",
+      "chart": "company"
+    },
+    {
+      "id": "cooperative",
+      "label": "Cooperative",
+      "chart": "cooperative"
+    },
+    {
+      "id": "nonprofit",
+      "label": "Non-stock, non-profit corporation",
+      "chart": "nonprofit"
+    },
+    {
+      "id": "branch",
+      "label": "Branch or representative office of a foreign corporation",
+      "chart": "branch"
+    }
+  ],
+  "payroll": {
+    "ratesFrom": "January 2026",
+    "note": "SSS and PhilHealth publish tables that go up in steps, so an amount can differ by a few pesos. The least the contributions are worked out on is PHP 5,000 (SSS) and PHP 10,000 (PhilHealth). Holiday, 13th-month and other benefits are free of tax up to PHP 90,000 a year.",
+    "leaveTypes": [
+      {
+        "name": "Service incentive leave",
+        "code": "SIL",
+        "daysAYear": 5,
+        "isMonthly": false,
+        "about": "Service incentive leave of 5 days, after a year of work."
+      }
+    ],
+    "components": [
+      {
+        "id": "basic",
+        "name": "Basic salary",
+        "kind": "earning",
+        "calculation": "fixed",
+        "isBasic": true,
+        "expenseAccount": "Wages and salaries",
+        "about": "The fixed pay each employee has. The other rules follow it."
+      },
+      {
+        "id": "allowance",
+        "name": "Allowance",
+        "kind": "earning",
+        "calculation": "fixed",
+        "expenseAccount": "Wages and salaries",
+        "about": "A fixed amount for each employee."
+      },
+      {
+        "id": "ph-sss-employee",
+        "name": "SSS",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 5
+            },
+            {
+              "from": 35000,
+              "percent": 0
+            }
+          ]
+        },
+        "payableAccount": "SSS payable",
+        "about": "5% of gross, up to PHP 35,000 a month.",
+        "outsideTax": true
+      },
+      {
+        "id": "ph-sss-employer",
+        "name": "SSS (employer)",
+        "kind": "employer_contribution",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 10
+            },
+            {
+              "from": 35000,
+              "percent": 0
+            }
+          ]
+        },
+        "expenseAccount": "Pension/retirement contributions",
+        "payableAccount": "SSS payable",
+        "about": "10% of gross, up to PHP 35,000 a month."
+      },
+      {
+        "id": "ph-ec",
+        "name": "SSS employees' compensation (employer)",
+        "kind": "employer_contribution",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 0,
+              "amount": 10
+            },
+            {
+              "from": 14749.99,
+              "percent": 0,
+              "amount": 30
+            }
+          ]
+        },
+        "expenseAccount": "Employer payroll taxes",
+        "payableAccount": "SSS payable",
+        "about": "PHP 10 a month, and PHP 30 from a pay of PHP 14,750."
+      },
+      {
+        "id": "ph-philhealth-employee",
+        "name": "PhilHealth",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 2.5
+            },
+            {
+              "from": 100000,
+              "percent": 0
+            }
+          ]
+        },
+        "payableAccount": "PhilHealth payable",
+        "about": "2.5% of gross, up to PHP 100,000 a month.",
+        "outsideTax": true
+      },
+      {
+        "id": "ph-philhealth-employer",
+        "name": "PhilHealth (employer)",
+        "kind": "employer_contribution",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 2.5
+            },
+            {
+              "from": 100000,
+              "percent": 0
+            }
+          ]
+        },
+        "expenseAccount": "Employer payroll taxes",
+        "payableAccount": "PhilHealth payable",
+        "about": "2.5% of gross, up to PHP 100,000 a month."
+      },
+      {
+        "id": "ph-pagibig-employee",
+        "name": "Pag-IBIG",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 2
+            },
+            {
+              "from": 10000,
+              "percent": 0
+            }
+          ]
+        },
+        "payableAccount": "Pag-IBIG payable",
+        "about": "2% of gross, up to PHP 10,000 a month.",
+        "outsideTax": true
+      },
+      {
+        "id": "ph-pagibig-employer",
+        "name": "Pag-IBIG (employer)",
+        "kind": "employer_contribution",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 2
+            },
+            {
+              "from": 10000,
+              "percent": 0
+            }
+          ]
+        },
+        "expenseAccount": "Employer payroll taxes",
+        "payableAccount": "Pag-IBIG payable",
+        "about": "2% of gross, up to PHP 10,000 a month."
+      },
+      {
+        "id": "ph-tax",
+        "name": "Withholding tax on pay",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "taxable",
+          "per": "year",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 0
+            },
+            {
+              "from": 250000,
+              "percent": 15
+            },
+            {
+              "from": 400000,
+              "percent": 20
+            },
+            {
+              "from": 800000,
+              "percent": 25
+            },
+            {
+              "from": 2000000,
+              "percent": 30
+            },
+            {
+              "from": 8000000,
+              "percent": 35
+            }
+          ]
+        },
+        "payableAccount": "Withholding tax on pay payable",
+        "about": "Nothing up to PHP 250,000 a year, then 15% to 35% of what is left after the contributions."
+      }
+    ]
+  }
+}

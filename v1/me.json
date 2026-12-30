@@ -1,0 +1,304 @@
+{
+  "schemaVersion": 1,
+  "id": "ME",
+  "version": 1,
+  "lastReviewed": "2026-12-30",
+  "label": "Montenegro",
+  "description": "VAT (PDV) 21% standard, 15% and 7% reduced, 0% and exempt. Electronic fiscalisation is not included yet.",
+  "settings": {
+    "currencyCode": "EUR",
+    "currencyName": "Euro",
+    "numberLocale": "sr-Latn-ME",
+    "currencyStyle": "symbol",
+    "dateFormat": "dd.MM.yyyy",
+    "financialYearEnd": "12-31",
+    "taxIdLabel": "PDV No.",
+    "salesTaxName": "PDV",
+    "paperSize": "a4",
+    "weeklyOff": [
+      0,
+      6
+    ]
+  },
+  "labels": {
+    "phoneCode": "+382",
+    "registration": "Matični broj",
+    "accountNumber": "IBAN",
+    "incomeTax": "PIB",
+    "regions": [
+      "Andrijevica",
+      "Bar",
+      "Berane",
+      "Bijelo Polje",
+      "Budva",
+      "Cetinje",
+      "Danilovgrad",
+      "Gusinje",
+      "Herceg Novi",
+      "Kolašin",
+      "Kotor",
+      "Mojkovac",
+      "Nikšić",
+      "Petnjica",
+      "Plav",
+      "Pljevlja",
+      "Plužine",
+      "Podgorica",
+      "Rožaje",
+      "Šavnik",
+      "Tivat",
+      "Tuzi",
+      "Ulcinj",
+      "Zeta",
+      "Žabljak"
+    ]
+  },
+  "documents": {
+    "taxInvoiceTitle": "Invoice",
+    "taxCreditNoteTitle": "Credit Note",
+    "itemCodeLabel": null,
+    "regionLabel": "Municipality",
+    "amountInWords": {
+      "one": "Euro",
+      "many": "Euros",
+      "hundredth": "Cent",
+      "hundredths": "Cents",
+      "grouping": "western"
+    }
+  },
+  "accountRenames": {
+    "1600": "Input VAT (PDV) recoverable",
+    "2340": "Output VAT (PDV) payable",
+    "6365": "Non-recoverable VAT (PDV) expense"
+  },
+  "accounts": [],
+  "taxRates": [
+    {
+      "name": "PDV 21%",
+      "rate": 21,
+      "tag": "standard"
+    },
+    {
+      "name": "PDV 15%",
+      "rate": 15,
+      "tag": "reduced"
+    },
+    {
+      "name": "PDV 7%",
+      "rate": 7,
+      "tag": "reduced"
+    },
+    {
+      "name": "PDV 0%",
+      "rate": 0,
+      "tag": "zero"
+    },
+    {
+      "name": "PDV Exempt",
+      "rate": 0,
+      "tag": "exempt"
+    }
+  ],
+  "legalForms": [
+    {
+      "id": "proprietorship",
+      "label": "Entrepreneur (Preduzetnik)",
+      "chart": "proprietorship"
+    },
+    {
+      "id": "partnership",
+      "label": "General partnership (OD)",
+      "chart": "partnership"
+    },
+    {
+      "id": "kd",
+      "label": "Limited partnership (KD)",
+      "chart": "partnership"
+    },
+    {
+      "id": "company",
+      "label": "Limited liability company (DOO)",
+      "chart": "company"
+    },
+    {
+      "id": "ad",
+      "label": "Joint stock company (AD)",
+      "chart": "company"
+    },
+    {
+      "id": "cooperative",
+      "label": "Cooperative (Zadruga)",
+      "chart": "cooperative"
+    },
+    {
+      "id": "nonprofit",
+      "label": "Association or foundation (NVU / Fondacija)",
+      "chart": "nonprofit"
+    },
+    {
+      "id": "branch",
+      "label": "Branch of a foreign company (Dio stranog društva)",
+      "chart": "branch"
+    }
+  ],
+  "payroll": {
+    "ratesFrom": "December 2026",
+    "note": "These are the rules in force in December 2026. A new model for wages was adopted that month and was not yet published when this was made: with it the 9% goes up to EUR 12,000 a month and the pension and unemployment contributions end. Change the rates once it applies. The surtax is 13% of the tax in most towns and 15% in Podgorica and Cetinje.",
+    "leaveTypes": [
+      {
+        "name": "Annual leave",
+        "code": "AL",
+        "daysAYear": 20,
+        "isMonthly": true,
+        "about": "At least 20 working days a year."
+      }
+    ],
+    "components": [
+      {
+        "id": "basic",
+        "name": "Basic salary",
+        "kind": "earning",
+        "calculation": "fixed",
+        "isBasic": true,
+        "expenseAccount": "Wages and salaries",
+        "about": "The fixed pay each employee has. The other rules follow it."
+      },
+      {
+        "id": "allowance",
+        "name": "Allowances",
+        "kind": "earning",
+        "calculation": "fixed",
+        "expenseAccount": "Wages and salaries",
+        "about": "A fixed amount for each employee."
+      },
+      {
+        "id": "me-pension",
+        "name": "Pension insurance (PIO)",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 10
+            }
+          ]
+        },
+        "payableAccount": "Social contributions payable",
+        "about": "10% of gross."
+      },
+      {
+        "id": "me-unemployment-employee",
+        "name": "Unemployment insurance",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 0.5
+            }
+          ]
+        },
+        "payableAccount": "Social contributions payable",
+        "about": "0.5% of gross."
+      },
+      {
+        "id": "me-tax",
+        "name": "Income tax",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 0
+            },
+            {
+              "from": 700,
+              "percent": 9
+            },
+            {
+              "from": 1000,
+              "percent": 15
+            }
+          ]
+        },
+        "payableAccount": "Wage tax payable",
+        "about": "Nothing up to EUR 700 a month, 9% up to 1,000 and 15% above."
+      },
+      {
+        "id": "me-unemployment-employer",
+        "name": "Unemployment insurance (employer)",
+        "kind": "employer_contribution",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 0.5
+            }
+          ]
+        },
+        "expenseAccount": "Employer payroll taxes",
+        "payableAccount": "Social contributions payable",
+        "about": "0.5% of gross."
+      },
+      {
+        "id": "me-labour-fund",
+        "name": "Labour fund (employer)",
+        "kind": "employer_contribution",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 0.2
+            }
+          ]
+        },
+        "expenseAccount": "Employer payroll taxes",
+        "payableAccount": "Other taxes payable",
+        "about": "0.2% of gross."
+      },
+      {
+        "id": "me-chamber",
+        "name": "Chamber of Economy (employer)",
+        "kind": "employer_contribution",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 0.27
+            }
+          ]
+        },
+        "expenseAccount": "Employer payroll taxes",
+        "payableAccount": "Other taxes payable",
+        "about": "0.27% of gross."
+      },
+      {
+        "id": "me-surtax",
+        "name": "Municipal surtax (prirez) (employer)",
+        "kind": "employer_contribution",
+        "calculation": "variable",
+        "expenseAccount": "Employer payroll taxes",
+        "payableAccount": "Wage tax payable",
+        "about": "10% to 15% of the income tax by the town, typed into each run."
+      }
+    ]
+  }
+}

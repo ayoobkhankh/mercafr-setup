@@ -1,17 +1,43 @@
 {
   "schemaVersion": 1,
   "id": "OM",
-  "version": 1,
-  "lastReviewed": "2026-12-29",
+  "version": 2,
+  "lastReviewed": "2026-12-30",
   "label": "Oman",
-  "description": "VAT 5% standard, zero-rated and exempt. January to December financial year.",
+  "description": "VAT 5% standard, zero-rated and exempt.",
   "settings": {
     "currencyCode": "OMR",
     "currencyName": "Omani Rial",
-    "numberLocale": "en-US",
+    "numberLocale": "en-OM",
+    "currencyStyle": "code",
     "dateFormat": "dd/MM/yyyy",
     "financialYearEnd": "12-31",
-    "taxIdLabel": "VATIN"
+    "taxIdLabel": "VATIN",
+    "salesTaxName": "VAT",
+    "paperSize": "a4",
+    "weeklyOff": [
+      5,
+      6
+    ]
+  },
+  "labels": {
+    "phoneCode": "+968",
+    "registration": "CR No.",
+    "accountNumber": "IBAN",
+    "incomeTax": "Tax card No.",
+    "regions": [
+      "Ad Dakhiliyah",
+      "Ad Dhahirah",
+      "Al Batinah North",
+      "Al Batinah South",
+      "Al Buraimi",
+      "Al Wusta",
+      "Ash Sharqiyah North",
+      "Ash Sharqiyah South",
+      "Dhofar",
+      "Musandam",
+      "Muscat"
+    ]
   },
   "documents": {
     "taxInvoiceTitle": "Tax Invoice",
@@ -31,7 +57,32 @@
     "2340": "Output VAT payable",
     "6365": "Non-recoverable VAT expense"
   },
-  "accounts": [],
+  "accounts": [
+    {
+      "code": "3151",
+      "name": "Legal reserve",
+      "nature": "Equity",
+      "group": "Equity",
+      "subGroup": "Reserves",
+      "onlyFor": [
+        "company"
+      ]
+    },
+    {
+      "code": "2135",
+      "name": "End of service benefits provision",
+      "nature": "Liabilities",
+      "group": "Non-current liabilities",
+      "subGroup": "Provisions"
+    },
+    {
+      "code": "6125",
+      "name": "End of service benefits expense",
+      "nature": "Expenses",
+      "group": "Operating expenses",
+      "subGroup": "Salaries and employee benefits"
+    }
+  ],
   "taxRates": [
     {
       "name": "VAT 5%",
@@ -49,7 +100,7 @@
       "tag": "exempt"
     }
   ],
-  "businessTypes": [
+  "legalForms": [
     {
       "id": "proprietorship",
       "label": "Sole proprietorship",
@@ -74,6 +125,16 @@
       "id": "joint-stock",
       "label": "Closed joint stock company (SAOC)",
       "chart": "company"
+    },
+    {
+      "id": "nonprofit",
+      "label": "Association or charity",
+      "chart": "nonprofit"
+    },
+    {
+      "id": "branch",
+      "label": "Branch of a foreign company",
+      "chart": "branch"
     }
   ],
   "payroll": {

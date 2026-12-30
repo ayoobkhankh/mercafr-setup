@@ -1,0 +1,265 @@
+{
+  "schemaVersion": 1,
+  "id": "ET",
+  "version": 1,
+  "lastReviewed": "2026-12-30",
+  "label": "Ethiopia",
+  "description": "VAT 15% standard, zero-rated and exempt. The dates are those of the Gregorian calendar; the tax year ends on 7 July. Withholding tax is not included.",
+  "settings": {
+    "currencyCode": "ETB",
+    "currencyName": "Ethiopian Birr",
+    "numberLocale": "en-ET",
+    "currencyStyle": "code",
+    "dateFormat": "dd/MM/yyyy",
+    "financialYearEnd": "07-07",
+    "taxIdLabel": "TIN",
+    "salesTaxName": "VAT",
+    "paperSize": "a4",
+    "weeklyOff": [
+      0,
+      6
+    ]
+  },
+  "labels": {
+    "phoneCode": "+251",
+    "registration": "Trade licence No.",
+    "regions": [
+      "Addis Ababa",
+      "Afar",
+      "Amhara",
+      "Benishangul-Gumuz",
+      "Central Ethiopia",
+      "Dire Dawa",
+      "Gambela",
+      "Harari",
+      "Oromia",
+      "Sidama",
+      "Somali",
+      "South Ethiopia",
+      "South West Ethiopia",
+      "Tigray"
+    ]
+  },
+  "documents": {
+    "taxInvoiceTitle": "Tax Invoice",
+    "taxCreditNoteTitle": "Credit Note",
+    "itemCodeLabel": null,
+    "regionLabel": "Region",
+    "amountInWords": {
+      "one": "Birr",
+      "many": "Birr",
+      "hundredth": "Santim",
+      "hundredths": "Santims",
+      "grouping": "western"
+    }
+  },
+  "accountRenames": {
+    "1600": "Input VAT recoverable",
+    "2340": "Output VAT payable",
+    "6365": "Non-recoverable VAT expense"
+  },
+  "accounts": [
+    {
+      "code": "3151",
+      "name": "Legal reserve",
+      "nature": "Equity",
+      "group": "Equity",
+      "subGroup": "Reserves",
+      "onlyFor": [
+        "company"
+      ]
+    },
+    {
+      "code": "1545",
+      "name": "telebirr, CBE Birr and M-Pesa",
+      "nature": "Assets",
+      "group": "Current assets",
+      "subGroup": "Cash and cash equivalents"
+    },
+    {
+      "code": "2135",
+      "name": "Severance pay provision",
+      "nature": "Liabilities",
+      "group": "Non-current liabilities",
+      "subGroup": "Provisions"
+    },
+    {
+      "code": "6125",
+      "name": "Severance pay expense",
+      "nature": "Expenses",
+      "group": "Operating expenses",
+      "subGroup": "Salaries and employee benefits"
+    }
+  ],
+  "taxRates": [
+    {
+      "name": "VAT 15%",
+      "rate": 15,
+      "tag": "standard"
+    },
+    {
+      "name": "VAT Zero-rated",
+      "rate": 0,
+      "tag": "zero"
+    },
+    {
+      "name": "VAT Exempt",
+      "rate": 0,
+      "tag": "exempt"
+    }
+  ],
+  "legalForms": [
+    {
+      "id": "proprietorship",
+      "label": "Sole proprietorship",
+      "chart": "proprietorship"
+    },
+    {
+      "id": "partnership",
+      "label": "General partnership",
+      "chart": "partnership"
+    },
+    {
+      "id": "lp",
+      "label": "Limited partnership",
+      "chart": "partnership"
+    },
+    {
+      "id": "company",
+      "label": "Private limited company (PLC)",
+      "chart": "company"
+    },
+    {
+      "id": "one-person",
+      "label": "One-person company",
+      "chart": "company"
+    },
+    {
+      "id": "share-company",
+      "label": "Share company (SC)",
+      "chart": "company"
+    },
+    {
+      "id": "cooperative",
+      "label": "Cooperative society",
+      "chart": "cooperative"
+    },
+    {
+      "id": "nonprofit",
+      "label": "Civil society organisation or charity",
+      "chart": "nonprofit"
+    },
+    {
+      "id": "branch",
+      "label": "Branch of a foreign company",
+      "chart": "branch"
+    }
+  ],
+  "payroll": {
+    "ratesFrom": "July 2025",
+    "note": "For an employee of a private organisation. The pension is on the basic salary and is not taken off before the tax. Some transport and hardship allowances are free of tax within limits.",
+    "leaveTypes": [
+      {
+        "name": "Annual leave",
+        "code": "AL",
+        "daysAYear": 16,
+        "isMonthly": true,
+        "about": "16 working days in the first year, and one more for every two years."
+      }
+    ],
+    "components": [
+      {
+        "id": "basic",
+        "name": "Basic salary",
+        "kind": "earning",
+        "calculation": "fixed",
+        "isBasic": true,
+        "expenseAccount": "Wages and salaries",
+        "about": "The fixed pay each employee has. The other rules follow it."
+      },
+      {
+        "id": "transport",
+        "name": "Transport allowance",
+        "kind": "earning",
+        "calculation": "fixed",
+        "expenseAccount": "Wages and salaries",
+        "about": "A fixed amount for each employee."
+      },
+      {
+        "id": "et-pension-employee",
+        "name": "Pension",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "basic",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 7
+            }
+          ]
+        },
+        "payableAccount": "Pension payable",
+        "about": "7% of basic salary."
+      },
+      {
+        "id": "et-pension-employer",
+        "name": "Pension (employer)",
+        "kind": "employer_contribution",
+        "calculation": "bands",
+        "rules": {
+          "base": "basic",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 11
+            }
+          ]
+        },
+        "expenseAccount": "Pension/retirement contributions",
+        "payableAccount": "Pension payable",
+        "about": "11% of basic salary."
+      },
+      {
+        "id": "et-tax",
+        "name": "Employment income tax",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 0
+            },
+            {
+              "from": 2000,
+              "percent": 15
+            },
+            {
+              "from": 4000,
+              "percent": 20
+            },
+            {
+              "from": 7000,
+              "percent": 25
+            },
+            {
+              "from": 10000,
+              "percent": 30
+            },
+            {
+              "from": 14000,
+              "percent": 35
+            }
+          ]
+        },
+        "payableAccount": "Employment income tax payable",
+        "about": "Nothing on the first ETB 2,000 a month, then 15% to 35%."
+      }
+    ]
+  }
+}

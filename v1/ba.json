@@ -1,0 +1,232 @@
+{
+  "schemaVersion": 1,
+  "id": "BA",
+  "version": 1,
+  "lastReviewed": "2026-12-30",
+  "label": "Bosnia and Herzegovina",
+  "description": "VAT (PDV) 17% standard, 0% and exempt.",
+  "settings": {
+    "currencyCode": "BAM",
+    "currencyName": "Convertible Mark",
+    "numberLocale": "bs-BA",
+    "currencyStyle": "symbol",
+    "dateFormat": "dd.MM.yyyy",
+    "financialYearEnd": "12-31",
+    "taxIdLabel": "PDV No.",
+    "salesTaxName": "PDV",
+    "paperSize": "a4",
+    "weeklyOff": [
+      0,
+      6
+    ]
+  },
+  "labels": {
+    "phoneCode": "+387",
+    "registration": "ID No. (JIB)",
+    "accountNumber": "Account No. / IBAN",
+    "regions": [
+      "Bosna-Podrinje",
+      "Brčko District",
+      "Canton 10",
+      "Central Bosnia",
+      "Herzegovina-Neretva",
+      "Posavina",
+      "Republika Srpska",
+      "Sarajevo",
+      "Tuzla",
+      "Una-Sana",
+      "West Herzegovina",
+      "Zenica-Doboj"
+    ]
+  },
+  "documents": {
+    "taxInvoiceTitle": "Invoice",
+    "taxCreditNoteTitle": "Credit Note",
+    "itemCodeLabel": null,
+    "regionLabel": "Entity or canton",
+    "amountInWords": {
+      "one": "Mark",
+      "many": "Marks",
+      "hundredth": "Fening",
+      "hundredths": "Feninga",
+      "grouping": "western"
+    }
+  },
+  "accountRenames": {
+    "1600": "Input VAT (PDV) recoverable",
+    "2340": "Output VAT (PDV) payable",
+    "6365": "Non-recoverable VAT (PDV) expense"
+  },
+  "accounts": [
+    {
+      "code": "3151",
+      "name": "Reserve fund (Rezervni fond)",
+      "nature": "Equity",
+      "group": "Equity",
+      "subGroup": "Reserves",
+      "onlyFor": [
+        "company"
+      ]
+    }
+  ],
+  "taxRates": [
+    {
+      "name": "PDV 17%",
+      "rate": 17,
+      "tag": "standard"
+    },
+    {
+      "name": "PDV 0%",
+      "rate": 0,
+      "tag": "zero"
+    },
+    {
+      "name": "PDV Exempt",
+      "rate": 0,
+      "tag": "exempt"
+    }
+  ],
+  "legalForms": [
+    {
+      "id": "proprietorship",
+      "label": "Craft or entrepreneur (Obrt / s.p.)",
+      "chart": "proprietorship"
+    },
+    {
+      "id": "partnership",
+      "label": "General partnership (d.n.o. / o.d.)",
+      "chart": "partnership"
+    },
+    {
+      "id": "kd",
+      "label": "Limited partnership (k.d.)",
+      "chart": "partnership"
+    },
+    {
+      "id": "company",
+      "label": "Limited liability company (d.o.o.)",
+      "chart": "company"
+    },
+    {
+      "id": "dd",
+      "label": "Joint stock company (d.d. / a.d.)",
+      "chart": "company"
+    },
+    {
+      "id": "cooperative",
+      "label": "Cooperative (Zadruga)",
+      "chart": "cooperative"
+    },
+    {
+      "id": "nonprofit",
+      "label": "Association or foundation (Udruženje / Fondacija)",
+      "chart": "nonprofit"
+    },
+    {
+      "id": "branch",
+      "label": "Branch of a foreign company (Podružnica)",
+      "chart": "branch"
+    }
+  ],
+  "payroll": {
+    "ratesFrom": "January 2026",
+    "note": "These are the rules of the Federation of Bosnia and Herzegovina with the basic tax card (BAM 300 a month). In Republika Srpska the employee pays 31% in contributions and 8% tax after BAM 500 a month, and the employer pays nothing: change the rates if you are there. The levies on net pay (water 0.5% and disasters 0.5%) are typed.",
+    "leaveTypes": [
+      {
+        "name": "Annual leave",
+        "code": "AL",
+        "daysAYear": 20,
+        "isMonthly": true,
+        "about": "At least 20 working days a year."
+      }
+    ],
+    "components": [
+      {
+        "id": "basic",
+        "name": "Basic salary",
+        "kind": "earning",
+        "calculation": "fixed",
+        "isBasic": true,
+        "expenseAccount": "Wages and salaries",
+        "about": "The fixed pay each employee has. The other rules follow it."
+      },
+      {
+        "id": "meal",
+        "name": "Meals and transport",
+        "kind": "earning",
+        "calculation": "fixed",
+        "expenseAccount": "Wages and salaries",
+        "about": "A fixed amount for each employee."
+      },
+      {
+        "id": "ba-social-employee",
+        "name": "Social contributions",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 31
+            }
+          ]
+        },
+        "payableAccount": "Social contributions payable",
+        "about": "31% of gross (pension 17%, health 12.5%, unemployment 1.5%).",
+        "outsideTax": true
+      },
+      {
+        "id": "ba-tax",
+        "name": "Income tax",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "taxable",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 0
+            },
+            {
+              "from": 300,
+              "percent": 10
+            }
+          ]
+        },
+        "payableAccount": "Wage tax payable",
+        "about": "10% of what is left after the contributions and BAM 300 a month."
+      },
+      {
+        "id": "ba-social-employer",
+        "name": "Social contributions (employer)",
+        "kind": "employer_contribution",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 5
+            }
+          ]
+        },
+        "expenseAccount": "Pension/retirement contributions",
+        "payableAccount": "Social contributions payable",
+        "about": "5% of gross (pension 2.5%, health 2%, unemployment 0.5%)."
+      },
+      {
+        "id": "ba-levies",
+        "name": "Water and disaster levies (employer)",
+        "kind": "employer_contribution",
+        "calculation": "variable",
+        "expenseAccount": "Employer payroll taxes",
+        "payableAccount": "Other taxes payable",
+        "about": "0.5% and 0.5% of net pay, typed into each run."
+      }
+    ]
+  }
+}

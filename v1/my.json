@@ -1,17 +1,47 @@
 {
   "schemaVersion": 1,
   "id": "MY",
-  "version": 2,
-  "lastReviewed": "2026-12-29",
+  "version": 3,
+  "lastReviewed": "2026-12-30",
   "label": "Malaysia",
-  "description": "Sales tax 10% and 5%, service tax 8% and 6%, on sales only: tax paid on purchases is part of their cost. January to December financial year.",
+  "description": "Sales tax 10% and 5%, service tax 8% and 6%, on sales only: tax paid on purchases is part of their cost.",
   "settings": {
     "currencyCode": "MYR",
     "currencyName": "Malaysian Ringgit",
     "numberLocale": "en-MY",
+    "currencyStyle": "symbol",
     "dateFormat": "dd/MM/yyyy",
     "financialYearEnd": "12-31",
-    "taxIdLabel": "SST No."
+    "taxIdLabel": "SST No.",
+    "salesTaxName": "SST",
+    "paperSize": "a4",
+    "weeklyOff": [
+      0,
+      6
+    ]
+  },
+  "labels": {
+    "phoneCode": "+60",
+    "registration": "SSM No.",
+    "incomeTax": "TIN",
+    "regions": [
+      "Johor",
+      "Kedah",
+      "Kelantan",
+      "Kuala Lumpur",
+      "Labuan",
+      "Melaka",
+      "Negeri Sembilan",
+      "Pahang",
+      "Perak",
+      "Perlis",
+      "Pulau Pinang",
+      "Putrajaya",
+      "Sabah",
+      "Sarawak",
+      "Selangor",
+      "Terengganu"
+    ]
   },
   "documents": {
     "taxInvoiceTitle": "Invoice",
@@ -62,7 +92,7 @@
       "salesOnly": true
     }
   ],
-  "businessTypes": [
+  "legalForms": [
     {
       "id": "proprietorship",
       "label": "Sole proprietorship (Enterprise)",
@@ -92,6 +122,21 @@
       "id": "public-company",
       "label": "Public limited company (Bhd)",
       "chart": "company"
+    },
+    {
+      "id": "cooperative",
+      "label": "Cooperative (Koperasi)",
+      "chart": "cooperative"
+    },
+    {
+      "id": "nonprofit",
+      "label": "Society or foundation",
+      "chart": "nonprofit"
+    },
+    {
+      "id": "branch",
+      "label": "Branch of a foreign company",
+      "chart": "branch"
     }
   ],
   "payroll": {

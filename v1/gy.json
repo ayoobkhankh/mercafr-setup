@@ -1,0 +1,233 @@
+{
+  "schemaVersion": 1,
+  "id": "GY",
+  "version": 1,
+  "lastReviewed": "2026-12-30",
+  "label": "Guyana",
+  "description": "VAT 14% standard, zero-rated and exempt.",
+  "settings": {
+    "currencyCode": "GYD",
+    "currencyName": "Guyanese Dollar",
+    "numberLocale": "en-GY",
+    "currencyStyle": "code",
+    "dateFormat": "dd/MM/yyyy",
+    "financialYearEnd": "12-31",
+    "taxIdLabel": "TIN",
+    "salesTaxName": "VAT",
+    "paperSize": "letter",
+    "weeklyOff": [
+      0,
+      6
+    ]
+  },
+  "labels": {
+    "phoneCode": "+592",
+    "registration": "Company No.",
+    "regions": [
+      "Barima-Waini",
+      "Cuyuni-Mazaruni",
+      "Demerara-Mahaica",
+      "East Berbice-Corentyne",
+      "Essequibo Islands-West Demerara",
+      "Mahaica-Berbice",
+      "Pomeroon-Supenaam",
+      "Potaro-Siparuni",
+      "Upper Demerara-Berbice",
+      "Upper Takutu-Upper Essequibo"
+    ]
+  },
+  "documents": {
+    "taxInvoiceTitle": "Tax Invoice",
+    "taxCreditNoteTitle": "Credit Note",
+    "itemCodeLabel": null,
+    "regionLabel": "Region",
+    "amountInWords": {
+      "one": "Dollar",
+      "many": "Dollars",
+      "hundredth": "Cent",
+      "hundredths": "Cents",
+      "grouping": "western"
+    }
+  },
+  "accountRenames": {
+    "1600": "Input VAT recoverable",
+    "2340": "Output VAT payable",
+    "6365": "Non-recoverable VAT expense"
+  },
+  "accounts": [
+    {
+      "code": "1545",
+      "name": "MMG and other wallets",
+      "nature": "Assets",
+      "group": "Current assets",
+      "subGroup": "Cash and cash equivalents"
+    }
+  ],
+  "taxRates": [
+    {
+      "name": "VAT 14%",
+      "rate": 14,
+      "tag": "standard"
+    },
+    {
+      "name": "VAT Zero-rated",
+      "rate": 0,
+      "tag": "zero"
+    },
+    {
+      "name": "VAT Exempt",
+      "rate": 0,
+      "tag": "exempt"
+    }
+  ],
+  "legalForms": [
+    {
+      "id": "proprietorship",
+      "label": "Sole trader",
+      "chart": "proprietorship"
+    },
+    {
+      "id": "partnership",
+      "label": "Partnership",
+      "chart": "partnership"
+    },
+    {
+      "id": "company",
+      "label": "Private company (Inc.)",
+      "chart": "company"
+    },
+    {
+      "id": "plc",
+      "label": "Public company",
+      "chart": "company"
+    },
+    {
+      "id": "cooperative",
+      "label": "Co-operative society",
+      "chart": "cooperative"
+    },
+    {
+      "id": "nonprofit",
+      "label": "Friendly society or non-profit company",
+      "chart": "nonprofit"
+    },
+    {
+      "id": "trust",
+      "label": "Trust",
+      "chart": "trust",
+      "description": "Settled sum, distributions to beneficiaries and undistributed income.",
+      "accountRenames": {
+        "3100": "Settled sum"
+      }
+    },
+    {
+      "id": "branch",
+      "label": "External company",
+      "chart": "branch"
+    }
+  ],
+  "payroll": {
+    "ratesFrom": "January 2026",
+    "note": "The free amount is GYD 1,680,000 a year or a third of the pay, whichever is more. The deductions for children, insurance premiums and overtime are not included: lower the tax in the run. The free amount changes with the budget.",
+    "leaveTypes": [
+      {
+        "name": "Annual leave",
+        "code": "AL",
+        "daysAYear": 12,
+        "isMonthly": true,
+        "about": "One day a month."
+      }
+    ],
+    "components": [
+      {
+        "id": "basic",
+        "name": "Basic salary",
+        "kind": "earning",
+        "calculation": "fixed",
+        "isBasic": true,
+        "expenseAccount": "Wages and salaries",
+        "about": "The fixed pay each employee has. The other rules follow it."
+      },
+      {
+        "id": "allowance",
+        "name": "Allowances",
+        "kind": "earning",
+        "calculation": "fixed",
+        "expenseAccount": "Wages and salaries",
+        "about": "A fixed amount for each employee."
+      },
+      {
+        "id": "gy-nis-employee",
+        "name": "National insurance (NIS)",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 5.6
+            },
+            {
+              "from": 280000,
+              "percent": 0
+            }
+          ]
+        },
+        "payableAccount": "NIS payable",
+        "about": "5.6% of gross, up to GYD 280,000 a month.",
+        "outsideTax": true
+      },
+      {
+        "id": "gy-paye",
+        "name": "PAYE",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "taxable",
+          "per": "year",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 0
+            },
+            {
+              "from": 1680000,
+              "percent": 25
+            },
+            {
+              "from": 5040000,
+              "percent": 23.333333
+            }
+          ]
+        },
+        "payableAccount": "PAYE payable",
+        "about": "25% of what is left after NIS and the free amount, and 35% on what is above GYD 3,360,000 a year of that."
+      },
+      {
+        "id": "gy-nis-employer",
+        "name": "National insurance (NIS) (employer)",
+        "kind": "employer_contribution",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 8.4
+            },
+            {
+              "from": 280000,
+              "percent": 0
+            }
+          ]
+        },
+        "expenseAccount": "Pension/retirement contributions",
+        "payableAccount": "NIS payable",
+        "about": "8.4% of gross, up to GYD 280,000 a month."
+      }
+    ]
+  }
+}

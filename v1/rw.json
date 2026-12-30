@@ -1,0 +1,284 @@
+{
+  "schemaVersion": 1,
+  "id": "RW",
+  "version": 1,
+  "lastReviewed": "2026-12-30",
+  "label": "Rwanda",
+  "description": "VAT 18% standard, zero-rated and exempt. EBM receipts are not included.",
+  "settings": {
+    "currencyCode": "RWF",
+    "currencyName": "Rwandan Franc",
+    "numberLocale": "en-RW",
+    "currencyStyle": "code",
+    "dateFormat": "dd/MM/yyyy",
+    "financialYearEnd": "12-31",
+    "taxIdLabel": "TIN",
+    "salesTaxName": "VAT",
+    "paperSize": "a4",
+    "weeklyOff": [
+      0,
+      6
+    ]
+  },
+  "labels": {
+    "phoneCode": "+250",
+    "registration": "Company code (RDB)",
+    "regions": [
+      "Eastern",
+      "Kigali City",
+      "Northern",
+      "Southern",
+      "Western"
+    ]
+  },
+  "documents": {
+    "taxInvoiceTitle": "Tax Invoice",
+    "taxCreditNoteTitle": "Credit Note",
+    "itemCodeLabel": null,
+    "regionLabel": "Province",
+    "amountInWords": {
+      "one": "Franc",
+      "many": "Francs",
+      "hundredth": "Centime",
+      "hundredths": "Centimes",
+      "grouping": "western"
+    }
+  },
+  "accountRenames": {
+    "1600": "Input VAT recoverable",
+    "2340": "Output VAT payable",
+    "6365": "Non-recoverable VAT expense"
+  },
+  "accounts": [
+    {
+      "code": "1545",
+      "name": "MTN MoMo and Airtel Money",
+      "nature": "Assets",
+      "group": "Current assets",
+      "subGroup": "Cash and cash equivalents"
+    }
+  ],
+  "taxRates": [
+    {
+      "name": "VAT 18%",
+      "rate": 18,
+      "tag": "standard"
+    },
+    {
+      "name": "VAT Zero-rated",
+      "rate": 0,
+      "tag": "zero"
+    },
+    {
+      "name": "VAT Exempt",
+      "rate": 0,
+      "tag": "exempt"
+    }
+  ],
+  "legalForms": [
+    {
+      "id": "proprietorship",
+      "label": "Sole trader",
+      "chart": "proprietorship"
+    },
+    {
+      "id": "partnership",
+      "label": "Partnership",
+      "chart": "partnership"
+    },
+    {
+      "id": "company",
+      "label": "Private limited company (Ltd)",
+      "chart": "company"
+    },
+    {
+      "id": "plc",
+      "label": "Public company",
+      "chart": "company"
+    },
+    {
+      "id": "cooperative",
+      "label": "Cooperative",
+      "chart": "cooperative"
+    },
+    {
+      "id": "nonprofit",
+      "label": "NGO or foundation",
+      "chart": "nonprofit"
+    },
+    {
+      "id": "branch",
+      "label": "Branch of a foreign company",
+      "chart": "branch"
+    }
+  ],
+  "payroll": {
+    "ratesFrom": "January 2027",
+    "note": "The pension goes up by 1% for each side every January until 2030. Casual workers pay 15%. The community health share is worked out on net pay.",
+    "leaveTypes": [
+      {
+        "name": "Annual leave",
+        "code": "AL",
+        "daysAYear": 18,
+        "isMonthly": true,
+        "about": "18 working days a year, and one more for every three years."
+      }
+    ],
+    "components": [
+      {
+        "id": "basic",
+        "name": "Basic salary",
+        "kind": "earning",
+        "calculation": "fixed",
+        "isBasic": true,
+        "expenseAccount": "Wages and salaries",
+        "about": "The fixed pay each employee has. The other rules follow it."
+      },
+      {
+        "id": "transport",
+        "name": "Transport and housing",
+        "kind": "earning",
+        "calculation": "fixed",
+        "expenseAccount": "Wages and salaries",
+        "about": "A fixed amount for each employee."
+      },
+      {
+        "id": "rw-paye",
+        "name": "PAYE",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 0
+            },
+            {
+              "from": 60000,
+              "percent": 10
+            },
+            {
+              "from": 100000,
+              "percent": 20
+            },
+            {
+              "from": 200000,
+              "percent": 30
+            }
+          ],
+          "rounding": "nearest"
+        },
+        "payableAccount": "PAYE payable",
+        "about": "Nothing up to RWF 60,000 a month, then 10%, 20% and 30%."
+      },
+      {
+        "id": "rw-pension-employee",
+        "name": "RSSB pension",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 7
+            }
+          ],
+          "rounding": "nearest"
+        },
+        "payableAccount": "RSSB payable",
+        "about": "7% of gross."
+      },
+      {
+        "id": "rw-maternity-employee",
+        "name": "RSSB maternity leave",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 0.3
+            }
+          ],
+          "rounding": "nearest"
+        },
+        "payableAccount": "RSSB payable",
+        "about": "0.3% of gross."
+      },
+      {
+        "id": "rw-cbhi",
+        "name": "Community health insurance (CBHI)",
+        "kind": "deduction",
+        "calculation": "variable",
+        "payableAccount": "RSSB payable",
+        "about": "0.5% of net pay, typed into each run."
+      },
+      {
+        "id": "rw-pension-employer",
+        "name": "RSSB pension (employer)",
+        "kind": "employer_contribution",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 7
+            }
+          ],
+          "rounding": "nearest"
+        },
+        "expenseAccount": "Pension/retirement contributions",
+        "payableAccount": "RSSB payable",
+        "about": "7% of gross."
+      },
+      {
+        "id": "rw-hazards",
+        "name": "RSSB occupational hazards (employer)",
+        "kind": "employer_contribution",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 2
+            }
+          ],
+          "rounding": "nearest"
+        },
+        "expenseAccount": "Employer payroll taxes",
+        "payableAccount": "RSSB payable",
+        "about": "2% of gross."
+      },
+      {
+        "id": "rw-maternity-employer",
+        "name": "RSSB maternity leave (employer)",
+        "kind": "employer_contribution",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 0.3
+            }
+          ],
+          "rounding": "nearest"
+        },
+        "expenseAccount": "Employer payroll taxes",
+        "payableAccount": "RSSB payable",
+        "about": "0.3% of gross."
+      }
+    ]
+  }
+}

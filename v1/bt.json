@@ -1,0 +1,229 @@
+{
+  "schemaVersion": 1,
+  "id": "BT",
+  "version": 1,
+  "lastReviewed": "2026-12-30",
+  "label": "Bhutan",
+  "description": "GST 5% (since 1 January 2026), zero-rated exports and exempt.",
+  "settings": {
+    "currencyCode": "BTN",
+    "currencyName": "Bhutanese Ngultrum",
+    "numberLocale": "en-BT",
+    "currencyStyle": "code",
+    "dateFormat": "dd/MM/yyyy",
+    "financialYearEnd": "12-31",
+    "taxIdLabel": "TPN",
+    "salesTaxName": "GST",
+    "paperSize": "a4",
+    "weeklyOff": [
+      0
+    ]
+  },
+  "labels": {
+    "phoneCode": "+975",
+    "registration": "Licence No.",
+    "regions": [
+      "Bumthang",
+      "Chhukha",
+      "Dagana",
+      "Gasa",
+      "Haa",
+      "Lhuntse",
+      "Mongar",
+      "Paro",
+      "Pemagatshel",
+      "Punakha",
+      "Samdrup Jongkhar",
+      "Samtse",
+      "Sarpang",
+      "Thimphu",
+      "Trashigang",
+      "Trashiyangtse",
+      "Trongsa",
+      "Tsirang",
+      "Wangdue Phodrang",
+      "Zhemgang"
+    ]
+  },
+  "documents": {
+    "taxInvoiceTitle": "Tax Invoice",
+    "taxCreditNoteTitle": "Credit Note",
+    "itemCodeLabel": null,
+    "regionLabel": "Dzongkhag",
+    "amountInWords": {
+      "one": "Ngultrum",
+      "many": "Ngultrums",
+      "hundredth": "Chhertum",
+      "hundredths": "Chhertums",
+      "grouping": "western"
+    }
+  },
+  "accountRenames": {
+    "1600": "Input GST recoverable",
+    "2340": "Output GST payable",
+    "6365": "Non-recoverable GST expense"
+  },
+  "accounts": [
+    {
+      "code": "1545",
+      "name": "mBoB, goBoB and other wallets",
+      "nature": "Assets",
+      "group": "Current assets",
+      "subGroup": "Cash and cash equivalents"
+    },
+    {
+      "code": "2135",
+      "name": "Gratuity provision",
+      "nature": "Liabilities",
+      "group": "Non-current liabilities",
+      "subGroup": "Provisions"
+    },
+    {
+      "code": "6125",
+      "name": "Gratuity expense",
+      "nature": "Expenses",
+      "group": "Operating expenses",
+      "subGroup": "Salaries and employee benefits"
+    }
+  ],
+  "taxRates": [
+    {
+      "name": "GST 5%",
+      "rate": 5,
+      "tag": "standard"
+    },
+    {
+      "name": "GST Zero-rated",
+      "rate": 0,
+      "tag": "zero"
+    },
+    {
+      "name": "GST Exempt",
+      "rate": 0,
+      "tag": "exempt"
+    }
+  ],
+  "legalForms": [
+    {
+      "id": "proprietorship",
+      "label": "Sole proprietorship",
+      "chart": "proprietorship"
+    },
+    {
+      "id": "partnership",
+      "label": "Partnership",
+      "chart": "partnership"
+    },
+    {
+      "id": "company",
+      "label": "Private limited company (Pvt Ltd)",
+      "chart": "company"
+    },
+    {
+      "id": "public-company",
+      "label": "Public limited company",
+      "chart": "company"
+    },
+    {
+      "id": "cooperative",
+      "label": "Cooperative or farmers’ group",
+      "chart": "cooperative"
+    },
+    {
+      "id": "nonprofit",
+      "label": "Civil society organisation (CSO)",
+      "chart": "nonprofit"
+    },
+    {
+      "id": "branch",
+      "label": "Branch or representative office of a foreign company",
+      "chart": "branch"
+    }
+  ],
+  "payroll": {
+    "ratesFrom": "January 2026",
+    "note": "The new income tax law took effect on 1 January 2026. The sources for its middle bands and for the standard deduction of 15% did not agree, so enter the tax in the run from the salary schedule of the DRC. The provident fund is the usual rate: change it to that of your plan.",
+    "leaveTypes": [
+      {
+        "name": "Annual leave",
+        "code": "AL",
+        "daysAYear": 9,
+        "isMonthly": true,
+        "about": "At least 9 days a year."
+      }
+    ],
+    "components": [
+      {
+        "id": "basic",
+        "name": "Basic salary",
+        "kind": "earning",
+        "calculation": "fixed",
+        "isBasic": true,
+        "expenseAccount": "Wages and salaries",
+        "about": "The fixed pay each employee has. The other rules follow it."
+      },
+      {
+        "id": "allowance",
+        "name": "House rent and other allowances",
+        "kind": "earning",
+        "calculation": "fixed",
+        "expenseAccount": "Wages and salaries",
+        "about": "A fixed amount for each employee."
+      },
+      {
+        "id": "bt-pf-employee",
+        "name": "Provident fund",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "basic",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 5
+            }
+          ]
+        },
+        "payableAccount": "Provident fund payable",
+        "about": "5% of basic salary.",
+        "outsideTax": true
+      },
+      {
+        "id": "bt-pf-employer",
+        "name": "Provident fund (employer)",
+        "kind": "employer_contribution",
+        "calculation": "bands",
+        "rules": {
+          "base": "basic",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 5
+            }
+          ]
+        },
+        "expenseAccount": "Pension/retirement contributions",
+        "payableAccount": "Provident fund payable",
+        "about": "5% of basic salary."
+      },
+      {
+        "id": "bt-health",
+        "name": "Health contribution",
+        "kind": "deduction",
+        "calculation": "variable",
+        "payableAccount": "Health contribution payable",
+        "about": "Typed into each run."
+      },
+      {
+        "id": "bt-tax",
+        "name": "Salary tax (TDS)",
+        "kind": "deduction",
+        "calculation": "variable",
+        "payableAccount": "TDS on salary payable",
+        "about": "Typed into each run."
+      }
+    ]
+  }
+}

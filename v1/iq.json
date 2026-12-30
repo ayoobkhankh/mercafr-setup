@@ -1,0 +1,243 @@
+{
+  "schemaVersion": 1,
+  "id": "IQ",
+  "version": 1,
+  "lastReviewed": "2026-12-30",
+  "label": "Iraq",
+  "description": "No VAT, so no taxes are added. The sales tax is only on a few things, such as tickets, phone cards and first-class hotels: add it under Masters → Taxes if you charge it.",
+  "settings": {
+    "currencyCode": "IQD",
+    "currencyName": "Iraqi Dinar",
+    "numberLocale": "en-IQ",
+    "currencyStyle": "code",
+    "dateFormat": "dd/MM/yyyy",
+    "financialYearEnd": "12-31",
+    "taxIdLabel": "Tax No.",
+    "salesTaxName": null,
+    "paperSize": "a4",
+    "weeklyOff": [
+      5,
+      6
+    ]
+  },
+  "labels": {
+    "phoneCode": "+964",
+    "registration": "Registration No.",
+    "accountNumber": "IBAN",
+    "regions": [
+      "Al Anbar",
+      "Babil",
+      "Baghdad",
+      "Basra",
+      "Dhi Qar",
+      "Diyala",
+      "Duhok",
+      "Erbil",
+      "Halabja",
+      "Karbala",
+      "Kirkuk",
+      "Maysan",
+      "Muthanna",
+      "Najaf",
+      "Nineveh",
+      "Qadisiyah",
+      "Saladin",
+      "Sulaymaniyah",
+      "Wasit"
+    ]
+  },
+  "documents": {
+    "taxInvoiceTitle": "Invoice",
+    "taxCreditNoteTitle": "Credit Note",
+    "itemCodeLabel": null,
+    "regionLabel": "Governorate",
+    "amountInWords": {
+      "one": "Dinar",
+      "many": "Dinars",
+      "hundredth": "Fils",
+      "hundredths": "Fils",
+      "grouping": "western"
+    }
+  },
+  "accountRenames": {},
+  "accounts": [
+    {
+      "code": "3151",
+      "name": "Compulsory reserve",
+      "nature": "Equity",
+      "group": "Equity",
+      "subGroup": "Reserves",
+      "onlyFor": [
+        "company"
+      ]
+    },
+    {
+      "code": "1545",
+      "name": "ZainCash, AsiaPay and other wallets",
+      "nature": "Assets",
+      "group": "Current assets",
+      "subGroup": "Cash and cash equivalents"
+    },
+    {
+      "code": "2135",
+      "name": "End of service benefits",
+      "nature": "Liabilities",
+      "group": "Non-current liabilities",
+      "subGroup": "Provisions"
+    },
+    {
+      "code": "6125",
+      "name": "End of service expense",
+      "nature": "Expenses",
+      "group": "Operating expenses",
+      "subGroup": "Salaries and employee benefits"
+    }
+  ],
+  "taxRates": [],
+  "legalForms": [
+    {
+      "id": "proprietorship",
+      "label": "Sole owner enterprise",
+      "chart": "proprietorship"
+    },
+    {
+      "id": "partnership",
+      "label": "Simple company or joint liability company",
+      "chart": "partnership"
+    },
+    {
+      "id": "company",
+      "label": "Limited liability company (LLC)",
+      "chart": "company"
+    },
+    {
+      "id": "one-person",
+      "label": "Sole owner LLC",
+      "chart": "company"
+    },
+    {
+      "id": "joint-stock",
+      "label": "Joint stock company",
+      "chart": "company"
+    },
+    {
+      "id": "cooperative",
+      "label": "Cooperative",
+      "chart": "cooperative"
+    },
+    {
+      "id": "nonprofit",
+      "label": "Association or NGO",
+      "chart": "nonprofit"
+    },
+    {
+      "id": "branch",
+      "label": "Branch or representative office of a foreign company",
+      "chart": "branch"
+    }
+  ],
+  "payroll": {
+    "ratesFrom": "June 2026",
+    "note": "The tax is for a single person: a spouse and children free more, so lower the tax in the run for them. Employers in oil and gas pay 25% social security. The Kurdistan Region has rules of its own.",
+    "leaveTypes": [
+      {
+        "name": "Annual leave",
+        "code": "AL",
+        "daysAYear": 20,
+        "isMonthly": true,
+        "about": "20 days a year."
+      }
+    ],
+    "components": [
+      {
+        "id": "basic",
+        "name": "Basic salary",
+        "kind": "earning",
+        "calculation": "fixed",
+        "isBasic": true,
+        "expenseAccount": "Wages and salaries",
+        "about": "The fixed pay each employee has. The other rules follow it."
+      },
+      {
+        "id": "allowance",
+        "name": "Allowances",
+        "kind": "earning",
+        "calculation": "fixed",
+        "expenseAccount": "Wages and salaries",
+        "about": "A fixed amount for each employee."
+      },
+      {
+        "id": "iq-social-employee",
+        "name": "Social security",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 5
+            }
+          ]
+        },
+        "payableAccount": "Social security payable",
+        "about": "5% of gross.",
+        "outsideTax": true
+      },
+      {
+        "id": "iq-social-employer",
+        "name": "Social security (employer)",
+        "kind": "employer_contribution",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 12
+            }
+          ]
+        },
+        "expenseAccount": "Pension/retirement contributions",
+        "payableAccount": "Social security payable",
+        "about": "12% of gross."
+      },
+      {
+        "id": "iq-tax",
+        "name": "Income tax",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "taxable",
+          "per": "year",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 0
+            },
+            {
+              "from": 2500000,
+              "percent": 3
+            },
+            {
+              "from": 2750000,
+              "percent": 5
+            },
+            {
+              "from": 3000000,
+              "percent": 10
+            },
+            {
+              "from": 3500000,
+              "percent": 15
+            }
+          ]
+        },
+        "payableAccount": "Wage tax payable",
+        "about": "Nothing on the first IQD 2.5 million a year, then 3% to 15%."
+      }
+    ]
+  }
+}

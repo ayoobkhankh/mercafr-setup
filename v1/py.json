@@ -1,0 +1,233 @@
+{
+  "schemaVersion": 1,
+  "id": "PY",
+  "version": 1,
+  "lastReviewed": "2026-12-30",
+  "label": "Paraguay",
+  "description": "VAT (IVA) 10% standard, 5% on food, medicines, rent and interest, exports and exempt. Prices usually include it. SIFEN e-invoicing is not included yet.",
+  "settings": {
+    "currencyCode": "PYG",
+    "currencyName": "Paraguayan Guaraní",
+    "numberLocale": "es-PY",
+    "currencyStyle": "symbol",
+    "dateFormat": "dd/MM/yyyy",
+    "financialYearEnd": "12-31",
+    "taxIdLabel": "RUC",
+    "salesTaxName": "IVA",
+    "paperSize": "a4",
+    "weeklyOff": [
+      0,
+      6
+    ]
+  },
+  "labels": {
+    "phoneCode": "+595",
+    "registration": "Matrícula No.",
+    "regions": [
+      "Alto Paraguay",
+      "Alto Paraná",
+      "Amambay",
+      "Asunción",
+      "Boquerón",
+      "Caaguazú",
+      "Caazapá",
+      "Canindeyú",
+      "Central",
+      "Concepción",
+      "Cordillera",
+      "Guairá",
+      "Itapúa",
+      "Misiones",
+      "Ñeembucú",
+      "Paraguarí",
+      "Presidente Hayes",
+      "San Pedro"
+    ]
+  },
+  "documents": {
+    "taxInvoiceTitle": "Invoice",
+    "taxCreditNoteTitle": "Credit Note",
+    "itemCodeLabel": null,
+    "regionLabel": "Department",
+    "amountInWords": {
+      "one": "Guaraní",
+      "many": "Guaraníes",
+      "hundredth": "Céntimo",
+      "hundredths": "Céntimos",
+      "grouping": "western"
+    }
+  },
+  "accountRenames": {
+    "1600": "Input IVA recoverable",
+    "2340": "Output IVA payable",
+    "6365": "Non-recoverable IVA expense"
+  },
+  "accounts": [
+    {
+      "code": "3151",
+      "name": "Legal reserve (Reserva legal)",
+      "nature": "Equity",
+      "group": "Equity",
+      "subGroup": "Reserves",
+      "onlyFor": [
+        "company"
+      ]
+    },
+    {
+      "code": "1545",
+      "name": "Tigo Money, Personal Pay and other wallets",
+      "nature": "Assets",
+      "group": "Current assets",
+      "subGroup": "Cash and cash equivalents"
+    },
+    {
+      "code": "2135",
+      "name": "13th salary provision (Aguinaldo)",
+      "nature": "Liabilities",
+      "group": "Non-current liabilities",
+      "subGroup": "Provisions"
+    },
+    {
+      "code": "6125",
+      "name": "13th salary expense (Aguinaldo)",
+      "nature": "Expenses",
+      "group": "Operating expenses",
+      "subGroup": "Salaries and employee benefits"
+    }
+  ],
+  "taxRates": [
+    {
+      "name": "IVA 10%",
+      "rate": 10,
+      "tag": "standard"
+    },
+    {
+      "name": "IVA 5%",
+      "rate": 5,
+      "tag": "reduced"
+    },
+    {
+      "name": "IVA Export",
+      "rate": 0,
+      "tag": "zero"
+    },
+    {
+      "name": "IVA Exempt",
+      "rate": 0,
+      "tag": "exempt"
+    }
+  ],
+  "legalForms": [
+    {
+      "id": "proprietorship",
+      "label": "Sole trader (Unipersonal)",
+      "chart": "proprietorship"
+    },
+    {
+      "id": "partnership",
+      "label": "General partnership (Sociedad colectiva)",
+      "chart": "partnership"
+    },
+    {
+      "id": "company",
+      "label": "Limited liability company (S.R.L.)",
+      "chart": "company"
+    },
+    {
+      "id": "eas",
+      "label": "Simplified stock company (E.A.S.)",
+      "chart": "company"
+    },
+    {
+      "id": "sa",
+      "label": "Corporation (S.A.)",
+      "chart": "company"
+    },
+    {
+      "id": "cooperative",
+      "label": "Cooperative (Cooperativa)",
+      "chart": "cooperative"
+    },
+    {
+      "id": "nonprofit",
+      "label": "Association or foundation (Asociación / Fundación)",
+      "chart": "nonprofit"
+    },
+    {
+      "id": "branch",
+      "label": "Branch of a foreign company (Sucursal)",
+      "chart": "branch"
+    }
+  ],
+  "payroll": {
+    "ratesFrom": "January 2026",
+    "note": "Income tax (IRP) is paid by the employee's own yearly return, so nothing is withheld. Banks pay 11% and 17%. The bonus for children (5% of the minimum wage) and the 13th salary are not included.",
+    "leaveTypes": [
+      {
+        "name": "Annual leave",
+        "code": "AL",
+        "daysAYear": 12,
+        "isMonthly": true,
+        "about": "12 working days up to five years of work, 18 up to ten and 30 after them."
+      }
+    ],
+    "components": [
+      {
+        "id": "basic",
+        "name": "Basic salary",
+        "kind": "earning",
+        "calculation": "fixed",
+        "isBasic": true,
+        "expenseAccount": "Wages and salaries",
+        "about": "The fixed pay each employee has. The other rules follow it."
+      },
+      {
+        "id": "allowance",
+        "name": "Allowances",
+        "kind": "earning",
+        "calculation": "fixed",
+        "expenseAccount": "Wages and salaries",
+        "about": "A fixed amount for each employee."
+      },
+      {
+        "id": "py-ips-employee",
+        "name": "IPS",
+        "kind": "deduction",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 9
+            }
+          ],
+          "rounding": "nearest"
+        },
+        "payableAccount": "IPS payable",
+        "about": "9% of gross."
+      },
+      {
+        "id": "py-ips-employer",
+        "name": "IPS (employer)",
+        "kind": "employer_contribution",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "month",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 16.5
+            }
+          ],
+          "rounding": "nearest"
+        },
+        "expenseAccount": "Pension/retirement contributions",
+        "payableAccount": "IPS payable",
+        "about": "16.5% of gross."
+      }
+    ]
+  }
+}

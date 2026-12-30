@@ -1,17 +1,38 @@
 {
   "schemaVersion": 1,
   "id": "PK",
-  "version": 2,
-  "lastReviewed": "2026-12-29",
+  "version": 3,
+  "lastReviewed": "2026-12-30",
   "label": "Pakistan",
-  "description": "Sales tax on goods 18%, on services 16% and 15% by province, zero-rated and exempt. July to June financial year.",
+  "description": "Sales tax on goods 18%, on services 16% and 15% by province, zero-rated and exempt.",
   "settings": {
     "currencyCode": "PKR",
     "currencyName": "Pakistani Rupee",
     "numberLocale": "en-IN",
+    "currencyStyle": "code",
     "dateFormat": "dd/MM/yyyy",
     "financialYearEnd": "06-30",
-    "taxIdLabel": "STRN"
+    "taxIdLabel": "STRN",
+    "salesTaxName": "Sales tax",
+    "paperSize": "a4",
+    "weeklyOff": [
+      0
+    ]
+  },
+  "labels": {
+    "phoneCode": "+92",
+    "registration": "SECP No.",
+    "accountNumber": "IBAN",
+    "incomeTax": "NTN",
+    "regions": [
+      "Azad Jammu and Kashmir",
+      "Balochistan",
+      "Gilgit-Baltistan",
+      "Islamabad Capital Territory",
+      "Khyber Pakhtunkhwa",
+      "Punjab",
+      "Sindh"
+    ]
   },
   "documents": {
     "taxInvoiceTitle": "Sales Tax Invoice",
@@ -31,7 +52,22 @@
     "2340": "Output sales tax payable",
     "6365": "Non-recoverable sales tax expense"
   },
-  "accounts": [],
+  "accounts": [
+    {
+      "code": "2135",
+      "name": "Gratuity provision",
+      "nature": "Liabilities",
+      "group": "Non-current liabilities",
+      "subGroup": "Provisions"
+    },
+    {
+      "code": "6125",
+      "name": "Gratuity expense",
+      "nature": "Expenses",
+      "group": "Operating expenses",
+      "subGroup": "Salaries and employee benefits"
+    }
+  ],
   "taxRates": [
     {
       "name": "Sales tax 18%",
@@ -59,7 +95,7 @@
       "tag": "exempt"
     }
   ],
-  "businessTypes": [
+  "legalForms": [
     {
       "id": "proprietorship",
       "label": "Sole proprietorship",
@@ -95,6 +131,21 @@
       "id": "public-company",
       "label": "Public limited company (Ltd)",
       "chart": "company"
+    },
+    {
+      "id": "cooperative",
+      "label": "Cooperative society",
+      "chart": "cooperative"
+    },
+    {
+      "id": "nonprofit",
+      "label": "Section 42 company, society or trust",
+      "chart": "nonprofit"
+    },
+    {
+      "id": "branch",
+      "label": "Branch or liaison office of a foreign company",
+      "chart": "branch"
     }
   ],
   "payroll": {
