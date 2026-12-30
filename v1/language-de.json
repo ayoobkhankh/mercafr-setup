@@ -4252,7 +4252,9 @@
   "Posted|document": "Gebucht",
   "Receipt|paper": "Quittung",
   "Order no.|sales": "Auftragsnr.",
-  "From|party": "Von"
+  "From|party": "Von",
+  "Asset from {name}": "Anlagegut von {name}",
+  "Prepayment to {name}": "Vorauszahlung an {name}"
  },
  "messages": {
   " (and {1} more rows)": " (und {1} weitere Zeilen)",

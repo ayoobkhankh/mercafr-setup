@@ -4252,7 +4252,9 @@
   "Posted|document": "Contabilizada",
   "Receipt|paper": "Recibo",
   "Order no.|sales": "N.º de pedido",
-  "From|party": "De"
+  "From|party": "De",
+  "Asset from {name}": "Activo de {name}",
+  "Prepayment to {name}": "Gasto anticipado a {name}"
  },
  "messages": {
   " (and {1} more rows)": " (y {1} filas más)",
