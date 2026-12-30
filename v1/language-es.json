@@ -5045,7 +5045,6 @@
   "{1} needs an admin's approval before it is paid.": "{1} necesita la aprobación de un administrador antes de pagarse.",
   "{1} payroll is posted to {2}. A new run has to be for a later period.": "La nómina de {1} está contabilizada hasta el {2}. Una nueva debe ser de un período posterior.",
   "{1} request failed with status {2}.": "La solicitud a {1} falló con el estado {2}.",
-  "{1} settled a foreign-currency document and its exchange difference is posted. Reverse that exchange entry first.": "{1} saldó un documento en moneda extranjera y su diferencia de cambio está contabilizada. Primero revierta ese asiento.",
   "{1} was made by {kind} entries; undo it from its own screen.": "{1} se creó en otra pantalla ({kind}); deshágalo allí.",
   "{1} was moved on {2} already. Choose that day or a later one.": "{1} ya se trasladó el {2}. Elija ese día o uno posterior.",
   "{1} was not here yet on that day.": "{1} todavía no estaba aquí ese día.",

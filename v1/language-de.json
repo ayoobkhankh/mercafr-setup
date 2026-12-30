@@ -5045,7 +5045,6 @@
   "{1} needs an admin's approval before it is paid.": "{1} braucht vor der Zahlung die Freigabe eines Admins.",
   "{1} payroll is posted to {2}. A new run has to be for a later period.": "Für {1} sind Gehälter bis {2} gebucht. Ein neuer Lauf muss für einen späteren Zeitraum sein.",
   "{1} request failed with status {2}.": "Die Anfrage an {1} ist mit dem Status {2} fehlgeschlagen.",
-  "{1} settled a foreign-currency document and its exchange difference is posted. Reverse that exchange entry first.": "{1} hat einen Fremdwährungsbeleg ausgeglichen, und die Kursdifferenz ist gebucht. Kehren Sie zuerst diese Buchung um.",
   "{1} was made by {kind} entries; undo it from its own screen.": "{1} ist in einem anderen Bereich entstanden ({kind}); machen Sie es dort rückgängig.",
   "{1} was moved on {2} already. Choose that day or a later one.": "{1} wurde schon am {2} verlegt. Wählen Sie diesen Tag oder einen späteren.",
   "{1} was not here yet on that day.": "{1} war an diesem Tag noch nicht hier.",
