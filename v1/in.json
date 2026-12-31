@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "IN",
-  "version": 4,
+  "version": 5,
   "lastReviewed": "2026-12-31",
   "label": "India",
   "description": "GST 5%, 18% and 40%, as CGST and SGST or as IGST by the place of supply, nil-rated and exempt.",
@@ -23,7 +23,7 @@
     "phoneCode": "+91",
     "registration": "CIN / LLPIN",
     "bankCode": "IFSC",
-    "incomeTax": "PAN",
+    "incomeTax": "PAN", "creditStatement": "GSTR-2B",
     "postcode": "PIN code",
     "regions": [
       "Andaman and Nicobar Islands",
