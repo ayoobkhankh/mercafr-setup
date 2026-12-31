@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "id": "IN",
-  "version": 3,
-  "lastReviewed": "2026-12-30",
+  "version": 4,
+  "lastReviewed": "2026-12-31",
   "label": "India",
   "description": "GST 5%, 18% and 40%, as CGST and SGST or as IGST by the place of supply, nil-rated and exempt.",
   "settings": {
@@ -283,6 +283,131 @@
       "name": "GST Nil/Exempt",
       "rate": 0,
       "tag": "exempt"
+    }
+  ],
+  "creditRules": [
+    {
+      "since": "2019-04-01",
+      "note": "Section 49(5), 49A and 49B, rule 88A; circular 98/17/2019",
+      "steps": [
+        {
+          "credit": [
+            "IGST"
+          ],
+          "taxes": [
+            "IGST"
+          ]
+        },
+        {
+          "credit": [
+            "IGST"
+          ],
+          "taxes": [
+            "CGST",
+            "SGST",
+            "UTGST"
+          ]
+        },
+        {
+          "credit": [
+            "CGST"
+          ],
+          "taxes": [
+            "CGST"
+          ]
+        },
+        {
+          "credit": [
+            "CGST"
+          ],
+          "taxes": [
+            "IGST"
+          ]
+        },
+        {
+          "credit": [
+            "SGST"
+          ],
+          "taxes": [
+            "SGST"
+          ]
+        },
+        {
+          "credit": [
+            "UTGST"
+          ],
+          "taxes": [
+            "UTGST"
+          ]
+        },
+        {
+          "credit": [
+            "SGST",
+            "UTGST"
+          ],
+          "taxes": [
+            "IGST"
+          ]
+        }
+      ]
+    },
+    {
+      "since": "2026-01-01",
+      "note": "GSTN advisory 647 of 30 January 2026: CGST and SGST credit pay IGST in any order",
+      "steps": [
+        {
+          "credit": [
+            "IGST"
+          ],
+          "taxes": [
+            "IGST"
+          ]
+        },
+        {
+          "credit": [
+            "IGST"
+          ],
+          "taxes": [
+            "CGST",
+            "SGST",
+            "UTGST"
+          ]
+        },
+        {
+          "credit": [
+            "CGST"
+          ],
+          "taxes": [
+            "CGST"
+          ]
+        },
+        {
+          "credit": [
+            "SGST"
+          ],
+          "taxes": [
+            "SGST"
+          ]
+        },
+        {
+          "credit": [
+            "UTGST"
+          ],
+          "taxes": [
+            "UTGST"
+          ]
+        },
+        {
+          "credit": [
+            "CGST",
+            "SGST",
+            "UTGST"
+          ],
+          "taxes": [
+            "IGST"
+          ]
+        }
+      ]
     }
   ],
   "legalForms": [
