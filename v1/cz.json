@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "CZ",
-  "version": 1,
+  "version": 2,
   "lastReviewed": "2026-12-30",
   "label": "Czechia",
   "description": "VAT (DPH) 21% standard, 12% reduced, exports and exempt. The control statement is not included.",
@@ -378,7 +378,8 @@
     {
       "name": "DPH 21%",
       "rate": 21,
-      "tag": "standard"
+      "tag": "standard",
+      "reverseCharge": true
     },
     {
       "name": "DPH 12%",

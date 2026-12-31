@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "SI",
-  "version": 1,
+  "version": 2,
   "lastReviewed": "2026-12-30",
   "label": "Slovenia",
   "description": "VAT (DDV) 22% standard, 9.5% and 5% reduced, 0% and exempt. Fiscal cash registers are not included.",
@@ -95,7 +95,8 @@
     {
       "name": "DDV 22%",
       "rate": 22,
-      "tag": "standard"
+      "tag": "standard",
+      "reverseCharge": true
     },
     {
       "name": "DDV 9.5%",

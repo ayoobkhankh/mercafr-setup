@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "HR",
-  "version": 1,
+  "version": 2,
   "lastReviewed": "2026-12-30",
   "label": "Croatia",
   "description": "VAT (PDV) 25% standard, 13% and 5% reduced, 0% and exempt. eRačun and fiscalisation are not included yet.",
@@ -420,7 +420,8 @@
     {
       "name": "PDV 25%",
       "rate": 25,
-      "tag": "standard"
+      "tag": "standard",
+      "reverseCharge": true
     },
     {
       "name": "PDV 13%",

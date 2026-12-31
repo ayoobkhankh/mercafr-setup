@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "EE",
-  "version": 1,
+  "version": 2,
   "lastReviewed": "2026-12-30",
   "label": "Estonia",
   "description": "VAT (käibemaks) 24% standard, 13% on lodging, 9% reduced, 0% and exempt. The income tax on dividends paid out is not included.",
@@ -90,7 +90,8 @@
     {
       "name": "KM 24%",
       "rate": 24,
-      "tag": "standard"
+      "tag": "standard",
+      "reverseCharge": true
     },
     {
       "name": "KM 13%",

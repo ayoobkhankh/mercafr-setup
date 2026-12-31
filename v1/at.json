@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "AT",
-  "version": 1,
+  "version": 2,
   "lastReviewed": "2026-12-30",
   "label": "Austria",
   "description": "VAT (USt) 20% standard, 13% and 10% reduced, 4.9% on staple foods, zero-rated and exempt.",
@@ -401,7 +401,8 @@
     {
       "name": "USt 20%",
       "rate": 20,
-      "tag": "standard"
+      "tag": "standard",
+      "reverseCharge": true
     },
     {
       "name": "USt 13%",

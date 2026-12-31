@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "OM",
-  "version": 2,
+  "version": 3,
   "lastReviewed": "2026-12-30",
   "label": "Oman",
   "description": "VAT 5% standard, zero-rated and exempt.",
@@ -87,7 +87,8 @@
     {
       "name": "VAT 5%",
       "rate": 5,
-      "tag": "standard"
+      "tag": "standard",
+      "reverseCharge": true
     },
     {
       "name": "VAT Zero-rated",

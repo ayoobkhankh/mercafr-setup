@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "PL",
-  "version": 1,
+  "version": 2,
   "lastReviewed": "2026-12-30",
   "label": "Poland",
   "description": "VAT 23% standard, 8% and 5% reduced, 0% and exempt. KSeF e-invoicing and split payment are not included yet.",
@@ -91,7 +91,8 @@
     {
       "name": "VAT 23%",
       "rate": 23,
-      "tag": "standard"
+      "tag": "standard",
+      "reverseCharge": true
     },
     {
       "name": "VAT 8%",

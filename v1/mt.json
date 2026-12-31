@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "MT",
-  "version": 1,
+  "version": 2,
   "lastReviewed": "2026-12-30",
   "label": "Malta",
   "description": "VAT 18% standard, 12%, 7% and 5% reduced, exempt with credit (0%) and exempt without credit.",
@@ -64,7 +64,8 @@
     {
       "name": "VAT 18%",
       "rate": 18,
-      "tag": "standard"
+      "tag": "standard",
+      "reverseCharge": true
     },
     {
       "name": "VAT 12%",

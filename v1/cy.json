@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "CY",
-  "version": 1,
+  "version": 2,
   "lastReviewed": "2026-12-30",
   "label": "Cyprus",
   "description": "VAT (ΦΠΑ) 19% standard, 9%, 5% and 3% reduced, 0% and exempt. Some basic goods are at 0% until 31 May or 31 December 2027.",
@@ -79,7 +79,8 @@
     {
       "name": "VAT 19%",
       "rate": 19,
-      "tag": "standard"
+      "tag": "standard",
+      "reverseCharge": true
     },
     {
       "name": "VAT 9%",

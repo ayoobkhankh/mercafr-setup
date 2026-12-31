@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "DE",
-  "version": 3,
+  "version": 4,
   "lastReviewed": "2026-12-30",
   "label": "Germany",
   "description": "VAT (USt) 19% standard, 7% reduced, zero-rated and exempt.",
@@ -691,7 +691,8 @@
     {
       "name": "USt 19%",
       "rate": 19,
-      "tag": "standard"
+      "tag": "standard",
+      "reverseCharge": true
     },
     {
       "name": "USt 7%",

@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "FI",
-  "version": 1,
+  "version": 2,
   "lastReviewed": "2026-12-30",
   "label": "Finland",
   "description": "VAT (ALV) 25.5% standard, 13.5% and 10% reduced, exports and exempt.",
@@ -70,7 +70,8 @@
     {
       "name": "ALV 25.5%",
       "rate": 25.5,
-      "tag": "standard"
+      "tag": "standard",
+      "reverseCharge": true
     },
     {
       "name": "ALV 13.5%",

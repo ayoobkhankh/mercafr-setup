@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "LT",
-  "version": 1,
+  "version": 2,
   "lastReviewed": "2026-12-30",
   "label": "Lithuania",
   "description": "VAT (PVM) 21% standard, 12% and 5% reduced, 0% and exempt. The i.MAS registers are not included.",
@@ -85,7 +85,8 @@
     {
       "name": "PVM 21%",
       "rate": 21,
-      "tag": "standard"
+      "tag": "standard",
+      "reverseCharge": true
     },
     {
       "name": "PVM 12%",

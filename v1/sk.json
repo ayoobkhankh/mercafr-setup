@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "SK",
-  "version": 1,
+  "version": 2,
   "lastReviewed": "2026-12-30",
   "label": "Slovakia",
   "description": "VAT (DPH) 23% standard, 19% and 5% reduced, 0% and exempt. The control statement and e-invoicing are not included yet.",
@@ -400,7 +400,8 @@
     {
       "name": "DPH 23%",
       "rate": 23,
-      "tag": "standard"
+      "tag": "standard",
+      "reverseCharge": true
     },
     {
       "name": "DPH 19%",

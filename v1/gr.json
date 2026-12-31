@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "GR",
-  "version": 1,
+  "version": 2,
   "lastReviewed": "2026-12-30",
   "label": "Greece",
   "description": "VAT (ΦΠΑ) 24% standard, 13% and 6% reduced, exports and exempt; some islands have 17%, 9% and 4%. myDATA reporting is not included yet.",
@@ -88,7 +88,8 @@
     {
       "name": "ΦΠΑ 24%",
       "rate": 24,
-      "tag": "standard"
+      "tag": "standard",
+      "reverseCharge": true
     },
     {
       "name": "ΦΠΑ 13%",

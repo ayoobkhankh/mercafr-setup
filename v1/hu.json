@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "HU",
-  "version": 1,
+  "version": 2,
   "lastReviewed": "2026-12-30",
   "label": "Hungary",
   "description": "VAT (ÁFA) 27% standard, 18% and 5% reduced, 0% and exempt. Online Számla reporting is not included yet.",
@@ -383,7 +383,8 @@
     {
       "name": "ÁFA 27%",
       "rate": 27,
-      "tag": "standard"
+      "tag": "standard",
+      "reverseCharge": true
     },
     {
       "name": "ÁFA 18%",

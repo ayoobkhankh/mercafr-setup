@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "IT",
-  "version": 3,
+  "version": 4,
   "lastReviewed": "2026-12-30",
   "label": "Italy",
   "description": "VAT (IVA) 22% standard, 10%, 5% and 4% reduced, zero-rated and exempt. E-invoicing (SdI) is not included yet.",
@@ -184,7 +184,8 @@
     {
       "name": "IVA 22%",
       "rate": 22,
-      "tag": "standard"
+      "tag": "standard",
+      "reverseCharge": true
     },
     {
       "name": "IVA 10%",

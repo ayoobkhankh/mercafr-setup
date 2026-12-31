@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "SE",
-  "version": 1,
+  "version": 2,
   "lastReviewed": "2026-12-30",
   "label": "Sweden",
   "description": "VAT (moms) 25% standard, 12% reduced, 6% (also on food until the end of 2027), exports and exempt.",
@@ -420,7 +420,8 @@
     {
       "name": "Moms 25%",
       "rate": 25,
-      "tag": "standard"
+      "tag": "standard",
+      "reverseCharge": true
     },
     {
       "name": "Moms 12%",

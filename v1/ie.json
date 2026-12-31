@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "IE",
-  "version": 4,
+  "version": 5,
   "lastReviewed": "2026-12-30",
   "label": "Ireland",
   "description": "VAT 23% standard, 13.5% and 9% reduced, zero-rated and exempt.",
@@ -80,7 +80,8 @@
     {
       "name": "VAT 23%",
       "rate": 23,
-      "tag": "standard"
+      "tag": "standard",
+      "reverseCharge": true
     },
     {
       "name": "VAT 13.5%",

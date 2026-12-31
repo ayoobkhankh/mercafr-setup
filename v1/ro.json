@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "RO",
-  "version": 1,
+  "version": 2,
   "lastReviewed": "2026-12-30",
   "label": "Romania",
   "description": "VAT (TVA) 21% standard, 11% reduced, exports and exempt. RO e-Factura is not included yet.",
@@ -418,7 +418,8 @@
     {
       "name": "TVA 21%",
       "rate": 21,
-      "tag": "standard"
+      "tag": "standard",
+      "reverseCharge": true
     },
     {
       "name": "TVA 11%",

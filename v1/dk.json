@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "DK",
-  "version": 1,
+  "version": 2,
   "lastReviewed": "2026-12-30",
   "label": "Denmark",
   "description": "VAT (moms) 25%, exports and sales to other EU countries at 0%, and exempt.",
@@ -69,7 +69,8 @@
     {
       "name": "Moms 25%",
       "rate": 25,
-      "tag": "standard"
+      "tag": "standard",
+      "reverseCharge": true
     },
     {
       "name": "Moms 0%",

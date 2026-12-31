@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "GB",
-  "version": 3,
+  "version": 4,
   "lastReviewed": "2026-12-30",
   "label": "United Kingdom",
   "description": "VAT 20% standard, 5% reduced, zero-rated and exempt.",
@@ -51,7 +51,8 @@
     {
       "name": "VAT 20%",
       "rate": 20,
-      "tag": "standard"
+      "tag": "standard",
+      "reverseCharge": true
     },
     {
       "name": "VAT 5%",

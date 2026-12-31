@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "BG",
-  "version": 1,
+  "version": 2,
   "lastReviewed": "2026-12-30",
   "label": "Bulgaria",
   "description": "VAT (ДДС) 20% standard, 9% reduced, 0% and exempt. The euro has been the currency since January 2026.",
@@ -103,7 +103,8 @@
     {
       "name": "ДДС 20%",
       "rate": 20,
-      "tag": "standard"
+      "tag": "standard",
+      "reverseCharge": true
     },
     {
       "name": "ДДС 9%",

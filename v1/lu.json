@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "LU",
-  "version": 1,
+  "version": 2,
   "lastReviewed": "2026-12-30",
   "label": "Luxembourg",
   "description": "VAT (TVA) 17% standard, 14%, 8% and 3% reduced, 0% and exempt.",
@@ -412,7 +412,8 @@
     {
       "name": "TVA 17%",
       "rate": 17,
-      "tag": "standard"
+      "tag": "standard",
+      "reverseCharge": true
     },
     {
       "name": "TVA 14%",

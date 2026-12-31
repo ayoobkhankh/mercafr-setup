@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "PT",
-  "version": 1,
+  "version": 2,
   "lastReviewed": "2026-12-30",
   "label": "Portugal",
   "description": "VAT (IVA) 23% standard, 13% and 6% reduced, exports and exempt, for the mainland; Madeira has 22%, 12% and 4%, the Azores 16%, 9% and 4%. Certified invoicing (ATCUD, SAF-T) is not included.",
@@ -411,7 +411,8 @@
     {
       "name": "IVA 23%",
       "rate": 23,
-      "tag": "standard"
+      "tag": "standard",
+      "reverseCharge": true
     },
     {
       "name": "IVA 13%",

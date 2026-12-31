@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "ES",
-  "version": 3,
+  "version": 4,
   "lastReviewed": "2026-12-30",
   "label": "Spain",
   "description": "VAT (IVA) 21% standard, 10% and 4% reduced, also with the equivalence surcharge (recargo), zero-rated and exempt. The Canary Islands, Ceuta and Melilla use other taxes.",
@@ -427,7 +427,8 @@
     {
       "name": "IVA 21%",
       "rate": 21,
-      "tag": "standard"
+      "tag": "standard",
+      "reverseCharge": true
     },
     {
       "name": "IVA 10%",

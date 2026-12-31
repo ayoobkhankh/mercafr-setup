@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "SA",
-  "version": 3,
+  "version": 4,
   "lastReviewed": "2026-12-30",
   "label": "Saudi Arabia",
   "description": "VAT 15% standard, zero-rated and exempt; zakat and income tax payable. E-invoicing (Fatoora) is not included yet.",
@@ -81,7 +81,8 @@
     {
       "name": "VAT 15%",
       "rate": 15,
-      "tag": "standard"
+      "tag": "standard",
+      "reverseCharge": true
     },
     {
       "name": "VAT Zero-rated",

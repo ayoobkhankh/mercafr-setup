@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "IN",
-  "version": 5,
+  "version": 6,
   "lastReviewed": "2026-12-31",
   "label": "India",
   "description": "GST 5%, 18% and 40%, as CGST and SGST or as IGST by the place of supply, nil-rated and exempt.",
@@ -23,7 +23,8 @@
     "phoneCode": "+91",
     "registration": "CIN / LLPIN",
     "bankCode": "IFSC",
-    "incomeTax": "PAN", "creditStatement": "GSTR-2B",
+    "incomeTax": "PAN",
+    "creditStatement": "GSTR-2B",
     "postcode": "PIN code",
     "regions": [
       "Andaman and Nicobar Islands",
@@ -145,6 +146,36 @@
       ]
     },
     {
+      "code": "2356",
+      "name": "CGST owed under reverse charge",
+      "nature": "Liabilities",
+      "group": "Current liabilities",
+      "subGroup": "Tax payables",
+      "onlyFor": [
+        "sales-tax"
+      ]
+    },
+    {
+      "code": "2357",
+      "name": "SGST owed under reverse charge",
+      "nature": "Liabilities",
+      "group": "Current liabilities",
+      "subGroup": "Tax payables",
+      "onlyFor": [
+        "sales-tax"
+      ]
+    },
+    {
+      "code": "2358",
+      "name": "IGST owed under reverse charge",
+      "nature": "Liabilities",
+      "group": "Current liabilities",
+      "subGroup": "Tax payables",
+      "onlyFor": [
+        "sales-tax"
+      ]
+    },
+    {
       "code": "1601",
       "name": "TDS receivable",
       "nature": "Assets",
@@ -199,27 +230,31 @@
       "name": "GST 18%",
       "rate": 18,
       "tag": "standard",
+      "reverseCharge": true,
       "parts": [
         {
           "name": "CGST",
           "rate": 9,
           "place": "inside",
           "owedAccount": "2341",
-          "claimedAccount": "1602"
+          "claimedAccount": "1602",
+          "reverseChargeAccount": "2356"
         },
         {
           "name": "SGST",
           "rate": 9,
           "place": "inside",
           "owedAccount": "2342",
-          "claimedAccount": "1603"
+          "claimedAccount": "1603",
+          "reverseChargeAccount": "2357"
         },
         {
           "name": "IGST",
           "rate": 18,
           "place": "outside",
           "owedAccount": "2343",
-          "claimedAccount": "1604"
+          "claimedAccount": "1604",
+          "reverseChargeAccount": "2358"
         }
       ]
     },
@@ -227,27 +262,31 @@
       "name": "GST 5%",
       "rate": 5,
       "tag": "reduced",
+      "reverseCharge": true,
       "parts": [
         {
           "name": "CGST",
           "rate": 2.5,
           "place": "inside",
           "owedAccount": "2341",
-          "claimedAccount": "1602"
+          "claimedAccount": "1602",
+          "reverseChargeAccount": "2356"
         },
         {
           "name": "SGST",
           "rate": 2.5,
           "place": "inside",
           "owedAccount": "2342",
-          "claimedAccount": "1603"
+          "claimedAccount": "1603",
+          "reverseChargeAccount": "2357"
         },
         {
           "name": "IGST",
           "rate": 5,
           "place": "outside",
           "owedAccount": "2343",
-          "claimedAccount": "1604"
+          "claimedAccount": "1604",
+          "reverseChargeAccount": "2358"
         }
       ]
     },
@@ -349,7 +388,78 @@
             "IGST"
           ]
         }
-      ]
+      ],
+      "reverseChargeInCash": true
+    },
+    {
+      "since": "2021-01-01",
+      "note": "Section 49(5), 49A and 49B, rule 88A; circular 98/17/2019; rule 86B",
+      "steps": [
+        {
+          "credit": [
+            "IGST"
+          ],
+          "taxes": [
+            "IGST"
+          ]
+        },
+        {
+          "credit": [
+            "IGST"
+          ],
+          "taxes": [
+            "CGST",
+            "SGST",
+            "UTGST"
+          ]
+        },
+        {
+          "credit": [
+            "CGST"
+          ],
+          "taxes": [
+            "CGST"
+          ]
+        },
+        {
+          "credit": [
+            "CGST"
+          ],
+          "taxes": [
+            "IGST"
+          ]
+        },
+        {
+          "credit": [
+            "SGST"
+          ],
+          "taxes": [
+            "SGST"
+          ]
+        },
+        {
+          "credit": [
+            "UTGST"
+          ],
+          "taxes": [
+            "UTGST"
+          ]
+        },
+        {
+          "credit": [
+            "SGST",
+            "UTGST"
+          ],
+          "taxes": [
+            "IGST"
+          ]
+        }
+      ],
+      "reverseChargeInCash": true,
+      "minimumCash": {
+        "percent": 1,
+        "above": 5000000
+      }
     },
     {
       "since": "2026-01-01",
@@ -407,7 +517,12 @@
             "IGST"
           ]
         }
-      ]
+      ],
+      "reverseChargeInCash": true,
+      "minimumCash": {
+        "percent": 1,
+        "above": 5000000
+      }
     }
   ],
   "legalForms": [

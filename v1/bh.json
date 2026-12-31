@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "BH",
-  "version": 3,
+  "version": 4,
   "lastReviewed": "2026-12-30",
   "label": "Bahrain",
   "description": "VAT 10% standard, zero-rated and exempt.",
@@ -79,7 +79,8 @@
     {
       "name": "VAT 10%",
       "rate": 10,
-      "tag": "standard"
+      "tag": "standard",
+      "reverseCharge": true
     },
     {
       "name": "VAT Zero-rated",

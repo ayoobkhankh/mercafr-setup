@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "NL",
-  "version": 3,
+  "version": 4,
   "lastReviewed": "2026-12-30",
   "label": "Netherlands",
   "description": "VAT (btw) 21% standard, 9% reduced, zero-rated and exempt.",
@@ -63,7 +63,8 @@
     {
       "name": "BTW 21%",
       "rate": 21,
-      "tag": "standard"
+      "tag": "standard",
+      "reverseCharge": true
     },
     {
       "name": "BTW 9%",

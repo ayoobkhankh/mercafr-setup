@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "BE",
-  "version": 1,
+  "version": 2,
   "lastReviewed": "2026-12-30",
   "label": "Belgium",
   "description": "VAT (BTW/TVA) 21% standard, 12% and 6% reduced, 0% and exempt. Peppol e-invoicing between businesses is not included yet.",
@@ -402,7 +402,8 @@
     {
       "name": "BTW/TVA 21%",
       "rate": 21,
-      "tag": "standard"
+      "tag": "standard",
+      "reverseCharge": true
     },
     {
       "name": "BTW/TVA 12%",
