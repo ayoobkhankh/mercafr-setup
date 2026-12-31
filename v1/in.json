@@ -152,6 +152,13 @@
       "subGroup": "Tax receivables"
     },
     {
+      "code": "1606",
+      "name": "Advance income tax",
+      "nature": "Assets",
+      "group": "Current assets",
+      "subGroup": "Tax receivables"
+    },
+    {
       "code": "2346",
       "name": "Provident fund payable",
       "nature": "Liabilities",
