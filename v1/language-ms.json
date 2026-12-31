@@ -4432,7 +4432,6 @@
   "VAT (IVA) 15% standard, 0% on exports and exempt. Withholding tax and the town tax are not included.": "VAT (IVA) 15% standard, 0% untuk eksport dan dikecualikan. Cukai pegangan dan cukai bandar tidak disertakan.",
   "VAT (IVA) 15% standard, 5% on building materials, 0% and exempt. SRI electronic invoicing and withholding tax are not included.": "VAT (IVA) 15% standard, 5% untuk bahan binaan, 0% dan dikecualikan. Invois elektronik SRI dan cukai pegangan tidak disertakan.",
   "VAT (IVA) 16% standard, 5% on private health and education, zero-rated exports and exempt.": "VAT (IVA) 16% standard, 5% untuk kesihatan dan pendidikan swasta, eksport kadar sifar dan dikecualikan.",
-  "VAT (IVA) 16% standard, 8% in the border regions, 0% and exempt. CFDI e-invoicing and tax withheld are not included.": "VAT (IVA) 16% standard, 8% di kawasan sempadan, 0% dan dikecualikan. E-invois CFDI dan cukai yang ditahan tidak disertakan.",
   "VAT (IVA) 19% standard, 5% reduced, 0%, excluded, and the consumption tax of 8% of restaurants. DIAN e-invoicing and tax withheld are not included.": "VAT (IVA) 19% standard, 5% dikurangkan, 0%, dikeluarkan, dan cukai penggunaan 8% restoran. E-invois DIAN dan cukai yang ditahan tidak disertakan.",
   "VAT (IVA) 19%, exports and exempt. SII e-invoicing (DTE) and the withholding on fee notes are not included.": "VAT (IVA) 19%, eksport dan dikecualikan. E-invois SII (DTE) dan potongan pada nota yuran tidak disertakan.",
   "VAT (IVA) 21% standard, 10% and 4% reduced, also with the equivalence surcharge (recargo), zero-rated and exempt. The Canary Islands, Ceuta and Melilla use other taxes.": "VAT (IVA) 21% standard, 10% dan 4% dikurangkan, juga dengan surcaj kesetaraan (recargo), kadar sifar dan dikecualikan. Kepulauan Canary, Ceuta dan Melilla menggunakan cukai lain.",
@@ -5064,7 +5063,15 @@
   "· Exchange gain {amount}": "· Untung pertukaran {amount}",
   "· Exchange loss {amount}": "· Rugi pertukaran {amount}",
   "· Selected": "· Dipilih",
-  "· Tick what it pays; several at once is fine.": "· Tandakan yang dibayarnya; boleh beberapa sekali gus."
+  "· Tick what it pays; several at once is fine.": "· Tandakan yang dibayarnya; boleh beberapa sekali gus.",
+  "From now on the tax of an invoice or bill counts on its own date. What is posted already stays as it is.": "Mulai sekarang cukai invois atau bil dikira pada tarikhnya sendiri. Yang sudah dipos kekal seperti sedia ada.",
+  "From now on the tax of an invoice or bill waits on an account of its own. Each receipt or payment moves its share to the tax account, and the tax reports have it on that day. What is posted already stays as it is.": "Mulai sekarang cukai invois atau bil menunggu dalam akaun tersendiri. Setiap terimaan atau bayaran memindahkan bahagiannya ke akaun cukai, dan laporan cukai menunjukkannya pada hari itu. Yang sudah dipos kekal seperti sedia ada.",
+  "Is tax due when it is paid?": "Adakah cukai terhutang apabila dibayar?",
+  "Is tax due with the invoice again?": "Adakah cukai terhutang bersama invois semula?",
+  "Tax due on payment": "Cukai terhutang semasa bayaran",
+  "Tax is due on payment": "Cukai terhutang semasa bayaran",
+  "VAT (IVA) 16% standard, 8% in the border regions, 0% and exempt. IVA is due when it is collected and claimed when it is paid. CFDI e-invoicing and tax withheld are not included.": "VAT (IVA) 16% standard, 8% di kawasan sempadan, 0% dan dikecualikan. IVA terhutang apabila dikutip dan dituntut apabila dibayar. E-invois CFDI dan cukai yang ditahan tidak termasuk.",
+  "{document} (paid)": "{document} (dibayar)"
  },
  "accounts": {
   "13th month and retirement pay expense": "Belanja gaji bulan ke-13 dan persaraan",
@@ -5920,7 +5927,13 @@
   "eWallet, PayToday and other wallets": "eWallet, PayToday dan dompet digital lain",
   "m-Faisaa, Ooredoo m-Faisaa and other wallets": "m-Faisaa, Ooredoo m-Faisaa dan dompet digital lain",
   "mBoB, goBoB and other wallets": "mBoB, goBoB dan dompet digital lain",
-  "telebirr, CBE Birr and M-Pesa": "telebirr, CBE Birr dan M-Pesa"
+  "telebirr, CBE Birr and M-Pesa": "telebirr, CBE Birr dan M-Pesa",
+  "Output tax not yet collected": "Cukai output belum dikutip",
+  "Input tax not yet paid": "Cukai input belum dibayar",
+  "Output IVA collected (IVA trasladado)": "IVA output sudah dikutip (IVA trasladado)",
+  "Input IVA paid (IVA acreditable)": "IVA input sudah dibayar (IVA acreditable)",
+  "Output IVA not yet collected (IVA trasladado)": "IVA output belum dikutip (IVA trasladado)",
+  "Input IVA not yet paid (IVA acreditable)": "IVA input belum dibayar (IVA acreditable)"
  },
  "messages": {
   "A band's percent is between 0 and 100, and its amount can't be negative.": "Peratus jalur mestilah antara 0 dan 100, dan amaunnya tidak boleh negatif.",

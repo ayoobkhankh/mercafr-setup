@@ -4432,7 +4432,6 @@
   "VAT (IVA) 15% standard, 0% on exports and exempt. Withholding tax and the town tax are not included.": "VAT (IVA) सामान्य 15%, निर्यातीवर 0% आणि माफ. कापला जाणारा टॅक्स आणि शहर टॅक्स समाविष्ट नाहीत.",
   "VAT (IVA) 15% standard, 5% on building materials, 0% and exempt. SRI electronic invoicing and withholding tax are not included.": "VAT (IVA) सामान्य 15%, बांधकाम साहित्यावर 5%, 0% आणि माफ. SRI इलेक्ट्रॉनिक इनव्हॉइसिंग आणि कापला जाणारा टॅक्स समाविष्ट नाहीत.",
   "VAT (IVA) 16% standard, 5% on private health and education, zero-rated exports and exempt.": "VAT (IVA) सामान्य 16%, खाजगी आरोग्यसेवा आणि शिक्षणावर 5%, शून्य रेट निर्यात आणि माफ.",
-  "VAT (IVA) 16% standard, 8% in the border regions, 0% and exempt. CFDI e-invoicing and tax withheld are not included.": "VAT (IVA) सामान्य 16%, सीमावर्ती भागात 8%, 0% आणि माफ. CFDI ई-इनव्हॉइसिंग आणि कापला जाणारा टॅक्स समाविष्ट नाहीत.",
   "VAT (IVA) 19% standard, 5% reduced, 0%, excluded, and the consumption tax of 8% of restaurants. DIAN e-invoicing and tax withheld are not included.": "VAT (IVA) सामान्य 19%, कमी रेट 5%, 0%, वगळलेले, आणि रेस्टॉरंटचा 8% उपभोग टॅक्स. DIAN ई-इनव्हॉइसिंग आणि कापला जाणारा टॅक्स समाविष्ट नाहीत.",
   "VAT (IVA) 19%, exports and exempt. SII e-invoicing (DTE) and the withholding on fee notes are not included.": "VAT (IVA) 19%, निर्यात आणि माफ. SII ई-इनव्हॉइसिंग (DTE) आणि फी नोटवर कापला जाणारा टॅक्स समाविष्ट नाहीत.",
   "VAT (IVA) 21% standard, 10% and 4% reduced, also with the equivalence surcharge (recargo), zero-rated and exempt. The Canary Islands, Ceuta and Melilla use other taxes.": "VAT (IVA) सामान्य 21%, कमी रेट 10% आणि 4%, समतुल्य अधिभारासहही (recargo), शून्य रेट आणि माफ. कॅनरी बेटे, सेउटा आणि मेलियामध्ये वेगळे टॅक्स आहेत.",
@@ -5064,7 +5063,15 @@
   "· Exchange gain {amount}": "· एक्स्चेंज फायदा {amount}",
   "· Exchange loss {amount}": "· एक्स्चेंज तोटा {amount}",
   "· Selected": "· निवडले",
-  "· Tick what it pays; several at once is fine.": "· हे कशाचे पैसे आहेत ते टिक करा; एकदम अनेक चालतात."
+  "· Tick what it pays; several at once is fine.": "· हे कशाचे पैसे आहेत ते टिक करा; एकदम अनेक चालतात.",
+  "From now on the tax of an invoice or bill counts on its own date. What is posted already stays as it is.": "आतापासून इनव्हॉइस किंवा बिलाचा टॅक्स त्याच्या स्वतःच्या तारखेला धरला जाईल. आधी पोस्ट झालेले तसेच राहील.",
+  "From now on the tax of an invoice or bill waits on an account of its own. Each receipt or payment moves its share to the tax account, and the tax reports have it on that day. What is posted already stays as it is.": "आतापासून इनव्हॉइस किंवा बिलाचा टॅक्स वेगळ्या खात्यात थांबेल. प्रत्येक पावती किंवा पेमेंट आपला वाटा टॅक्स खात्यात नेईल, आणि टॅक्स रिपोर्टमध्ये तो त्या दिवशी दिसेल. आधी पोस्ट झालेले तसेच राहील.",
+  "Is tax due when it is paid?": "पैसे दिल्यावर टॅक्स देय होतो का?",
+  "Is tax due with the invoice again?": "टॅक्स पुन्हा इनव्हॉइससोबत देय करायचा का?",
+  "Tax due on payment": "पेमेंटवर देय टॅक्स",
+  "Tax is due on payment": "टॅक्स पेमेंटवर देय आहे",
+  "VAT (IVA) 16% standard, 8% in the border regions, 0% and exempt. IVA is due when it is collected and claimed when it is paid. CFDI e-invoicing and tax withheld are not included.": "VAT (IVA) सामान्य 16%, सीमा भागात 8%, 0% आणि माफ. IVA पैसे मिळाल्यावर देय होतो आणि दिल्यावर क्लेम होतो. CFDI ई-इनव्हॉइस आणि कापलेला टॅक्स यात नाही.",
+  "{document} (paid)": "{document} (पैसे दिले)"
  },
  "accounts": {
   "13th month and retirement pay expense": "13 वा महिना आणि निवृत्ती वेतन खर्च",
@@ -5920,7 +5927,13 @@
   "eWallet, PayToday and other wallets": "eWallet, PayToday आणि इतर ई-वॉलेट",
   "m-Faisaa, Ooredoo m-Faisaa and other wallets": "m-Faisaa, Ooredoo m-Faisaa आणि इतर ई-वॉलेट",
   "mBoB, goBoB and other wallets": "mBoB, goBoB आणि इतर ई-वॉलेट",
-  "telebirr, CBE Birr and M-Pesa": "telebirr, CBE Birr आणि M-Pesa"
+  "telebirr, CBE Birr and M-Pesa": "telebirr, CBE Birr आणि M-Pesa",
+  "Output tax not yet collected": "आउटपुट टॅक्स, अजून मिळालेला नाही",
+  "Input tax not yet paid": "इनपुट टॅक्स, अजून दिलेला नाही",
+  "Output IVA collected (IVA trasladado)": "आउटपुट IVA, मिळालेला (IVA trasladado)",
+  "Input IVA paid (IVA acreditable)": "इनपुट IVA, दिलेला (IVA acreditable)",
+  "Output IVA not yet collected (IVA trasladado)": "आउटपुट IVA, अजून मिळालेला नाही (IVA trasladado)",
+  "Input IVA not yet paid (IVA acreditable)": "इनपुट IVA, अजून दिलेला नाही (IVA acreditable)"
  },
  "messages": {
   "A band's percent is between 0 and 100, and its amount can't be negative.": "स्लॅबचे टक्के 0 ते 100 मध्ये असतात, आणि त्याची रक्कम वजा असू शकत नाही.",

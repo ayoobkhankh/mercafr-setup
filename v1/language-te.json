@@ -4432,7 +4432,6 @@
   "VAT (IVA) 15% standard, 0% on exports and exempt. Withholding tax and the town tax are not included.": "VAT (IVA) 15% స్టాండర్డ్, ఎగుమతులపై 0%, మినహాయింపు. పట్టుకునే ట్యాక్స్, పట్టణ ట్యాక్స్ లేవు.",
   "VAT (IVA) 15% standard, 5% on building materials, 0% and exempt. SRI electronic invoicing and withholding tax are not included.": "VAT (IVA) 15% స్టాండర్డ్, నిర్మాణ సామగ్రిపై 5%, 0%, మినహాయింపు. SRI ఎలక్ట్రానిక్ ఇన్‌వాయిసింగ్, పట్టుకునే ట్యాక్స్ లేవు.",
   "VAT (IVA) 16% standard, 5% on private health and education, zero-rated exports and exempt.": "VAT (IVA) 16% స్టాండర్డ్, ప్రైవేట్ వైద్యం, విద్యపై 5%, జీరో రేటెడ్ ఎగుమతులు, మినహాయింపు.",
-  "VAT (IVA) 16% standard, 8% in the border regions, 0% and exempt. CFDI e-invoicing and tax withheld are not included.": "VAT (IVA) 16% స్టాండర్డ్, సరిహద్దు ప్రాంతాల్లో 8%, 0%, మినహాయింపు. CFDI ఇ-ఇన్‌వాయిసింగ్, పట్టుకున్న ట్యాక్స్ లేవు.",
   "VAT (IVA) 19% standard, 5% reduced, 0%, excluded, and the consumption tax of 8% of restaurants. DIAN e-invoicing and tax withheld are not included.": "VAT (IVA) 19% స్టాండర్డ్, 5% తగ్గించినది, 0%, పరిధిలో లేనివి, రెస్టారెంట్‌ల 8% వినియోగ ట్యాక్స్. DIAN ఇ-ఇన్‌వాయిసింగ్, పట్టుకున్న ట్యాక్స్ లేవు.",
   "VAT (IVA) 19%, exports and exempt. SII e-invoicing (DTE) and the withholding on fee notes are not included.": "VAT (IVA) 19%, ఎగుమతులు, మినహాయింపు. SII ఇ-ఇన్‌వాయిసింగ్ (DTE), ఫీజు నోట్‌లపై పట్టుకునేది లేవు.",
   "VAT (IVA) 21% standard, 10% and 4% reduced, also with the equivalence surcharge (recargo), zero-rated and exempt. The Canary Islands, Ceuta and Melilla use other taxes.": "VAT (IVA) 21% స్టాండర్డ్, 10%, 4% తగ్గించినవి, ఈక్వివలెన్స్ సర్‌ఛార్జ్ (recargo)తో కూడా, జీరో రేటెడ్, మినహాయింపు. కానరీ దీవులు, సియూటా, మెలిల్లా ఇతర ట్యాక్స్‌లు వాడతాయి.",
@@ -5064,7 +5063,15 @@
   "· Exchange gain {amount}": "· ఎక్స్ఛేంజ్ లాభం {amount}",
   "· Exchange loss {amount}": "· ఎక్స్ఛేంజ్ నష్టం {amount}",
   "· Selected": "· ఎంచుకున్నది",
-  "· Tick what it pays; several at once is fine.": "· ఇది చెల్లించేవి టిక్ చేయండి; ఒకేసారి చాలా ఎంచుకోవచ్చు."
+  "· Tick what it pays; several at once is fine.": "· ఇది చెల్లించేవి టిక్ చేయండి; ఒకేసారి చాలా ఎంచుకోవచ్చు.",
+  "From now on the tax of an invoice or bill counts on its own date. What is posted already stays as it is.": "ఇకపై ఇన్‌వాయిస్ లేదా బిల్లు ట్యాక్స్ దాని సొంత తేదీన లెక్కలోకి వస్తుంది. ఇప్పటికే పోస్ట్ అయినవి అలాగే ఉంటాయి.",
+  "From now on the tax of an invoice or bill waits on an account of its own. Each receipt or payment moves its share to the tax account, and the tax reports have it on that day. What is posted already stays as it is.": "ఇకపై ఇన్‌వాయిస్ లేదా బిల్లు ట్యాక్స్ వేరే ఖాతాలో వేచి ఉంటుంది. ప్రతి రసీదు లేదా చెల్లింపు దాని వాటాను ట్యాక్స్ ఖాతాకు మారుస్తుంది, ట్యాక్స్ రిపోర్ట్‌లలో అది ఆ రోజున ఉంటుంది. ఇప్పటికే పోస్ట్ అయినవి అలాగే ఉంటాయి.",
+  "Is tax due when it is paid?": "డబ్బు చెల్లించినప్పుడు ట్యాక్స్ కట్టాలా?",
+  "Is tax due with the invoice again?": "ట్యాక్స్ మళ్లీ ఇన్‌వాయిస్‌తోనే కట్టాలా?",
+  "Tax due on payment": "చెల్లింపుతో కట్టాల్సిన ట్యాక్స్",
+  "Tax is due on payment": "ట్యాక్స్ చెల్లింపుతో కట్టాలి",
+  "VAT (IVA) 16% standard, 8% in the border regions, 0% and exempt. IVA is due when it is collected and claimed when it is paid. CFDI e-invoicing and tax withheld are not included.": "VAT (IVA) 16% స్టాండర్డ్, సరిహద్దు ప్రాంతాల్లో 8%, 0%, మినహాయింపు. IVA డబ్బు వచ్చినప్పుడు కట్టాలి, చెల్లించినప్పుడు క్లెయిమ్ అవుతుంది. CFDI ఈ-ఇన్‌వాయిస్, పట్టుకున్న ట్యాక్స్ ఇందులో లేవు.",
+  "{document} (paid)": "{document} (చెల్లించారు)"
  },
  "accounts": {
   "13th month and retirement pay expense": "13వ నెల, రిటైర్మెంట్ జీతం ఖర్చు",
@@ -5920,7 +5927,13 @@
   "eWallet, PayToday and other wallets": "eWallet, PayToday, ఇతర వాలెట్‌లు",
   "m-Faisaa, Ooredoo m-Faisaa and other wallets": "m-Faisaa, Ooredoo m-Faisaa, ఇతర వాలెట్‌లు",
   "mBoB, goBoB and other wallets": "mBoB, goBoB, ఇతర వాలెట్‌లు",
-  "telebirr, CBE Birr and M-Pesa": "telebirr, CBE Birr, M-Pesa"
+  "telebirr, CBE Birr and M-Pesa": "telebirr, CBE Birr, M-Pesa",
+  "Output tax not yet collected": "అవుట్‌పుట్ ట్యాక్స్, ఇంకా రాలేదు",
+  "Input tax not yet paid": "ఇన్‌పుట్ ట్యాక్స్, ఇంకా చెల్లించలేదు",
+  "Output IVA collected (IVA trasladado)": "అవుట్‌పుట్ IVA, వచ్చింది (IVA trasladado)",
+  "Input IVA paid (IVA acreditable)": "ఇన్‌పుట్ IVA, చెల్లించింది (IVA acreditable)",
+  "Output IVA not yet collected (IVA trasladado)": "అవుట్‌పుట్ IVA, ఇంకా రాలేదు (IVA trasladado)",
+  "Input IVA not yet paid (IVA acreditable)": "ఇన్‌పుట్ IVA, ఇంకా చెల్లించలేదు (IVA acreditable)"
  },
  "messages": {
   "A band's percent is between 0 and 100, and its amount can't be negative.": "స్లాబ్ శాతం 0 నుండి 100 మధ్య ఉండాలి, దాని అమౌంట్ నెగెటివ్ కాకూడదు.",

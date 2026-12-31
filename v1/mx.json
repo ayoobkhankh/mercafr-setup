@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "id": "MX",
-  "version": 1,
+  "version": 2,
   "lastReviewed": "2026-12-30",
   "label": "Mexico",
-  "description": "VAT (IVA) 16% standard, 8% in the border regions, 0% and exempt. CFDI e-invoicing and tax withheld are not included.",
+  "description": "VAT (IVA) 16% standard, 8% in the border regions, 0% and exempt. IVA is due when it is collected and claimed when it is paid. CFDI e-invoicing and tax withheld are not included.",
   "settings": {
     "currencyCode": "MXN",
     "currencyName": "Mexican Peso",
@@ -17,7 +17,11 @@
     "paperSize": "letter",
     "weeklyOff": [
       0
-    ]
+    ],
+    "taxOnPayment": {
+      "notCollected": "2341",
+      "notPaid": "1601"
+    }
   },
   "labels": {
     "phoneCode": "+52",
@@ -72,11 +76,31 @@
     }
   },
   "accountRenames": {
-    "1600": "Input IVA recoverable",
-    "2340": "Output IVA payable",
+    "1600": "Input IVA paid (IVA acreditable)",
+    "2340": "Output IVA collected (IVA trasladado)",
     "6365": "Non-recoverable IVA expense"
   },
   "accounts": [
+    {
+      "code": "1601",
+      "name": "Input IVA not yet paid (IVA acreditable)",
+      "nature": "Assets",
+      "group": "Current assets",
+      "subGroup": "Tax receivables",
+      "onlyFor": [
+        "sales-tax"
+      ]
+    },
+    {
+      "code": "2341",
+      "name": "Output IVA not yet collected (IVA trasladado)",
+      "nature": "Liabilities",
+      "group": "Current liabilities",
+      "subGroup": "Tax payables",
+      "onlyFor": [
+        "sales-tax"
+      ]
+    },
     {
       "code": "2319",
       "name": "Employee profit sharing payable (PTU)",

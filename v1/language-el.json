@@ -4432,7 +4432,6 @@
   "VAT (IVA) 15% standard, 0% on exports and exempt. Withholding tax and the town tax are not included.": "ΦΠΑ (IVA) 15% κανονικός, 0% στις εξαγωγές και απαλλασσόμενα. Δεν περιλαμβάνονται ο παρακρατούμενος και ο δημοτικός φόρος.",
   "VAT (IVA) 15% standard, 5% on building materials, 0% and exempt. SRI electronic invoicing and withholding tax are not included.": "ΦΠΑ (IVA) 15% κανονικός, 5% σε οικοδομικά υλικά, 0% και απαλλασσόμενα. Δεν περιλαμβάνονται η ηλεκτρονική τιμολόγηση SRI και ο παρακρατούμενος φόρος.",
   "VAT (IVA) 16% standard, 5% on private health and education, zero-rated exports and exempt.": "ΦΠΑ (IVA) 16% κανονικός, 5% σε ιδιωτική υγεία και εκπαίδευση, εξαγωγές με μηδενικό συντελεστή και απαλλασσόμενα.",
-  "VAT (IVA) 16% standard, 8% in the border regions, 0% and exempt. CFDI e-invoicing and tax withheld are not included.": "ΦΠΑ (IVA) 16% κανονικός, 8% στις παραμεθόριες περιοχές, 0% και απαλλασσόμενα. Δεν περιλαμβάνονται η ηλεκτρονική τιμολόγηση CFDI και οι παρακρατούμενοι φόροι.",
   "VAT (IVA) 19% standard, 5% reduced, 0%, excluded, and the consumption tax of 8% of restaurants. DIAN e-invoicing and tax withheld are not included.": "ΦΠΑ (IVA) 19% κανονικός, 5% μειωμένος, 0%, εκτός φόρου, και ο φόρος κατανάλωσης 8% των εστιατορίων. Δεν περιλαμβάνονται η ηλεκτρονική τιμολόγηση DIAN και οι παρακρατούμενοι φόροι.",
   "VAT (IVA) 19%, exports and exempt. SII e-invoicing (DTE) and the withholding on fee notes are not included.": "ΦΠΑ (IVA) 19%, εξαγωγές και απαλλασσόμενα. Δεν περιλαμβάνονται η ηλεκτρονική τιμολόγηση SII (DTE) και η παρακράτηση στις αποδείξεις αμοιβών.",
   "VAT (IVA) 21% standard, 10% and 4% reduced, also with the equivalence surcharge (recargo), zero-rated and exempt. The Canary Islands, Ceuta and Melilla use other taxes.": "ΦΠΑ (IVA) 21% κανονικός, 10% και 4% μειωμένος, και με την επιβάρυνση ισοδυναμίας (recargo), μηδενικός συντελεστής και απαλλασσόμενα. Οι Κανάριες Νήσοι, η Θέουτα και η Μελίγια έχουν άλλους φόρους.",
@@ -5064,7 +5063,15 @@
   "· Exchange gain {amount}": "· Συναλλαγματικό κέρδος {amount}",
   "· Exchange loss {amount}": "· Συναλλαγματική ζημία {amount}",
   "· Selected": "· Επιλεγμένα",
-  "· Tick what it pays; several at once is fine.": "· Τσεκάρετε ό,τι εξοφλεί· μπορούν και πολλά μαζί."
+  "· Tick what it pays; several at once is fine.": "· Τσεκάρετε ό,τι εξοφλεί· μπορούν και πολλά μαζί.",
+  "From now on the tax of an invoice or bill counts on its own date. What is posted already stays as it is.": "Από εδώ και πέρα ο φόρος ενός τιμολογίου μετράει στη δική του ημερομηνία. Ό,τι έχει ήδη καταχωριστεί μένει όπως είναι.",
+  "From now on the tax of an invoice or bill waits on an account of its own. Each receipt or payment moves its share to the tax account, and the tax reports have it on that day. What is posted already stays as it is.": "Από εδώ και πέρα ο φόρος ενός τιμολογίου πώλησης ή αγοράς περιμένει σε δικό του λογαριασμό. Κάθε είσπραξη ή πληρωμή μεταφέρει το μερίδιό της στον λογαριασμό φόρου και οι αναφορές φόρου τον δείχνουν εκείνη την ημέρα. Ό,τι έχει ήδη καταχωριστεί μένει όπως είναι.",
+  "Is tax due when it is paid?": "Ο φόρος οφείλεται όταν πληρώνεται;",
+  "Is tax due with the invoice again?": "Ο φόρος οφείλεται ξανά με το τιμολόγιο;",
+  "Tax due on payment": "Φόρος οφειλόμενος με την πληρωμή",
+  "Tax is due on payment": "Ο φόρος οφείλεται με την πληρωμή",
+  "VAT (IVA) 16% standard, 8% in the border regions, 0% and exempt. IVA is due when it is collected and claimed when it is paid. CFDI e-invoicing and tax withheld are not included.": "ΦΠΑ (IVA) 16% κανονικός, 8% στις παραμεθόριες περιοχές, 0% και απαλλασσόμενα. Ο IVA οφείλεται όταν εισπράττεται και εκπίπτει όταν πληρώνεται. Η ηλεκτρονική τιμολόγηση CFDI και οι παρακρατούμενοι φόροι δεν περιλαμβάνονται.",
+  "{document} (paid)": "{document} (πληρωμένο)"
  },
  "accounts": {
   "13th month and retirement pay expense": "Έξοδο 13ου μισθού και συνταξιοδότησης",
@@ -5920,7 +5927,13 @@
   "eWallet, PayToday and other wallets": "eWallet, PayToday και άλλα ψηφιακά πορτοφόλια",
   "m-Faisaa, Ooredoo m-Faisaa and other wallets": "m-Faisaa, Ooredoo m-Faisaa και άλλα ψηφιακά πορτοφόλια",
   "mBoB, goBoB and other wallets": "mBoB, goBoB και άλλα ψηφιακά πορτοφόλια",
-  "telebirr, CBE Birr and M-Pesa": "telebirr, CBE Birr και M-Pesa"
+  "telebirr, CBE Birr and M-Pesa": "telebirr, CBE Birr και M-Pesa",
+  "Output tax not yet collected": "Φόρος εκροών που δεν έχει εισπραχθεί",
+  "Input tax not yet paid": "Φόρος εισροών που δεν έχει πληρωθεί",
+  "Output IVA collected (IVA trasladado)": "IVA εκροών που εισπράχθηκε (IVA trasladado)",
+  "Input IVA paid (IVA acreditable)": "IVA εισροών που πληρώθηκε (IVA acreditable)",
+  "Output IVA not yet collected (IVA trasladado)": "IVA εκροών που δεν έχει εισπραχθεί (IVA trasladado)",
+  "Input IVA not yet paid (IVA acreditable)": "IVA εισροών που δεν έχει πληρωθεί (IVA acreditable)"
  },
  "messages": {
   "A band's percent is between 0 and 100, and its amount can't be negative.": "Το ποσοστό ενός κλιμακίου είναι από 0 έως 100, και το ποσό του δεν μπορεί να είναι αρνητικό.",

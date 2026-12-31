@@ -4432,7 +4432,6 @@
   "VAT (IVA) 15% standard, 0% on exports and exempt. Withholding tax and the town tax are not included.": "VAT (IVA) வழக்கமாக 15%, ஏற்றுமதிக்கு 0%, வரிவிலக்கு. வரிப் பிடித்தமும் நகர வரியும் இல்லை.",
   "VAT (IVA) 15% standard, 5% on building materials, 0% and exempt. SRI electronic invoicing and withholding tax are not included.": "VAT (IVA) வழக்கமாக 15%, கட்டுமானப் பொருட்களுக்கு 5%, 0%, வரிவிலக்கு. SRI மின்னணு இன்வாய்ஸும் வரிப் பிடித்தமும் இல்லை.",
   "VAT (IVA) 16% standard, 5% on private health and education, zero-rated exports and exempt.": "VAT (IVA) வழக்கமாக 16%, தனியார் மருத்துவத்துக்கும் கல்விக்கும் 5%, பூஜ்ய விகித ஏற்றுமதி, வரிவிலக்கு.",
-  "VAT (IVA) 16% standard, 8% in the border regions, 0% and exempt. CFDI e-invoicing and tax withheld are not included.": "VAT (IVA) வழக்கமாக 16%, எல்லைப் பகுதிகளில் 8%, 0%, வரிவிலக்கு. CFDI இ-இன்வாய்ஸும் வரிப் பிடித்தமும் இல்லை.",
   "VAT (IVA) 19% standard, 5% reduced, 0%, excluded, and the consumption tax of 8% of restaurants. DIAN e-invoicing and tax withheld are not included.": "VAT (IVA) வழக்கமாக 19%, குறைந்த விகிதம் 5%, 0%, வரிக்கு வெளியே, உணவகங்களின் 8% நுகர்வு வரி. DIAN இ-இன்வாய்ஸும் வரிப் பிடித்தமும் இல்லை.",
   "VAT (IVA) 19%, exports and exempt. SII e-invoicing (DTE) and the withholding on fee notes are not included.": "VAT (IVA) 19%, ஏற்றுமதி, வரிவிலக்கு. SII இ-இன்வாய்ஸும் (DTE) கட்டணச் சீட்டுப் பிடித்தமும் இல்லை.",
   "VAT (IVA) 21% standard, 10% and 4% reduced, also with the equivalence surcharge (recargo), zero-rated and exempt. The Canary Islands, Ceuta and Melilla use other taxes.": "VAT (IVA) வழக்கமாக 21%, குறைந்த விகிதம் 10%, 4%, equivalence surcharge (recargo) உடனும், பூஜ்ய விகிதம், வரிவிலக்கு. கேனரி தீவுகள், Ceuta, Melilla வேறு வரிகளைப் பயன்படுத்துகின்றன.",
@@ -5064,7 +5063,15 @@
   "· Exchange gain {amount}": "· எக்ஸ்சேஞ்ச் ஆதாயம் {amount}",
   "· Exchange loss {amount}": "· எக்ஸ்சேஞ்ச் நஷ்டம் {amount}",
   "· Selected": "· தேர்வானது",
-  "· Tick what it pays; several at once is fine.": "· இது எதைச் செலுத்துகிறது என டிக் செய்யுங்கள்; ஒன்றுக்கு மேலும் செய்யலாம்."
+  "· Tick what it pays; several at once is fine.": "· இது எதைச் செலுத்துகிறது என டிக் செய்யுங்கள்; ஒன்றுக்கு மேலும் செய்யலாம்.",
+  "From now on the tax of an invoice or bill counts on its own date. What is posted already stays as it is.": "இனி இன்வாய்ஸ் அல்லது பில்லின் வரி அதன் சொந்தத் தேதியில் கணக்கிடப்படும். ஏற்கனவே பதிவானவை அப்படியே இருக்கும்.",
+  "From now on the tax of an invoice or bill waits on an account of its own. Each receipt or payment moves its share to the tax account, and the tax reports have it on that day. What is posted already stays as it is.": "இனி இன்வாய்ஸ் அல்லது பில்லின் வரி தனிக் கணக்கில் காத்திருக்கும். ஒவ்வொரு ரசீதும் பணம் செலுத்தலும் அதன் பங்கை வரிக் கணக்குக்கு மாற்றும்; வரி அறிக்கைகளில் அது அந்த நாளில் இருக்கும். ஏற்கனவே பதிவானவை அப்படியே இருக்கும்.",
+  "Is tax due when it is paid?": "பணம் செலுத்தும்போது வரி கட்ட வேண்டுமா?",
+  "Is tax due with the invoice again?": "மீண்டும் இன்வாய்ஸுடன் வரி கட்ட வேண்டுமா?",
+  "Tax due on payment": "பணம் செலுத்தும்போது வரும் வரி",
+  "Tax is due on payment": "பணம் செலுத்தும்போது வரி வரும்",
+  "VAT (IVA) 16% standard, 8% in the border regions, 0% and exempt. IVA is due when it is collected and claimed when it is paid. CFDI e-invoicing and tax withheld are not included.": "VAT (IVA) வழக்கமாக 16%, எல்லைப் பகுதிகளில் 8%, 0%, வரிவிலக்கு. IVA பணம் கிடைத்ததும் கட்ட வேண்டும், பணம் கொடுத்ததும் க்ளெய்ம் செய்யலாம். CFDI மின்-இன்வாய்ஸும் பிடித்த வரியும் சேர்க்கப்படவில்லை.",
+  "{document} (paid)": "{document} (பணம் செலுத்தியது)"
  },
  "accounts": {
   "13th month and retirement pay expense": "13-ஆம் மாதச் சம்பளம், ஓய்வுக்காலச் செலவு",
@@ -5920,7 +5927,13 @@
   "eWallet, PayToday and other wallets": "eWallet, PayToday மற்றும் பிற வாலட்கள்",
   "m-Faisaa, Ooredoo m-Faisaa and other wallets": "m-Faisaa, Ooredoo m-Faisaa மற்றும் பிற வாலட்கள்",
   "mBoB, goBoB and other wallets": "mBoB, goBoB மற்றும் பிற வாலட்கள்",
-  "telebirr, CBE Birr and M-Pesa": "telebirr, CBE Birr மற்றும் M-Pesa"
+  "telebirr, CBE Birr and M-Pesa": "telebirr, CBE Birr மற்றும் M-Pesa",
+  "Output tax not yet collected": "அவுட்புட் வரி, இன்னும் கிடைக்கவில்லை",
+  "Input tax not yet paid": "இன்புட் வரி, இன்னும் செலுத்தவில்லை",
+  "Output IVA collected (IVA trasladado)": "அவுட்புட் IVA, கிடைத்தது (IVA trasladado)",
+  "Input IVA paid (IVA acreditable)": "இன்புட் IVA, செலுத்தியது (IVA acreditable)",
+  "Output IVA not yet collected (IVA trasladado)": "அவுட்புட் IVA, இன்னும் கிடைக்கவில்லை (IVA trasladado)",
+  "Input IVA not yet paid (IVA acreditable)": "இன்புட் IVA, இன்னும் செலுத்தவில்லை (IVA acreditable)"
  },
  "messages": {
   "A band's percent is between 0 and 100, and its amount can't be negative.": "ஸ்லாபின் சதவீதம் 0 முதல் 100 வரை இருக்க வேண்டும், தொகை மைனஸாக இருக்க முடியாது.",

@@ -4432,7 +4432,6 @@
   "VAT (IVA) 15% standard, 0% on exports and exempt. Withholding tax and the town tax are not included.": "VAT (IVA) 15% ya kawaida, 0% kwa mauzo ya nje na iliyosamehewa. Kodi ya zuio na kodi ya mji hazimo.",
   "VAT (IVA) 15% standard, 5% on building materials, 0% and exempt. SRI electronic invoicing and withholding tax are not included.": "VAT (IVA) 15% ya kawaida, 5% kwa vifaa vya ujenzi, 0% na iliyosamehewa. Ankara za kielektroniki za SRI na kodi ya zuio hazimo.",
   "VAT (IVA) 16% standard, 5% on private health and education, zero-rated exports and exempt.": "VAT (IVA) 16% ya kawaida, 5% kwa afya na elimu binafsi, mauzo ya nje kwa kiwango cha sifuri na iliyosamehewa.",
-  "VAT (IVA) 16% standard, 8% in the border regions, 0% and exempt. CFDI e-invoicing and tax withheld are not included.": "VAT (IVA) 16% ya kawaida, 8% kwenye maeneo ya mpakani, 0% na iliyosamehewa. Ankara za kielektroniki za CFDI na kodi iliyozuiwa hazimo.",
   "VAT (IVA) 19% standard, 5% reduced, 0%, excluded, and the consumption tax of 8% of restaurants. DIAN e-invoicing and tax withheld are not included.": "VAT (IVA) 19% ya kawaida, 5% iliyopunguzwa, 0%, isiyohusika, na kodi ya matumizi ya 8% ya migahawa. Ankara za kielektroniki za DIAN na kodi iliyozuiwa hazimo.",
   "VAT (IVA) 19%, exports and exempt. SII e-invoicing (DTE) and the withholding on fee notes are not included.": "VAT (IVA) 19%, mauzo ya nje na iliyosamehewa. Ankara za kielektroniki za SII (DTE) na zuio kwenye hati za ada hazimo.",
   "VAT (IVA) 21% standard, 10% and 4% reduced, also with the equivalence surcharge (recargo), zero-rated and exempt. The Canary Islands, Ceuta and Melilla use other taxes.": "VAT (IVA) 21% ya kawaida, 10% na 4% iliyopunguzwa, pia na nyongeza ya usawazishaji (recargo), kiwango cha sifuri na iliyosamehewa. Visiwa vya Kanari, Ceuta na Melilla hutumia kodi nyingine.",
@@ -5064,7 +5063,15 @@
   "· Exchange gain {amount}": "· Faida ya ubadilishaji {amount}",
   "· Exchange loss {amount}": "· Hasara ya ubadilishaji {amount}",
   "· Selected": "· Imechaguliwa",
-  "· Tick what it pays; several at once is fine.": "· Weka alama kwenye kinacholipwa; kadhaa kwa pamoja ni sawa."
+  "· Tick what it pays; several at once is fine.": "· Weka alama kwenye kinacholipwa; kadhaa kwa pamoja ni sawa.",
+  "From now on the tax of an invoice or bill counts on its own date. What is posted already stays as it is.": "Kuanzia sasa kodi ya ankara au bili inahesabiwa kwa tarehe yake yenyewe. Zilizokwisha kuchapishwa zinabaki zilivyo.",
+  "From now on the tax of an invoice or bill waits on an account of its own. Each receipt or payment moves its share to the tax account, and the tax reports have it on that day. What is posted already stays as it is.": "Kuanzia sasa kodi ya ankara au bili inasubiri kwenye akaunti yake yenyewe. Kila pokezi au malipo huhamisha sehemu yake kwenda akaunti ya kodi, na ripoti za kodi huionyesha siku hiyo. Zilizokwisha kuchapishwa zinabaki zilivyo.",
+  "Is tax due when it is paid?": "Je, kodi inadaiwa inapolipwa?",
+  "Is tax due with the invoice again?": "Je, kodi inadaiwa tena pamoja na ankara?",
+  "Tax due on payment": "Kodi inayodaiwa kwa malipo",
+  "Tax is due on payment": "Kodi inadaiwa inapolipwa",
+  "VAT (IVA) 16% standard, 8% in the border regions, 0% and exempt. IVA is due when it is collected and claimed when it is paid. CFDI e-invoicing and tax withheld are not included.": "VAT (IVA) 16% ya kawaida, 8% katika maeneo ya mpakani, 0% na iliyosamehewa. IVA inadaiwa inapokusanywa na kudaiwa kurudishwa inapolipwa. Ankara za kielektroniki za CFDI na kodi iliyozuiliwa hazijajumuishwa.",
+  "{document} (paid)": "{document} (imelipwa)"
  },
  "accounts": {
   "13th month and retirement pay expense": "Gharama ya mshahara wa 13 na mafao ya kustaafu",
@@ -5920,7 +5927,13 @@
   "eWallet, PayToday and other wallets": "eWallet, PayToday na pochi nyingine za kidijitali",
   "m-Faisaa, Ooredoo m-Faisaa and other wallets": "m-Faisaa, Ooredoo m-Faisaa na pochi nyingine za kidijitali",
   "mBoB, goBoB and other wallets": "mBoB, goBoB na pochi nyingine za kidijitali",
-  "telebirr, CBE Birr and M-Pesa": "telebirr, CBE Birr na M-Pesa"
+  "telebirr, CBE Birr and M-Pesa": "telebirr, CBE Birr na M-Pesa",
+  "Output tax not yet collected": "Kodi ya mauzo ambayo bado haijakusanywa",
+  "Input tax not yet paid": "Kodi ya manunuzi ambayo bado haijalipwa",
+  "Output IVA collected (IVA trasladado)": "IVA ya mauzo iliyokusanywa (IVA trasladado)",
+  "Input IVA paid (IVA acreditable)": "IVA ya manunuzi iliyolipwa (IVA acreditable)",
+  "Output IVA not yet collected (IVA trasladado)": "IVA ya mauzo ambayo bado haijakusanywa (IVA trasladado)",
+  "Input IVA not yet paid (IVA acreditable)": "IVA ya manunuzi ambayo bado haijalipwa (IVA acreditable)"
  },
  "messages": {
   "A band's percent is between 0 and 100, and its amount can't be negative.": "Asilimia ya daraja ni kati ya 0 na 100, na kiasi chake hakiwezi kuwa hasi.",

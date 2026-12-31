@@ -4432,7 +4432,6 @@
   "VAT (IVA) 15% standard, 0% on exports and exempt. Withholding tax and the town tax are not included.": "TVA (IVA) 15 % (taux normal), 0 % à l'export et exonéré. La retenue à la source et la taxe municipale ne sont pas incluses.",
   "VAT (IVA) 15% standard, 5% on building materials, 0% and exempt. SRI electronic invoicing and withholding tax are not included.": "TVA (IVA) 15 % (taux normal), 5 % sur les matériaux de construction, 0 % et exonéré. La facturation électronique du SRI et la retenue à la source ne sont pas incluses.",
   "VAT (IVA) 16% standard, 5% on private health and education, zero-rated exports and exempt.": "TVA (IVA) 16 % (taux normal), 5 % sur la santé et l'enseignement privés, exportations à taux zéro et exonéré.",
-  "VAT (IVA) 16% standard, 8% in the border regions, 0% and exempt. CFDI e-invoicing and tax withheld are not included.": "TVA (IVA) 16 % (taux normal), 8 % dans les régions frontalières, 0 % et exonéré. La facturation électronique CFDI et les taxes retenues ne sont pas incluses.",
   "VAT (IVA) 19% standard, 5% reduced, 0%, excluded, and the consumption tax of 8% of restaurants. DIAN e-invoicing and tax withheld are not included.": "TVA (IVA) 19 % (taux normal), 5 % (réduit), 0 %, exclu, et la taxe à la consommation de 8 % des restaurants. La facturation électronique DIAN et les taxes retenues ne sont pas incluses.",
   "VAT (IVA) 19%, exports and exempt. SII e-invoicing (DTE) and the withholding on fee notes are not included.": "TVA (IVA) 19 %, exportations et exonéré. La facturation électronique SII (DTE) et la retenue sur les notes d'honoraires ne sont pas incluses.",
   "VAT (IVA) 21% standard, 10% and 4% reduced, also with the equivalence surcharge (recargo), zero-rated and exempt. The Canary Islands, Ceuta and Melilla use other taxes.": "TVA (IVA) 21 % (taux normal), 10 % et 4 % (réduits), aussi avec la surtaxe d'équivalence (recargo), taux zéro et exonéré. Les Canaries, Ceuta et Melilla ont d'autres taxes.",
@@ -5064,7 +5063,15 @@
   "· Exchange gain {amount}": "· Gain de change {amount}",
   "· Exchange loss {amount}": "· Perte de change {amount}",
   "· Selected": "· Sélectionné",
-  "· Tick what it pays; several at once is fine.": "· Cochez ce que cela règle ; plusieurs à la fois si besoin."
+  "· Tick what it pays; several at once is fine.": "· Cochez ce que cela règle ; plusieurs à la fois si besoin.",
+  "From now on the tax of an invoice or bill counts on its own date. What is posted already stays as it is.": "Désormais, la taxe d'une facture compte à la date de la facture. Ce qui est déjà comptabilisé reste tel quel.",
+  "From now on the tax of an invoice or bill waits on an account of its own. Each receipt or payment moves its share to the tax account, and the tax reports have it on that day. What is posted already stays as it is.": "Désormais, la taxe d'une facture client ou fournisseur attend sur un compte à part. Chaque encaissement ou paiement fait passer sa part au compte de taxe, et les rapports de taxe l'affichent ce jour-là. Ce qui est déjà comptabilisé reste tel quel.",
+  "Is tax due when it is paid?": "La taxe est-elle due au paiement ?",
+  "Is tax due with the invoice again?": "La taxe est-elle de nouveau due avec la facture ?",
+  "Tax due on payment": "Taxe due au paiement",
+  "Tax is due on payment": "La taxe est due au paiement",
+  "VAT (IVA) 16% standard, 8% in the border regions, 0% and exempt. IVA is due when it is collected and claimed when it is paid. CFDI e-invoicing and tax withheld are not included.": "TVA (IVA) 16 % (taux normal), 8 % dans les régions frontalières, 0 % et exonéré. L'IVA est due à l'encaissement et déduite au paiement. La facture électronique CFDI et les retenues ne sont pas incluses.",
+  "{document} (paid)": "{document} (payé)"
  },
  "accounts": {
   "13th month and retirement pay expense": "Charge de 13e mois et de retraite",
@@ -5920,7 +5927,13 @@
   "eWallet, PayToday and other wallets": "eWallet, PayToday et autres portefeuilles",
   "m-Faisaa, Ooredoo m-Faisaa and other wallets": "m-Faisaa, Ooredoo m-Faisaa et autres portefeuilles",
   "mBoB, goBoB and other wallets": "mBoB, goBoB et autres portefeuilles",
-  "telebirr, CBE Birr and M-Pesa": "telebirr, CBE Birr et M-Pesa"
+  "telebirr, CBE Birr and M-Pesa": "telebirr, CBE Birr et M-Pesa",
+  "Output tax not yet collected": "Taxe collectée non encore encaissée",
+  "Input tax not yet paid": "Taxe déductible non encore payée",
+  "Output IVA collected (IVA trasladado)": "IVA collectée encaissée (IVA trasladado)",
+  "Input IVA paid (IVA acreditable)": "IVA déductible payée (IVA acreditable)",
+  "Output IVA not yet collected (IVA trasladado)": "IVA collectée non encore encaissée (IVA trasladado)",
+  "Input IVA not yet paid (IVA acreditable)": "IVA déductible non encore payée (IVA acreditable)"
  },
  "messages": {
   "A band's percent is between 0 and 100, and its amount can't be negative.": "Le pourcentage d'une tranche est compris entre 0 et 100, et son montant ne peut pas être négatif.",

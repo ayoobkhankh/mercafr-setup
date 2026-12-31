@@ -4465,7 +4465,6 @@
   "VAT 15% standard, zero-rated and exempt. e-Invoicing (MRA) is not included yet.": "IVA 15 % general, tipo cero y exento. La factura electrónica (MRA) aún no está incluida.",
   "GST 8% standard, 17% in tourism, zero-rated and exempt. The green tax is not included.": "GST 8 % general, 17 % en turismo, tipo cero y exento. El impuesto verde no está incluido.",
   "VAT 17.5% standard (since January 2026), zero-rated and exempt. Electronic invoicing is not included.": "IVA 17,5 % general (desde enero de 2026), tipo cero y exento. La factura electrónica no está incluida.",
-  "VAT (IVA) 16% standard, 8% in the border regions, 0% and exempt. CFDI e-invoicing and tax withheld are not included.": "IVA 16 % general, 8 % en la región fronteriza, 0 % y exento. La factura electrónica CFDI y las retenciones no están incluidas.",
   "Sales tax 10% and 5%, service tax 8% and 6%, on sales only: tax paid on purchases is part of their cost.": "Impuesto sobre las ventas 10 % y 5 %, impuesto sobre los servicios 8 % y 6 %, solo en las ventas: el impuesto pagado en las compras forma parte de su costo.",
   "VAT (IVA) 16% standard, 5% on private health and education, zero-rated exports and exempt.": "IVA 16 % general, 5 % en salud y educación privadas, exportaciones a tipo cero y exento.",
   "VAT 15% standard, zero-rated and exempt. The South African rand is worth the same and also used.": "IVA 15 % general, tipo cero y exento. El rand sudafricano vale lo mismo y también se usa.",
@@ -5245,7 +5244,15 @@
   "Vuexy Dark": "Vuexy Dark",
   "Wild Party": "Wild Party",
   "Witch Rave": "Witch Rave",
-  "Witch Rave Dark": "Witch Rave Dark"
+  "Witch Rave Dark": "Witch Rave Dark",
+  "From now on the tax of an invoice or bill counts on its own date. What is posted already stays as it is.": "A partir de ahora, el impuesto de una factura cuenta en la fecha de la propia factura. Lo ya contabilizado queda como está.",
+  "From now on the tax of an invoice or bill waits on an account of its own. Each receipt or payment moves its share to the tax account, and the tax reports have it on that day. What is posted already stays as it is.": "A partir de ahora, el impuesto de una factura de venta o de compra espera en una cuenta propia. Cada cobro o pago pasa su parte a la cuenta del impuesto, y los informes de impuestos lo muestran ese día. Lo ya contabilizado queda como está.",
+  "Is tax due when it is paid?": "¿El impuesto se debe al cobrar o pagar?",
+  "Is tax due with the invoice again?": "¿El impuesto se debe de nuevo con la factura?",
+  "Tax due on payment": "Impuesto devengado con el pago",
+  "Tax is due on payment": "El impuesto se debe al cobrar o pagar",
+  "VAT (IVA) 16% standard, 8% in the border regions, 0% and exempt. IVA is due when it is collected and claimed when it is paid. CFDI e-invoicing and tax withheld are not included.": "IVA 16 % general, 8 % en la región fronteriza, 0 % y exento. El IVA se debe al cobrarse y se acredita al pagarse. La factura electrónica CFDI y las retenciones no están incluidas.",
+  "{document} (paid)": "{document} (pagado)"
  },
  "accounts": {
   "13th month and retirement pay expense": "Gasto por decimotercer mes y jubilación",
@@ -6101,7 +6108,13 @@
   "eWallet, PayToday and other wallets": "eWallet, PayToday y otras billeteras",
   "m-Faisaa, Ooredoo m-Faisaa and other wallets": "m-Faisaa, Ooredoo m-Faisaa y otras billeteras",
   "mBoB, goBoB and other wallets": "mBoB, goBoB y otras billeteras",
-  "telebirr, CBE Birr and M-Pesa": "telebirr, CBE Birr y M-Pesa"
+  "telebirr, CBE Birr and M-Pesa": "telebirr, CBE Birr y M-Pesa",
+  "Output tax not yet collected": "Impuesto repercutido no cobrado",
+  "Input tax not yet paid": "Impuesto soportado no pagado",
+  "Output IVA collected (IVA trasladado)": "IVA trasladado cobrado",
+  "Input IVA paid (IVA acreditable)": "IVA acreditable pagado",
+  "Output IVA not yet collected (IVA trasladado)": "IVA trasladado no cobrado",
+  "Input IVA not yet paid (IVA acreditable)": "IVA acreditable pendiente de pago"
  },
  "messages": {
   " (and {1} more rows)": " (y {1} filas más)",

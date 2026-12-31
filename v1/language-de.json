@@ -4465,7 +4465,6 @@
   "VAT 15% standard, zero-rated and exempt. e-Invoicing (MRA) is not included yet.": "MwSt. 15 % normal, Nullsatz und steuerbefreit. E-Rechnungen (MRA) sind noch nicht enthalten.",
   "GST 8% standard, 17% in tourism, zero-rated and exempt. The green tax is not included.": "GST 8 % normal, 17 % im Tourismus, Nullsatz und steuerbefreit. Die Umweltsteuer (Green Tax) ist nicht enthalten.",
   "VAT 17.5% standard (since January 2026), zero-rated and exempt. Electronic invoicing is not included.": "MwSt. 17,5 % normal (seit Januar 2026), Nullsatz und steuerbefreit. E-Rechnungen sind nicht enthalten.",
-  "VAT (IVA) 16% standard, 8% in the border regions, 0% and exempt. CFDI e-invoicing and tax withheld are not included.": "MwSt. (IVA) 16 % normal, 8 % in den Grenzregionen, 0 % und steuerbefreit. CFDI-E-Rechnungen und einbehaltene Steuern sind nicht enthalten.",
   "Sales tax 10% and 5%, service tax 8% and 6%, on sales only: tax paid on purchases is part of their cost.": "Verkaufssteuer 10 % und 5 %, Dienstleistungssteuer 8 % und 6 %, nur auf Verkäufe: Auf Einkäufe gezahlte Steuer gehört zu deren Kosten.",
   "VAT (IVA) 16% standard, 5% on private health and education, zero-rated exports and exempt.": "MwSt. (IVA) 16 % normal, 5 % auf private Gesundheit und Bildung, Ausfuhren zum Nullsatz und steuerbefreit.",
   "VAT 15% standard, zero-rated and exempt. The South African rand is worth the same and also used.": "MwSt. 15 % normal, Nullsatz und steuerbefreit. Der südafrikanische Rand ist gleich viel wert und wird ebenfalls verwendet.",
@@ -5245,7 +5244,15 @@
   "Vuexy Dark": "Vuexy Dark",
   "Wild Party": "Wild Party",
   "Witch Rave": "Witch Rave",
-  "Witch Rave Dark": "Witch Rave Dark"
+  "Witch Rave Dark": "Witch Rave Dark",
+  "From now on the tax of an invoice or bill counts on its own date. What is posted already stays as it is.": "Ab jetzt zählt die Steuer einer Rechnung oder Eingangsrechnung an deren eigenem Datum. Bereits Gebuchtes bleibt, wie es ist.",
+  "From now on the tax of an invoice or bill waits on an account of its own. Each receipt or payment moves its share to the tax account, and the tax reports have it on that day. What is posted already stays as it is.": "Ab jetzt wartet die Steuer einer Rechnung oder Eingangsrechnung auf einem eigenen Konto. Jeder Zahlungseingang und jede Zahlung bringt ihren Anteil auf das Steuerkonto, und die Steuerberichte zeigen ihn an diesem Tag. Bereits Gebuchtes bleibt, wie es ist.",
+  "Is tax due when it is paid?": "Wird die Steuer erst mit der Zahlung fällig?",
+  "Is tax due with the invoice again?": "Wird die Steuer wieder mit der Rechnung fällig?",
+  "Tax due on payment": "Steuer mit der Zahlung fällig",
+  "Tax is due on payment": "Steuer wird mit der Zahlung fällig",
+  "VAT (IVA) 16% standard, 8% in the border regions, 0% and exempt. IVA is due when it is collected and claimed when it is paid. CFDI e-invoicing and tax withheld are not included.": "MwSt. (IVA) 16 % normal, 8 % in den Grenzregionen, 0 % und steuerbefreit. Die IVA wird mit dem Zahlungseingang geschuldet und mit der Zahlung abgezogen. CFDI-E-Rechnungen und einbehaltene Steuern sind nicht enthalten.",
+  "{document} (paid)": "{document} (bezahlt)"
  },
  "accounts": {
   "13th month and retirement pay expense": "Aufwand für 13. Gehalt und Abfertigungen",
@@ -6101,7 +6108,13 @@
   "eWallet, PayToday and other wallets": "eWallet, PayToday und andere Wallets",
   "m-Faisaa, Ooredoo m-Faisaa and other wallets": "m-Faisaa, Ooredoo m-Faisaa und andere Wallets",
   "mBoB, goBoB and other wallets": "mBoB, goBoB und andere Wallets",
-  "telebirr, CBE Birr and M-Pesa": "telebirr, CBE Birr und M-Pesa"
+  "telebirr, CBE Birr and M-Pesa": "telebirr, CBE Birr und M-Pesa",
+  "Output tax not yet collected": "Umsatzsteuer, noch nicht vereinnahmt",
+  "Input tax not yet paid": "Vorsteuer, noch nicht bezahlt",
+  "Output IVA collected (IVA trasladado)": "Umsatzsteuer, vereinnahmt (IVA trasladado)",
+  "Input IVA paid (IVA acreditable)": "Vorsteuer, bezahlt (IVA acreditable)",
+  "Output IVA not yet collected (IVA trasladado)": "Umsatzsteuer, noch nicht vereinnahmt (IVA trasladado)",
+  "Input IVA not yet paid (IVA acreditable)": "Vorsteuer, noch nicht bezahlt (IVA acreditable)"
  },
  "messages": {
   " (and {1} more rows)": " (und {1} weitere Zeilen)",
