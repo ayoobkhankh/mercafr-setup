@@ -5071,7 +5071,8 @@
   "Tax due on payment": "ಪಾವತಿಯಲ್ಲಿ ಕೊಡಬೇಕಾದ ಟ್ಯಾಕ್ಸ್",
   "Tax is due on payment": "ಟ್ಯಾಕ್ಸ್ ಪಾವತಿಯಾದಾಗ ಕೊಡಬೇಕು",
   "VAT (IVA) 16% standard, 8% in the border regions, 0% and exempt. IVA is due when it is collected and claimed when it is paid. CFDI e-invoicing and tax withheld are not included.": "VAT (IVA) ಸಾಮಾನ್ಯ 16%, ಗಡಿ ಪ್ರದೇಶಗಳಲ್ಲಿ 8%, 0% ಮತ್ತು ವಿನಾಯಿತಿ. IVA ಹಣ ಬಂದಾಗ ಕೊಡಬೇಕು, ಪಾವತಿಸಿದಾಗ ಕ್ಲೇಮ್ ಆಗುತ್ತದೆ. CFDI ಇ-ಇನ್‌ವಾಯ್ಸ್ ಮತ್ತು ಹಿಡಿದಿಟ್ಟ ಟ್ಯಾಕ್ಸ್ ಇದರಲ್ಲಿ ಇಲ್ಲ.",
-  "{document} (paid)": "{document} (ಪಾವತಿಯಾಗಿದೆ)"
+  "{document} (paid)": "{document} (ಪಾವತಿಯಾಗಿದೆ)",
+  "Another tax on this line": "ಈ ಸಾಲಿನಲ್ಲಿ ಇನ್ನೊಂದು ತೆರಿಗೆ"
  },
  "accounts": {
   "13th month and retirement pay expense": "13ನೇ ತಿಂಗಳು ಮತ್ತು ನಿವೃತ್ತಿ ಸಂಬಳದ ಖರ್ಚು",
@@ -5933,7 +5934,20 @@
   "Output IVA collected (IVA trasladado)": "ಔಟ್‌ಪುಟ್ IVA, ಬಂದಿದೆ (IVA trasladado)",
   "Input IVA paid (IVA acreditable)": "ಇನ್‌ಪುಟ್ IVA, ಪಾವತಿಸಿದೆ (IVA acreditable)",
   "Output IVA not yet collected (IVA trasladado)": "ಔಟ್‌ಪುಟ್ IVA, ಇನ್ನೂ ಬಂದಿಲ್ಲ (IVA trasladado)",
-  "Input IVA not yet paid (IVA acreditable)": "ಇನ್‌ಪುಟ್ IVA, ಇನ್ನೂ ಪಾವತಿಸಿಲ್ಲ (IVA acreditable)"
+  "Input IVA not yet paid (IVA acreditable)": "ಇನ್‌ಪುಟ್ IVA, ಇನ್ನೂ ಪಾವತಿಸಿಲ್ಲ (IVA acreditable)",
+  "Due on receipt": "ಸಿಕ್ಕ ತಕ್ಷಣ ಕೊಡಬೇಕು",
+  "{days} days": "{days} ದಿನಗಳು",
+  "Sales": "ಮಾರಾಟಗಳು",
+  "Purchases": "ಖರೀದಿ",
+  "Reverse charge": "ರಿವರ್ಸ್ ಚಾರ್ಜ್",
+  "Exempt": "ವಿನಾಯಿತಿ",
+  "Main warehouse": "ಮುಖ್ಯ ಗೋಡೌನ್",
+  "Zero-rated": "ಶೂನ್ಯ ದರ",
+  "Exports": "ರಫ್ತು",
+  "border region": "ಗಡಿ ಪ್ರದೇಶ",
+  "Computers and IT equipment": "ಕಂಪ್ಯೂಟರ್‌ಗಳು ಮತ್ತು ಐಟಿ ಉಪಕರಣಗಳು",
+  "Plant and machinery": "ಸ್ಥಾವರ ಮತ್ತು ಯಂತ್ರೋಪಕರಣಗಳು",
+  "Software and intangibles": "ಸಾಫ್ಟ್‌ವೇರ್ ಮತ್ತು ಅಮೂರ್ತ ಆಸ್ತಿಗಳು"
  },
  "messages": {
   "A band's percent is between 0 and 100, and its amount can't be negative.": "ಸ್ಲ್ಯಾಬ್‌ನ ಶೇಕಡಾ 0 ರಿಂದ 100 ರೊಳಗೆ ಇರಬೇಕು, ಮೊತ್ತ ಮೈನಸ್ ಆಗಲಾಗದು.",

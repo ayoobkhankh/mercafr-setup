@@ -5071,7 +5071,8 @@
   "Tax due on payment": "Pajak terutang saat pembayaran",
   "Tax is due on payment": "Pajak terutang saat pembayaran",
   "VAT (IVA) 16% standard, 8% in the border regions, 0% and exempt. IVA is due when it is collected and claimed when it is paid. CFDI e-invoicing and tax withheld are not included.": "PPN (IVA) 16% standar, 8% di wilayah perbatasan, 0% dan bebas pajak. IVA terutang saat diterima dan dikreditkan saat dibayar. E-faktur CFDI dan pajak yang dipotong tidak termasuk.",
-  "{document} (paid)": "{document} (dibayar)"
+  "{document} (paid)": "{document} (dibayar)",
+  "Another tax on this line": "Pajak lain di baris ini"
  },
  "accounts": {
   "13th month and retirement pay expense": "Beban gaji ke-13 dan pensiun",
@@ -5933,7 +5934,20 @@
   "Output IVA collected (IVA trasladado)": "IVA keluaran sudah diterima (IVA trasladado)",
   "Input IVA paid (IVA acreditable)": "IVA masukan sudah dibayar (IVA acreditable)",
   "Output IVA not yet collected (IVA trasladado)": "IVA keluaran belum diterima (IVA trasladado)",
-  "Input IVA not yet paid (IVA acreditable)": "IVA masukan belum dibayar (IVA acreditable)"
+  "Input IVA not yet paid (IVA acreditable)": "IVA masukan belum dibayar (IVA acreditable)",
+  "Due on receipt": "Jatuh tempo saat diterima",
+  "{days} days": "{days} hari",
+  "Sales": "Penjualan",
+  "Purchases": "Pembelian",
+  "Reverse charge": "Reverse charge",
+  "Exempt": "Bebas pajak",
+  "Main warehouse": "Gudang utama",
+  "Zero-rated": "Tarif nol",
+  "Exports": "Ekspor",
+  "border region": "wilayah perbatasan",
+  "Computers and IT equipment": "Komputer dan peralatan TI",
+  "Plant and machinery": "Pabrik dan mesin",
+  "Software and intangibles": "Perangkat lunak dan aset tak berwujud"
  },
  "messages": {
   "A band's percent is between 0 and 100, and its amount can't be negative.": "Persen lapisan antara 0 dan 100, dan jumlahnya tidak bisa negatif.",

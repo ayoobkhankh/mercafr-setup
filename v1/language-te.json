@@ -5071,7 +5071,8 @@
   "Tax due on payment": "చెల్లింపుతో కట్టాల్సిన ట్యాక్స్",
   "Tax is due on payment": "ట్యాక్స్ చెల్లింపుతో కట్టాలి",
   "VAT (IVA) 16% standard, 8% in the border regions, 0% and exempt. IVA is due when it is collected and claimed when it is paid. CFDI e-invoicing and tax withheld are not included.": "VAT (IVA) 16% స్టాండర్డ్, సరిహద్దు ప్రాంతాల్లో 8%, 0%, మినహాయింపు. IVA డబ్బు వచ్చినప్పుడు కట్టాలి, చెల్లించినప్పుడు క్లెయిమ్ అవుతుంది. CFDI ఈ-ఇన్‌వాయిస్, పట్టుకున్న ట్యాక్స్ ఇందులో లేవు.",
-  "{document} (paid)": "{document} (చెల్లించారు)"
+  "{document} (paid)": "{document} (చెల్లించారు)",
+  "Another tax on this line": "ఈ లైన్‌పై మరో పన్ను"
  },
  "accounts": {
   "13th month and retirement pay expense": "13వ నెల, రిటైర్మెంట్ జీతం ఖర్చు",
@@ -5933,7 +5934,20 @@
   "Output IVA collected (IVA trasladado)": "అవుట్‌పుట్ IVA, వచ్చింది (IVA trasladado)",
   "Input IVA paid (IVA acreditable)": "ఇన్‌పుట్ IVA, చెల్లించింది (IVA acreditable)",
   "Output IVA not yet collected (IVA trasladado)": "అవుట్‌పుట్ IVA, ఇంకా రాలేదు (IVA trasladado)",
-  "Input IVA not yet paid (IVA acreditable)": "ఇన్‌పుట్ IVA, ఇంకా చెల్లించలేదు (IVA acreditable)"
+  "Input IVA not yet paid (IVA acreditable)": "ఇన్‌పుట్ IVA, ఇంకా చెల్లించలేదు (IVA acreditable)",
+  "Due on receipt": "అందగానే చెల్లించాలి",
+  "{days} days": "{days} రోజులు",
+  "Sales": "అమ్మకాలు",
+  "Purchases": "కొనుగోళ్లు",
+  "Reverse charge": "రివర్స్ ఛార్జ్",
+  "Exempt": "ట్యాక్స్ మినహాయింపు",
+  "Main warehouse": "ప్రధాన గోడౌన్",
+  "Zero-rated": "సున్నా రేటు",
+  "Exports": "ఎగుమతి",
+  "border region": "సరిహద్దు ప్రాంతం",
+  "Computers and IT equipment": "కంప్యూటర్లు మరియు ఐటీ పరికరాలు",
+  "Plant and machinery": "ప్లాంట్ మరియు యంత్రాలు",
+  "Software and intangibles": "సాఫ్ట్‌వేర్ మరియు కనిపించని ఆస్తులు"
  },
  "messages": {
   "A band's percent is between 0 and 100, and its amount can't be negative.": "స్లాబ్ శాతం 0 నుండి 100 మధ్య ఉండాలి, దాని అమౌంట్ నెగెటివ్ కాకూడదు.",

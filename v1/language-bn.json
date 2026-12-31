@@ -5071,7 +5071,8 @@
   "Tax due on payment": "পেমেন্টে দেয় ট্যাক্স",
   "Tax is due on payment": "ট্যাক্স পেমেন্টের সময় দেয়",
   "VAT (IVA) 16% standard, 8% in the border regions, 0% and exempt. IVA is due when it is collected and claimed when it is paid. CFDI e-invoicing and tax withheld are not included.": "VAT (IVA) সাধারণ হার 16%, সীমান্ত অঞ্চলে 8%, 0% ও ট্যাক্সমুক্ত। টাকা পেলে IVA দেয় হয়, আর টাকা দিলে ক্লেম করা যায়। CFDI ই-ইনভয়েস ও কেটে রাখা ট্যাক্স এতে নেই।",
-  "{document} (paid)": "{document} (পরিশোধিত)"
+  "{document} (paid)": "{document} (পরিশোধিত)",
+  "Another tax on this line": "এই লাইনে আরেকটি কর"
  },
  "accounts": {
   "13th month and retirement pay expense": "13তম মাসের বেতন ও অবসর ভাতার খরচ",
@@ -5933,7 +5934,20 @@
   "Output IVA collected (IVA trasladado)": "আউটপুট IVA, আদায় হয়েছে (IVA trasladado)",
   "Input IVA paid (IVA acreditable)": "ইনপুট IVA, দেওয়া হয়েছে (IVA acreditable)",
   "Output IVA not yet collected (IVA trasladado)": "আউটপুট IVA, এখনও আদায় হয়নি (IVA trasladado)",
-  "Input IVA not yet paid (IVA acreditable)": "ইনপুট IVA, এখনও দেওয়া হয়নি (IVA acreditable)"
+  "Input IVA not yet paid (IVA acreditable)": "ইনপুট IVA, এখনও দেওয়া হয়নি (IVA acreditable)",
+  "Due on receipt": "পেলেই দিতে হবে",
+  "{days} days": "{days} দিন",
+  "Sales": "বিক্রি",
+  "Purchases": "ক্রয়",
+  "Reverse charge": "রিভার্স চার্জ",
+  "Exempt": "ট্যাক্সমুক্ত",
+  "Main warehouse": "প্রধান গুদাম",
+  "Zero-rated": "শূন্য হার",
+  "Exports": "রপ্তানি",
+  "border region": "সীমান্ত অঞ্চল",
+  "Computers and IT equipment": "কম্পিউটার ও আইটি সরঞ্জাম",
+  "Plant and machinery": "প্ল্যান্ট ও যন্ত্রপাতি",
+  "Software and intangibles": "সফটওয়্যার ও অদৃশ্য সম্পদ"
  },
  "messages": {
   "A band's percent is between 0 and 100, and its amount can't be negative.": "স্ল্যাবের শতাংশ 0 থেকে 100-এর মধ্যে হয়, আর তার টাকার অঙ্ক মাইনাস হতে পারে না।",

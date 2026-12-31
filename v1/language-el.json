@@ -5071,7 +5071,8 @@
   "Tax due on payment": "Φόρος οφειλόμενος με την πληρωμή",
   "Tax is due on payment": "Ο φόρος οφείλεται με την πληρωμή",
   "VAT (IVA) 16% standard, 8% in the border regions, 0% and exempt. IVA is due when it is collected and claimed when it is paid. CFDI e-invoicing and tax withheld are not included.": "ΦΠΑ (IVA) 16% κανονικός, 8% στις παραμεθόριες περιοχές, 0% και απαλλασσόμενα. Ο IVA οφείλεται όταν εισπράττεται και εκπίπτει όταν πληρώνεται. Η ηλεκτρονική τιμολόγηση CFDI και οι παρακρατούμενοι φόροι δεν περιλαμβάνονται.",
-  "{document} (paid)": "{document} (πληρωμένο)"
+  "{document} (paid)": "{document} (πληρωμένο)",
+  "Another tax on this line": "Άλλος φόρος σε αυτή τη γραμμή"
  },
  "accounts": {
   "13th month and retirement pay expense": "Έξοδο 13ου μισθού και συνταξιοδότησης",
@@ -5933,7 +5934,20 @@
   "Output IVA collected (IVA trasladado)": "IVA εκροών που εισπράχθηκε (IVA trasladado)",
   "Input IVA paid (IVA acreditable)": "IVA εισροών που πληρώθηκε (IVA acreditable)",
   "Output IVA not yet collected (IVA trasladado)": "IVA εκροών που δεν έχει εισπραχθεί (IVA trasladado)",
-  "Input IVA not yet paid (IVA acreditable)": "IVA εισροών που δεν έχει πληρωθεί (IVA acreditable)"
+  "Input IVA not yet paid (IVA acreditable)": "IVA εισροών που δεν έχει πληρωθεί (IVA acreditable)",
+  "Due on receipt": "Πληρωμή με την παραλαβή",
+  "{days} days": "{days} ημέρες",
+  "Sales": "Πωλήσεις",
+  "Purchases": "Αγορές",
+  "Reverse charge": "Αντίστροφη επιβάρυνση",
+  "Exempt": "Απαλλασσόμενο",
+  "Main warehouse": "Κύρια αποθήκη",
+  "Zero-rated": "Μηδενικός συντελεστής",
+  "Exports": "Εξαγωγές",
+  "border region": "παραμεθόρια περιοχή",
+  "Computers and IT equipment": "Υπολογιστές και εξοπλισμός πληροφορικής",
+  "Plant and machinery": "Εγκαταστάσεις και μηχανήματα",
+  "Software and intangibles": "Λογισμικό και άυλα"
  },
  "messages": {
   "A band's percent is between 0 and 100, and its amount can't be negative.": "Το ποσοστό ενός κλιμακίου είναι από 0 έως 100, και το ποσό του δεν μπορεί να είναι αρνητικό.",

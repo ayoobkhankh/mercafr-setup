@@ -5071,7 +5071,8 @@
   "Tax due on payment": "ضريبة مستحقة عند الدفع",
   "Tax is due on payment": "الضريبة تُستحق عند الدفع",
   "VAT (IVA) 16% standard, 8% in the border regions, 0% and exempt. IVA is due when it is collected and claimed when it is paid. CFDI e-invoicing and tax withheld are not included.": "ضريبة VAT (IVA) 16% الأساسية، و8% في المناطق الحدودية، و0% والمعفاة. تُستحق IVA عند تحصيلها وتُسترد عند دفعها. الفوترة الإلكترونية CFDI والضريبة المقتطعة غير مشمولتين.",
-  "{document} (paid)": "{document} (مدفوعة)"
+  "{document} (paid)": "{document} (مدفوعة)",
+  "Another tax on this line": "ضريبة أخرى على هذا السطر"
  },
  "accounts": {
   "13th month and retirement pay expense": "مصروف الشهر الثالث عشر ومكافأة التقاعد",
@@ -5933,7 +5934,20 @@
   "Output IVA collected (IVA trasladado)": "ضريبة مخرجات IVA المحصّلة (IVA trasladado)",
   "Input IVA paid (IVA acreditable)": "ضريبة مدخلات IVA المدفوعة (IVA acreditable)",
   "Output IVA not yet collected (IVA trasladado)": "ضريبة مخرجات IVA لم تُحصّل بعد (IVA trasladado)",
-  "Input IVA not yet paid (IVA acreditable)": "ضريبة مدخلات IVA لم تُدفع بعد (IVA acreditable)"
+  "Input IVA not yet paid (IVA acreditable)": "ضريبة مدخلات IVA لم تُدفع بعد (IVA acreditable)",
+  "Due on receipt": "مستحق عند الاستلام",
+  "{days} days": "{days} أيام",
+  "Sales": "المبيعات",
+  "Purchases": "المشتريات",
+  "Reverse charge": "الاحتساب العكسي",
+  "Exempt": "معفى",
+  "Main warehouse": "المستودع الرئيسي",
+  "Zero-rated": "نسبة الصفر",
+  "Exports": "صادرات",
+  "border region": "المنطقة الحدودية",
+  "Computers and IT equipment": "أجهزة الكمبيوتر ومعدات تقنية المعلومات",
+  "Plant and machinery": "المصانع والآلات",
+  "Software and intangibles": "البرمجيات والأصول غير الملموسة"
  },
  "messages": {
   "A band's percent is between 0 and 100, and its amount can't be negative.": "نسبة الشريحة بين 0 و100، ولا يمكن أن يكون مبلغها سالبًا.",

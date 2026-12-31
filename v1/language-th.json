@@ -5071,7 +5071,8 @@
   "Tax due on payment": "ภาษีถึงกำหนดเมื่อชำระเงิน",
   "Tax is due on payment": "ภาษีถึงกำหนดเมื่อชำระเงิน",
   "VAT (IVA) 16% standard, 8% in the border regions, 0% and exempt. IVA is due when it is collected and claimed when it is paid. CFDI e-invoicing and tax withheld are not included.": "VAT (IVA) 16% ปกติ 8% ในเขตชายแดน 0% และยกเว้น IVA ถึงกำหนดเมื่อได้รับเงิน และขอคืนได้เมื่อจ่ายเงิน ไม่รวมใบกำกับอิเล็กทรอนิกส์ CFDI และภาษีหัก ณ ที่จ่าย",
-  "{document} (paid)": "{document} (ชำระแล้ว)"
+  "{document} (paid)": "{document} (ชำระแล้ว)",
+  "Another tax on this line": "ภาษีอื่นในบรรทัดนี้"
  },
  "accounts": {
   "13th month and retirement pay expense": "ค่าใช้จ่ายเงินเดือนที่ 13 และเงินเกษียณ",
@@ -5933,7 +5934,20 @@
   "Output IVA collected (IVA trasladado)": "IVA ภาษีขายที่รับเงินแล้ว (IVA trasladado)",
   "Input IVA paid (IVA acreditable)": "IVA ภาษีซื้อที่จ่ายเงินแล้ว (IVA acreditable)",
   "Output IVA not yet collected (IVA trasladado)": "IVA ภาษีขายที่ยังไม่ได้รับเงิน (IVA trasladado)",
-  "Input IVA not yet paid (IVA acreditable)": "IVA ภาษีซื้อที่ยังไม่ได้จ่ายเงิน (IVA acreditable)"
+  "Input IVA not yet paid (IVA acreditable)": "IVA ภาษีซื้อที่ยังไม่ได้จ่ายเงิน (IVA acreditable)",
+  "Due on receipt": "ชำระทันทีเมื่อได้รับ",
+  "{days} days": "{days} วัน",
+  "Sales": "ขาย",
+  "Purchases": "ซื้อ",
+  "Reverse charge": "Reverse charge",
+  "Exempt": "ยกเว้นภาษี",
+  "Main warehouse": "คลังสินค้าหลัก",
+  "Zero-rated": "อัตราศูนย์",
+  "Exports": "ส่งออก",
+  "border region": "เขตชายแดน",
+  "Computers and IT equipment": "คอมพิวเตอร์และอุปกรณ์ไอที",
+  "Plant and machinery": "โรงงานและเครื่องจักร",
+  "Software and intangibles": "ซอฟต์แวร์และสินทรัพย์ไม่มีตัวตน"
  },
  "messages": {
   "A band's percent is between 0 and 100, and its amount can't be negative.": "เปอร์เซ็นต์ของขั้นอยู่ระหว่าง 0 ถึง 100 และจำนวนเงินติดลบไม่ได้",

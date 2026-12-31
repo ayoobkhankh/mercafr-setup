@@ -5071,7 +5071,8 @@
   "Tax due on payment": "Thuế phát sinh khi thanh toán",
   "Tax is due on payment": "Thuế phát sinh khi thanh toán",
   "VAT (IVA) 16% standard, 8% in the border regions, 0% and exempt. IVA is due when it is collected and claimed when it is paid. CFDI e-invoicing and tax withheld are not included.": "VAT (IVA) 16% phổ thông, 8% ở vùng biên giới, 0% và miễn thuế. IVA phải nộp khi thu được tiền và được khấu trừ khi trả tiền. Không gồm hóa đơn điện tử CFDI và thuế khấu trừ tại nguồn.",
-  "{document} (paid)": "{document} (đã thanh toán)"
+  "{document} (paid)": "{document} (đã thanh toán)",
+  "Another tax on this line": "Thêm thuế khác trên dòng này"
  },
  "accounts": {
   "13th month and retirement pay expense": "Chi phí lương tháng 13 và trợ cấp hưu trí",
@@ -5933,7 +5934,20 @@
   "Output IVA collected (IVA trasladado)": "IVA đầu ra đã thu (IVA trasladado)",
   "Input IVA paid (IVA acreditable)": "IVA đầu vào đã trả (IVA acreditable)",
   "Output IVA not yet collected (IVA trasladado)": "IVA đầu ra chưa thu (IVA trasladado)",
-  "Input IVA not yet paid (IVA acreditable)": "IVA đầu vào chưa trả (IVA acreditable)"
+  "Input IVA not yet paid (IVA acreditable)": "IVA đầu vào chưa trả (IVA acreditable)",
+  "Due on receipt": "Trả ngay khi nhận",
+  "{days} days": "{days} ngày",
+  "Sales": "Bán hàng",
+  "Purchases": "Mua hàng",
+  "Reverse charge": "Reverse charge",
+  "Exempt": "Miễn thuế",
+  "Main warehouse": "Kho chính",
+  "Zero-rated": "Thuế suất 0%",
+  "Exports": "Xuất khẩu",
+  "border region": "vùng biên giới",
+  "Computers and IT equipment": "Máy tính và thiết bị CNTT",
+  "Plant and machinery": "Nhà xưởng và máy móc",
+  "Software and intangibles": "Phần mềm và tài sản vô hình"
  },
  "messages": {
   "A band's percent is between 0 and 100, and its amount can't be negative.": "Phần trăm của bậc từ 0 đến 100, và số tiền không được âm.",

@@ -5071,7 +5071,8 @@
   "Tax due on payment": "भुगतान पर देय टैक्स",
   "Tax is due on payment": "टैक्स भुगतान पर देय है",
   "VAT (IVA) 16% standard, 8% in the border regions, 0% and exempt. IVA is due when it is collected and claimed when it is paid. CFDI e-invoicing and tax withheld are not included.": "VAT (IVA) सामान्य 16%, सीमा वाले इलाकों में 8%, 0% और छूट वाला। IVA पैसा मिलने पर देय होता है और चुकाने पर क्लेम होता है। CFDI ई-इनवॉइस और काटा गया टैक्स शामिल नहीं हैं।",
-  "{document} (paid)": "{document} (भुगतान)"
+  "{document} (paid)": "{document} (भुगतान)",
+  "Another tax on this line": "इस लाइन पर एक और टैक्स"
  },
  "accounts": {
   "13th month and retirement pay expense": "13वें महीने और रिटायरमेंट सैलरी का खर्च",
@@ -5933,7 +5934,20 @@
   "Output IVA collected (IVA trasladado)": "आउटपुट IVA, मिल चुका (IVA trasladado)",
   "Input IVA paid (IVA acreditable)": "इनपुट IVA, चुकाया हुआ (IVA acreditable)",
   "Output IVA not yet collected (IVA trasladado)": "आउटपुट IVA, अभी नहीं मिला (IVA trasladado)",
-  "Input IVA not yet paid (IVA acreditable)": "इनपुट IVA, अभी नहीं चुकाया (IVA acreditable)"
+  "Input IVA not yet paid (IVA acreditable)": "इनपुट IVA, अभी नहीं चुकाया (IVA acreditable)",
+  "Due on receipt": "मिलते ही देय",
+  "{days} days": "{days} दिन",
+  "Sales": "बिक्री",
+  "Purchases": "खरीद",
+  "Reverse charge": "रिवर्स चार्ज",
+  "Exempt": "टैक्स से छूट",
+  "Main warehouse": "मुख्य वेयरहाउस",
+  "Zero-rated": "शून्य दर",
+  "Exports": "निर्यात",
+  "border region": "सीमा क्षेत्र",
+  "Computers and IT equipment": "कंप्यूटर और आईटी उपकरण",
+  "Plant and machinery": "संयंत्र और मशीनरी",
+  "Software and intangibles": "सॉफ़्टवेयर और अमूर्त संपत्ति"
  },
  "messages": {
   "A band's percent is between 0 and 100, and its amount can't be negative.": "स्लैब का प्रतिशत 0 से 100 के बीच होता है, और उसकी रकम माइनस नहीं हो सकती।",

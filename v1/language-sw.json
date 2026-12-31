@@ -5071,7 +5071,8 @@
   "Tax due on payment": "Kodi inayodaiwa kwa malipo",
   "Tax is due on payment": "Kodi inadaiwa inapolipwa",
   "VAT (IVA) 16% standard, 8% in the border regions, 0% and exempt. IVA is due when it is collected and claimed when it is paid. CFDI e-invoicing and tax withheld are not included.": "VAT (IVA) 16% ya kawaida, 8% katika maeneo ya mpakani, 0% na iliyosamehewa. IVA inadaiwa inapokusanywa na kudaiwa kurudishwa inapolipwa. Ankara za kielektroniki za CFDI na kodi iliyozuiliwa hazijajumuishwa.",
-  "{document} (paid)": "{document} (imelipwa)"
+  "{document} (paid)": "{document} (imelipwa)",
+  "Another tax on this line": "Kodi nyingine kwenye mstari huu"
  },
  "accounts": {
   "13th month and retirement pay expense": "Gharama ya mshahara wa 13 na mafao ya kustaafu",
@@ -5933,7 +5934,20 @@
   "Output IVA collected (IVA trasladado)": "IVA ya mauzo iliyokusanywa (IVA trasladado)",
   "Input IVA paid (IVA acreditable)": "IVA ya manunuzi iliyolipwa (IVA acreditable)",
   "Output IVA not yet collected (IVA trasladado)": "IVA ya mauzo ambayo bado haijakusanywa (IVA trasladado)",
-  "Input IVA not yet paid (IVA acreditable)": "IVA ya manunuzi ambayo bado haijalipwa (IVA acreditable)"
+  "Input IVA not yet paid (IVA acreditable)": "IVA ya manunuzi ambayo bado haijalipwa (IVA acreditable)",
+  "Due on receipt": "Hulipwa inapopokelewa",
+  "{days} days": "Siku {days}",
+  "Sales": "Mauzo",
+  "Purchases": "Manunuzi",
+  "Reverse charge": "Kodi kwa mnunuzi",
+  "Exempt": "Imesamehewa",
+  "Main warehouse": "Ghala kuu",
+  "Zero-rated": "Kiwango sifuri",
+  "Exports": "Mauzo ya nje",
+  "border region": "eneo la mpakani",
+  "Computers and IT equipment": "Kompyuta na vifaa vya TEHAMA",
+  "Plant and machinery": "Mitambo na mashine",
+  "Software and intangibles": "Programu na mali zisizoshikika"
  },
  "messages": {
   "A band's percent is between 0 and 100, and its amount can't be negative.": "Asilimia ya daraja ni kati ya 0 na 100, na kiasi chake hakiwezi kuwa hasi.",

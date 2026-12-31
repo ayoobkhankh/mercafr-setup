@@ -5071,7 +5071,8 @@
   "Tax due on payment": "Ödemeyle doğan vergi",
   "Tax is due on payment": "Vergi ödemeyle doğar",
   "VAT (IVA) 16% standard, 8% in the border regions, 0% and exempt. IVA is due when it is collected and claimed when it is paid. CFDI e-invoicing and tax withheld are not included.": "KDV (IVA) standart %16, sınır bölgelerinde %8, %0 ve istisna. IVA tahsil edilince borç olur, ödenince indirilir. CFDI e-fatura ve kesilen vergiler dahil değildir.",
-  "{document} (paid)": "{document} (ödendi)"
+  "{document} (paid)": "{document} (ödendi)",
+  "Another tax on this line": "Bu satıra başka vergi"
  },
  "accounts": {
   "13th month and retirement pay expense": "13. maaş ve emeklilik ödemesi gideri",
@@ -5933,7 +5934,20 @@
   "Output IVA collected (IVA trasladado)": "Tahsil edilen hesaplanan IVA (IVA trasladado)",
   "Input IVA paid (IVA acreditable)": "Ödenen indirilecek IVA (IVA acreditable)",
   "Output IVA not yet collected (IVA trasladado)": "Henüz tahsil edilmemiş hesaplanan IVA (IVA trasladado)",
-  "Input IVA not yet paid (IVA acreditable)": "Henüz ödenmemiş indirilecek IVA (IVA acreditable)"
+  "Input IVA not yet paid (IVA acreditable)": "Henüz ödenmemiş indirilecek IVA (IVA acreditable)",
+  "Due on receipt": "Peşin",
+  "{days} days": "{days} gün",
+  "Sales": "Satışlar",
+  "Purchases": "Alışlar",
+  "Reverse charge": "Tersine yükümlülük",
+  "Exempt": "İstisna",
+  "Main warehouse": "Ana depo",
+  "Zero-rated": "Sıfır oranlı",
+  "Exports": "İhracat",
+  "border region": "sınır bölgesi",
+  "Computers and IT equipment": "Bilgisayar ve BT ekipmanı",
+  "Plant and machinery": "Tesis ve makineler",
+  "Software and intangibles": "Yazılım ve maddi olmayan varlıklar"
  },
  "messages": {
   "A band's percent is between 0 and 100, and its amount can't be negative.": "Bir dilimin yüzdesi 0 ile 100 arasındadır ve tutarı eksi olamaz.",

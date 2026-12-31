@@ -5071,7 +5071,8 @@
   "Tax due on payment": "ਭੁਗਤਾਨ 'ਤੇ ਬਣਦਾ ਟੈਕਸ",
   "Tax is due on payment": "ਟੈਕਸ ਭੁਗਤਾਨ 'ਤੇ ਬਣਦਾ ਹੈ",
   "VAT (IVA) 16% standard, 8% in the border regions, 0% and exempt. IVA is due when it is collected and claimed when it is paid. CFDI e-invoicing and tax withheld are not included.": "VAT (IVA) 16% ਆਮ, ਸਰਹੱਦੀ ਇਲਾਕਿਆਂ ਵਿੱਚ 8%, 0% ਅਤੇ ਛੋਟ ਵਾਲਾ। IVA ਪੈਸੇ ਮਿਲਣ 'ਤੇ ਦੇਣਾ ਬਣਦਾ ਹੈ ਅਤੇ ਦੇਣ 'ਤੇ ਕਲੇਮ ਹੁੰਦਾ ਹੈ। CFDI ਈ-ਇਨਵੌਇਸ ਅਤੇ ਕੱਟਿਆ ਗਿਆ ਟੈਕਸ ਸ਼ਾਮਲ ਨਹੀਂ ਹਨ।",
-  "{document} (paid)": "{document} (ਭੁਗਤਾਨ)"
+  "{document} (paid)": "{document} (ਭੁਗਤਾਨ)",
+  "Another tax on this line": "ਇਸ ਲਾਈਨ 'ਤੇ ਇੱਕ ਹੋਰ ਟੈਕਸ"
  },
  "accounts": {
   "13th month and retirement pay expense": "13ਵੇਂ ਮਹੀਨੇ ਦੀ ਤਨਖਾਹ ਅਤੇ ਰਿਟਾਇਰਮੈਂਟ ਪੇ ਖਰਚਾ",
@@ -5933,7 +5934,20 @@
   "Output IVA collected (IVA trasladado)": "ਆਊਟਪੁੱਟ IVA, ਮਿਲ ਚੁੱਕਾ (IVA trasladado)",
   "Input IVA paid (IVA acreditable)": "ਇਨਪੁੱਟ IVA, ਦਿੱਤਾ ਹੋਇਆ (IVA acreditable)",
   "Output IVA not yet collected (IVA trasladado)": "ਆਊਟਪੁੱਟ IVA, ਅਜੇ ਨਹੀਂ ਮਿਲਿਆ (IVA trasladado)",
-  "Input IVA not yet paid (IVA acreditable)": "ਇਨਪੁੱਟ IVA, ਅਜੇ ਨਹੀਂ ਦਿੱਤਾ (IVA acreditable)"
+  "Input IVA not yet paid (IVA acreditable)": "ਇਨਪੁੱਟ IVA, ਅਜੇ ਨਹੀਂ ਦਿੱਤਾ (IVA acreditable)",
+  "Due on receipt": "ਮਿਲਦੇ ਹੀ ਦੇਣਾ",
+  "{days} days": "{days} ਦਿਨ",
+  "Sales": "ਵਿਕਰੀ",
+  "Purchases": "ਖਰੀਦ",
+  "Reverse charge": "ਰਿਵਰਸ ਚਾਰਜ",
+  "Exempt": "ਟੈਕਸ ਤੋਂ ਛੋਟ",
+  "Main warehouse": "ਮੁੱਖ ਗੋਦਾਮ",
+  "Zero-rated": "ਜ਼ੀਰੋ ਦਰ",
+  "Exports": "ਨਿਰਯਾਤ",
+  "border region": "ਸਰਹੱਦੀ ਖੇਤਰ",
+  "Computers and IT equipment": "ਕੰਪਿਊਟਰ ਅਤੇ ਆਈਟੀ ਸਾਜ਼ੋ-ਸਾਮਾਨ",
+  "Plant and machinery": "ਪਲਾਂਟ ਅਤੇ ਮਸ਼ੀਨਰੀ",
+  "Software and intangibles": "ਸੌਫਟਵੇਅਰ ਅਤੇ ਅਮੂਰਤ ਸੰਪਤੀ"
  },
  "messages": {
   "A band's percent is between 0 and 100, and its amount can't be negative.": "ਸਲੈਬ ਦਾ ਪ੍ਰਤੀਸ਼ਤ 0 ਤੋਂ 100 ਵਿਚਕਾਰ ਹੁੰਦਾ ਹੈ, ਅਤੇ ਇਸ ਦੀ ਰਕਮ ਮਾਈਨਸ ਵਿੱਚ ਨਹੀਂ ਹੋ ਸਕਦੀ।",

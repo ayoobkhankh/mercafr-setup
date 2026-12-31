@@ -5252,7 +5252,8 @@
   "Tax due on payment": "Steuer mit der Zahlung fällig",
   "Tax is due on payment": "Steuer wird mit der Zahlung fällig",
   "VAT (IVA) 16% standard, 8% in the border regions, 0% and exempt. IVA is due when it is collected and claimed when it is paid. CFDI e-invoicing and tax withheld are not included.": "MwSt. (IVA) 16 % normal, 8 % in den Grenzregionen, 0 % und steuerbefreit. Die IVA wird mit dem Zahlungseingang geschuldet und mit der Zahlung abgezogen. CFDI-E-Rechnungen und einbehaltene Steuern sind nicht enthalten.",
-  "{document} (paid)": "{document} (bezahlt)"
+  "{document} (paid)": "{document} (bezahlt)",
+  "Another tax on this line": "Weitere Steuer auf dieser Zeile"
  },
  "accounts": {
   "13th month and retirement pay expense": "Aufwand für 13. Gehalt und Abfertigungen",
@@ -6114,7 +6115,20 @@
   "Output IVA collected (IVA trasladado)": "Umsatzsteuer, vereinnahmt (IVA trasladado)",
   "Input IVA paid (IVA acreditable)": "Vorsteuer, bezahlt (IVA acreditable)",
   "Output IVA not yet collected (IVA trasladado)": "Umsatzsteuer, noch nicht vereinnahmt (IVA trasladado)",
-  "Input IVA not yet paid (IVA acreditable)": "Vorsteuer, noch nicht bezahlt (IVA acreditable)"
+  "Input IVA not yet paid (IVA acreditable)": "Vorsteuer, noch nicht bezahlt (IVA acreditable)",
+  "Due on receipt": "Fällig bei Erhalt",
+  "{days} days": "{days} Tage",
+  "Sales": "Verkäufe",
+  "Purchases": "Einkäufe",
+  "Reverse charge": "Steuerschuldumkehr",
+  "Exempt": "Steuerbefreit",
+  "Main warehouse": "Hauptlager",
+  "Zero-rated": "Nullsatz",
+  "Exports": "Ausfuhr",
+  "border region": "Grenzregion",
+  "Computers and IT equipment": "Computer und IT-Ausstattung",
+  "Plant and machinery": "Technische Anlagen und Maschinen",
+  "Software and intangibles": "Software und immaterielle Werte"
  },
  "messages": {
   " (and {1} more rows)": " (und {1} weitere Zeilen)",

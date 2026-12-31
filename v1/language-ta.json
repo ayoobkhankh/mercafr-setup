@@ -5071,7 +5071,8 @@
   "Tax due on payment": "பணம் செலுத்தும்போது வரும் வரி",
   "Tax is due on payment": "பணம் செலுத்தும்போது வரி வரும்",
   "VAT (IVA) 16% standard, 8% in the border regions, 0% and exempt. IVA is due when it is collected and claimed when it is paid. CFDI e-invoicing and tax withheld are not included.": "VAT (IVA) வழக்கமாக 16%, எல்லைப் பகுதிகளில் 8%, 0%, வரிவிலக்கு. IVA பணம் கிடைத்ததும் கட்ட வேண்டும், பணம் கொடுத்ததும் க்ளெய்ம் செய்யலாம். CFDI மின்-இன்வாய்ஸும் பிடித்த வரியும் சேர்க்கப்படவில்லை.",
-  "{document} (paid)": "{document} (பணம் செலுத்தியது)"
+  "{document} (paid)": "{document} (பணம் செலுத்தியது)",
+  "Another tax on this line": "இந்த வரியில் இன்னொரு வரி"
  },
  "accounts": {
   "13th month and retirement pay expense": "13-ஆம் மாதச் சம்பளம், ஓய்வுக்காலச் செலவு",
@@ -5933,7 +5934,20 @@
   "Output IVA collected (IVA trasladado)": "அவுட்புட் IVA, கிடைத்தது (IVA trasladado)",
   "Input IVA paid (IVA acreditable)": "இன்புட் IVA, செலுத்தியது (IVA acreditable)",
   "Output IVA not yet collected (IVA trasladado)": "அவுட்புட் IVA, இன்னும் கிடைக்கவில்லை (IVA trasladado)",
-  "Input IVA not yet paid (IVA acreditable)": "இன்புட் IVA, இன்னும் செலுத்தவில்லை (IVA acreditable)"
+  "Input IVA not yet paid (IVA acreditable)": "இன்புட் IVA, இன்னும் செலுத்தவில்லை (IVA acreditable)",
+  "Due on receipt": "கிடைத்ததும் செலுத்த வேண்டும்",
+  "{days} days": "{days} நாட்கள்",
+  "Sales": "விற்பனை",
+  "Purchases": "கொள்முதல்",
+  "Reverse charge": "ரிவர்ஸ் சார்ஜ்",
+  "Exempt": "வரிவிலக்கு",
+  "Main warehouse": "முதன்மைக் கிடங்கு",
+  "Zero-rated": "பூஜ்ய விகிதம்",
+  "Exports": "ஏற்றுமதி",
+  "border region": "எல்லைப் பகுதி",
+  "Computers and IT equipment": "கணினிகள் மற்றும் ஐடி உபகரணங்கள்",
+  "Plant and machinery": "ஆலை மற்றும் இயந்திரங்கள்",
+  "Software and intangibles": "மென்பொருள் மற்றும் அருவச் சொத்துகள்"
  },
  "messages": {
   "A band's percent is between 0 and 100, and its amount can't be negative.": "ஸ்லாபின் சதவீதம் 0 முதல் 100 வரை இருக்க வேண்டும், தொகை மைனஸாக இருக்க முடியாது.",

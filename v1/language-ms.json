@@ -5071,7 +5071,8 @@
   "Tax due on payment": "Cukai terhutang semasa bayaran",
   "Tax is due on payment": "Cukai terhutang semasa bayaran",
   "VAT (IVA) 16% standard, 8% in the border regions, 0% and exempt. IVA is due when it is collected and claimed when it is paid. CFDI e-invoicing and tax withheld are not included.": "VAT (IVA) 16% standard, 8% di kawasan sempadan, 0% dan dikecualikan. IVA terhutang apabila dikutip dan dituntut apabila dibayar. E-invois CFDI dan cukai yang ditahan tidak termasuk.",
-  "{document} (paid)": "{document} (dibayar)"
+  "{document} (paid)": "{document} (dibayar)",
+  "Another tax on this line": "Cukai lain pada baris ini"
  },
  "accounts": {
   "13th month and retirement pay expense": "Belanja gaji bulan ke-13 dan persaraan",
@@ -5933,7 +5934,20 @@
   "Output IVA collected (IVA trasladado)": "IVA output sudah dikutip (IVA trasladado)",
   "Input IVA paid (IVA acreditable)": "IVA input sudah dibayar (IVA acreditable)",
   "Output IVA not yet collected (IVA trasladado)": "IVA output belum dikutip (IVA trasladado)",
-  "Input IVA not yet paid (IVA acreditable)": "IVA input belum dibayar (IVA acreditable)"
+  "Input IVA not yet paid (IVA acreditable)": "IVA input belum dibayar (IVA acreditable)",
+  "Due on receipt": "Bayar apabila diterima",
+  "{days} days": "{days} hari",
+  "Sales": "Jualan",
+  "Purchases": "Belian",
+  "Reverse charge": "Caj berbalik",
+  "Exempt": "Dikecualikan",
+  "Main warehouse": "Gudang utama",
+  "Zero-rated": "Kadar sifar",
+  "Exports": "Eksport",
+  "border region": "kawasan sempadan",
+  "Computers and IT equipment": "Komputer dan peralatan IT",
+  "Plant and machinery": "Loji dan jentera",
+  "Software and intangibles": "Perisian dan aset tak ketara"
  },
  "messages": {
   "A band's percent is between 0 and 100, and its amount can't be negative.": "Peratus jalur mestilah antara 0 dan 100, dan amaunnya tidak boleh negatif.",

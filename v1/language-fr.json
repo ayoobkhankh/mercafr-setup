@@ -5071,7 +5071,8 @@
   "Tax due on payment": "Taxe due au paiement",
   "Tax is due on payment": "La taxe est due au paiement",
   "VAT (IVA) 16% standard, 8% in the border regions, 0% and exempt. IVA is due when it is collected and claimed when it is paid. CFDI e-invoicing and tax withheld are not included.": "TVA (IVA) 16 % (taux normal), 8 % dans les régions frontalières, 0 % et exonéré. L'IVA est due à l'encaissement et déduite au paiement. La facture électronique CFDI et les retenues ne sont pas incluses.",
-  "{document} (paid)": "{document} (payé)"
+  "{document} (paid)": "{document} (payé)",
+  "Another tax on this line": "Autre taxe sur cette ligne"
  },
  "accounts": {
   "13th month and retirement pay expense": "Charge de 13e mois et de retraite",
@@ -5933,7 +5934,20 @@
   "Output IVA collected (IVA trasladado)": "IVA collectée encaissée (IVA trasladado)",
   "Input IVA paid (IVA acreditable)": "IVA déductible payée (IVA acreditable)",
   "Output IVA not yet collected (IVA trasladado)": "IVA collectée non encore encaissée (IVA trasladado)",
-  "Input IVA not yet paid (IVA acreditable)": "IVA déductible non encore payée (IVA acreditable)"
+  "Input IVA not yet paid (IVA acreditable)": "IVA déductible non encore payée (IVA acreditable)",
+  "Due on receipt": "À réception",
+  "{days} days": "{days} jours",
+  "Sales": "Ventes",
+  "Purchases": "Achats",
+  "Reverse charge": "Autoliquidation",
+  "Exempt": "Exonéré",
+  "Main warehouse": "Entrepôt principal",
+  "Zero-rated": "Taux zéro",
+  "Exports": "Exportation",
+  "border region": "région frontalière",
+  "Computers and IT equipment": "Matériel informatique",
+  "Plant and machinery": "Installations et machines",
+  "Software and intangibles": "Logiciels et immobilisations incorporelles"
  },
  "messages": {
   "A band's percent is between 0 and 100, and its amount can't be negative.": "Le pourcentage d'une tranche est compris entre 0 et 100, et son montant ne peut pas être négatif.",

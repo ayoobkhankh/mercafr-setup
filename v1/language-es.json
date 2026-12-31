@@ -5252,7 +5252,8 @@
   "Tax due on payment": "Impuesto devengado con el pago",
   "Tax is due on payment": "El impuesto se debe al cobrar o pagar",
   "VAT (IVA) 16% standard, 8% in the border regions, 0% and exempt. IVA is due when it is collected and claimed when it is paid. CFDI e-invoicing and tax withheld are not included.": "IVA 16 % general, 8 % en la región fronteriza, 0 % y exento. El IVA se debe al cobrarse y se acredita al pagarse. La factura electrónica CFDI y las retenciones no están incluidas.",
-  "{document} (paid)": "{document} (pagado)"
+  "{document} (paid)": "{document} (pagado)",
+  "Another tax on this line": "Otro impuesto en esta línea"
  },
  "accounts": {
   "13th month and retirement pay expense": "Gasto por decimotercer mes y jubilación",
@@ -6114,7 +6115,20 @@
   "Output IVA collected (IVA trasladado)": "IVA trasladado cobrado",
   "Input IVA paid (IVA acreditable)": "IVA acreditable pagado",
   "Output IVA not yet collected (IVA trasladado)": "IVA trasladado no cobrado",
-  "Input IVA not yet paid (IVA acreditable)": "IVA acreditable pendiente de pago"
+  "Input IVA not yet paid (IVA acreditable)": "IVA acreditable pendiente de pago",
+  "Due on receipt": "Vence al recibir",
+  "{days} days": "{days} días",
+  "Sales": "Ventas",
+  "Purchases": "Compras",
+  "Reverse charge": "Inversión del sujeto pasivo",
+  "Exempt": "Exento",
+  "Main warehouse": "Almacén principal",
+  "Zero-rated": "Tipo cero",
+  "Exports": "Exportación",
+  "border region": "región fronteriza",
+  "Computers and IT equipment": "Equipos informáticos",
+  "Plant and machinery": "Maquinaria y equipo",
+  "Software and intangibles": "Software e intangibles"
  },
  "messages": {
   " (and {1} more rows)": " (y {1} filas más)",

@@ -5071,7 +5071,8 @@
   "Tax due on payment": "പണം വരുമ്പോൾ അടയ്ക്കാനാകുന്ന ടാക്സ്",
   "Tax is due on payment": "ടാക്സ് പണം വരുമ്പോൾ",
   "VAT (IVA) 16% standard, 8% in the border regions, 0% and exempt. IVA is due when it is collected and claimed when it is paid. CFDI e-invoicing and tax withheld are not included.": "VAT (IVA): സ്റ്റാൻഡേർഡ് 16%, അതിർത്തി പ്രദേശങ്ങളിൽ 8%, 0%, ഒഴിവുള്ളത്. പണം കിട്ടുമ്പോൾ IVA അടയ്ക്കണം, പണം കൊടുക്കുമ്പോൾ ക്ലെയിം ചെയ്യാം. CFDI ഇ-ഇൻവോയ്സും പിടിച്ച ടാക്സും ഇതിൽ ഇല്ല.",
-  "{document} (paid)": "{document} (പണം കൊടുത്തു)"
+  "{document} (paid)": "{document} (പണം കൊടുത്തു)",
+  "Another tax on this line": "ഈ വരിയിൽ മറ്റൊരു ടാക്സ്"
  },
  "accounts": {
   "13th month and retirement pay expense": "13-ാം മാസ, റിട്ടയർമെന്റ് ശമ്പള ചെലവ്",
@@ -5933,7 +5934,20 @@
   "Output IVA collected (IVA trasladado)": "ഔട്ട്പുട്ട് IVA, കിട്ടിയത് (IVA trasladado)",
   "Input IVA paid (IVA acreditable)": "ഇൻപുട്ട് IVA, കൊടുത്തത് (IVA acreditable)",
   "Output IVA not yet collected (IVA trasladado)": "ഔട്ട്പുട്ട് IVA, ഇനിയും കിട്ടാനുള്ളത് (IVA trasladado)",
-  "Input IVA not yet paid (IVA acreditable)": "ഇൻപുട്ട് IVA, ഇനിയും കൊടുക്കാനുള്ളത് (IVA acreditable)"
+  "Input IVA not yet paid (IVA acreditable)": "ഇൻപുട്ട് IVA, ഇനിയും കൊടുക്കാനുള്ളത് (IVA acreditable)",
+  "Due on receipt": "കിട്ടിയാലുടൻ അടയ്ക്കണം",
+  "{days} days": "{days} ദിവസം",
+  "Sales": "സെയിൽസ്",
+  "Purchases": "പർച്ചേസ്",
+  "Reverse charge": "റിവേഴ്സ് ചാർജ്",
+  "Exempt": "ടാക്സ് ഒഴിവുള്ളത്",
+  "Main warehouse": "പ്രധാന വെയർഹൗസ്",
+  "Zero-rated": "പൂജ്യം നിരക്ക്",
+  "Exports": "കയറ്റുമതി",
+  "border region": "അതിർത്തി പ്രദേശം",
+  "Computers and IT equipment": "കമ്പ്യൂട്ടറുകളും ഐടി ഉപകരണങ്ങളും",
+  "Plant and machinery": "പ്ലാന്റും മെഷിനറിയും",
+  "Software and intangibles": "സോഫ്റ്റ്‌വെയറും അദൃശ്യ ആസ്തികളും"
  },
  "messages": {
   "A band's percent is between 0 and 100, and its amount can't be negative.": "സ്ലാബിന്റെ ശതമാനം 0-നും 100-നും ഇടയിലായിരിക്കണം, തുക മൈനസ് ആകാൻ പാടില്ല.",
