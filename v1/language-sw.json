@@ -5096,7 +5096,9 @@
   "Department and projects from": "Idara na miradi kuanzia",
   "Pay periods that end before this day keep the earlier ones.": "Vipindi vya malipo vinavyoisha kabla ya siku hii vinabaki na vya awali.",
   "From joining": "Tangu kujiunga",
-  "This business has no users yet. Choose a username and password for its admin.": "Biashara hii bado haina watumiaji. Chagua jina la mtumiaji na nenosiri la msimamizi wake."
+  "This business has no users yet. Choose a username and password for its admin.": "Biashara hii bado haina watumiaji. Chagua jina la mtumiaji na nenosiri la msimamizi wake.",
+  "Credits|the makers of what the app is built with": "Shukrani",
+  "Mercafr Accounting is built with these. Thank you to the people who make them.": "Mercafr Accounting imejengwa kwa hizi. Asante kwa wote wanaozitengeneza."
  },
  "accounts": {
   "13th month and retirement pay expense": "Gharama ya mshahara wa 13 na mafao ya kustaafu",
@@ -6980,6 +6982,7 @@
   "Line {1}: a minus amount (a deduction) doesn't work on a transfer or on an account in another currency.": "Mstari {1}: kiasi cha kutoa (makato) hakifanyi kazi kwenye uhamisho au kwenye akaunti ya sarafu nyingine.",
   "The month the year begins in is from 1 to 12.": "Mwezi ambao mwaka unaanza ni 1 hadi 12.",
   "Enter the new value.": "Weka thamani mpya.",
-  "This business has users already. Sign in as one of them.": "Biashara hii tayari ina watumiaji. Ingia kama mmoja wao."
+  "This business has users already. Sign in as one of them.": "Biashara hii tayari ina watumiaji. Ingia kama mmoja wao.",
+  "This link isn't in the list.": "Kiungo hiki hakipo kwenye orodha."
  }
 }

@@ -5096,7 +5096,9 @@
   "Department and projects from": "Τμήμα και έργα από",
   "Pay periods that end before this day keep the earlier ones.": "Οι περίοδοι μισθοδοσίας που λήγουν πριν από αυτή την ημέρα κρατούν τα προηγούμενα.",
   "From joining": "Από την πρόσληψη",
-  "This business has no users yet. Choose a username and password for its admin.": "Αυτή η επιχείρηση δεν έχει ακόμη χρήστες. Επιλέξτε όνομα χρήστη και κωδικό για τον διαχειριστή της."
+  "This business has no users yet. Choose a username and password for its admin.": "Αυτή η επιχείρηση δεν έχει ακόμη χρήστες. Επιλέξτε όνομα χρήστη και κωδικό για τον διαχειριστή της.",
+  "Credits|the makers of what the app is built with": "Συντελεστές",
+  "Mercafr Accounting is built with these. Thank you to the people who make them.": "Το Mercafr Accounting είναι φτιαγμένο με αυτά. Ευχαριστούμε όσους τα δημιουργούν."
  },
  "accounts": {
   "13th month and retirement pay expense": "Έξοδο 13ου μισθού και συνταξιοδότησης",
@@ -6980,6 +6982,7 @@
   "Line {1}: a minus amount (a deduction) doesn't work on a transfer or on an account in another currency.": "Γραμμή {1}: ένα αρνητικό ποσό (κράτηση) δεν γίνεται σε μεταφορά ή σε λογαριασμό με άλλο νόμισμα.",
   "The month the year begins in is from 1 to 12.": "Ο μήνας που αρχίζει το έτος είναι από 1 έως 12.",
   "Enter the new value.": "Εισαγάγετε τη νέα τιμή.",
-  "This business has users already. Sign in as one of them.": "Αυτή η επιχείρηση έχει ήδη χρήστες. Συνδεθείτε ως ένας από αυτούς."
+  "This business has users already. Sign in as one of them.": "Αυτή η επιχείρηση έχει ήδη χρήστες. Συνδεθείτε ως ένας από αυτούς.",
+  "This link isn't in the list.": "Αυτός ο σύνδεσμος δεν υπάρχει στη λίστα."
  }
 }

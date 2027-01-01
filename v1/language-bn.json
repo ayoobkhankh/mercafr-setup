@@ -5096,7 +5096,9 @@
   "Department and projects from": "ডিপার্টমেন্ট ও প্রজেক্ট যেদিন থেকে",
   "Pay periods that end before this day keep the earlier ones.": "এই দিনের আগে শেষ হওয়া বেতনের সময়কালে আগেরগুলোই থাকবে।",
   "From joining": "যোগ দেওয়ার দিন থেকে",
-  "This business has no users yet. Choose a username and password for its admin.": "এই ব্যবসায় এখনও কোনো ব্যবহারকারী নেই। অ্যাডমিনের জন্য ইউজারনেম ও পাসওয়ার্ড বেছে নিন।"
+  "This business has no users yet. Choose a username and password for its admin.": "এই ব্যবসায় এখনও কোনো ব্যবহারকারী নেই। অ্যাডমিনের জন্য ইউজারনেম ও পাসওয়ার্ড বেছে নিন।",
+  "Credits|the makers of what the app is built with": "কৃতজ্ঞতা",
+  "Mercafr Accounting is built with these. Thank you to the people who make them.": "Mercafr Accounting এগুলো দিয়ে তৈরি। যাঁরা এগুলো বানান, তাঁদের ধন্যবাদ।"
  },
  "accounts": {
   "13th month and retirement pay expense": "13তম মাসের বেতন ও অবসর ভাতার খরচ",
@@ -6980,6 +6982,7 @@
   "Line {1}: a minus amount (a deduction) doesn't work on a transfer or on an account in another currency.": "লাইন {1}: মাইনাস অঙ্ক (কর্তন) ট্রান্সফারে বা অন্য মুদ্রার অ্যাকাউন্টে চলে না।",
   "The month the year begins in is from 1 to 12.": "বছর শুরুর মাস 1 থেকে 12।",
   "Enter the new value.": "নতুন মান দিন।",
-  "This business has users already. Sign in as one of them.": "এই ব্যবসায় আগে থেকেই ব্যবহারকারী আছে। তাদের একজন হিসেবে লগইন করুন।"
+  "This business has users already. Sign in as one of them.": "এই ব্যবসায় আগে থেকেই ব্যবহারকারী আছে। তাদের একজন হিসেবে লগইন করুন।",
+  "This link isn't in the list.": "এই লিঙ্কটি তালিকায় নেই।"
  }
 }

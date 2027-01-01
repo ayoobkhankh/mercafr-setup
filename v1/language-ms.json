@@ -5096,7 +5096,9 @@
   "Department and projects from": "Jabatan dan projek dari",
   "Pay periods that end before this day keep the earlier ones.": "Tempoh gaji yang berakhir sebelum hari ini kekal dengan yang lama.",
   "From joining": "Sejak mula bekerja",
-  "This business has no users yet. Choose a username and password for its admin.": "Perniagaan ini belum ada pengguna. Pilih nama pengguna dan kata laluan untuk adminnya."
+  "This business has no users yet. Choose a username and password for its admin.": "Perniagaan ini belum ada pengguna. Pilih nama pengguna dan kata laluan untuk adminnya.",
+  "Credits|the makers of what the app is built with": "Penghargaan",
+  "Mercafr Accounting is built with these. Thank you to the people who make them.": "Mercafr Accounting dibina dengan semua ini. Terima kasih kepada pembuatnya."
  },
  "accounts": {
   "13th month and retirement pay expense": "Belanja gaji bulan ke-13 dan persaraan",
@@ -6980,6 +6982,7 @@
   "Line {1}: a minus amount (a deduction) doesn't work on a transfer or on an account in another currency.": "Baris {1}: amaun negatif (potongan) tidak boleh untuk pindahan atau akaun dalam mata wang lain.",
   "The month the year begins in is from 1 to 12.": "Bulan tahun bermula ialah 1 hingga 12.",
   "Enter the new value.": "Masukkan nilai baharu.",
-  "This business has users already. Sign in as one of them.": "Perniagaan ini sudah ada pengguna. Log masuk sebagai salah seorang daripadanya."
+  "This business has users already. Sign in as one of them.": "Perniagaan ini sudah ada pengguna. Log masuk sebagai salah seorang daripadanya.",
+  "This link isn't in the list.": "Pautan ini tiada dalam senarai."
  }
 }

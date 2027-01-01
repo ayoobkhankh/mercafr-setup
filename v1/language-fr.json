@@ -5096,7 +5096,9 @@
   "Department and projects from": "Département et projets à partir du",
   "Pay periods that end before this day keep the earlier ones.": "Les périodes de paie qui se terminent avant ce jour gardent les anciens.",
   "From joining": "Depuis l’embauche",
-  "This business has no users yet. Choose a username and password for its admin.": "Cette entreprise n’a pas encore d’utilisateur. Choisissez un nom d’utilisateur et un mot de passe pour son administrateur."
+  "This business has no users yet. Choose a username and password for its admin.": "Cette entreprise n’a pas encore d’utilisateur. Choisissez un nom d’utilisateur et un mot de passe pour son administrateur.",
+  "Credits|the makers of what the app is built with": "Remerciements",
+  "Mercafr Accounting is built with these. Thank you to the people who make them.": "Mercafr Accounting est construit avec ces outils. Merci à celles et ceux qui les créent."
  },
  "accounts": {
   "13th month and retirement pay expense": "Charge de 13e mois et de retraite",
@@ -6980,6 +6982,7 @@
   "Line {1}: a minus amount (a deduction) doesn't work on a transfer or on an account in another currency.": "Ligne {1} : un montant négatif (une retenue) n'est pas possible sur un virement ni sur un compte dans une autre devise.",
   "The month the year begins in is from 1 to 12.": "Le mois où l'année commence va de 1 à 12.",
   "Enter the new value.": "Saisissez la nouvelle valeur.",
-  "This business has users already. Sign in as one of them.": "Cette entreprise a déjà des utilisateurs. Connectez-vous avec l’un d’eux."
+  "This business has users already. Sign in as one of them.": "Cette entreprise a déjà des utilisateurs. Connectez-vous avec l’un d’eux.",
+  "This link isn't in the list.": "Ce lien ne figure pas dans la liste."
  }
 }

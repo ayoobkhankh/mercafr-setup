@@ -5096,7 +5096,9 @@
   "Department and projects from": "แผนกและโครงการตั้งแต่",
   "Pay periods that end before this day keep the earlier ones.": "งวดเงินเดือนที่สิ้นสุดก่อนวันนี้ยังใช้แผนกและโครงการเดิม",
   "From joining": "ตั้งแต่เริ่มงาน",
-  "This business has no users yet. Choose a username and password for its admin.": "ธุรกิจนี้ยังไม่มีผู้ใช้ เลือกชื่อผู้ใช้และรหัสผ่านสำหรับผู้ดูแล"
+  "This business has no users yet. Choose a username and password for its admin.": "ธุรกิจนี้ยังไม่มีผู้ใช้ เลือกชื่อผู้ใช้และรหัสผ่านสำหรับผู้ดูแล",
+  "Credits|the makers of what the app is built with": "ขอขอบคุณ",
+  "Mercafr Accounting is built with these. Thank you to the people who make them.": "Mercafr Accounting สร้างขึ้นด้วยสิ่งเหล่านี้ ขอขอบคุณทุกคนที่สร้างสิ่งเหล่านี้"
  },
  "accounts": {
   "13th month and retirement pay expense": "ค่าใช้จ่ายเงินเดือนที่ 13 และเงินเกษียณ",
@@ -6980,6 +6982,7 @@
   "Line {1}: a minus amount (a deduction) doesn't work on a transfer or on an account in another currency.": "บรรทัด {1}: ยอดติดลบ (รายการหัก) ใช้กับการโอนหรือบัญชีสกุลเงินอื่นไม่ได้",
   "The month the year begins in is from 1 to 12.": "เดือนที่เริ่มปีคือ 1 ถึง 12",
   "Enter the new value.": "ใส่ค่าใหม่",
-  "This business has users already. Sign in as one of them.": "ธุรกิจนี้มีผู้ใช้อยู่แล้ว เข้าสู่ระบบด้วยผู้ใช้คนใดคนหนึ่ง"
+  "This business has users already. Sign in as one of them.": "ธุรกิจนี้มีผู้ใช้อยู่แล้ว เข้าสู่ระบบด้วยผู้ใช้คนใดคนหนึ่ง",
+  "This link isn't in the list.": "ลิงก์นี้ไม่อยู่ในรายการ"
  }
 }

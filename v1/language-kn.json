@@ -5096,7 +5096,9 @@
   "Department and projects from": "ಡಿಪಾರ್ಟ್‌ಮೆಂಟ್ ಮತ್ತು ಪ್ರಾಜೆಕ್ಟ್‌ಗಳು ಯಾವಾಗಿನಿಂದ",
   "Pay periods that end before this day keep the earlier ones.": "ಈ ದಿನದ ಮೊದಲು ಮುಗಿಯುವ ಸಂಬಳದ ಪೀರಿಯಡ್‌ಗಳಿಗೆ ಹಿಂದಿನವೇ ಅನ್ವಯಿಸುತ್ತವೆ.",
   "From joining": "ಸೇರಿದಾಗಿನಿಂದ",
-  "This business has no users yet. Choose a username and password for its admin.": "ಈ ವ್ಯವಹಾರದಲ್ಲಿ ಇನ್ನೂ ಬಳಕೆದಾರರಿಲ್ಲ. ಇದರ ಅಡ್ಮಿನ್‌ಗೆ ಬಳಕೆದಾರ ಹೆಸರು ಮತ್ತು ಪಾಸ್‌ವರ್ಡ್ ಆಯ್ಕೆಮಾಡಿ."
+  "This business has no users yet. Choose a username and password for its admin.": "ಈ ವ್ಯವಹಾರದಲ್ಲಿ ಇನ್ನೂ ಬಳಕೆದಾರರಿಲ್ಲ. ಇದರ ಅಡ್ಮಿನ್‌ಗೆ ಬಳಕೆದಾರ ಹೆಸರು ಮತ್ತು ಪಾಸ್‌ವರ್ಡ್ ಆಯ್ಕೆಮಾಡಿ.",
+  "Credits|the makers of what the app is built with": "ಕೃತಜ್ಞತೆಗಳು",
+  "Mercafr Accounting is built with these. Thank you to the people who make them.": "Mercafr Accounting ಇವುಗಳಿಂದ ನಿರ್ಮಿತವಾಗಿದೆ. ಇವುಗಳನ್ನು ರೂಪಿಸುವವರಿಗೆ ಧನ್ಯವಾದಗಳು."
  },
  "accounts": {
   "13th month and retirement pay expense": "13ನೇ ತಿಂಗಳು ಮತ್ತು ನಿವೃತ್ತಿ ಸಂಬಳದ ಖರ್ಚು",
@@ -6980,6 +6982,7 @@
   "Line {1}: a minus amount (a deduction) doesn't work on a transfer or on an account in another currency.": "ಸಾಲು {1}: ಮೈನಸ್ ಮೊತ್ತ (ಕಡಿತ) ವರ್ಗಾವಣೆಯಲ್ಲಿ ಅಥವಾ ಬೇರೆ ಕರೆನ್ಸಿಯ ಖಾತೆಯಲ್ಲಿ ಕೆಲಸ ಮಾಡುವುದಿಲ್ಲ.",
   "The month the year begins in is from 1 to 12.": "ವರ್ಷ ಆರಂಭವಾಗುವ ತಿಂಗಳು 1 ರಿಂದ 12.",
   "Enter the new value.": "ಹೊಸ ಮೌಲ್ಯವನ್ನು ನಮೂದಿಸಿ.",
-  "This business has users already. Sign in as one of them.": "ಈ ವ್ಯವಹಾರದಲ್ಲಿ ಈಗಾಗಲೇ ಬಳಕೆದಾರರಿದ್ದಾರೆ. ಅವರಲ್ಲಿ ಒಬ್ಬರಾಗಿ ಲಾಗಿನ್ ಮಾಡಿ."
+  "This business has users already. Sign in as one of them.": "ಈ ವ್ಯವಹಾರದಲ್ಲಿ ಈಗಾಗಲೇ ಬಳಕೆದಾರರಿದ್ದಾರೆ. ಅವರಲ್ಲಿ ಒಬ್ಬರಾಗಿ ಲಾಗಿನ್ ಮಾಡಿ.",
+  "This link isn't in the list.": "ಈ ಲಿಂಕ್ ಪಟ್ಟಿಯಲ್ಲಿ ಇಲ್ಲ."
  }
 }

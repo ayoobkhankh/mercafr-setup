@@ -5096,7 +5096,9 @@
   "Department and projects from": "القسم والمشاريع ابتداءً من",
   "Pay periods that end before this day keep the earlier ones.": "فترات الرواتب التي تنتهي قبل هذا اليوم تبقى على القسم والمشاريع السابقة.",
   "From joining": "منذ الالتحاق بالعمل",
-  "This business has no users yet. Choose a username and password for its admin.": "لا يوجد مستخدمون لهذا النشاط بعد. اختر اسم مستخدم وكلمة مرور للمسؤول."
+  "This business has no users yet. Choose a username and password for its admin.": "لا يوجد مستخدمون لهذا النشاط بعد. اختر اسم مستخدم وكلمة مرور للمسؤول.",
+  "Credits|the makers of what the app is built with": "شكر وتقدير",
+  "Mercafr Accounting is built with these. Thank you to the people who make them.": "بُني Mercafr Accounting بهذه الأدوات. شكرًا لمن يصنعونها."
  },
  "accounts": {
   "13th month and retirement pay expense": "مصروف الشهر الثالث عشر ومكافأة التقاعد",
@@ -6980,6 +6982,7 @@
   "Line {1}: a minus amount (a deduction) doesn't work on a transfer or on an account in another currency.": "السطر {1}: المبلغ السالب (استقطاع) لا يعمل في التحويل ولا في حساب بعملة أخرى.",
   "The month the year begins in is from 1 to 12.": "شهر بداية السنة من 1 إلى 12.",
   "Enter the new value.": "أدخل القيمة الجديدة.",
-  "This business has users already. Sign in as one of them.": "يوجد مستخدمون لهذا النشاط بالفعل. سجّل الدخول بأحدهم."
+  "This business has users already. Sign in as one of them.": "يوجد مستخدمون لهذا النشاط بالفعل. سجّل الدخول بأحدهم.",
+  "This link isn't in the list.": "هذا الرابط غير موجود في القائمة."
  }
 }

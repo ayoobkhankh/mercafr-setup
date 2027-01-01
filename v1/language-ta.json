@@ -5096,7 +5096,9 @@
   "Department and projects from": "டிபார்ட்மெண்டும் ப்ராஜெக்ட்களும் எப்போது முதல்",
   "Pay periods that end before this day keep the earlier ones.": "இந்த நாளுக்கு முன் முடியும் சம்பளக் காலங்களுக்கு முந்தையவையே பொருந்தும்.",
   "From joining": "சேர்ந்ததிலிருந்து",
-  "This business has no users yet. Choose a username and password for its admin.": "இந்த வணிகத்தில் இன்னும் பயனர் யாரும் இல்லை. அதன் அட்மினுக்கு ஒரு பயனர்பெயரும் கடவுச்சொல்லும் தேர்ந்தெடுங்கள்."
+  "This business has no users yet. Choose a username and password for its admin.": "இந்த வணிகத்தில் இன்னும் பயனர் யாரும் இல்லை. அதன் அட்மினுக்கு ஒரு பயனர்பெயரும் கடவுச்சொல்லும் தேர்ந்தெடுங்கள்.",
+  "Credits|the makers of what the app is built with": "நன்றிகள்",
+  "Mercafr Accounting is built with these. Thank you to the people who make them.": "Mercafr Accounting இவற்றைக் கொண்டு உருவாக்கப்பட்டது. இவற்றை உருவாக்குபவர்களுக்கு நன்றி."
  },
  "accounts": {
   "13th month and retirement pay expense": "13-ஆம் மாதச் சம்பளம், ஓய்வுக்காலச் செலவு",
@@ -6980,6 +6982,7 @@
   "Line {1}: a minus amount (a deduction) doesn't work on a transfer or on an account in another currency.": "லைன் {1}: மைனஸ் தொகை (பிடித்தம்) டிரான்ஸ்ஃபரிலோ வேறு நாணய அக்கவுண்டிலோ செல்லாது.",
   "The month the year begins in is from 1 to 12.": "ஆண்டு தொடங்கும் மாதம் 1 முதல் 12 வரை.",
   "Enter the new value.": "புதிய மதிப்பை உள்ளிடவும்.",
-  "This business has users already. Sign in as one of them.": "இந்த வணிகத்தில் ஏற்கனவே பயனர்கள் உள்ளனர். அவர்களில் ஒருவராக உள்நுழையுங்கள்."
+  "This business has users already. Sign in as one of them.": "இந்த வணிகத்தில் ஏற்கனவே பயனர்கள் உள்ளனர். அவர்களில் ஒருவராக உள்நுழையுங்கள்.",
+  "This link isn't in the list.": "இந்த இணைப்பு பட்டியலில் இல்லை."
  }
 }

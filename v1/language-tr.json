@@ -5096,7 +5096,9 @@
   "Department and projects from": "Departman ve projelerin başlangıcı",
   "Pay periods that end before this day keep the earlier ones.": "Bu günden önce biten ödeme dönemlerinde eskileri geçerli kalır.",
   "From joining": "İşe girişten itibaren",
-  "This business has no users yet. Choose a username and password for its admin.": "Bu işletmenin henüz kullanıcısı yok. Yöneticisi için bir kullanıcı adı ve şifre seçin."
+  "This business has no users yet. Choose a username and password for its admin.": "Bu işletmenin henüz kullanıcısı yok. Yöneticisi için bir kullanıcı adı ve şifre seçin.",
+  "Credits|the makers of what the app is built with": "Emeği geçenler",
+  "Mercafr Accounting is built with these. Thank you to the people who make them.": "Mercafr Accounting bunlarla geliştirildi. Bunları yapan herkese teşekkür ederiz."
  },
  "accounts": {
   "13th month and retirement pay expense": "13. maaş ve emeklilik ödemesi gideri",
@@ -6980,6 +6982,7 @@
   "Line {1}: a minus amount (a deduction) doesn't work on a transfer or on an account in another currency.": "Satır {1}: eksi tutar (kesinti) transferde veya başka para birimindeki bir hesapta kullanılamaz.",
   "The month the year begins in is from 1 to 12.": "Yılın başladığı ay 1 ile 12 arasındadır.",
   "Enter the new value.": "Yeni değeri girin.",
-  "This business has users already. Sign in as one of them.": "Bu işletmenin zaten kullanıcıları var. Onlardan biriyle giriş yapın."
+  "This business has users already. Sign in as one of them.": "Bu işletmenin zaten kullanıcıları var. Onlardan biriyle giriş yapın.",
+  "This link isn't in the list.": "Bu bağlantı listede yok."
  }
 }

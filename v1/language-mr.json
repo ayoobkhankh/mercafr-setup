@@ -5096,7 +5096,9 @@
   "Department and projects from": "डिपार्टमेंट आणि प्रोजेक्ट कधीपासून",
   "Pay periods that end before this day keep the earlier ones.": "या दिवसाआधी संपणाऱ्या पगार कालावधींना आधीचेच लागू राहतात.",
   "From joining": "रुजू झाल्यापासून",
-  "This business has no users yet. Choose a username and password for its admin.": "या व्यवसायात अजून कोणी वापरकर्ता नाही. ॲडमिनसाठी युजरनेम आणि पासवर्ड निवडा."
+  "This business has no users yet. Choose a username and password for its admin.": "या व्यवसायात अजून कोणी वापरकर्ता नाही. ॲडमिनसाठी युजरनेम आणि पासवर्ड निवडा.",
+  "Credits|the makers of what the app is built with": "आभार",
+  "Mercafr Accounting is built with these. Thank you to the people who make them.": "Mercafr Accounting यांच्या मदतीने बनवले आहे. ते बनवणाऱ्या सर्वांचे आभार."
  },
  "accounts": {
   "13th month and retirement pay expense": "13 वा महिना आणि निवृत्ती वेतन खर्च",
@@ -6980,6 +6982,7 @@
   "Line {1}: a minus amount (a deduction) doesn't work on a transfer or on an account in another currency.": "ओळ {1}: उणे रक्कम (कपात) ट्रान्सफरमध्ये किंवा दुसऱ्या चलनातील खात्यावर चालत नाही.",
   "The month the year begins in is from 1 to 12.": "वर्ष सुरू होणारा महिना 1 ते 12 असतो.",
   "Enter the new value.": "नवीन मूल्य टाका.",
-  "This business has users already. Sign in as one of them.": "या व्यवसायात आधीच वापरकर्ते आहेत. त्यांपैकी एक म्हणून लॉगिन करा."
+  "This business has users already. Sign in as one of them.": "या व्यवसायात आधीच वापरकर्ते आहेत. त्यांपैकी एक म्हणून लॉगिन करा.",
+  "This link isn't in the list.": "ही लिंक यादीत नाही."
  }
 }

@@ -5096,7 +5096,9 @@
   "Department and projects from": "ഡിപ്പാർട്ട്മെന്റും പ്രോജക്റ്റുകളും എന്നു മുതൽ",
   "Pay periods that end before this day keep the earlier ones.": "ഈ ദിവസത്തിന് മുമ്പ് തീരുന്ന ശമ്പള കാലയളവുകൾക്ക് പഴയവ തന്നെ ബാധകമാകും.",
   "From joining": "ജോയിൻ ചെയ്തത് മുതൽ",
-  "This business has no users yet. Choose a username and password for its admin.": "ഈ ബിസിനസിൽ ഇതുവരെ യൂസർ ആരുമില്ല. അഡ്മിന് ഒരു യൂസർനെയിമും പാസ്‌വേഡും തിരഞ്ഞെടുക്കുക."
+  "This business has no users yet. Choose a username and password for its admin.": "ഈ ബിസിനസിൽ ഇതുവരെ യൂസർ ആരുമില്ല. അഡ്മിന് ഒരു യൂസർനെയിമും പാസ്‌വേഡും തിരഞ്ഞെടുക്കുക.",
+  "Credits|the makers of what the app is built with": "ക്രെഡിറ്റ്സ്",
+  "Mercafr Accounting is built with these. Thank you to the people who make them.": "ഇവ ഉപയോഗിച്ചാണ് Mercafr Accounting ഉണ്ടാക്കിയത്. ഇവ ഉണ്ടാക്കുന്ന എല്ലാവർക്കും നന്ദി."
  },
  "accounts": {
   "13th month and retirement pay expense": "13-ാം മാസ, റിട്ടയർമെന്റ് ശമ്പള ചെലവ്",
@@ -6980,6 +6982,7 @@
   "Line {1}: a minus amount (a deduction) doesn't work on a transfer or on an account in another currency.": "വരി {1}: മൈനസ് തുക (കുറയ്ക്കൽ) ട്രാൻസ്ഫറിലോ മറ്റൊരു കറൻസിയിലെ അക്കൗണ്ടിലോ പറ്റില്ല.",
   "The month the year begins in is from 1 to 12.": "വർഷം തുടങ്ങുന്ന മാസം 1 മുതൽ 12 വരെയാണ്.",
   "Enter the new value.": "പുതിയ നിരക്ക് കൊടുക്കുക.",
-  "This business has users already. Sign in as one of them.": "ഈ ബിസിനസിൽ യൂസർമാർ ഉണ്ട്. അവരിൽ ഒരാളായി ലോഗിൻ ചെയ്യുക."
+  "This business has users already. Sign in as one of them.": "ഈ ബിസിനസിൽ യൂസർമാർ ഉണ്ട്. അവരിൽ ഒരാളായി ലോഗിൻ ചെയ്യുക.",
+  "This link isn't in the list.": "ഈ ലിങ്ക് ലിസ്റ്റിലില്ല."
  }
 }
