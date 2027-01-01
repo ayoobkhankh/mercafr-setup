@@ -3435,7 +3435,6 @@
   "Recorded here": "Ghi tại đây",
   "Recorded here on {acquisitionDate}": "Ghi tại đây ngày {acquisitionDate}",
   "Recorded here, paid on": "Ghi tại đây, trả ngày",
-  "Records looked at": "Dữ liệu đã xem",
   "Recoverable %": "% được khấu trừ",
   "Recoverable % *": "% được khấu trừ *",
   "Recoverable amount *": "Giá trị có thể thu hồi *",
@@ -5096,7 +5095,8 @@
   "Department and projects": "Phòng ban và dự án",
   "Department and projects from": "Phòng ban và dự án từ ngày",
   "Pay periods that end before this day keep the earlier ones.": "Các kỳ lương kết thúc trước ngày này vẫn theo phòng ban và dự án cũ.",
-  "From joining": "Từ khi vào làm"
+  "From joining": "Từ khi vào làm",
+  "This business has no users yet. Choose a username and password for its admin.": "Doanh nghiệp này chưa có người dùng. Hãy chọn tên đăng nhập và mật khẩu cho quản trị viên."
  },
  "accounts": {
   "13th month and retirement pay expense": "Chi phí lương tháng 13 và trợ cấp hưu trí",
@@ -6803,7 +6803,6 @@
   "Tick the bills to pay.": "Đánh dấu các hóa đơn mua cần trả.",
   "Tick the entries to move.": "Đánh dấu các bút toán cần chuyển.",
   "Too many wrong passwords. Try again in {1} {2}.": "Sai mật khẩu quá nhiều lần. Hãy thử lại sau {1} {2}.",
-  "Transactions aren't available. Run each statement on its own.": "Không dùng được giao dịch cơ sở dữ liệu. Hãy chạy riêng từng câu lệnh.",
   "Transfer date is required.": "Cần nhập ngày chuyển.",
   "Transfer not found.": "Không tìm thấy phiếu chuyển kho.",
   "Two of them are on the payroll, each with their own payslips. They can't become one.": "Hai người trong số đó đang nhận lương, mỗi người có phiếu lương riêng. Không gộp được.",
@@ -6980,6 +6979,7 @@
   "“{1}” is not an email address.": "“{1}” không phải địa chỉ email.",
   "Line {1}: a minus amount (a deduction) doesn't work on a transfer or on an account in another currency.": "Dòng {1}: số tiền âm (khoản khấu trừ) không dùng được cho chuyển khoản hoặc tài khoản bằng loại tiền khác.",
   "The month the year begins in is from 1 to 12.": "Tháng bắt đầu năm là từ 1 đến 12.",
-  "Enter the new value.": "Nhập giá trị mới."
+  "Enter the new value.": "Nhập giá trị mới.",
+  "This business has users already. Sign in as one of them.": "Doanh nghiệp này đã có người dùng. Hãy đăng nhập bằng một trong số đó."
  }
 }

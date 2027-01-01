@@ -3435,7 +3435,6 @@
   "Recorded here": "Dicatat di sini",
   "Recorded here on {acquisitionDate}": "Dicatat di sini pada {acquisitionDate}",
   "Recorded here, paid on": "Dicatat di sini, dibayar pada",
-  "Records looked at": "Catatan yang dilihat",
   "Recoverable %": "Dapat dikreditkan %",
   "Recoverable % *": "Dapat dikreditkan % *",
   "Recoverable amount *": "Jumlah terpulihkan *",
@@ -5096,7 +5095,8 @@
   "Department and projects": "Departemen dan proyek",
   "Department and projects from": "Departemen dan proyek mulai",
   "Pay periods that end before this day keep the earlier ones.": "Periode gaji yang berakhir sebelum hari ini tetap memakai yang lama.",
-  "From joining": "Sejak bergabung"
+  "From joining": "Sejak bergabung",
+  "This business has no users yet. Choose a username and password for its admin.": "Bisnis ini belum punya pengguna. Pilih nama pengguna dan kata sandi untuk adminnya."
  },
  "accounts": {
   "13th month and retirement pay expense": "Beban gaji ke-13 dan pensiun",
@@ -6803,7 +6803,6 @@
   "Tick the bills to pay.": "Centang tagihan yang akan dibayar.",
   "Tick the entries to move.": "Centang entri yang akan dipindahkan.",
   "Too many wrong passwords. Try again in {1} {2}.": "Terlalu banyak kata sandi salah. Coba lagi dalam {1} {2}.",
-  "Transactions aren't available. Run each statement on its own.": "Transaksi tidak tersedia. Jalankan setiap perintah sendiri-sendiri.",
   "Transfer date is required.": "Tanggal transfer wajib diisi.",
   "Transfer not found.": "Transfer tidak ditemukan.",
   "Two of them are on the payroll, each with their own payslips. They can't become one.": "Dua di antaranya ada di penggajian, masing-masing dengan slip gaji sendiri. Keduanya tidak bisa digabungkan.",
@@ -6980,6 +6979,7 @@
   "“{1}” is not an email address.": "“{1}” bukan alamat email.",
   "Line {1}: a minus amount (a deduction) doesn't work on a transfer or on an account in another currency.": "Baris {1}: jumlah minus (potongan) tidak bisa untuk transfer atau akun dalam mata uang lain.",
   "The month the year begins in is from 1 to 12.": "Bulan awal tahun adalah 1 sampai 12.",
-  "Enter the new value.": "Masukkan nilai baru."
+  "Enter the new value.": "Masukkan nilai baru.",
+  "This business has users already. Sign in as one of them.": "Bisnis ini sudah punya pengguna. Masuk sebagai salah satunya."
  }
 }

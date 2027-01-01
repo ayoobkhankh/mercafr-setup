@@ -3435,7 +3435,6 @@
   "Recorded here": "ಇಲ್ಲಿ ರೆಕಾರ್ಡ್ ಮಾಡಿದ್ದು",
   "Recorded here on {acquisitionDate}": "{acquisitionDate}ರಂದು ಇಲ್ಲಿ ರೆಕಾರ್ಡ್ ಮಾಡಲಾಗಿದೆ",
   "Recorded here, paid on": "ಇಲ್ಲಿ ರೆಕಾರ್ಡ್ ಮಾಡಲಾಗಿದೆ, ಕೊಟ್ಟ ದಿನಾಂಕ:",
-  "Records looked at": "ನೋಡಿದ ರೆಕಾರ್ಡ್‌ಗಳು",
   "Recoverable %": "ವಾಪಸ್ ಸಿಗುವ %",
   "Recoverable % *": "ವಾಪಸ್ ಸಿಗುವ % *",
   "Recoverable amount *": "ವಾಪಸ್ ಸಿಗುವ ಮೊತ್ತ *",
@@ -5096,7 +5095,8 @@
   "Department and projects": "ಡಿಪಾರ್ಟ್‌ಮೆಂಟ್ ಮತ್ತು ಪ್ರಾಜೆಕ್ಟ್‌ಗಳು",
   "Department and projects from": "ಡಿಪಾರ್ಟ್‌ಮೆಂಟ್ ಮತ್ತು ಪ್ರಾಜೆಕ್ಟ್‌ಗಳು ಯಾವಾಗಿನಿಂದ",
   "Pay periods that end before this day keep the earlier ones.": "ಈ ದಿನದ ಮೊದಲು ಮುಗಿಯುವ ಸಂಬಳದ ಪೀರಿಯಡ್‌ಗಳಿಗೆ ಹಿಂದಿನವೇ ಅನ್ವಯಿಸುತ್ತವೆ.",
-  "From joining": "ಸೇರಿದಾಗಿನಿಂದ"
+  "From joining": "ಸೇರಿದಾಗಿನಿಂದ",
+  "This business has no users yet. Choose a username and password for its admin.": "ಈ ವ್ಯವಹಾರದಲ್ಲಿ ಇನ್ನೂ ಬಳಕೆದಾರರಿಲ್ಲ. ಇದರ ಅಡ್ಮಿನ್‌ಗೆ ಬಳಕೆದಾರ ಹೆಸರು ಮತ್ತು ಪಾಸ್‌ವರ್ಡ್ ಆಯ್ಕೆಮಾಡಿ."
  },
  "accounts": {
   "13th month and retirement pay expense": "13ನೇ ತಿಂಗಳು ಮತ್ತು ನಿವೃತ್ತಿ ಸಂಬಳದ ಖರ್ಚು",
@@ -6803,7 +6803,6 @@
   "Tick the bills to pay.": "ಹಣ ಕೊಡಬೇಕಾದ ಬಿಲ್‌ಗಳನ್ನು ಟಿಕ್ ಮಾಡಿ.",
   "Tick the entries to move.": "ವರ್ಗಾಯಿಸಬೇಕಾದ ಎಂಟ್ರಿಗಳನ್ನು ಟಿಕ್ ಮಾಡಿ.",
   "Too many wrong passwords. Try again in {1} {2}.": "ತುಂಬಾ ಸಲ ತಪ್ಪು ಪಾಸ್‌ವರ್ಡ್ ಹಾಕಲಾಗಿದೆ. {1} {2} ನಂತರ ಮತ್ತೆ ಟ್ರೈ ಮಾಡಿ.",
-  "Transactions aren't available. Run each statement on its own.": "ಟ್ರಾನ್ಸಾಕ್ಷನ್‌ಗಳು ಲಭ್ಯವಿಲ್ಲ. ಪ್ರತಿ ಸ್ಟೇಟ್‌ಮೆಂಟ್ ಪ್ರತ್ಯೇಕವಾಗಿ ರನ್ ಮಾಡಿ.",
   "Transfer date is required.": "ಟ್ರಾನ್ಸ್‌ಫರ್ ದಿನಾಂಕ ಬೇಕು.",
   "Transfer not found.": "ಟ್ರಾನ್ಸ್‌ಫರ್ ಸಿಗಲಿಲ್ಲ.",
   "Two of them are on the payroll, each with their own payslips. They can't become one.": "ಅವರಲ್ಲಿ ಇಬ್ಬರು ಪೇರೋಲ್‌ನಲ್ಲಿದ್ದಾರೆ, ಪ್ರತಿಯೊಬ್ಬರಿಗೂ ಅವರದೇ ಪೇಸ್ಲಿಪ್‌ಗಳಿವೆ. ಅವರು ಒಂದಾಗಲಾಗದು.",
@@ -6980,6 +6979,7 @@
   "“{1}” is not an email address.": "“{1}” ಇಮೇಲ್ ವಿಳಾಸ ಅಲ್ಲ.",
   "Line {1}: a minus amount (a deduction) doesn't work on a transfer or on an account in another currency.": "ಸಾಲು {1}: ಮೈನಸ್ ಮೊತ್ತ (ಕಡಿತ) ವರ್ಗಾವಣೆಯಲ್ಲಿ ಅಥವಾ ಬೇರೆ ಕರೆನ್ಸಿಯ ಖಾತೆಯಲ್ಲಿ ಕೆಲಸ ಮಾಡುವುದಿಲ್ಲ.",
   "The month the year begins in is from 1 to 12.": "ವರ್ಷ ಆರಂಭವಾಗುವ ತಿಂಗಳು 1 ರಿಂದ 12.",
-  "Enter the new value.": "ಹೊಸ ಮೌಲ್ಯವನ್ನು ನಮೂದಿಸಿ."
+  "Enter the new value.": "ಹೊಸ ಮೌಲ್ಯವನ್ನು ನಮೂದಿಸಿ.",
+  "This business has users already. Sign in as one of them.": "ಈ ವ್ಯವಹಾರದಲ್ಲಿ ಈಗಾಗಲೇ ಬಳಕೆದಾರರಿದ್ದಾರೆ. ಅವರಲ್ಲಿ ಒಬ್ಬರಾಗಿ ಲಾಗಿನ್ ಮಾಡಿ."
  }
 }

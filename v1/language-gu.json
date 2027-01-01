@@ -3435,7 +3435,6 @@
   "Recorded here": "અહીં નોંધેલ",
   "Recorded here on {acquisitionDate}": "{acquisitionDate} ના રોજ અહીં નોંધાયેલ",
   "Recorded here, paid on": "અહીં નોંધેલ, પેમેન્ટની તારીખ:",
-  "Records looked at": "જોયેલા રેકોર્ડ",
   "Recoverable %": "પાછો મળવાનો %",
   "Recoverable % *": "પાછો મળવાનો % *",
   "Recoverable amount *": "પાછી મળી શકે તે રકમ *",
@@ -5096,7 +5095,8 @@
   "Department and projects": "ડિપાર્ટમેન્ટ અને પ્રોજેક્ટ",
   "Department and projects from": "ડિપાર્ટમેન્ટ અને પ્રોજેક્ટ ક્યારથી",
   "Pay periods that end before this day keep the earlier ones.": "આ દિવસ પહેલાં પૂરા થતા પગાર સમયગાળામાં અગાઉના જ લાગુ રહેશે.",
-  "From joining": "જોડાયા ત્યારથી"
+  "From joining": "જોડાયા ત્યારથી",
+  "This business has no users yet. Choose a username and password for its admin.": "આ બિઝનેસમાં હજી કોઈ યુઝર નથી. તેના એડમિન માટે યુઝરનેમ અને પાસવર્ડ પસંદ કરો."
  },
  "accounts": {
   "13th month and retirement pay expense": "13મા મહિના અને નિવૃત્તિ પગારનો ખર્ચ",
@@ -6803,7 +6803,6 @@
   "Tick the bills to pay.": "ચૂકવવાના બિલ ટિક કરો.",
   "Tick the entries to move.": "ખસેડવાની એન્ટ્રી ટિક કરો.",
   "Too many wrong passwords. Try again in {1} {2}.": "ઘણી વાર ખોટો પાસવર્ડ નાખ્યો. {1} {2} પછી ફરી ટ્રાય કરો.",
-  "Transactions aren't available. Run each statement on its own.": "ટ્રાન્ઝેક્શન ઉપલબ્ધ નથી. દરેક સ્ટેટમેન્ટ અલગથી ચલાવો.",
   "Transfer date is required.": "ટ્રાન્સફરની તારીખ જરૂરી છે.",
   "Transfer not found.": "ટ્રાન્સફર મળી નહીં.",
   "Two of them are on the payroll, each with their own payslips. They can't become one.": "તેમાંથી બે પેરોલમાં છે, દરેકની પોતાની પેસ્લિપ સાથે. તે ભેગા થઈ શકતા નથી.",
@@ -6980,6 +6979,7 @@
   "“{1}” is not an email address.": "“{1}” ઇમેઇલ સરનામું નથી.",
   "Line {1}: a minus amount (a deduction) doesn't work on a transfer or on an account in another currency.": "લાઇન {1}: માઇનસ રકમ (કપાત) ટ્રાન્સફરમાં અથવા બીજા ચલણના ખાતા પર ચાલતી નથી.",
   "The month the year begins in is from 1 to 12.": "વર્ષ શરૂ થતો મહિનો 1 થી 12 હોય છે.",
-  "Enter the new value.": "નવું મૂલ્ય દાખલ કરો."
+  "Enter the new value.": "નવું મૂલ્ય દાખલ કરો.",
+  "This business has users already. Sign in as one of them.": "આ બિઝનેસમાં પહેલેથી યુઝર છે. તેમાંના એક તરીકે લોગિન કરો."
  }
 }

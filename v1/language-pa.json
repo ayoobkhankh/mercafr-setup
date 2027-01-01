@@ -3435,7 +3435,6 @@
   "Recorded here": "ਇੱਥੇ ਦਰਜ",
   "Recorded here on {acquisitionDate}": "{acquisitionDate} ਨੂੰ ਇੱਥੇ ਦਰਜ ਹੋਈ",
   "Recorded here, paid on": "ਇੱਥੇ ਦਰਜ, ਪੇਮੈਂਟ ਦੀ ਤਾਰੀਖ:",
-  "Records looked at": "ਦੇਖੇ ਗਏ ਰਿਕਾਰਡ",
   "Recoverable %": "ਵਾਪਸ ਮਿਲਣ ਵਾਲਾ %",
   "Recoverable % *": "ਵਾਪਸ ਮਿਲਣ ਵਾਲਾ % *",
   "Recoverable amount *": "ਵਸੂਲ ਹੋ ਸਕਣ ਵਾਲੀ ਰਕਮ *",
@@ -5096,7 +5095,8 @@
   "Department and projects": "ਡਿਪਾਰਟਮੈਂਟ ਅਤੇ ਪ੍ਰੋਜੈਕਟ",
   "Department and projects from": "ਡਿਪਾਰਟਮੈਂਟ ਅਤੇ ਪ੍ਰੋਜੈਕਟ ਕਦੋਂ ਤੋਂ",
   "Pay periods that end before this day keep the earlier ones.": "ਇਸ ਦਿਨ ਤੋਂ ਪਹਿਲਾਂ ਖ਼ਤਮ ਹੋਣ ਵਾਲੀਆਂ ਪੇ ਪੀਰੀਅਡ ’ਤੇ ਪੁਰਾਣੇ ਹੀ ਲਾਗੂ ਰਹਿਣਗੇ।",
-  "From joining": "ਜੁਆਇਨ ਕਰਨ ਤੋਂ"
+  "From joining": "ਜੁਆਇਨ ਕਰਨ ਤੋਂ",
+  "This business has no users yet. Choose a username and password for its admin.": "ਇਸ ਕਾਰੋਬਾਰ ਵਿੱਚ ਅਜੇ ਕੋਈ ਯੂਜ਼ਰ ਨਹੀਂ ਹੈ। ਇਸਦੇ ਐਡਮਿਨ ਲਈ ਯੂਜ਼ਰਨੇਮ ਅਤੇ ਪਾਸਵਰਡ ਚੁਣੋ।"
  },
  "accounts": {
   "13th month and retirement pay expense": "13ਵੇਂ ਮਹੀਨੇ ਦੀ ਤਨਖਾਹ ਅਤੇ ਰਿਟਾਇਰਮੈਂਟ ਪੇ ਖਰਚਾ",
@@ -6803,7 +6803,6 @@
   "Tick the bills to pay.": "ਪੇਮੈਂਟ ਵਾਲੇ ਬਿੱਲ ਟਿੱਕ ਕਰੋ।",
   "Tick the entries to move.": "ਲਿਜਾਣ ਵਾਲੀਆਂ ਐਂਟਰੀਆਂ ਟਿੱਕ ਕਰੋ।",
   "Too many wrong passwords. Try again in {1} {2}.": "ਬਹੁਤ ਵਾਰ ਗਲਤ ਪਾਸਵਰਡ ਪਾਇਆ ਗਿਆ। {1} {2} ਬਾਅਦ ਦੁਬਾਰਾ ਕੋਸ਼ਿਸ਼ ਕਰੋ।",
-  "Transactions aren't available. Run each statement on its own.": "ਟ੍ਰਾਂਜ਼ੈਕਸ਼ਨ ਉਪਲਬਧ ਨਹੀਂ। ਹਰ ਸਟੇਟਮੈਂਟ ਵੱਖਰੀ ਚਲਾਓ।",
   "Transfer date is required.": "ਟ੍ਰਾਂਸਫਰ ਦੀ ਤਾਰੀਖ ਭਰਨੀ ਜ਼ਰੂਰੀ ਹੈ।",
   "Transfer not found.": "ਟ੍ਰਾਂਸਫਰ ਨਹੀਂ ਮਿਲਿਆ।",
   "Two of them are on the payroll, each with their own payslips. They can't become one.": "ਇਹਨਾਂ ਵਿੱਚੋਂ ਦੋ ਪੇਰੋਲ 'ਤੇ ਹਨ, ਹਰ ਇੱਕ ਦੀਆਂ ਆਪਣੀਆਂ ਪੇਸਲਿੱਪਾਂ ਹਨ। ਇਹ ਇੱਕ ਨਹੀਂ ਹੋ ਸਕਦੇ।",
@@ -6980,6 +6979,7 @@
   "“{1}” is not an email address.": "“{1}” ਈਮੇਲ ਪਤਾ ਨਹੀਂ ਹੈ।",
   "Line {1}: a minus amount (a deduction) doesn't work on a transfer or on an account in another currency.": "ਲਾਈਨ {1}: ਮਾਈਨਸ ਰਕਮ (ਕਟੌਤੀ) ਟ੍ਰਾਂਸਫਰ ਵਿੱਚ ਜਾਂ ਹੋਰ ਮੁਦਰਾ ਦੇ ਖਾਤੇ 'ਤੇ ਨਹੀਂ ਚੱਲਦੀ।",
   "The month the year begins in is from 1 to 12.": "ਸਾਲ ਸ਼ੁਰੂ ਹੋਣ ਦਾ ਮਹੀਨਾ 1 ਤੋਂ 12 ਤੱਕ ਹੁੰਦਾ ਹੈ।",
-  "Enter the new value.": "ਨਵਾਂ ਮੁੱਲ ਭਰੋ।"
+  "Enter the new value.": "ਨਵਾਂ ਮੁੱਲ ਭਰੋ।",
+  "This business has users already. Sign in as one of them.": "ਇਸ ਕਾਰੋਬਾਰ ਵਿੱਚ ਪਹਿਲਾਂ ਹੀ ਯੂਜ਼ਰ ਹਨ। ਉਨ੍ਹਾਂ ਵਿੱਚੋਂ ਕਿਸੇ ਇੱਕ ਨਾਲ ਲੌਗਇਨ ਕਰੋ।"
  }
 }

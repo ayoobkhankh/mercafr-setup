@@ -3435,7 +3435,6 @@
   "Recorded here": "Registrado aqui",
   "Recorded here on {acquisitionDate}": "Registrado aqui em {acquisitionDate}",
   "Recorded here, paid on": "Registrado aqui, pago em",
-  "Records looked at": "Registros consultados",
   "Recoverable %": "Recuperável %",
   "Recoverable % *": "Recuperável % *",
   "Recoverable amount *": "Valor recuperável *",
@@ -5096,7 +5095,8 @@
   "Department and projects": "Departamento e projetos",
   "Department and projects from": "Departamento e projetos a partir de",
   "Pay periods that end before this day keep the earlier ones.": "Os períodos de pagamento que terminam antes deste dia mantêm os anteriores.",
-  "From joining": "Desde a admissão"
+  "From joining": "Desde a admissão",
+  "This business has no users yet. Choose a username and password for its admin.": "Esta empresa ainda não tem usuários. Escolha um nome de usuário e uma senha para o administrador."
  },
  "accounts": {
   "13th month and retirement pay expense": "Despesa de 13º mês e aposentadoria",
@@ -6803,7 +6803,6 @@
   "Tick the bills to pay.": "Marque as contas a pagar.",
   "Tick the entries to move.": "Marque os lançamentos a mover.",
   "Too many wrong passwords. Try again in {1} {2}.": "Senhas erradas demais. Tente de novo em {1} {2}.",
-  "Transactions aren't available. Run each statement on its own.": "Transações não estão disponíveis. Execute cada comando sozinho.",
   "Transfer date is required.": "A data da transferência é obrigatória.",
   "Transfer not found.": "Transferência não encontrada.",
   "Two of them are on the payroll, each with their own payslips. They can't become one.": "Dois deles estão na folha, cada um com seus holerites. Não podem virar um só.",
@@ -6980,6 +6979,7 @@
   "“{1}” is not an email address.": "“{1}” não é um endereço de e-mail.",
   "Line {1}: a minus amount (a deduction) doesn't work on a transfer or on an account in another currency.": "Linha {1}: um valor negativo (uma dedução) não funciona em uma transferência nem em uma conta em outra moeda.",
   "The month the year begins in is from 1 to 12.": "O mês em que o ano começa vai de 1 a 12.",
-  "Enter the new value.": "Informe o novo valor."
+  "Enter the new value.": "Informe o novo valor.",
+  "This business has users already. Sign in as one of them.": "Esta empresa já tem usuários. Entre com um deles."
  }
 }

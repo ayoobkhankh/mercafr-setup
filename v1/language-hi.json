@@ -3435,7 +3435,6 @@
   "Recorded here": "यहीं दर्ज किया गया",
   "Recorded here on {acquisitionDate}": "{acquisitionDate} को यहीं दर्ज किया गया",
   "Recorded here, paid on": "यहीं दर्ज किया गया, पेमेंट की तारीख:",
-  "Records looked at": "देखे गए रिकॉर्ड",
   "Recoverable %": "वापस मिलने वाला %",
   "Recoverable % *": "वापस मिलने वाला % *",
   "Recoverable amount *": "वसूल हो सकने वाली रकम *",
@@ -5096,7 +5095,8 @@
   "Department and projects": "डिपार्टमेंट और प्रोजेक्ट",
   "Department and projects from": "डिपार्टमेंट और प्रोजेक्ट कब से",
   "Pay periods that end before this day keep the earlier ones.": "इस दिन से पहले ख़त्म होने वाली पे पीरियड पर पुराने ही लागू रहेंगे।",
-  "From joining": "जॉइन करने से"
+  "From joining": "जॉइन करने से",
+  "This business has no users yet. Choose a username and password for its admin.": "इस बिज़नेस में अभी कोई यूज़र नहीं है। इसके एडमिन के लिए यूज़रनेम और पासवर्ड चुनें।"
  },
  "accounts": {
   "13th month and retirement pay expense": "13वें महीने और रिटायरमेंट सैलरी का खर्च",
@@ -6803,7 +6803,6 @@
   "Tick the bills to pay.": "चुकाने के लिए बिल टिक करें।",
   "Tick the entries to move.": "ले जाने के लिए एंट्रियाँ टिक करें।",
   "Too many wrong passwords. Try again in {1} {2}.": "बहुत बार गलत पासवर्ड डाला गया। {1} {2} बाद फिर कोशिश करें।",
-  "Transactions aren't available. Run each statement on its own.": "ट्रांज़ैक्शन उपलब्ध नहीं हैं। हर स्टेटमेंट अलग से चलाएँ।",
   "Transfer date is required.": "ट्रांसफ़र की तारीख ज़रूरी है।",
   "Transfer not found.": "ट्रांसफ़र नहीं मिला।",
   "Two of them are on the payroll, each with their own payslips. They can't become one.": "इनमें से दो पेरोल में हैं, दोनों की अपनी पेस्लिप हैं। ये मर्ज नहीं हो सकते।",
@@ -6980,6 +6979,7 @@
   "“{1}” is not an email address.": "“{1}” ईमेल पता नहीं है।",
   "Line {1}: a minus amount (a deduction) doesn't work on a transfer or on an account in another currency.": "लाइन {1}: माइनस रकम (कटौती) ट्रांसफ़र में या दूसरी मुद्रा के खाते पर नहीं चलती.",
   "The month the year begins in is from 1 to 12.": "साल शुरू होने का महीना 1 से 12 तक होता है.",
-  "Enter the new value.": "नया मान डालें."
+  "Enter the new value.": "नया मान डालें.",
+  "This business has users already. Sign in as one of them.": "इस बिज़नेस में पहले से यूज़र हैं। उनमें से किसी एक से लॉगिन करें।"
  }
 }

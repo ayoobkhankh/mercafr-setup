@@ -3435,7 +3435,6 @@
   "Recorded here": "บันทึกที่นี่",
   "Recorded here on {acquisitionDate}": "บันทึกที่นี่เมื่อ {acquisitionDate}",
   "Recorded here, paid on": "บันทึกที่นี่ จ่ายเมื่อ",
-  "Records looked at": "ข้อมูลที่ดู",
   "Recoverable %": "ขอคืนได้ %",
   "Recoverable % *": "ขอคืนได้ % *",
   "Recoverable amount *": "มูลค่าที่คาดว่าจะได้คืน *",
@@ -5096,7 +5095,8 @@
   "Department and projects": "แผนกและโครงการ",
   "Department and projects from": "แผนกและโครงการตั้งแต่",
   "Pay periods that end before this day keep the earlier ones.": "งวดเงินเดือนที่สิ้นสุดก่อนวันนี้ยังใช้แผนกและโครงการเดิม",
-  "From joining": "ตั้งแต่เริ่มงาน"
+  "From joining": "ตั้งแต่เริ่มงาน",
+  "This business has no users yet. Choose a username and password for its admin.": "ธุรกิจนี้ยังไม่มีผู้ใช้ เลือกชื่อผู้ใช้และรหัสผ่านสำหรับผู้ดูแล"
  },
  "accounts": {
   "13th month and retirement pay expense": "ค่าใช้จ่ายเงินเดือนที่ 13 และเงินเกษียณ",
@@ -6803,7 +6803,6 @@
   "Tick the bills to pay.": "ติ๊กบิลที่จะจ่าย",
   "Tick the entries to move.": "ติ๊กรายการที่จะย้าย",
   "Too many wrong passwords. Try again in {1} {2}.": "ใส่รหัสผ่านผิดหลายครั้งเกินไป ลองอีกครั้งใน {1} {2}",
-  "Transactions aren't available. Run each statement on its own.": "ใช้ transaction ไม่ได้ รันทีละคำสั่ง",
   "Transfer date is required.": "ต้องใส่วันที่โอน",
   "Transfer not found.": "ไม่พบการโอน",
   "Two of them are on the payroll, each with their own payslips. They can't become one.": "สองคนในนี้อยู่ในเงินเดือน และแต่ละคนมีสลิปของตัวเอง จึงรวมเป็นคนเดียวไม่ได้",
@@ -6980,6 +6979,7 @@
   "“{1}” is not an email address.": "“{1}” ไม่ใช่ที่อยู่อีเมล",
   "Line {1}: a minus amount (a deduction) doesn't work on a transfer or on an account in another currency.": "บรรทัด {1}: ยอดติดลบ (รายการหัก) ใช้กับการโอนหรือบัญชีสกุลเงินอื่นไม่ได้",
   "The month the year begins in is from 1 to 12.": "เดือนที่เริ่มปีคือ 1 ถึง 12",
-  "Enter the new value.": "ใส่ค่าใหม่"
+  "Enter the new value.": "ใส่ค่าใหม่",
+  "This business has users already. Sign in as one of them.": "ธุรกิจนี้มีผู้ใช้อยู่แล้ว เข้าสู่ระบบด้วยผู้ใช้คนใดคนหนึ่ง"
  }
 }

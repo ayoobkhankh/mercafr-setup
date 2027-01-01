@@ -3435,7 +3435,6 @@
   "Recorded here": "ఇక్కడ రికార్డ్ చేసినది",
   "Recorded here on {acquisitionDate}": "{acquisitionDate}న ఇక్కడ రికార్డ్ చేశారు",
   "Recorded here, paid on": "ఇక్కడ రికార్డ్ చేశారు, చెల్లించిన తేదీ:",
-  "Records looked at": "చూసిన రికార్డ్‌లు",
   "Recoverable %": "తిరిగి వచ్చే %",
   "Recoverable % *": "తిరిగి వచ్చే % *",
   "Recoverable amount *": "తిరిగి రాగల అమౌంట్ *",
@@ -5096,7 +5095,8 @@
   "Department and projects": "డిపార్ట్‌మెంట్, ప్రాజెక్ట్‌లు",
   "Department and projects from": "డిపార్ట్‌మెంట్, ప్రాజెక్ట్‌లు ఎప్పటి నుండి",
   "Pay periods that end before this day keep the earlier ones.": "ఈ రోజుకు ముందు ముగిసే జీతం పీరియడ్‌లకు పాతవే వర్తిస్తాయి.",
-  "From joining": "చేరినప్పటి నుండి"
+  "From joining": "చేరినప్పటి నుండి",
+  "This business has no users yet. Choose a username and password for its admin.": "ఈ వ్యాపారంలో ఇంకా యూజర్లు లేరు. దీని అడ్మిన్ కోసం యూజర్‌నేమ్, పాస్‌వర్డ్ ఎంచుకోండి."
  },
  "accounts": {
   "13th month and retirement pay expense": "13వ నెల, రిటైర్మెంట్ జీతం ఖర్చు",
@@ -6803,7 +6803,6 @@
   "Tick the bills to pay.": "చెల్లించాల్సిన బిల్లులను టిక్ చేయండి.",
   "Tick the entries to move.": "మార్చాల్సిన ఎంట్రీలను టిక్ చేయండి.",
   "Too many wrong passwords. Try again in {1} {2}.": "చాలాసార్లు తప్పు పాస్‌వర్డ్ ఇచ్చారు. {1} {2} తర్వాత మళ్లీ ప్రయత్నించండి.",
-  "Transactions aren't available. Run each statement on its own.": "ట్రాన్సాక్షన్‌లు అందుబాటులో లేవు. ప్రతి స్టేట్‌మెంట్‌ను విడిగా రన్ చేయండి.",
   "Transfer date is required.": "ట్రాన్స్‌ఫర్ తేదీ అవసరం.",
   "Transfer not found.": "ట్రాన్స్‌ఫర్ దొరకలేదు.",
   "Two of them are on the payroll, each with their own payslips. They can't become one.": "వీరిలో ఇద్దరు పేరోల్‌లో ఉన్నారు, ఒక్కొక్కరికి సొంత పేస్లిప్‌లు ఉన్నాయి. వారిని ఒకటి చేయలేరు.",
@@ -6980,6 +6979,7 @@
   "“{1}” is not an email address.": "“{1}” ఇమెయిల్ అడ్రస్ కాదు.",
   "Line {1}: a minus amount (a deduction) doesn't work on a transfer or on an account in another currency.": "లైన్ {1}: మైనస్ మొత్తం (కోత) ట్రాన్స్‌ఫర్‌లో లేదా వేరే కరెన్సీ ఖాతాలో పనిచేయదు.",
   "The month the year begins in is from 1 to 12.": "సంవత్సరం మొదలయ్యే నెల 1 నుండి 12 వరకు.",
-  "Enter the new value.": "కొత్త విలువను నమోదు చేయండి."
+  "Enter the new value.": "కొత్త విలువను నమోదు చేయండి.",
+  "This business has users already. Sign in as one of them.": "ఈ వ్యాపారంలో ఇప్పటికే యూజర్లు ఉన్నారు. వారిలో ఒకరిగా లాగిన్ అవ్వండి."
  }
 }

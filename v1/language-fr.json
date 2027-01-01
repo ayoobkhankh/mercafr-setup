@@ -3435,7 +3435,6 @@
   "Recorded here": "Saisi ici",
   "Recorded here on {acquisitionDate}": "Saisie ici le {acquisitionDate}",
   "Recorded here, paid on": "Saisi ici, payé le",
-  "Records looked at": "Données consultées",
   "Recoverable %": "Récupérable %",
   "Recoverable % *": "Récupérable % *",
   "Recoverable amount *": "Valeur recouvrable *",
@@ -5096,7 +5095,8 @@
   "Department and projects": "Département et projets",
   "Department and projects from": "Département et projets à partir du",
   "Pay periods that end before this day keep the earlier ones.": "Les périodes de paie qui se terminent avant ce jour gardent les anciens.",
-  "From joining": "Depuis l’embauche"
+  "From joining": "Depuis l’embauche",
+  "This business has no users yet. Choose a username and password for its admin.": "Cette entreprise n’a pas encore d’utilisateur. Choisissez un nom d’utilisateur et un mot de passe pour son administrateur."
  },
  "accounts": {
   "13th month and retirement pay expense": "Charge de 13e mois et de retraite",
@@ -6803,7 +6803,6 @@
   "Tick the bills to pay.": "Cochez les factures d'achat à payer.",
   "Tick the entries to move.": "Cochez les écritures à déplacer.",
   "Too many wrong passwords. Try again in {1} {2}.": "Trop de mots de passe faux. Réessayez dans {1} {2}.",
-  "Transactions aren't available. Run each statement on its own.": "Les transactions ne sont pas disponibles. Exécutez chaque instruction séparément.",
   "Transfer date is required.": "La date du transfert est obligatoire.",
   "Transfer not found.": "Transfert introuvable.",
   "Two of them are on the payroll, each with their own payslips. They can't become one.": "Deux d'entre eux sont payés comme employés, chacun avec ses bulletins. La fusion est impossible.",
@@ -6980,6 +6979,7 @@
   "“{1}” is not an email address.": "« {1} » n'est pas une adresse e-mail.",
   "Line {1}: a minus amount (a deduction) doesn't work on a transfer or on an account in another currency.": "Ligne {1} : un montant négatif (une retenue) n'est pas possible sur un virement ni sur un compte dans une autre devise.",
   "The month the year begins in is from 1 to 12.": "Le mois où l'année commence va de 1 à 12.",
-  "Enter the new value.": "Saisissez la nouvelle valeur."
+  "Enter the new value.": "Saisissez la nouvelle valeur.",
+  "This business has users already. Sign in as one of them.": "Cette entreprise a déjà des utilisateurs. Connectez-vous avec l’un d’eux."
  }
 }

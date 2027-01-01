@@ -3435,7 +3435,6 @@
   "Recorded here": "इथेच नोंदवले",
   "Recorded here on {acquisitionDate}": "{acquisitionDate} रोजी इथे नोंदवली",
   "Recorded here, paid on": "इथेच नोंदवले, पेमेंटची तारीख:",
-  "Records looked at": "पाहिलेले रेकॉर्ड",
   "Recoverable %": "परत मिळणारा %",
   "Recoverable % *": "परत मिळणारा % *",
   "Recoverable amount *": "परत मिळू शकणारी रक्कम *",
@@ -5096,7 +5095,8 @@
   "Department and projects": "डिपार्टमेंट आणि प्रोजेक्ट",
   "Department and projects from": "डिपार्टमेंट आणि प्रोजेक्ट कधीपासून",
   "Pay periods that end before this day keep the earlier ones.": "या दिवसाआधी संपणाऱ्या पगार कालावधींना आधीचेच लागू राहतात.",
-  "From joining": "रुजू झाल्यापासून"
+  "From joining": "रुजू झाल्यापासून",
+  "This business has no users yet. Choose a username and password for its admin.": "या व्यवसायात अजून कोणी वापरकर्ता नाही. ॲडमिनसाठी युजरनेम आणि पासवर्ड निवडा."
  },
  "accounts": {
   "13th month and retirement pay expense": "13 वा महिना आणि निवृत्ती वेतन खर्च",
@@ -6803,7 +6803,6 @@
   "Tick the bills to pay.": "भरायची बिल टिक करा.",
   "Tick the entries to move.": "हलवायच्या एंट्री टिक करा.",
   "Too many wrong passwords. Try again in {1} {2}.": "खूप वेळा चुकीचा पासवर्ड टाकला. {1} {2} नंतर पुन्हा प्रयत्न करा.",
-  "Transactions aren't available. Run each statement on its own.": "ट्रान्झॅक्शन उपलब्ध नाहीत. प्रत्येक स्टेटमेंट स्वतंत्रपणे चालवा.",
   "Transfer date is required.": "ट्रान्सफरची तारीख आवश्यक आहे.",
   "Transfer not found.": "ट्रान्सफर सापडली नाही.",
   "Two of them are on the payroll, each with their own payslips. They can't become one.": "त्यापैकी दोघे पेरोलवर आहेत, प्रत्येकाच्या स्वतःच्या पेस्लिपसह. ते एकत्र होऊ शकत नाहीत.",
@@ -6980,6 +6979,7 @@
   "“{1}” is not an email address.": "“{1}” हा ईमेल पत्ता नाही.",
   "Line {1}: a minus amount (a deduction) doesn't work on a transfer or on an account in another currency.": "ओळ {1}: उणे रक्कम (कपात) ट्रान्सफरमध्ये किंवा दुसऱ्या चलनातील खात्यावर चालत नाही.",
   "The month the year begins in is from 1 to 12.": "वर्ष सुरू होणारा महिना 1 ते 12 असतो.",
-  "Enter the new value.": "नवीन मूल्य टाका."
+  "Enter the new value.": "नवीन मूल्य टाका.",
+  "This business has users already. Sign in as one of them.": "या व्यवसायात आधीच वापरकर्ते आहेत. त्यांपैकी एक म्हणून लॉगिन करा."
  }
 }

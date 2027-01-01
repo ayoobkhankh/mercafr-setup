@@ -3435,7 +3435,6 @@
   "Recorded here": "مسجل هنا",
   "Recorded here on {acquisitionDate}": "سُجل هنا في {acquisitionDate}",
   "Recorded here, paid on": "مسجل هنا، دُفع في",
-  "Records looked at": "السجلات التي اطُّلع عليها",
   "Recoverable %": "القابل للاسترداد %",
   "Recoverable % *": "القابل للاسترداد % *",
   "Recoverable amount *": "القيمة القابلة للاسترداد *",
@@ -5096,7 +5095,8 @@
   "Department and projects": "القسم والمشاريع",
   "Department and projects from": "القسم والمشاريع ابتداءً من",
   "Pay periods that end before this day keep the earlier ones.": "فترات الرواتب التي تنتهي قبل هذا اليوم تبقى على القسم والمشاريع السابقة.",
-  "From joining": "منذ الالتحاق بالعمل"
+  "From joining": "منذ الالتحاق بالعمل",
+  "This business has no users yet. Choose a username and password for its admin.": "لا يوجد مستخدمون لهذا النشاط بعد. اختر اسم مستخدم وكلمة مرور للمسؤول."
  },
  "accounts": {
   "13th month and retirement pay expense": "مصروف الشهر الثالث عشر ومكافأة التقاعد",
@@ -6803,7 +6803,6 @@
   "Tick the bills to pay.": "حدد الفواتير المراد دفعها.",
   "Tick the entries to move.": "حدد القيود المراد نقلها.",
   "Too many wrong passwords. Try again in {1} {2}.": "كلمات مرور خاطئة كثيرة. حاول مرة أخرى بعد {1} {2}.",
-  "Transactions aren't available. Run each statement on its own.": "المعاملات غير متاحة. شغّل كل أمر وحده.",
   "Transfer date is required.": "تاريخ النقل مطلوب.",
   "Transfer not found.": "النقل غير موجود.",
   "Two of them are on the payroll, each with their own payslips. They can't become one.": "اثنان منهم في الرواتب، ولكل منهما قسائمه. لا يمكن دمجهما.",
@@ -6980,6 +6979,7 @@
   "“{1}” is not an email address.": "«{1}» ليس عنوان بريد إلكتروني.",
   "Line {1}: a minus amount (a deduction) doesn't work on a transfer or on an account in another currency.": "السطر {1}: المبلغ السالب (استقطاع) لا يعمل في التحويل ولا في حساب بعملة أخرى.",
   "The month the year begins in is from 1 to 12.": "شهر بداية السنة من 1 إلى 12.",
-  "Enter the new value.": "أدخل القيمة الجديدة."
+  "Enter the new value.": "أدخل القيمة الجديدة.",
+  "This business has users already. Sign in as one of them.": "يوجد مستخدمون لهذا النشاط بالفعل. سجّل الدخول بأحدهم."
  }
 }

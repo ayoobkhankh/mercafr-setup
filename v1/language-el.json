@@ -3435,7 +3435,6 @@
   "Recorded here": "Καταχωρίστηκε εδώ",
   "Recorded here on {acquisitionDate}": "Καταχωρίστηκε εδώ στις {acquisitionDate}",
   "Recorded here, paid on": "Καταγράφηκε εδώ, πληρώθηκε στις",
-  "Records looked at": "Στοιχεία που διαβάστηκαν",
   "Recoverable %": "Εκπίπτει %",
   "Recoverable % *": "Εκπίπτει % *",
   "Recoverable amount *": "Ανακτήσιμο ποσό *",
@@ -5096,7 +5095,8 @@
   "Department and projects": "Τμήμα και έργα",
   "Department and projects from": "Τμήμα και έργα από",
   "Pay periods that end before this day keep the earlier ones.": "Οι περίοδοι μισθοδοσίας που λήγουν πριν από αυτή την ημέρα κρατούν τα προηγούμενα.",
-  "From joining": "Από την πρόσληψη"
+  "From joining": "Από την πρόσληψη",
+  "This business has no users yet. Choose a username and password for its admin.": "Αυτή η επιχείρηση δεν έχει ακόμη χρήστες. Επιλέξτε όνομα χρήστη και κωδικό για τον διαχειριστή της."
  },
  "accounts": {
   "13th month and retirement pay expense": "Έξοδο 13ου μισθού και συνταξιοδότησης",
@@ -6803,7 +6803,6 @@
   "Tick the bills to pay.": "Τσεκάρετε τα τιμολόγια προς πληρωμή.",
   "Tick the entries to move.": "Τσεκάρετε τις εγγραφές προς μεταφορά.",
   "Too many wrong passwords. Try again in {1} {2}.": "Πολλοί λάθος κωδικοί. Δοκιμάστε ξανά σε {1} {2}.",
-  "Transactions aren't available. Run each statement on its own.": "Οι συναλλαγές βάσης δεν είναι διαθέσιμες. Εκτελέστε κάθε εντολή χωριστά.",
   "Transfer date is required.": "Απαιτείται ημερομηνία διακίνησης.",
   "Transfer not found.": "Δεν βρέθηκε η διακίνηση.",
   "Two of them are on the payroll, each with their own payslips. They can't become one.": "Δύο από αυτούς είναι στη μισθοδοσία, ο καθένας με δικά του εκκαθαριστικά. Δεν γίνονται ένας.",
@@ -6980,6 +6979,7 @@
   "“{1}” is not an email address.": "Δεν είναι διεύθυνση email: «{1}».",
   "Line {1}: a minus amount (a deduction) doesn't work on a transfer or on an account in another currency.": "Γραμμή {1}: ένα αρνητικό ποσό (κράτηση) δεν γίνεται σε μεταφορά ή σε λογαριασμό με άλλο νόμισμα.",
   "The month the year begins in is from 1 to 12.": "Ο μήνας που αρχίζει το έτος είναι από 1 έως 12.",
-  "Enter the new value.": "Εισαγάγετε τη νέα τιμή."
+  "Enter the new value.": "Εισαγάγετε τη νέα τιμή.",
+  "This business has users already. Sign in as one of them.": "Αυτή η επιχείρηση έχει ήδη χρήστες. Συνδεθείτε ως ένας από αυτούς."
  }
 }

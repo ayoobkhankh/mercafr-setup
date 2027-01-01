@@ -3435,7 +3435,6 @@
   "Recorded here": "Burada kaydedildi",
   "Recorded here on {acquisitionDate}": "{acquisitionDate} tarihinde burada kaydedildi",
   "Recorded here, paid on": "Burada kaydedildi, ödeme tarihi:",
-  "Records looked at": "Bakılan kayıtlar",
   "Recoverable %": "İndirilebilir %",
   "Recoverable % *": "İndirilebilir % *",
   "Recoverable amount *": "Geri kazanılabilir tutar *",
@@ -5096,7 +5095,8 @@
   "Department and projects": "Departman ve projeler",
   "Department and projects from": "Departman ve projelerin başlangıcı",
   "Pay periods that end before this day keep the earlier ones.": "Bu günden önce biten ödeme dönemlerinde eskileri geçerli kalır.",
-  "From joining": "İşe girişten itibaren"
+  "From joining": "İşe girişten itibaren",
+  "This business has no users yet. Choose a username and password for its admin.": "Bu işletmenin henüz kullanıcısı yok. Yöneticisi için bir kullanıcı adı ve şifre seçin."
  },
  "accounts": {
   "13th month and retirement pay expense": "13. maaş ve emeklilik ödemesi gideri",
@@ -6803,7 +6803,6 @@
   "Tick the bills to pay.": "Ödenecek alış faturalarını işaretleyin.",
   "Tick the entries to move.": "Taşınacak kayıtları işaretleyin.",
   "Too many wrong passwords. Try again in {1} {2}.": "Çok fazla yanlış şifre. {1} {2} sonra yeniden deneyin.",
-  "Transactions aren't available. Run each statement on its own.": "İşlem blokları kullanılamaz. Her komutu tek başına çalıştırın.",
   "Transfer date is required.": "Transfer tarihi gerekli.",
   "Transfer not found.": "Transfer bulunamadı.",
   "Two of them are on the payroll, each with their own payslips. They can't become one.": "İkisi de bordroda ve kendi maaş pusulaları var. Birleştirilemezler.",
@@ -6980,6 +6979,7 @@
   "“{1}” is not an email address.": "“{1}” bir e-posta adresi değil.",
   "Line {1}: a minus amount (a deduction) doesn't work on a transfer or on an account in another currency.": "Satır {1}: eksi tutar (kesinti) transferde veya başka para birimindeki bir hesapta kullanılamaz.",
   "The month the year begins in is from 1 to 12.": "Yılın başladığı ay 1 ile 12 arasındadır.",
-  "Enter the new value.": "Yeni değeri girin."
+  "Enter the new value.": "Yeni değeri girin.",
+  "This business has users already. Sign in as one of them.": "Bu işletmenin zaten kullanıcıları var. Onlardan biriyle giriş yapın."
  }
 }

@@ -3435,7 +3435,6 @@
   "Recorded here": "এখানে লেখা",
   "Recorded here on {acquisitionDate}": "{acquisitionDate}-এ এখানে লেখা",
   "Recorded here, paid on": "এখানে লেখা, পেমেন্টের তারিখ:",
-  "Records looked at": "যে রেকর্ড দেখা হয়েছে",
   "Recoverable %": "ফেরতযোগ্য %",
   "Recoverable % *": "ফেরতযোগ্য % *",
   "Recoverable amount *": "উসুলযোগ্য মূল্য *",
@@ -5096,7 +5095,8 @@
   "Department and projects": "ডিপার্টমেন্ট ও প্রজেক্ট",
   "Department and projects from": "ডিপার্টমেন্ট ও প্রজেক্ট যেদিন থেকে",
   "Pay periods that end before this day keep the earlier ones.": "এই দিনের আগে শেষ হওয়া বেতনের সময়কালে আগেরগুলোই থাকবে।",
-  "From joining": "যোগ দেওয়ার দিন থেকে"
+  "From joining": "যোগ দেওয়ার দিন থেকে",
+  "This business has no users yet. Choose a username and password for its admin.": "এই ব্যবসায় এখনও কোনো ব্যবহারকারী নেই। অ্যাডমিনের জন্য ইউজারনেম ও পাসওয়ার্ড বেছে নিন।"
  },
  "accounts": {
   "13th month and retirement pay expense": "13তম মাসের বেতন ও অবসর ভাতার খরচ",
@@ -6803,7 +6803,6 @@
   "Tick the bills to pay.": "যে বিলের টাকা দেবেন তাতে টিক দিন।",
   "Tick the entries to move.": "যে এন্ট্রিগুলো সরাবেন তাতে টিক দিন।",
   "Too many wrong passwords. Try again in {1} {2}.": "অনেকবার ভুল পাসওয়ার্ড দেওয়া হয়েছে। {1} {2} পরে আবার চেষ্টা করুন।",
-  "Transactions aren't available. Run each statement on its own.": "ট্রানজ্যাকশন চলে না। প্রতিটি স্টেটমেন্ট আলাদা করে চালান।",
   "Transfer date is required.": "ট্রান্সফারের তারিখ দিতে হবে।",
   "Transfer not found.": "ট্রান্সফার পাওয়া যায়নি।",
   "Two of them are on the payroll, each with their own payslips. They can't become one.": "এর মধ্যে দুজন পেরোলে আছে, প্রত্যেকের নিজের পেস্লিপসহ। এক করা যায় না।",
@@ -6980,6 +6979,7 @@
   "“{1}” is not an email address.": "“{1}” কোনো ইমেইল ঠিকানা নয়।",
   "Line {1}: a minus amount (a deduction) doesn't work on a transfer or on an account in another currency.": "লাইন {1}: মাইনাস অঙ্ক (কর্তন) ট্রান্সফারে বা অন্য মুদ্রার অ্যাকাউন্টে চলে না।",
   "The month the year begins in is from 1 to 12.": "বছর শুরুর মাস 1 থেকে 12।",
-  "Enter the new value.": "নতুন মান দিন।"
+  "Enter the new value.": "নতুন মান দিন।",
+  "This business has users already. Sign in as one of them.": "এই ব্যবসায় আগে থেকেই ব্যবহারকারী আছে। তাদের একজন হিসেবে লগইন করুন।"
  }
 }

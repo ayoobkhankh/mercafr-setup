@@ -3435,7 +3435,6 @@
   "Recorded here": "இங்கே பதிவானது",
   "Recorded here on {acquisitionDate}": "{acquisitionDate} அன்று இங்கே பதிவானது",
   "Recorded here, paid on": "இங்கே பதிவானது, செலுத்திய தேதி:",
-  "Records looked at": "பார்த்த பதிவுகள்",
   "Recoverable %": "திரும்பக் கிடைக்கும் %",
   "Recoverable % *": "திரும்பக் கிடைக்கும் % *",
   "Recoverable amount *": "மீட்கக்கூடிய தொகை *",
@@ -5096,7 +5095,8 @@
   "Department and projects": "டிபார்ட்மெண்டும் ப்ராஜெக்ட்களும்",
   "Department and projects from": "டிபார்ட்மெண்டும் ப்ராஜெக்ட்களும் எப்போது முதல்",
   "Pay periods that end before this day keep the earlier ones.": "இந்த நாளுக்கு முன் முடியும் சம்பளக் காலங்களுக்கு முந்தையவையே பொருந்தும்.",
-  "From joining": "சேர்ந்ததிலிருந்து"
+  "From joining": "சேர்ந்ததிலிருந்து",
+  "This business has no users yet. Choose a username and password for its admin.": "இந்த வணிகத்தில் இன்னும் பயனர் யாரும் இல்லை. அதன் அட்மினுக்கு ஒரு பயனர்பெயரும் கடவுச்சொல்லும் தேர்ந்தெடுங்கள்."
  },
  "accounts": {
   "13th month and retirement pay expense": "13-ஆம் மாதச் சம்பளம், ஓய்வுக்காலச் செலவு",
@@ -6803,7 +6803,6 @@
   "Tick the bills to pay.": "செலுத்த வேண்டிய பில்களை டிக் செய்யுங்கள்.",
   "Tick the entries to move.": "மாற்ற வேண்டிய என்ட்ரிகளை டிக் செய்யுங்கள்.",
   "Too many wrong passwords. Try again in {1} {2}.": "பல முறை தவறான பாஸ்வேர்டு. {1} {2} கழித்து மீண்டும் முயற்சி செய்யுங்கள்.",
-  "Transactions aren't available. Run each statement on its own.": "Transactions கிடைக்காது. ஒவ்வொரு கட்டளையையும் தனியாக இயக்குங்கள்.",
   "Transfer date is required.": "டிரான்ஸ்ஃபர் தேதி தேவை.",
   "Transfer not found.": "டிரான்ஸ்ஃபர் கிடைக்கவில்லை.",
   "Two of them are on the payroll, each with their own payslips. They can't become one.": "இவர்களில் இருவர் பேரோலில் உள்ளனர், ஒவ்வொருவருக்கும் தனி பேஸ்லிப்கள். ஒன்றாக்க முடியாது.",
@@ -6980,6 +6979,7 @@
   "“{1}” is not an email address.": "“{1}” ஈமெயில் முகவரி அல்ல.",
   "Line {1}: a minus amount (a deduction) doesn't work on a transfer or on an account in another currency.": "லைன் {1}: மைனஸ் தொகை (பிடித்தம்) டிரான்ஸ்ஃபரிலோ வேறு நாணய அக்கவுண்டிலோ செல்லாது.",
   "The month the year begins in is from 1 to 12.": "ஆண்டு தொடங்கும் மாதம் 1 முதல் 12 வரை.",
-  "Enter the new value.": "புதிய மதிப்பை உள்ளிடவும்."
+  "Enter the new value.": "புதிய மதிப்பை உள்ளிடவும்.",
+  "This business has users already. Sign in as one of them.": "இந்த வணிகத்தில் ஏற்கனவே பயனர்கள் உள்ளனர். அவர்களில் ஒருவராக உள்நுழையுங்கள்."
  }
 }
