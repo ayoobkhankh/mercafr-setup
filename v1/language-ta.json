@@ -5072,7 +5072,21 @@
   "Tax is due on payment": "பணம் செலுத்தும்போது வரி வரும்",
   "VAT (IVA) 16% standard, 8% in the border regions, 0% and exempt. IVA is due when it is collected and claimed when it is paid. CFDI e-invoicing and tax withheld are not included.": "VAT (IVA) வழக்கமாக 16%, எல்லைப் பகுதிகளில் 8%, 0%, வரிவிலக்கு. IVA பணம் கிடைத்ததும் கட்ட வேண்டும், பணம் கொடுத்ததும் க்ளெய்ம் செய்யலாம். CFDI மின்-இன்வாய்ஸும் பிடித்த வரியும் சேர்க்கப்படவில்லை.",
   "{document} (paid)": "{document} (பணம் செலுத்தியது)",
-  "Another tax on this line": "இந்த வரியில் இன்னொரு வரி"
+  "Another tax on this line": "இந்த வரியில் இன்னொரு வரி",
+  "For tips collected for staff, choose the account they are owed from.": "ஊழியர்களுக்காகப் பெற்ற டிப்ஸுக்கு, அது தர வேண்டியதாக உள்ள கணக்கைத் தேர்ந்தெடுக்கவும்.",
+  "The year so far": "இந்த ஆண்டு இதுவரை",
+  "The year begins in": "ஆண்டு தொடங்குவது",
+  "Each run counts what the runs before it paid since then, so a yearly limit is reached exactly.": "ஒவ்வொரு ஊதியமும் அதுமுதல் முன்பு கொடுத்ததையும் கணக்கிடும்; அதனால் ஆண்டு வரம்பு சரியாக எட்டப்படும்.",
+  "Where does the tax you can't claim go?": "திரும்பப் பெற முடியாத வரி எங்கே செல்லும்?",
+  "It is added to the stock, asset or expense that was bought.": "வாங்கிய சரக்கு, சொத்து அல்லது செலவுடன் சேர்க்கப்படும்.",
+  "With the cost": "விலையுடன்",
+  "To its own account": "தனிக் கணக்கில்",
+  "Assets taken on without cash (lease, loan or owner)": "பணமின்றிப் பெற்ற சொத்துகள் (குத்தகை, கடன் அல்லது உரிமையாளர்)",
+  "To a new value": "புதிய மதிப்புக்கு",
+  "New value *": "புதிய மதிப்பு *",
+  "Value now": "தற்போதைய மதிப்பு",
+  "New value": "புதிய மதிப்பு",
+  "Salaries that already have it keep the old value. To change them, tick the employees and press Change salary.": "ஏற்கனவே இது உள்ள சம்பளங்கள் பழைய மதிப்பையே வைத்திருக்கும். மாற்ற, ஊழியர்களைத் தேர்வு செய்து சம்பளத்தை மாற்று அழுத்தவும்."
  },
  "accounts": {
   "13th month and retirement pay expense": "13-ஆம் மாதச் சம்பளம், ஓய்வுக்காலச் செலவு",
@@ -6057,7 +6071,15 @@
   "Basic salary": "அடிப்படைச் சம்பளம்",
   "WHT": "WHT",
   "Monthly": "மாதாந்திரம்",
-  "Default series": "டிஃபால்ட்"
+  "Default series": "டிஃபால்ட்",
+  "Vehicles": "மோட்டார் வாகனங்கள்",
+  "Accumulated amortization": "சேர்ந்த அமார்டைசேஷன்",
+  "Amortization": "அமார்டைசேஷன்",
+  "Unrealized gain/(loss) on investments": "முதலீட்டின் கைக்கு வராத ஆதாயம்/(நஷ்டம்)",
+  "Royalties and license fees on production": "உற்பத்தி ராயல்டி, உரிமக் கட்டணம்",
+  "Property taxes": "சொத்து வரி / நகராட்சிக் கட்டணம்",
+  "Licenses and permits": "உரிமங்களும் அனுமதிகளும்",
+  "Vehicle expenses": "மோட்டார் வாகனச் செலவு"
  },
  "messages": {
   "A band's percent is between 0 and 100, and its amount can't be negative.": "ஸ்லாபின் சதவீதம் 0 முதல் 100 வரை இருக்க வேண்டும், தொகை மைனஸாக இருக்க முடியாது.",
@@ -6608,7 +6630,8 @@
   "The opening balance is already reconciled.": "ஓப்பனிங் பேலன்ஸ் ஏற்கனவே ரீகன்சைல் ஆகியுள்ளது.",
   "The parts come to {1}%, but the tax is {2}%.": "பகுதிகளின் மொத்தம் {1}%, ஆனால் வரி {2}%.",
   "The parts inside your state come to {1}%, but the tax is {2}%.": "உங்கள் மாநிலத்துக்குள் உள்ள பகுதிகளின் மொத்தம் {1}%, ஆனால் வரி {2}%.",
-  "The parts of this tax are not equal, so it can't change its rate. Add a new tax for the new rate.": "இந்த வரியின் பகுதிகள் சமமாக இல்லை, அதனால் விகிதத்தை மாற்ற முடியாது. புதிய விகிதத்துக்குப் புதிய வரியைச் சேருங்கள்.",
+  "Enter the rate of each part from {1}.": "{1} முதல் ஒவ்வொரு பகுதியின் விகிதத்தையும் உள்ளிடவும்.",
+  "The parts come to {1}% from {2}, but the tax is {3}%.": "{2} முதல் பகுதிகளின் கூட்டுத்தொகை {1}%, ஆனால் வரி {3}%.",
   "The parts of {1} come to {2}.": "{1}-இன் பகுதிகளின் மொத்தம் {2}.",
   "The parts outside your state come to {1}%, but the tax is {2}%.": "உங்கள் மாநிலத்துக்கு வெளியே உள்ள பகுதிகளின் மொத்தம் {1}%, ஆனால் வரி {2}%.",
   "The password of the email account is not on this computer. Enter it in Settings, under Email.": "ஈமெயில் அக்கவுண்டின் பாஸ்வேர்டு இந்தக் கம்ப்யூட்டரில் இல்லை. செட்டிங்ஸில், ஈமெயில் கீழ் போடுங்கள்.",
@@ -6945,6 +6968,8 @@
   "{1}: {2} needs a real expiry date.": "{1}: {2}-க்கு உண்மையான காலாவதி தேதி தேவை.",
   "{1}: {2} of it is already paid, so it can't be less than that.": "{1}: அதில் {2} ஏற்கனவே செலுத்தப்பட்டுள்ளது, அதனால் அதைவிடக் குறைவாக இருக்க முடியாது.",
   "“{1}” is not an email address.": "“{1}” ஈமெயில் முகவரி அல்ல.",
-  "Line {1}: a minus amount (a deduction) doesn't work on a transfer or on an account in another currency.": "லைன் {1}: மைனஸ் தொகை (பிடித்தம்) டிரான்ஸ்ஃபரிலோ வேறு நாணய அக்கவுண்டிலோ செல்லாது."
+  "Line {1}: a minus amount (a deduction) doesn't work on a transfer or on an account in another currency.": "லைன் {1}: மைனஸ் தொகை (பிடித்தம்) டிரான்ஸ்ஃபரிலோ வேறு நாணய அக்கவுண்டிலோ செல்லாது.",
+  "The month the year begins in is from 1 to 12.": "ஆண்டு தொடங்கும் மாதம் 1 முதல் 12 வரை.",
+  "Enter the new value.": "புதிய மதிப்பை உள்ளிடவும்."
  }
 }

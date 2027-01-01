@@ -5072,7 +5072,21 @@
   "Tax is due on payment": "ট্যাক্স পেমেন্টের সময় দেয়",
   "VAT (IVA) 16% standard, 8% in the border regions, 0% and exempt. IVA is due when it is collected and claimed when it is paid. CFDI e-invoicing and tax withheld are not included.": "VAT (IVA) সাধারণ হার 16%, সীমান্ত অঞ্চলে 8%, 0% ও ট্যাক্সমুক্ত। টাকা পেলে IVA দেয় হয়, আর টাকা দিলে ক্লেম করা যায়। CFDI ই-ইনভয়েস ও কেটে রাখা ট্যাক্স এতে নেই।",
   "{document} (paid)": "{document} (পরিশোধিত)",
-  "Another tax on this line": "এই লাইনে আরেকটি কর"
+  "Another tax on this line": "এই লাইনে আরেকটি কর",
+  "For tips collected for staff, choose the account they are owed from.": "কর্মীদের জন্য নেওয়া বকশিশের ক্ষেত্রে, যে অ্যাকাউন্টে তা দেনা আছে সেটি বেছে নিন।",
+  "The year so far": "এ বছর এ পর্যন্ত",
+  "The year begins in": "বছর শুরু হয়",
+  "Each run counts what the runs before it paid since then, so a yearly limit is reached exactly.": "প্রতিটি বেতনে তখন থেকে আগে দেওয়া বেতন গোনা হয়, তাই বার্ষিক সীমা ঠিকমতো পৌঁছায়।",
+  "Where does the tax you can't claim go?": "যে কর দাবি করা যায় না তা কোথায় যাবে?",
+  "It is added to the stock, asset or expense that was bought.": "কেনা স্টক, সম্পদ বা খরচের সঙ্গে যোগ হয়।",
+  "With the cost": "খরচের সঙ্গে",
+  "To its own account": "নিজস্ব অ্যাকাউন্টে",
+  "Assets taken on without cash (lease, loan or owner)": "নগদ ছাড়া নেওয়া সম্পদ (লিজ, ঋণ বা মালিক)",
+  "To a new value": "নতুন মানে",
+  "New value *": "নতুন মান *",
+  "Value now": "এখনকার মান",
+  "New value": "নতুন মান",
+  "Salaries that already have it keep the old value. To change them, tick the employees and press Change salary.": "যেসব বেতনে এটি আগে থেকেই আছে সেগুলোতে পুরোনো মান থাকে। বদলাতে কর্মীদের টিক দিয়ে বেতন বদলান চাপুন।"
  },
  "accounts": {
   "13th month and retirement pay expense": "13তম মাসের বেতন ও অবসর ভাতার খরচ",
@@ -6057,7 +6071,15 @@
   "Basic salary": "মূল বেতন",
   "WHT": "WHT",
   "Monthly": "মাসিক",
-  "Default series": "ডিফল্ট"
+  "Default series": "ডিফল্ট",
+  "Vehicles": "মোটরগাড়ি",
+  "Accumulated amortization": "পুঞ্জীভূত অ্যামর্টাইজেশন",
+  "Amortization": "অ্যামর্টাইজেশন",
+  "Unrealized gain/(loss) on investments": "বিনিয়োগে আনরিয়ালাইজড লাভ/(লোকসান)",
+  "Royalties and license fees on production": "উৎপাদনের রয়্যালটি ও লাইসেন্স ফি",
+  "Property taxes": "সম্পত্তি কর / পৌর চার্জ",
+  "Licenses and permits": "লাইসেন্স ও পারমিট",
+  "Vehicle expenses": "মোটরগাড়ির খরচ"
  },
  "messages": {
   "A band's percent is between 0 and 100, and its amount can't be negative.": "স্ল্যাবের শতাংশ 0 থেকে 100-এর মধ্যে হয়, আর তার টাকার অঙ্ক মাইনাস হতে পারে না।",
@@ -6608,7 +6630,8 @@
   "The opening balance is already reconciled.": "ওপেনিং ব্যালেন্স আগেই রিকনসাইল করা।",
   "The parts come to {1}%, but the tax is {2}%.": "অংশগুলোর যোগফল {1}%, কিন্তু ট্যাক্স {2}%।",
   "The parts inside your state come to {1}%, but the tax is {2}%.": "আপনার রাজ্যের ভেতরের অংশগুলোর যোগফল {1}%, কিন্তু ট্যাক্স {2}%।",
-  "The parts of this tax are not equal, so it can't change its rate. Add a new tax for the new rate.": "এই ট্যাক্সের অংশগুলো সমান নয়, তাই এর হার বদলানো যায় না। নতুন হারের জন্য নতুন ট্যাক্স যোগ করুন।",
+  "Enter the rate of each part from {1}.": "{1} থেকে প্রতিটি অংশের হার লিখুন।",
+  "The parts come to {1}% from {2}, but the tax is {3}%.": "{2} থেকে অংশগুলোর যোগফল {1}%, কিন্তু কর {3}%।",
   "The parts of {1} come to {2}.": "{1}-এর অংশগুলোর যোগফল {2}।",
   "The parts outside your state come to {1}%, but the tax is {2}%.": "আপনার রাজ্যের বাইরের অংশগুলোর যোগফল {1}%, কিন্তু ট্যাক্স {2}%।",
   "The password of the email account is not on this computer. Enter it in Settings, under Email.": "ইমেইল অ্যাকাউন্টের পাসওয়ার্ড এই কম্পিউটারে নেই। সেটিংসের ইমেইলে লিখুন।",
@@ -6945,6 +6968,8 @@
   "{1}: {2} needs a real expiry date.": "{1}: {2}-এর মেয়াদ শেষের আসল তারিখ লাগবে।",
   "{1}: {2} of it is already paid, so it can't be less than that.": "{1}: এর {2} আগেই দেওয়া হয়েছে, তাই তার কম হতে পারে না।",
   "“{1}” is not an email address.": "“{1}” কোনো ইমেইল ঠিকানা নয়।",
-  "Line {1}: a minus amount (a deduction) doesn't work on a transfer or on an account in another currency.": "লাইন {1}: মাইনাস অঙ্ক (কর্তন) ট্রান্সফারে বা অন্য মুদ্রার অ্যাকাউন্টে চলে না।"
+  "Line {1}: a minus amount (a deduction) doesn't work on a transfer or on an account in another currency.": "লাইন {1}: মাইনাস অঙ্ক (কর্তন) ট্রান্সফারে বা অন্য মুদ্রার অ্যাকাউন্টে চলে না।",
+  "The month the year begins in is from 1 to 12.": "বছর শুরুর মাস 1 থেকে 12।",
+  "Enter the new value.": "নতুন মান দিন।"
  }
 }

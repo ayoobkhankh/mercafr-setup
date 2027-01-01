@@ -5253,7 +5253,21 @@
   "Tax is due on payment": "Steuer wird mit der Zahlung fällig",
   "VAT (IVA) 16% standard, 8% in the border regions, 0% and exempt. IVA is due when it is collected and claimed when it is paid. CFDI e-invoicing and tax withheld are not included.": "MwSt. (IVA) 16 % normal, 8 % in den Grenzregionen, 0 % und steuerbefreit. Die IVA wird mit dem Zahlungseingang geschuldet und mit der Zahlung abgezogen. CFDI-E-Rechnungen und einbehaltene Steuern sind nicht enthalten.",
   "{document} (paid)": "{document} (bezahlt)",
-  "Another tax on this line": "Weitere Steuer auf dieser Zeile"
+  "Another tax on this line": "Weitere Steuer auf dieser Zeile",
+  "For tips collected for staff, choose the account they are owed from.": "Für Trinkgelder, die für das Personal eingenommen wurden, das Konto wählen, auf dem sie geschuldet sind.",
+  "The year so far": "Das Jahr bis jetzt",
+  "The year begins in": "Das Jahr beginnt im",
+  "Each run counts what the runs before it paid since then, so a yearly limit is reached exactly.": "Jeder Gehaltslauf zählt mit, was die Läufe davor seitdem gezahlt haben; eine Jahresgrenze wird so genau erreicht.",
+  "Where does the tax you can't claim go?": "Wohin mit der nicht abziehbaren Steuer?",
+  "It is added to the stock, asset or expense that was bought.": "Sie wird zum gekauften Bestand, Anlagegut oder Aufwand gerechnet.",
+  "With the cost": "Zu den Kosten",
+  "To its own account": "Auf ein eigenes Konto",
+  "Assets taken on without cash (lease, loan or owner)": "Ohne Zahlung übernommene Anlagen (Leasing, Darlehen oder Inhaber)",
+  "To a new value": "Auf einen neuen Wert",
+  "New value *": "Neuer Wert *",
+  "Value now": "Wert jetzt",
+  "New value": "Neuer Wert",
+  "Salaries that already have it keep the old value. To change them, tick the employees and press Change salary.": "Gehälter, die sie schon haben, behalten den alten Wert. Um sie zu ändern, markieren Sie die Mitarbeiter und klicken Sie auf Gehalt ändern."
  },
  "accounts": {
   "13th month and retirement pay expense": "Aufwand für 13. Gehalt und Abfertigungen",
@@ -6238,7 +6252,15 @@
   "Basic salary": "Grundgehalt",
   "WHT": "QST",
   "Monthly": "Monatlich",
-  "Default series": "Standard"
+  "Default series": "Standard",
+  "Vehicles": "Fahrzeuge",
+  "Accumulated amortization": "Kumulierte Abschreibungen",
+  "Amortization": "Abschreibungen",
+  "Unrealized gain/(loss) on investments": "Nicht realisierter Gewinn/(Verlust) aus Geldanlagen",
+  "Royalties and license fees on production": "Lizenzgebühren der Fertigung",
+  "Property taxes": "Grundabgaben und Gemeindegebühren",
+  "Licenses and permits": "Genehmigungen und Gebühren",
+  "Vehicle expenses": "Fahrzeugkosten"
  },
  "messages": {
   " (and {1} more rows)": " (und {1} weitere Zeilen)",
@@ -6801,7 +6823,8 @@
   "The opening balance is already reconciled.": "Der Eröffnungssaldo ist schon abgestimmt.",
   "The parts come to {1}%, but the tax is {2}%.": "Die Teile ergeben {1} %, die Steuer ist aber {2} %.",
   "The parts inside your state come to {1}%, but the tax is {2}%.": "Die Teile im eigenen Bundesstaat ergeben {1} %, die Steuer ist aber {2} %.",
-  "The parts of this tax are not equal, so it can't change its rate. Add a new tax for the new rate.": "Die Teile dieser Steuer sind nicht gleich, daher kann sich ihr Satz nicht ändern. Legen Sie für den neuen Satz eine neue Steuer an.",
+  "Enter the rate of each part from {1}.": "Geben Sie den Satz jedes Teils ab {1} ein.",
+  "The parts come to {1}% from {2}, but the tax is {3}%.": "Die Teile ergeben ab {2} {1} %, die Steuer ist aber {3} %.",
   "The parts of {1} come to {2}.": "Die Teile von {1} ergeben {2}.",
   "The parts outside your state come to {1}%, but the tax is {2}%.": "Die Teile außerhalb Ihres Bundesstaats ergeben {1} %, die Steuer ist aber {2} %.",
   "The password of the email account is not on this computer. Enter it in Settings, under Email.": "Das Passwort des E-Mail-Kontos ist nicht auf diesem Computer. Geben Sie es in den Einstellungen unter „E-Mail“ ein.",
@@ -7236,7 +7259,9 @@
   "{what} has had a part disposed of since. Reverse that disposal first.": "Von {what} ist seitdem ein Teil abgegangen. Kehren Sie zuerst diesen Abgang um.",
   "{what} has had its life or method changed since. Reverse that change first.": "Bei {what} wurde seitdem die Nutzungsdauer oder Methode geändert. Kehren Sie zuerst diese Änderung um.",
   "“{1}” is not an email address.": "„{1}“ ist keine E-Mail-Adresse.",
-  "Line {1}: a minus amount (a deduction) doesn't work on a transfer or on an account in another currency.": "Zeile {1}: Ein Minusbetrag (ein Abzug) geht nicht bei einer Umbuchung oder auf einem Konto in einer anderen Währung."
+  "Line {1}: a minus amount (a deduction) doesn't work on a transfer or on an account in another currency.": "Zeile {1}: Ein Minusbetrag (ein Abzug) geht nicht bei einer Umbuchung oder auf einem Konto in einer anderen Währung.",
+  "The month the year begins in is from 1 to 12.": "Der Monat, in dem das Jahr beginnt, liegt zwischen 1 und 12.",
+  "Enter the new value.": "Geben Sie den neuen Wert ein."
  },
  "guides": {
   "bank": "Der Abgleich mit dem Kontoauszug beweist, dass in Ihren Büchern nichts fehlt und nichts doppelt ist.\n\n## Den Auszug importieren\n\n1. Laden Sie ihn bei Ihrer Bank als CSV oder Excel herunter.\n2. Wählen Sie unter [Auszüge importieren](#reconcile-bank) das Bankkonto und die Datei. Der letzte Tag und der Endsaldo werden aus der Datei gelesen, wenn sie eine Saldospalte hat; vergleichen Sie sie mit dem Auszug, oder tragen Sie sie ein.\n3. Der Import gelingt nur, wenn die Zeilen zusammen diesen Saldo ergeben.\n\n### Zeilen direkt von der Bank\n\nUnter **⋯** verbindet **Bankanbindung** einen Dienst, der SimpleFIN spricht. Sie melden sich dort an, verbinden dort Ihre Bank und fügen hier das Setup-Token ein, das Sie bekommen. Dann wählen Sie, welches Konto zu welchem Bankkonto gehört, und **Von der Bank abrufen** holt alles bis gestern. Die App kann die Zeilen nur lesen, kein Geld bewegen. Nicht jede Bank und jedes Land ist so erreichbar; eine Auszugsdatei geht immer.\n\n## Die Zeilen zuordnen\n\nUnter [Abstimmen](#bank-reconciliation) braucht jede Bankzeile ihre Buchung in Ihren Büchern. Das zuletzt verwendete Bankkonto öffnet sich von selbst, oder ein anderes, wenn dort alles zugeordnet ist; in der Liste oben wechseln Sie zu jedem anderen und sehen, wie viele Zeilen noch warten.\n\n- **Automatisch zuordnen** verbindet die Zeilen, deren Betrag und Datum passen.\n- Für eine Zeile, die nicht in Ihren Büchern steht, wählen Sie **Rechnung bezahlen** oder **Neue Buchung**; gebucht und zugeordnet wird in einem Schritt.\n- **Letzte Zuordnung aufheben** gibt die Zeile zurück, wenn eine Zuordnung falsch war. Ältere stehen unter **Zugeordnet**: Rechtsklick, dann **Zuordnung aufheben**. Eine für die Zeile gebuchte Buchung bleibt in Ihren Büchern.\n- **Regeln** füllen Zeilen aus, die jeden Monat wiederkommen, etwa Miete und Bankgebühren, nach den Wörtern darin.\n\n## Ein Konto in einer anderen Währung\n\n[Bankkonten](#bank-accounts), die Übersicht und das Bankbuch zeigen, was darauf ist, in seiner eigenen Währung, damit Sie es mit der Bank vergleichen können. Im Bankbuch wechselt **Anzeigen in** zur Währung Ihrer Bücher.\n\nUnter **Abstimmen** bezahlt eine Zeile dieses Kontos Rechnungen in derselben Währung. Tragen Sie den Kurs der Bank ein, oder lassen Sie den gezeigten stehen: bei Eingängen den Kurs des Tages, bei Ausgängen den, zu dem das Geld gebucht wurde.\n\nAuch eine Rechnung in Dollar, die auf einem Konto in Ihrer eigenen Währung bezahlt wird, geht: Haken Sie sie unter **Rechnung bezahlen** an, und sagen Sie, für wie viele Dollar die Bankzeile steht. Was der Wechselkurs ausmacht, wird als Kursgewinn oder Kursverlust gebucht.\n\n## Die Differenz\n\nDie Bankabstimmung in den [Berichten](#reports) erklärt den Unterschied zwischen dem Saldo der Bank und Ihrem: noch nicht eingelöste Schecks und Einzahlungen, die unterwegs sind. Einen alten Posten darauf sollten Sie sich ansehen.\n",

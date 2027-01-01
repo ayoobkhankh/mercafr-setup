@@ -5072,7 +5072,21 @@
   "Tax is due on payment": "Thuế phát sinh khi thanh toán",
   "VAT (IVA) 16% standard, 8% in the border regions, 0% and exempt. IVA is due when it is collected and claimed when it is paid. CFDI e-invoicing and tax withheld are not included.": "VAT (IVA) 16% phổ thông, 8% ở vùng biên giới, 0% và miễn thuế. IVA phải nộp khi thu được tiền và được khấu trừ khi trả tiền. Không gồm hóa đơn điện tử CFDI và thuế khấu trừ tại nguồn.",
   "{document} (paid)": "{document} (đã thanh toán)",
-  "Another tax on this line": "Thêm thuế khác trên dòng này"
+  "Another tax on this line": "Thêm thuế khác trên dòng này",
+  "For tips collected for staff, choose the account they are owed from.": "Với tiền boa thu hộ nhân viên, hãy chọn tài khoản đang ghi nợ khoản đó.",
+  "The year so far": "Từ đầu năm đến nay",
+  "The year begins in": "Năm bắt đầu từ",
+  "Each run counts what the runs before it paid since then, so a yearly limit is reached exactly.": "Mỗi kỳ lương tính cả những gì các kỳ trước đã trả từ đó, nên giới hạn năm được tính chính xác.",
+  "Where does the tax you can't claim go?": "Thuế không được khấu trừ ghi vào đâu?",
+  "It is added to the stock, asset or expense that was bought.": "Được cộng vào hàng tồn kho, tài sản hoặc chi phí đã mua.",
+  "With the cost": "Cùng với giá gốc",
+  "To its own account": "Vào tài khoản riêng",
+  "Assets taken on without cash (lease, loan or owner)": "Tài sản nhận không dùng tiền (thuê, vay hoặc chủ sở hữu)",
+  "To a new value": "Thành giá trị mới",
+  "New value *": "Giá trị mới *",
+  "Value now": "Giá trị hiện tại",
+  "New value": "Giá trị mới",
+  "Salaries that already have it keep the old value. To change them, tick the employees and press Change salary.": "Các mức lương đã có khoản này giữ giá trị cũ. Để thay đổi, hãy đánh dấu nhân viên rồi bấm Đổi lương."
  },
  "accounts": {
   "13th month and retirement pay expense": "Chi phí lương tháng 13 và trợ cấp hưu trí",
@@ -6057,7 +6071,15 @@
   "Basic salary": "Lương cơ bản",
   "WHT": "KTT",
   "Monthly": "Hằng tháng",
-  "Default series": "Mặc định"
+  "Default series": "Mặc định",
+  "Vehicles": "Xe cơ giới",
+  "Accumulated amortization": "Khấu hao lũy kế tài sản vô hình",
+  "Amortization": "Phân bổ tài sản vô hình",
+  "Unrealized gain/(loss) on investments": "Lãi/(lỗ) đầu tư chưa thực hiện",
+  "Royalties and license fees on production": "Tiền bản quyền và phí giấy phép sản xuất",
+  "Property taxes": "Thuế nhà đất / phí đô thị",
+  "Licenses and permits": "Giấy phép và lệ phí",
+  "Vehicle expenses": "Chi phí xe cơ giới"
  },
  "messages": {
   "A band's percent is between 0 and 100, and its amount can't be negative.": "Phần trăm của bậc từ 0 đến 100, và số tiền không được âm.",
@@ -6608,7 +6630,8 @@
   "The opening balance is already reconciled.": "Số dư đầu kỳ đã được đối chiếu.",
   "The parts come to {1}%, but the tax is {2}%.": "Các phần cộng lại {1}%, nhưng thuế là {2}%.",
   "The parts inside your state come to {1}%, but the tax is {2}%.": "Các phần trong bang của bạn cộng lại {1}%, nhưng thuế là {2}%.",
-  "The parts of this tax are not equal, so it can't change its rate. Add a new tax for the new rate.": "Các phần của thuế này không bằng nhau nên không đổi được thuế suất. Hãy thêm thuế mới cho thuế suất mới.",
+  "Enter the rate of each part from {1}.": "Nhập thuế suất của từng phần từ {1}.",
+  "The parts come to {1}% from {2}, but the tax is {3}%.": "Các phần cộng lại là {1}% từ {2}, nhưng thuế là {3}%.",
   "The parts of {1} come to {2}.": "Các phần của {1} cộng lại {2}.",
   "The parts outside your state come to {1}%, but the tax is {2}%.": "Các phần ngoài bang của bạn cộng lại {1}%, nhưng thuế là {2}%.",
   "The password of the email account is not on this computer. Enter it in Settings, under Email.": "Mật khẩu của tài khoản email không có trên máy tính này. Hãy nhập trong Cài đặt, mục Email.",
@@ -6945,6 +6968,8 @@
   "{1}: {2} needs a real expiry date.": "{1}: {2} cần ngày hết hạn thực.",
   "{1}: {2} of it is already paid, so it can't be less than that.": "{1}: đã thanh toán {2} nên không thể ít hơn số đó.",
   "“{1}” is not an email address.": "“{1}” không phải địa chỉ email.",
-  "Line {1}: a minus amount (a deduction) doesn't work on a transfer or on an account in another currency.": "Dòng {1}: số tiền âm (khoản khấu trừ) không dùng được cho chuyển khoản hoặc tài khoản bằng loại tiền khác."
+  "Line {1}: a minus amount (a deduction) doesn't work on a transfer or on an account in another currency.": "Dòng {1}: số tiền âm (khoản khấu trừ) không dùng được cho chuyển khoản hoặc tài khoản bằng loại tiền khác.",
+  "The month the year begins in is from 1 to 12.": "Tháng bắt đầu năm là từ 1 đến 12.",
+  "Enter the new value.": "Nhập giá trị mới."
  }
 }

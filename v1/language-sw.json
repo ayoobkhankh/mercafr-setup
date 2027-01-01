@@ -5072,7 +5072,21 @@
   "Tax is due on payment": "Kodi inadaiwa inapolipwa",
   "VAT (IVA) 16% standard, 8% in the border regions, 0% and exempt. IVA is due when it is collected and claimed when it is paid. CFDI e-invoicing and tax withheld are not included.": "VAT (IVA) 16% ya kawaida, 8% katika maeneo ya mpakani, 0% na iliyosamehewa. IVA inadaiwa inapokusanywa na kudaiwa kurudishwa inapolipwa. Ankara za kielektroniki za CFDI na kodi iliyozuiliwa hazijajumuishwa.",
   "{document} (paid)": "{document} (imelipwa)",
-  "Another tax on this line": "Kodi nyingine kwenye mstari huu"
+  "Another tax on this line": "Kodi nyingine kwenye mstari huu",
+  "For tips collected for staff, choose the account they are owed from.": "Kwa bakshishi zilizokusanywa kwa ajili ya wafanyakazi, chagua akaunti zinapodaiwa.",
+  "The year so far": "Mwaka hadi sasa",
+  "The year begins in": "Mwaka unaanza",
+  "Each run counts what the runs before it paid since then, so a yearly limit is reached exactly.": "Kila mshahara huhesabu kilicholipwa na iliyotangulia tangu hapo, hivyo kikomo cha mwaka hufikiwa kwa usahihi.",
+  "Where does the tax you can't claim go?": "Kodi usiyoweza kudai inakwenda wapi?",
+  "It is added to the stock, asset or expense that was bought.": "Inaongezwa kwenye bidhaa, mali au gharama iliyonunuliwa.",
+  "With the cost": "Pamoja na gharama",
+  "To its own account": "Kwenye akaunti yake",
+  "Assets taken on without cash (lease, loan or owner)": "Mali zilizopokelewa bila fedha taslimu (ukodishaji, mkopo au mmiliki)",
+  "To a new value": "Kwa thamani mpya",
+  "New value *": "Thamani mpya *",
+  "Value now": "Thamani ya sasa",
+  "New value": "Thamani mpya",
+  "Salaries that already have it keep the old value. To change them, tick the employees and press Change salary.": "Mishahara ambayo tayari inayo hubaki na thamani ya zamani. Ili kuibadilisha, weka alama kwa wafanyakazi kisha ubonyeze Badilisha mshahara."
  },
  "accounts": {
   "13th month and retirement pay expense": "Gharama ya mshahara wa 13 na mafao ya kustaafu",
@@ -6057,7 +6071,15 @@
   "Basic salary": "Mshahara wa msingi",
   "WHT": "WHT",
   "Monthly": "Kila mwezi",
-  "Default series": "Kawaida"
+  "Default series": "Kawaida",
+  "Vehicles": "Magari",
+  "Accumulated amortization": "Ugawaji uliolimbikizwa",
+  "Amortization": "Ugawaji",
+  "Unrealized gain/(loss) on investments": "Faida/(hasara) ya uwekezaji ambayo haijapatikana",
+  "Royalties and license fees on production": "Mrabaha na ada za leseni za uzalishaji",
+  "Property taxes": "Kodi za majengo / ada za manispaa",
+  "Licenses and permits": "Leseni na vibali",
+  "Vehicle expenses": "Gharama za magari"
  },
  "messages": {
   "A band's percent is between 0 and 100, and its amount can't be negative.": "Asilimia ya daraja ni kati ya 0 na 100, na kiasi chake hakiwezi kuwa hasi.",
@@ -6608,7 +6630,8 @@
   "The opening balance is already reconciled.": "Salio la mwanzo tayari limelinganishwa.",
   "The parts come to {1}%, but the tax is {2}%.": "Sehemu zinafika {1}%, lakini kodi ni {2}%.",
   "The parts inside your state come to {1}%, but the tax is {2}%.": "Sehemu za ndani ya jimbo lako zinafika {1}%, lakini kodi ni {2}%.",
-  "The parts of this tax are not equal, so it can't change its rate. Add a new tax for the new rate.": "Sehemu za kodi hii si sawa, kwa hiyo haiwezi kubadilisha kiwango. Ongeza kodi mpya kwa kiwango kipya.",
+  "Enter the rate of each part from {1}.": "Weka kiwango cha kila sehemu kuanzia {1}.",
+  "The parts come to {1}% from {2}, but the tax is {3}%.": "Sehemu zinafika {1}% kuanzia {2}, lakini kodi ni {3}%.",
   "The parts of {1} come to {2}.": "Sehemu za {1} zinafika {2}.",
   "The parts outside your state come to {1}%, but the tax is {2}%.": "Sehemu za nje ya jimbo lako zinafika {1}%, lakini kodi ni {2}%.",
   "The password of the email account is not on this computer. Enter it in Settings, under Email.": "Nenosiri la akaunti ya barua pepe halipo kwenye kompyuta hii. Liweke kwenye Mipangilio, chini ya Barua pepe.",
@@ -6945,6 +6968,8 @@
   "{1}: {2} needs a real expiry date.": "{1}: {2} inahitaji tarehe halisi ya kuisha muda.",
   "{1}: {2} of it is already paid, so it can't be less than that.": "{1}: {2} yake tayari imelipwa, kwa hiyo haiwezi kuwa chini ya hapo.",
   "“{1}” is not an email address.": "“{1}” si anwani ya barua pepe.",
-  "Line {1}: a minus amount (a deduction) doesn't work on a transfer or on an account in another currency.": "Mstari {1}: kiasi cha kutoa (makato) hakifanyi kazi kwenye uhamisho au kwenye akaunti ya sarafu nyingine."
+  "Line {1}: a minus amount (a deduction) doesn't work on a transfer or on an account in another currency.": "Mstari {1}: kiasi cha kutoa (makato) hakifanyi kazi kwenye uhamisho au kwenye akaunti ya sarafu nyingine.",
+  "The month the year begins in is from 1 to 12.": "Mwezi ambao mwaka unaanza ni 1 hadi 12.",
+  "Enter the new value.": "Weka thamani mpya."
  }
 }

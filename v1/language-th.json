@@ -5072,7 +5072,21 @@
   "Tax is due on payment": "ภาษีถึงกำหนดเมื่อชำระเงิน",
   "VAT (IVA) 16% standard, 8% in the border regions, 0% and exempt. IVA is due when it is collected and claimed when it is paid. CFDI e-invoicing and tax withheld are not included.": "VAT (IVA) 16% ปกติ 8% ในเขตชายแดน 0% และยกเว้น IVA ถึงกำหนดเมื่อได้รับเงิน และขอคืนได้เมื่อจ่ายเงิน ไม่รวมใบกำกับอิเล็กทรอนิกส์ CFDI และภาษีหัก ณ ที่จ่าย",
   "{document} (paid)": "{document} (ชำระแล้ว)",
-  "Another tax on this line": "ภาษีอื่นในบรรทัดนี้"
+  "Another tax on this line": "ภาษีอื่นในบรรทัดนี้",
+  "For tips collected for staff, choose the account they are owed from.": "สำหรับทิปที่เก็บแทนพนักงาน ให้เลือกบัญชีที่ค้างจ่ายทิปนั้น",
+  "The year so far": "ปีนี้จนถึงตอนนี้",
+  "The year begins in": "ปีเริ่มใน",
+  "Each run counts what the runs before it paid since then, so a yearly limit is reached exactly.": "แต่ละรอบนับรวมที่รอบก่อนหน้าจ่ายตั้งแต่นั้น จึงถึงเพดานรายปีพอดี",
+  "Where does the tax you can't claim go?": "ภาษีที่ขอคืนไม่ได้ลงที่ไหน",
+  "It is added to the stock, asset or expense that was bought.": "รวมเข้ากับสต็อก สินทรัพย์ หรือค่าใช้จ่ายที่ซื้อ",
+  "With the cost": "รวมกับต้นทุน",
+  "To its own account": "ลงบัญชีของตัวเอง",
+  "Assets taken on without cash (lease, loan or owner)": "สินทรัพย์ที่ได้มาโดยไม่ใช้เงินสด (เช่า เงินกู้ หรือเจ้าของ)",
+  "To a new value": "เป็นค่าใหม่",
+  "New value *": "ค่าใหม่ *",
+  "Value now": "ค่าปัจจุบัน",
+  "New value": "ค่าใหม่",
+  "Salaries that already have it keep the old value. To change them, tick the employees and press Change salary.": "เงินเดือนที่มีรายการนี้อยู่แล้วจะใช้ค่าเดิม หากต้องการเปลี่ยน ให้เลือกพนักงานแล้วกด เปลี่ยนเงินเดือน"
  },
  "accounts": {
   "13th month and retirement pay expense": "ค่าใช้จ่ายเงินเดือนที่ 13 และเงินเกษียณ",
@@ -6057,7 +6071,15 @@
   "Basic salary": "เงินเดือนพื้นฐาน",
   "WHT": "WHT",
   "Monthly": "รายเดือน",
-  "Default series": "ค่าเริ่มต้น"
+  "Default series": "ค่าเริ่มต้น",
+  "Vehicles": "ยานพาหนะ",
+  "Accumulated amortization": "ค่าตัดจำหน่ายสะสม",
+  "Amortization": "ค่าตัดจำหน่าย",
+  "Unrealized gain/(loss) on investments": "กำไร/(ขาดทุน) จากเงินลงทุนที่ยังไม่เกิดขึ้นจริง",
+  "Royalties and license fees on production": "ค่าสิทธิและค่าลิขสิทธิ์จากการผลิต",
+  "Property taxes": "ภาษีท้องถิ่น / ค่าธรรมเนียมเทศบาล",
+  "Licenses and permits": "ใบอนุญาต",
+  "Vehicle expenses": "ค่าใช้จ่ายยานพาหนะ"
  },
  "messages": {
   "A band's percent is between 0 and 100, and its amount can't be negative.": "เปอร์เซ็นต์ของขั้นอยู่ระหว่าง 0 ถึง 100 และจำนวนเงินติดลบไม่ได้",
@@ -6608,7 +6630,8 @@
   "The opening balance is already reconciled.": "ยอดยกมากระทบยอดแล้ว",
   "The parts come to {1}%, but the tax is {2}%.": "ส่วนย่อยรวมได้ {1}% แต่ภาษีเป็น {2}%",
   "The parts inside your state come to {1}%, but the tax is {2}%.": "ส่วนย่อยภายในรัฐของคุณรวมได้ {1}% แต่ภาษีเป็น {2}%",
-  "The parts of this tax are not equal, so it can't change its rate. Add a new tax for the new rate.": "ส่วนย่อยของภาษีนี้ไม่เท่ากัน จึงเปลี่ยนอัตราไม่ได้ เพิ่มภาษีใหม่สำหรับอัตราใหม่",
+  "Enter the rate of each part from {1}.": "ใส่อัตราของแต่ละส่วนตั้งแต่ {1}",
+  "The parts come to {1}% from {2}, but the tax is {3}%.": "ส่วนต่าง ๆ รวมได้ {1}% ตั้งแต่ {2} แต่ภาษีคือ {3}%",
   "The parts of {1} come to {2}.": "ส่วนย่อยของ {1} รวมได้ {2}",
   "The parts outside your state come to {1}%, but the tax is {2}%.": "ส่วนย่อยนอกรัฐของคุณรวมได้ {1}% แต่ภาษีเป็น {2}%",
   "The password of the email account is not on this computer. Enter it in Settings, under Email.": "รหัสผ่านของบัญชีอีเมลไม่อยู่ในคอมพิวเตอร์นี้ ใส่ในการตั้งค่า ใต้อีเมล",
@@ -6945,6 +6968,8 @@
   "{1}: {2} needs a real expiry date.": "{1}: {2} ต้องมีวันหมดอายุจริง",
   "{1}: {2} of it is already paid, so it can't be less than that.": "{1}: ชำระไปแล้ว {2} จึงน้อยกว่านั้นไม่ได้",
   "“{1}” is not an email address.": "“{1}” ไม่ใช่ที่อยู่อีเมล",
-  "Line {1}: a minus amount (a deduction) doesn't work on a transfer or on an account in another currency.": "บรรทัด {1}: ยอดติดลบ (รายการหัก) ใช้กับการโอนหรือบัญชีสกุลเงินอื่นไม่ได้"
+  "Line {1}: a minus amount (a deduction) doesn't work on a transfer or on an account in another currency.": "บรรทัด {1}: ยอดติดลบ (รายการหัก) ใช้กับการโอนหรือบัญชีสกุลเงินอื่นไม่ได้",
+  "The month the year begins in is from 1 to 12.": "เดือนที่เริ่มปีคือ 1 ถึง 12",
+  "Enter the new value.": "ใส่ค่าใหม่"
  }
 }

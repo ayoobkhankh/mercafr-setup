@@ -5072,7 +5072,21 @@
   "Tax is due on payment": "ట్యాక్స్ చెల్లింపుతో కట్టాలి",
   "VAT (IVA) 16% standard, 8% in the border regions, 0% and exempt. IVA is due when it is collected and claimed when it is paid. CFDI e-invoicing and tax withheld are not included.": "VAT (IVA) 16% స్టాండర్డ్, సరిహద్దు ప్రాంతాల్లో 8%, 0%, మినహాయింపు. IVA డబ్బు వచ్చినప్పుడు కట్టాలి, చెల్లించినప్పుడు క్లెయిమ్ అవుతుంది. CFDI ఈ-ఇన్‌వాయిస్, పట్టుకున్న ట్యాక్స్ ఇందులో లేవు.",
   "{document} (paid)": "{document} (చెల్లించారు)",
-  "Another tax on this line": "ఈ లైన్‌పై మరో పన్ను"
+  "Another tax on this line": "ఈ లైన్‌పై మరో పన్ను",
+  "For tips collected for staff, choose the account they are owed from.": "సిబ్బంది కోసం తీసుకున్న టిప్స్‌కు, అవి చెల్లించాల్సి ఉన్న ఖాతాను ఎంచుకోండి.",
+  "The year so far": "ఈ సంవత్సరం ఇప్పటి వరకు",
+  "The year begins in": "సంవత్సరం మొదలయ్యేది",
+  "Each run counts what the runs before it paid since then, so a yearly limit is reached exactly.": "ప్రతి జీతంలో అప్పటి నుండి ముందు చెల్లించినది లెక్కిస్తారు, కాబట్టి వార్షిక పరిమితి సరిగ్గా చేరుతుంది.",
+  "Where does the tax you can't claim go?": "క్లెయిమ్ చేయలేని పన్ను ఎక్కడికి వెళ్తుంది?",
+  "It is added to the stock, asset or expense that was bought.": "కొన్న స్టాక్, ఆస్తి లేదా ఖర్చుకు కలుస్తుంది.",
+  "With the cost": "ఖర్చుతో పాటు",
+  "To its own account": "దాని సొంత ఖాతాకు",
+  "Assets taken on without cash (lease, loan or owner)": "నగదు లేకుండా తీసుకున్న ఆస్తులు (లీజు, రుణం లేదా యజమాని)",
+  "To a new value": "కొత్త విలువకు",
+  "New value *": "కొత్త విలువ *",
+  "Value now": "ఇప్పటి విలువ",
+  "New value": "కొత్త విలువ",
+  "Salaries that already have it keep the old value. To change them, tick the employees and press Change salary.": "ఇది ఇప్పటికే ఉన్న జీతాల్లో పాత విలువే ఉంటుంది. మార్చడానికి ఉద్యోగులను ఎంచుకుని జీతం మార్చండి నొక్కండి."
  },
  "accounts": {
   "13th month and retirement pay expense": "13వ నెల, రిటైర్మెంట్ జీతం ఖర్చు",
@@ -6057,7 +6071,15 @@
   "Basic salary": "మూల వేతనం",
   "WHT": "WHT",
   "Monthly": "నెలవారీ",
-  "Default series": "డిఫాల్ట్"
+  "Default series": "డిఫాల్ట్",
+  "Vehicles": "మోటారు వాహనాలు",
+  "Accumulated amortization": "చేరిన అమార్టైజేషన్",
+  "Amortization": "అమార్టైజేషన్",
+  "Unrealized gain/(loss) on investments": "పెట్టుబడులపై రియలైజ్ కాని లాభం/(నష్టం)",
+  "Royalties and license fees on production": "ఉత్పత్తిపై రాయల్టీలు, లైసెన్స్ ఫీజులు",
+  "Property taxes": "ఆస్తి పన్ను / మున్సిపల్ ఛార్జీలు",
+  "Licenses and permits": "లైసెన్స్‌లు, పర్మిట్‌లు",
+  "Vehicle expenses": "మోటారు వాహనాల ఖర్చులు"
  },
  "messages": {
   "A band's percent is between 0 and 100, and its amount can't be negative.": "స్లాబ్ శాతం 0 నుండి 100 మధ్య ఉండాలి, దాని అమౌంట్ నెగెటివ్ కాకూడదు.",
@@ -6608,7 +6630,8 @@
   "The opening balance is already reconciled.": "ఓపెనింగ్ బ్యాలెన్స్ ఇప్పటికే రీకన్సైల్ అయింది.",
   "The parts come to {1}%, but the tax is {2}%.": "భాగాల మొత్తం {1}%, కానీ ట్యాక్స్ {2}%.",
   "The parts inside your state come to {1}%, but the tax is {2}%.": "మీ రాష్ట్రంలోని భాగాల మొత్తం {1}%, కానీ ట్యాక్స్ {2}%.",
-  "The parts of this tax are not equal, so it can't change its rate. Add a new tax for the new rate.": "ఈ ట్యాక్స్ భాగాలు సమానంగా లేవు, కాబట్టి దాని రేటు మారదు. కొత్త రేటుకు కొత్త ట్యాక్స్ యాడ్ చేయండి.",
+  "Enter the rate of each part from {1}.": "{1} నుండి ప్రతి భాగం రేటును నమోదు చేయండి.",
+  "The parts come to {1}% from {2}, but the tax is {3}%.": "{2} నుండి భాగాల మొత్తం {1}%, కానీ పన్ను {3}%.",
   "The parts of {1} come to {2}.": "{1} భాగాల మొత్తం {2}.",
   "The parts outside your state come to {1}%, but the tax is {2}%.": "మీ రాష్ట్రం బయటి భాగాల మొత్తం {1}%, కానీ ట్యాక్స్ {2}%.",
   "The password of the email account is not on this computer. Enter it in Settings, under Email.": "ఇమెయిల్ అకౌంట్ పాస్‌వర్డ్ ఈ కంప్యూటర్‌లో లేదు. సెట్టింగ్స్‌లో ఇమెయిల్ కింద ఎంటర్ చేయండి.",
@@ -6945,6 +6968,8 @@
   "{1}: {2} needs a real expiry date.": "{1}: {2}కు నిజమైన ఎక్స్‌పైరీ తేదీ కావాలి.",
   "{1}: {2} of it is already paid, so it can't be less than that.": "{1}: దానిలో {2} ఇప్పటికే చెల్లించారు, కాబట్టి అంతకంటే తక్కువ ఉండకూడదు.",
   "“{1}” is not an email address.": "“{1}” ఇమెయిల్ అడ్రస్ కాదు.",
-  "Line {1}: a minus amount (a deduction) doesn't work on a transfer or on an account in another currency.": "లైన్ {1}: మైనస్ మొత్తం (కోత) ట్రాన్స్‌ఫర్‌లో లేదా వేరే కరెన్సీ ఖాతాలో పనిచేయదు."
+  "Line {1}: a minus amount (a deduction) doesn't work on a transfer or on an account in another currency.": "లైన్ {1}: మైనస్ మొత్తం (కోత) ట్రాన్స్‌ఫర్‌లో లేదా వేరే కరెన్సీ ఖాతాలో పనిచేయదు.",
+  "The month the year begins in is from 1 to 12.": "సంవత్సరం మొదలయ్యే నెల 1 నుండి 12 వరకు.",
+  "Enter the new value.": "కొత్త విలువను నమోదు చేయండి."
  }
 }

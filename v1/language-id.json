@@ -5072,7 +5072,21 @@
   "Tax is due on payment": "Pajak terutang saat pembayaran",
   "VAT (IVA) 16% standard, 8% in the border regions, 0% and exempt. IVA is due when it is collected and claimed when it is paid. CFDI e-invoicing and tax withheld are not included.": "PPN (IVA) 16% standar, 8% di wilayah perbatasan, 0% dan bebas pajak. IVA terutang saat diterima dan dikreditkan saat dibayar. E-faktur CFDI dan pajak yang dipotong tidak termasuk.",
   "{document} (paid)": "{document} (dibayar)",
-  "Another tax on this line": "Pajak lain di baris ini"
+  "Another tax on this line": "Pajak lain di baris ini",
+  "For tips collected for staff, choose the account they are owed from.": "Untuk tip yang dikumpulkan bagi staf, pilih akun tempat tip itu terutang.",
+  "The year so far": "Tahun ini sampai sekarang",
+  "The year begins in": "Tahun dimulai pada",
+  "Each run counts what the runs before it paid since then, so a yearly limit is reached exactly.": "Setiap penggajian menghitung yang dibayar penggajian sebelumnya sejak saat itu, sehingga batas tahunan tercapai dengan tepat.",
+  "Where does the tax you can't claim go?": "Ke mana pajak yang tidak bisa dikreditkan?",
+  "It is added to the stock, asset or expense that was bought.": "Ditambahkan ke stok, aset, atau beban yang dibeli.",
+  "With the cost": "Bersama biaya",
+  "To its own account": "Ke akun sendiri",
+  "Assets taken on without cash (lease, loan or owner)": "Aset diperoleh tanpa kas (sewa, pinjaman, atau pemilik)",
+  "To a new value": "Ke nilai baru",
+  "New value *": "Nilai baru *",
+  "Value now": "Nilai sekarang",
+  "New value": "Nilai baru",
+  "Salaries that already have it keep the old value. To change them, tick the employees and press Change salary.": "Gaji yang sudah memilikinya tetap memakai nilai lama. Untuk mengubahnya, centang karyawan lalu tekan Ubah gaji."
  },
  "accounts": {
   "13th month and retirement pay expense": "Beban gaji ke-13 dan pensiun",
@@ -6057,7 +6071,15 @@
   "Basic salary": "Gaji pokok",
   "WHT": "PPH",
   "Monthly": "Bulanan",
-  "Default series": "Default"
+  "Default series": "Default",
+  "Vehicles": "Kendaraan bermotor",
+  "Accumulated amortization": "Akumulasi amortisasi",
+  "Amortization": "Amortisasi",
+  "Unrealized gain/(loss) on investments": "Laba/(rugi) investasi belum terealisasi",
+  "Royalties and license fees on production": "Royalti dan biaya lisensi atas produksi",
+  "Property taxes": "Pajak properti / pungutan kota",
+  "Licenses and permits": "Lisensi dan izin",
+  "Vehicle expenses": "Beban kendaraan bermotor"
  },
  "messages": {
   "A band's percent is between 0 and 100, and its amount can't be negative.": "Persen lapisan antara 0 dan 100, dan jumlahnya tidak bisa negatif.",
@@ -6608,7 +6630,8 @@
   "The opening balance is already reconciled.": "Saldo awal sudah direkonsiliasi.",
   "The parts come to {1}%, but the tax is {2}%.": "Total bagiannya {1}%, tetapi pajaknya {2}%.",
   "The parts inside your state come to {1}%, but the tax is {2}%.": "Total bagian di dalam provinsi Anda {1}%, tetapi pajaknya {2}%.",
-  "The parts of this tax are not equal, so it can't change its rate. Add a new tax for the new rate.": "Bagian-bagian pajak ini tidak sama besar, jadi tarifnya tidak bisa diubah. Tambahkan pajak baru untuk tarif yang baru.",
+  "Enter the rate of each part from {1}.": "Masukkan tarif setiap bagian mulai {1}.",
+  "The parts come to {1}% from {2}, but the tax is {3}%.": "Jumlah bagian {1}% mulai {2}, tetapi pajaknya {3}%.",
   "The parts of {1} come to {2}.": "Total bagian {1} adalah {2}.",
   "The parts outside your state come to {1}%, but the tax is {2}%.": "Total bagian di luar provinsi Anda {1}%, tetapi pajaknya {2}%.",
   "The password of the email account is not on this computer. Enter it in Settings, under Email.": "Kata sandi akun email tidak ada di komputer ini. Isi di Pengaturan, pada Email.",
@@ -6945,6 +6968,8 @@
   "{1}: {2} needs a real expiry date.": "{1}: {2} memerlukan tanggal kedaluwarsa yang benar.",
   "{1}: {2} of it is already paid, so it can't be less than that.": "{1}: {2} di antaranya sudah dibayar, jadi tidak bisa kurang dari itu.",
   "“{1}” is not an email address.": "“{1}” bukan alamat email.",
-  "Line {1}: a minus amount (a deduction) doesn't work on a transfer or on an account in another currency.": "Baris {1}: jumlah minus (potongan) tidak bisa untuk transfer atau akun dalam mata uang lain."
+  "Line {1}: a minus amount (a deduction) doesn't work on a transfer or on an account in another currency.": "Baris {1}: jumlah minus (potongan) tidak bisa untuk transfer atau akun dalam mata uang lain.",
+  "The month the year begins in is from 1 to 12.": "Bulan awal tahun adalah 1 sampai 12.",
+  "Enter the new value.": "Masukkan nilai baru."
  }
 }

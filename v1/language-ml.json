@@ -5072,7 +5072,21 @@
   "Tax is due on payment": "ടാക്സ് പണം വരുമ്പോൾ",
   "VAT (IVA) 16% standard, 8% in the border regions, 0% and exempt. IVA is due when it is collected and claimed when it is paid. CFDI e-invoicing and tax withheld are not included.": "VAT (IVA): സ്റ്റാൻഡേർഡ് 16%, അതിർത്തി പ്രദേശങ്ങളിൽ 8%, 0%, ഒഴിവുള്ളത്. പണം കിട്ടുമ്പോൾ IVA അടയ്ക്കണം, പണം കൊടുക്കുമ്പോൾ ക്ലെയിം ചെയ്യാം. CFDI ഇ-ഇൻവോയ്സും പിടിച്ച ടാക്സും ഇതിൽ ഇല്ല.",
   "{document} (paid)": "{document} (പണം കൊടുത്തു)",
-  "Another tax on this line": "ഈ വരിയിൽ മറ്റൊരു ടാക്സ്"
+  "Another tax on this line": "ഈ വരിയിൽ മറ്റൊരു ടാക്സ്",
+  "For tips collected for staff, choose the account they are owed from.": "ജീവനക്കാർക്കായി കിട്ടിയ ടിപ്പിന്, അത് കൊടുക്കാനുള്ള അക്കൗണ്ട് തിരഞ്ഞെടുക്കുക.",
+  "The year so far": "ഈ വർഷം ഇതുവരെ",
+  "The year begins in": "വർഷം തുടങ്ങുന്നത്",
+  "Each run counts what the runs before it paid since then, so a yearly limit is reached exactly.": "അന്നുമുതൽ മുൻപ് കൊടുത്ത ശമ്പളവും ഓരോ തവണയും കണക്കാക്കും, അതുകൊണ്ട് വാർഷിക പരിധി കൃത്യമായി എത്തും.",
+  "Where does the tax you can't claim go?": "ക്ലെയിം ചെയ്യാൻ പറ്റാത്ത ടാക്സ് എവിടെ ചേർക്കണം?",
+  "It is added to the stock, asset or expense that was bought.": "വാങ്ങിയ സ്റ്റോക്കിന്റെയോ ആസ്തിയുടെയോ ചെലവിന്റെയോ വിലയിൽ ചേരും.",
+  "With the cost": "വിലയോടൊപ്പം",
+  "To its own account": "സ്വന്തം അക്കൗണ്ടിൽ",
+  "Assets taken on without cash (lease, loan or owner)": "കാഷ് ഇല്ലാതെ എടുത്ത ആസ്തികൾ (ലീസ്, ലോൺ അല്ലെങ്കിൽ ഉടമ)",
+  "To a new value": "പുതിയ നിരക്കിലേക്ക്",
+  "New value *": "പുതിയ നിരക്ക് *",
+  "Value now": "ഇപ്പോഴത്തെ നിരക്ക്",
+  "New value": "പുതിയ നിരക്ക്",
+  "Salaries that already have it keep the old value. To change them, tick the employees and press Change salary.": "ഇത് ഇപ്പോഴേ ഉള്ള സാലറികളിൽ പഴയ നിരക്ക് തന്നെ തുടരും. മാറ്റാൻ ജീവനക്കാരെ ടിക്ക് ചെയ്ത് സാലറി മാറ്റുക അമർത്തുക."
  },
  "accounts": {
   "13th month and retirement pay expense": "13-ാം മാസ, റിട്ടയർമെന്റ് ശമ്പള ചെലവ്",
@@ -6057,7 +6071,15 @@
   "Basic salary": "അടിസ്ഥാന ശമ്പളം",
   "WHT": "WHT",
   "Monthly": "മാസം തോറും",
-  "Default series": "ഡിഫോൾട്ട്"
+  "Default series": "ഡിഫോൾട്ട്",
+  "Vehicles": "വാഹനങ്ങൾ",
+  "Accumulated amortization": "അക്യുമുലേറ്റഡ് അമോർട്ടൈസേഷൻ",
+  "Amortization": "അമോർട്ടൈസേഷൻ",
+  "Unrealized gain/(loss) on investments": "നിക്ഷേപങ്ങളിലെ കൈയിൽ കിട്ടാത്ത ലാഭം/(നഷ്ടം)",
+  "Royalties and license fees on production": "ഉൽപ്പാദനത്തിന്റെ റോയൽറ്റിയും ലൈസൻസ് ഫീസും",
+  "Property taxes": "കെട്ടിട നികുതി / മുനിസിപ്പൽ ചാർജ്",
+  "Licenses and permits": "ലൈസൻസുകളും പെർമിറ്റുകളും",
+  "Vehicle expenses": "വാഹന ചെലവ്"
  },
  "messages": {
   "A band's percent is between 0 and 100, and its amount can't be negative.": "സ്ലാബിന്റെ ശതമാനം 0-നും 100-നും ഇടയിലായിരിക്കണം, തുക മൈനസ് ആകാൻ പാടില്ല.",
@@ -6608,7 +6630,8 @@
   "The opening balance is already reconciled.": "ഓപ്പണിങ് ബാലൻസ് ഇതിനകം റീകൺസൈൽ ചെയ്തതാണ്.",
   "The parts come to {1}%, but the tax is {2}%.": "ഭാഗങ്ങൾ കൂട്ടിയാൽ {1}%, പക്ഷേ ടാക്സ് {2}% ആണ്.",
   "The parts inside your state come to {1}%, but the tax is {2}%.": "സ്വന്തം സംസ്ഥാനത്തിനുള്ളിലെ ഭാഗങ്ങൾ കൂട്ടിയാൽ {1}%, പക്ഷേ ടാക്സ് {2}% ആണ്.",
-  "The parts of this tax are not equal, so it can't change its rate. Add a new tax for the new rate.": "ഈ ടാക്സിന്റെ ഭാഗങ്ങൾ തുല്യമല്ല, അതിനാൽ റേറ്റ് മാറ്റാനാകില്ല. പുതിയ റേറ്റിന് പുതിയ ടാക്സ് ചേർക്കുക.",
+  "Enter the rate of each part from {1}.": "{1} മുതൽ ഓരോ ഭാഗത്തിന്റെയും നിരക്ക് കൊടുക്കുക.",
+  "The parts come to {1}% from {2}, but the tax is {3}%.": "{2} മുതൽ ഭാഗങ്ങൾ ചേർന്നാൽ {1}% ആണ്, പക്ഷേ ടാക്സ് {3}% ആണ്.",
   "The parts of {1} come to {2}.": "{1}-ന്റെ ഭാഗങ്ങൾ കൂട്ടിയാൽ {2}.",
   "The parts outside your state come to {1}%, but the tax is {2}%.": "സ്വന്തം സംസ്ഥാനത്തിനു പുറത്തെ ഭാഗങ്ങൾ കൂട്ടിയാൽ {1}%, പക്ഷേ ടാക്സ് {2}% ആണ്.",
   "The password of the email account is not on this computer. Enter it in Settings, under Email.": "ഇമെയിൽ അക്കൗണ്ടിന്റെ പാസ്‌വേഡ് ഈ കമ്പ്യൂട്ടറിലില്ല. സെറ്റിംഗ്സിൽ \"ഇമെയിൽ\" എന്നതിൽ കൊടുക്കുക.",
@@ -6945,6 +6968,8 @@
   "{1}: {2} needs a real expiry date.": "{1}: {2}-ന് ശരിയായ കാലാവധി തീയതി വേണം.",
   "{1}: {2} of it is already paid, so it can't be less than that.": "{1}: അതിൽ {2} അടച്ചു കഴിഞ്ഞു, അതിനാൽ അതിൽ കുറയാൻ പാടില്ല.",
   "“{1}” is not an email address.": "“{1}” ഇമെയിൽ അഡ്രസ് അല്ല.",
-  "Line {1}: a minus amount (a deduction) doesn't work on a transfer or on an account in another currency.": "വരി {1}: മൈനസ് തുക (കുറയ്ക്കൽ) ട്രാൻസ്ഫറിലോ മറ്റൊരു കറൻസിയിലെ അക്കൗണ്ടിലോ പറ്റില്ല."
+  "Line {1}: a minus amount (a deduction) doesn't work on a transfer or on an account in another currency.": "വരി {1}: മൈനസ് തുക (കുറയ്ക്കൽ) ട്രാൻസ്ഫറിലോ മറ്റൊരു കറൻസിയിലെ അക്കൗണ്ടിലോ പറ്റില്ല.",
+  "The month the year begins in is from 1 to 12.": "വർഷം തുടങ്ങുന്ന മാസം 1 മുതൽ 12 വരെയാണ്.",
+  "Enter the new value.": "പുതിയ നിരക്ക് കൊടുക്കുക."
  }
 }

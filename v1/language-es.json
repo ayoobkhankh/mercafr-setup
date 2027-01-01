@@ -5253,7 +5253,21 @@
   "Tax is due on payment": "El impuesto se debe al cobrar o pagar",
   "VAT (IVA) 16% standard, 8% in the border regions, 0% and exempt. IVA is due when it is collected and claimed when it is paid. CFDI e-invoicing and tax withheld are not included.": "IVA 16 % general, 8 % en la región fronteriza, 0 % y exento. El IVA se debe al cobrarse y se acredita al pagarse. La factura electrónica CFDI y las retenciones no están incluidas.",
   "{document} (paid)": "{document} (pagado)",
-  "Another tax on this line": "Otro impuesto en esta línea"
+  "Another tax on this line": "Otro impuesto en esta línea",
+  "For tips collected for staff, choose the account they are owed from.": "Para propinas cobradas para el personal, elija la cuenta en la que se le deben.",
+  "The year so far": "El año hasta ahora",
+  "The year begins in": "El año empieza en",
+  "Each run counts what the runs before it paid since then, so a yearly limit is reached exactly.": "Cada nómina cuenta lo que pagaron las anteriores desde entonces, así que un límite anual se alcanza con exactitud.",
+  "Where does the tax you can't claim go?": "¿Adónde va el impuesto no deducible?",
+  "It is added to the stock, asset or expense that was bought.": "Se suma a la existencia, el activo o el gasto comprado.",
+  "With the cost": "Con el coste",
+  "To its own account": "A una cuenta propia",
+  "Assets taken on without cash (lease, loan or owner)": "Activos recibidos sin efectivo (arrendamiento, préstamo o propietario)",
+  "To a new value": "A un valor nuevo",
+  "New value *": "Valor nuevo *",
+  "Value now": "Valor actual",
+  "New value": "Valor nuevo",
+  "Salaries that already have it keep the old value. To change them, tick the employees and press Change salary.": "Los salarios que ya lo tienen conservan el valor anterior. Para cambiarlos, marque los empleados y pulse Cambiar sueldo."
  },
  "accounts": {
   "13th month and retirement pay expense": "Gasto por decimotercer mes y jubilación",
@@ -6238,7 +6252,15 @@
   "Basic salary": "Sueldo base",
   "WHT": "RET",
   "Monthly": "Mensual",
-  "Default series": "Predeterminado"
+  "Default series": "Predeterminado",
+  "Vehicles": "Vehículos",
+  "Accumulated amortization": "Amortización acumulada",
+  "Amortization": "Amortización",
+  "Unrealized gain/(loss) on investments": "Ganancia/(pérdida) no realizada en inversiones",
+  "Royalties and license fees on production": "Regalías y licencias de producción",
+  "Property taxes": "Tasas municipales e impuestos sobre inmuebles",
+  "Licenses and permits": "Licencias y permisos",
+  "Vehicle expenses": "Gastos de vehículos"
  },
  "messages": {
   " (and {1} more rows)": " (y {1} filas más)",
@@ -6801,7 +6823,8 @@
   "The opening balance is already reconciled.": "El saldo inicial ya está conciliado.",
   "The parts come to {1}%, but the tax is {2}%.": "Las partes suman {1} %, pero el impuesto es del {2} %.",
   "The parts inside your state come to {1}%, but the tax is {2}%.": "Las partes dentro de su estado suman {1} %, pero el impuesto es del {2} %.",
-  "The parts of this tax are not equal, so it can't change its rate. Add a new tax for the new rate.": "Las partes de este impuesto no son iguales, así que su tipo no puede cambiar. Añada un impuesto nuevo para el nuevo tipo.",
+  "Enter the rate of each part from {1}.": "Indique el tipo de cada parte desde el {1}.",
+  "The parts come to {1}% from {2}, but the tax is {3}%.": "Las partes suman {1}% desde el {2}, pero el impuesto es {3}%.",
   "The parts of {1} come to {2}.": "Las partes de {1} suman {2}.",
   "The parts outside your state come to {1}%, but the tax is {2}%.": "Las partes fuera de su estado suman {1} %, pero el impuesto es del {2} %.",
   "The password of the email account is not on this computer. Enter it in Settings, under Email.": "La contraseña de la cuenta de correo no está en este equipo. Escríbala en Configuración, en Correo.",
@@ -7236,7 +7259,9 @@
   "{what} has had a part disposed of since. Reverse that disposal first.": "Desde entonces se dio de baja una parte de {what}. Primero revierta esa baja.",
   "{what} has had its life or method changed since. Reverse that change first.": "Desde entonces cambió la vida o el método de {what}. Primero revierta ese cambio.",
   "“{1}” is not an email address.": "«{1}» no es una dirección de correo.",
-  "Line {1}: a minus amount (a deduction) doesn't work on a transfer or on an account in another currency.": "Línea {1}: un importe negativo (una deducción) no funciona en un traspaso ni en una cuenta en otra moneda."
+  "Line {1}: a minus amount (a deduction) doesn't work on a transfer or on an account in another currency.": "Línea {1}: un importe negativo (una deducción) no funciona en un traspaso ni en una cuenta en otra moneda.",
+  "The month the year begins in is from 1 to 12.": "El mes en que empieza el año va de 1 a 12.",
+  "Enter the new value.": "Introduzca el valor nuevo."
  },
  "guides": {
   "bank": "Conciliar el extracto del banco demuestra que en sus libros no falta nada y que nada está dos veces.\n\n## Importar el extracto\n\n1. Descárguelo de su banco en CSV o Excel.\n2. En [Importar extractos](#reconcile-bank), elija la cuenta bancaria y el archivo. El último día y el saldo final se leen del archivo cuando tiene una columna de saldo; compárelos con el extracto, o escríbalos.\n3. La importación solo funciona si las líneas suman ese saldo.\n\n### Líneas directas del banco\n\nEn **⋯**, **Conexión bancaria** conecta un servicio que habla SimpleFIN. Usted se registra allí, conecta allí su banco y pega el código de configuración que le dan. Después elige qué cuenta corresponde a cada cuenta bancaria, y **Obtener del banco** trae todo hasta ayer. La aplicación solo puede leer las líneas, no mover dinero. No todos los bancos o países están disponibles así; un archivo de extracto siempre funciona.\n\n## Conciliar las líneas\n\nEn [Conciliar](#bank-reconciliation), cada línea del banco necesita su asiento en sus libros. Se abre sola la última cuenta bancaria que usó, u otra si en esa ya está todo conciliado; en la lista de arriba puede cambiar a cualquier otra y ver cuántas líneas quedan pendientes.\n\n- **Conciliación automática** une las líneas cuyo importe y fecha coinciden.\n- Para una línea que no está en sus libros, elija **Pagar factura** o **Nuevo asiento**, y se contabiliza y se concilia en un solo paso.\n- **Deshacer la última conciliación** devuelve la línea cuando la conciliación era incorrecta. Las anteriores están en **Conciliado**: clic derecho y **Desconciliar**. Un asiento contabilizado para la línea se queda en sus libros.\n- **Reglas** rellenan las líneas que vuelven cada mes, como el alquiler y las comisiones, según las palabras que contienen.\n\n## Una cuenta en otra moneda\n\n[Cuentas bancarias](#bank-accounts), el panel y el Libro de bancos muestran lo que hay en ella en su propia moneda, para que pueda compararlo con el banco. En el Libro de bancos, **Mostrar en** cambia a la moneda de sus libros.\n\nEn **Conciliar**, una línea de esta cuenta paga facturas en la misma moneda. Escriba el tipo de cambio del banco, o deje el que se muestra: el del día para las entradas y, para las salidas, el tipo con el que se contabilizó el dinero.\n\nTambién sirve para una factura en dólares pagada en una cuenta en su propia moneda: márquela en **Pagar factura** e indique cuántos dólares representa la línea del banco. Lo que resulta del tipo de cambio se contabiliza como ganancia o pérdida por cambio.\n\n## La diferencia\n\nLa conciliación bancaria de los [Informes](#reports) explica la diferencia entre el saldo del banco y el suyo: cheques aún no cobrados e ingresos en camino. Conviene revisar cualquier partida antigua que aparezca en ella.\n",

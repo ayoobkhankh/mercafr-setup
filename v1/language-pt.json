@@ -5072,7 +5072,21 @@
   "Tax is due on payment": "O imposto é devido no pagamento",
   "VAT (IVA) 16% standard, 8% in the border regions, 0% and exempt. IVA is due when it is collected and claimed when it is paid. CFDI e-invoicing and tax withheld are not included.": "IVA de 16% padrão, 8% nas regiões de fronteira, 0% e isento. O IVA é devido quando é recebido e recuperado quando é pago. A fatura eletrônica CFDI e as retenções não estão incluídas.",
   "{document} (paid)": "{document} (pago)",
-  "Another tax on this line": "Outro imposto nesta linha"
+  "Another tax on this line": "Outro imposto nesta linha",
+  "For tips collected for staff, choose the account they are owed from.": "Para gorjetas recebidas para os funcionários, escolha a conta em que são devidas.",
+  "The year so far": "O ano até agora",
+  "The year begins in": "O ano começa em",
+  "Each run counts what the runs before it paid since then, so a yearly limit is reached exactly.": "Cada processamento conta o que os anteriores pagaram desde então, para que um limite anual seja atingido com exatidão.",
+  "Where does the tax you can't claim go?": "Para onde vai o imposto não recuperável?",
+  "It is added to the stock, asset or expense that was bought.": "É somado ao estoque, ativo ou despesa comprados.",
+  "With the cost": "Com o custo",
+  "To its own account": "Para uma conta própria",
+  "Assets taken on without cash (lease, loan or owner)": "Ativos assumidos sem caixa (arrendamento, empréstimo ou proprietário)",
+  "To a new value": "Para um novo valor",
+  "New value *": "Novo valor *",
+  "Value now": "Valor atual",
+  "New value": "Novo valor",
+  "Salaries that already have it keep the old value. To change them, tick the employees and press Change salary.": "Os salários que já o têm mantêm o valor antigo. Para alterá-los, marque os funcionários e clique em Alterar salário."
  },
  "accounts": {
   "13th month and retirement pay expense": "Despesa de 13º mês e aposentadoria",
@@ -6057,7 +6071,15 @@
   "Basic salary": "Salário-base",
   "WHT": "RET",
   "Monthly": "Mensal",
-  "Default series": "Padrão"
+  "Default series": "Padrão",
+  "Vehicles": "Veículos",
+  "Accumulated amortization": "Amortização acumulada",
+  "Amortization": "Amortização",
+  "Unrealized gain/(loss) on investments": "Ganho/(perda) não realizado em investimentos",
+  "Royalties and license fees on production": "Royalties e licenças de produção",
+  "Property taxes": "Taxas municipais sobre imóveis",
+  "Licenses and permits": "Licenças e alvarás",
+  "Vehicle expenses": "Despesas com veículos"
  },
  "messages": {
   "A band's percent is between 0 and 100, and its amount can't be negative.": "A porcentagem de uma faixa fica entre 0 e 100, e o valor não pode ser negativo.",
@@ -6608,7 +6630,8 @@
   "The opening balance is already reconciled.": "O saldo inicial já está conciliado.",
   "The parts come to {1}%, but the tax is {2}%.": "As partes somam {1}%, mas o imposto é de {2}%.",
   "The parts inside your state come to {1}%, but the tax is {2}%.": "As partes dentro do seu estado somam {1}%, mas o imposto é de {2}%.",
-  "The parts of this tax are not equal, so it can't change its rate. Add a new tax for the new rate.": "As partes deste imposto não são iguais, então a alíquota não pode mudar. Adicione um novo imposto para a nova alíquota.",
+  "Enter the rate of each part from {1}.": "Indique a taxa de cada parte a partir de {1}.",
+  "The parts come to {1}% from {2}, but the tax is {3}%.": "As partes somam {1}% a partir de {2}, mas o imposto é de {3}%.",
   "The parts of {1} come to {2}.": "As partes de {1} somam {2}.",
   "The parts outside your state come to {1}%, but the tax is {2}%.": "As partes fora do seu estado somam {1}%, mas o imposto é de {2}%.",
   "The password of the email account is not on this computer. Enter it in Settings, under Email.": "A senha da conta de e-mail não está neste computador. Informe-a em Configurações, em E-mail.",
@@ -6945,6 +6968,8 @@
   "{1}: {2} needs a real expiry date.": "{1}: {2} precisa de uma data de validade real.",
   "{1}: {2} of it is already paid, so it can't be less than that.": "{1}: {2} dele já estão pagos, então não pode ser menor que isso.",
   "“{1}” is not an email address.": "“{1}” não é um endereço de e-mail.",
-  "Line {1}: a minus amount (a deduction) doesn't work on a transfer or on an account in another currency.": "Linha {1}: um valor negativo (uma dedução) não funciona em uma transferência nem em uma conta em outra moeda."
+  "Line {1}: a minus amount (a deduction) doesn't work on a transfer or on an account in another currency.": "Linha {1}: um valor negativo (uma dedução) não funciona em uma transferência nem em uma conta em outra moeda.",
+  "The month the year begins in is from 1 to 12.": "O mês em que o ano começa vai de 1 a 12.",
+  "Enter the new value.": "Informe o novo valor."
  }
 }

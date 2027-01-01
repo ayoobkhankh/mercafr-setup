@@ -5072,7 +5072,21 @@
   "Tax is due on payment": "Ο φόρος οφείλεται με την πληρωμή",
   "VAT (IVA) 16% standard, 8% in the border regions, 0% and exempt. IVA is due when it is collected and claimed when it is paid. CFDI e-invoicing and tax withheld are not included.": "ΦΠΑ (IVA) 16% κανονικός, 8% στις παραμεθόριες περιοχές, 0% και απαλλασσόμενα. Ο IVA οφείλεται όταν εισπράττεται και εκπίπτει όταν πληρώνεται. Η ηλεκτρονική τιμολόγηση CFDI και οι παρακρατούμενοι φόροι δεν περιλαμβάνονται.",
   "{document} (paid)": "{document} (πληρωμένο)",
-  "Another tax on this line": "Άλλος φόρος σε αυτή τη γραμμή"
+  "Another tax on this line": "Άλλος φόρος σε αυτή τη γραμμή",
+  "For tips collected for staff, choose the account they are owed from.": "Για φιλοδωρήματα που εισπράχθηκαν για το προσωπικό, επιλέξτε τον λογαριασμό όπου οφείλονται.",
+  "The year so far": "Το έτος ως τώρα",
+  "The year begins in": "Το έτος αρχίζει",
+  "Each run counts what the runs before it paid since then, so a yearly limit is reached exactly.": "Κάθε μισθοδοσία μετρά όσα πλήρωσαν οι προηγούμενες από τότε, ώστε ένα ετήσιο όριο να φτάνεται ακριβώς.",
+  "Where does the tax you can't claim go?": "Πού πηγαίνει ο φόρος που δεν εκπίπτει;",
+  "It is added to the stock, asset or expense that was bought.": "Προστίθεται στο απόθεμα, το πάγιο ή το έξοδο που αγοράστηκε.",
+  "With the cost": "Με το κόστος",
+  "To its own account": "Σε δικό του λογαριασμό",
+  "Assets taken on without cash (lease, loan or owner)": "Πάγια που αποκτήθηκαν χωρίς μετρητά (μίσθωση, δάνειο ή ιδιοκτήτης)",
+  "To a new value": "Σε νέα τιμή",
+  "New value *": "Νέα τιμή *",
+  "Value now": "Τωρινή τιμή",
+  "New value": "Νέα τιμή",
+  "Salaries that already have it keep the old value. To change them, tick the employees and press Change salary.": "Οι μισθοί που το έχουν ήδη κρατούν την παλιά τιμή. Για να τους αλλάξετε, επιλέξτε τους υπαλλήλους και πατήστε Αλλαγή μισθού."
  },
  "accounts": {
   "13th month and retirement pay expense": "Έξοδο 13ου μισθού και συνταξιοδότησης",
@@ -6057,7 +6071,15 @@
   "Basic salary": "Βασικός μισθός",
   "WHT": "ΠΑΡ",
   "Monthly": "Κάθε μήνα",
-  "Default series": "Προεπιλογή"
+  "Default series": "Προεπιλογή",
+  "Vehicles": "Οχήματα",
+  "Accumulated amortization": "Σωρευμένες αποσβέσεις άυλων",
+  "Amortization": "Αποσβέσεις άυλων",
+  "Unrealized gain/(loss) on investments": "Μη πραγματοποιηθέν κέρδος/(ζημία) επενδύσεων",
+  "Royalties and license fees on production": "Δικαιώματα και άδειες παραγωγής",
+  "Property taxes": "Δημοτικά τέλη ακινήτων",
+  "Licenses and permits": "Άδειες και εγκρίσεις",
+  "Vehicle expenses": "Έξοδα οχημάτων"
  },
  "messages": {
   "A band's percent is between 0 and 100, and its amount can't be negative.": "Το ποσοστό ενός κλιμακίου είναι από 0 έως 100, και το ποσό του δεν μπορεί να είναι αρνητικό.",
@@ -6608,7 +6630,8 @@
   "The opening balance is already reconciled.": "Το υπόλοιπο ανοίγματος έχει ήδη συμφωνηθεί.",
   "The parts come to {1}%, but the tax is {2}%.": "Τα μέρη δίνουν {1}%, αλλά ο φόρος είναι {2}%.",
   "The parts inside your state come to {1}%, but the tax is {2}%.": "Τα μέρη εντός της περιφέρειάς σας δίνουν {1}%, αλλά ο φόρος είναι {2}%.",
-  "The parts of this tax are not equal, so it can't change its rate. Add a new tax for the new rate.": "Τα μέρη αυτού του φόρου δεν είναι ίσα, άρα ο συντελεστής του δεν αλλάζει. Προσθέστε νέο φόρο για τον νέο συντελεστή.",
+  "Enter the rate of each part from {1}.": "Εισαγάγετε τον συντελεστή κάθε μέρους από {1}.",
+  "The parts come to {1}% from {2}, but the tax is {3}%.": "Τα μέρη δίνουν {1}% από {2}, αλλά ο φόρος είναι {3}%.",
   "The parts of {1} come to {2}.": "Τα μέρη του {1} δίνουν {2}.",
   "The parts outside your state come to {1}%, but the tax is {2}%.": "Τα μέρη εκτός της περιφέρειάς σας δίνουν {1}%, αλλά ο φόρος είναι {2}%.",
   "The password of the email account is not on this computer. Enter it in Settings, under Email.": "Ο κωδικός του λογαριασμού email δεν υπάρχει σε αυτόν τον υπολογιστή. Γράψτε τον στις Ρυθμίσεις, στο Email.",
@@ -6945,6 +6968,8 @@
   "{1}: {2} needs a real expiry date.": "{1}: {2} χρειάζεται πραγματική ημερομηνία λήξης.",
   "{1}: {2} of it is already paid, so it can't be less than that.": "{1}: έχουν ήδη πληρωθεί {2}, άρα δεν μπορεί να είναι λιγότερο.",
   "“{1}” is not an email address.": "Δεν είναι διεύθυνση email: «{1}».",
-  "Line {1}: a minus amount (a deduction) doesn't work on a transfer or on an account in another currency.": "Γραμμή {1}: ένα αρνητικό ποσό (κράτηση) δεν γίνεται σε μεταφορά ή σε λογαριασμό με άλλο νόμισμα."
+  "Line {1}: a minus amount (a deduction) doesn't work on a transfer or on an account in another currency.": "Γραμμή {1}: ένα αρνητικό ποσό (κράτηση) δεν γίνεται σε μεταφορά ή σε λογαριασμό με άλλο νόμισμα.",
+  "The month the year begins in is from 1 to 12.": "Ο μήνας που αρχίζει το έτος είναι από 1 έως 12.",
+  "Enter the new value.": "Εισαγάγετε τη νέα τιμή."
  }
 }

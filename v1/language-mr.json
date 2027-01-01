@@ -5072,7 +5072,21 @@
   "Tax is due on payment": "टॅक्स पेमेंटवर देय आहे",
   "VAT (IVA) 16% standard, 8% in the border regions, 0% and exempt. IVA is due when it is collected and claimed when it is paid. CFDI e-invoicing and tax withheld are not included.": "VAT (IVA) सामान्य 16%, सीमा भागात 8%, 0% आणि माफ. IVA पैसे मिळाल्यावर देय होतो आणि दिल्यावर क्लेम होतो. CFDI ई-इनव्हॉइस आणि कापलेला टॅक्स यात नाही.",
   "{document} (paid)": "{document} (पैसे दिले)",
-  "Another tax on this line": "या ओळीवर आणखी एक कर"
+  "Another tax on this line": "या ओळीवर आणखी एक कर",
+  "For tips collected for staff, choose the account they are owed from.": "कर्मचाऱ्यांसाठी जमा झालेल्या टिपसाठी, ती ज्या खात्यातून देणे आहे ते निवडा.",
+  "The year so far": "या वर्षात आतापर्यंत",
+  "The year begins in": "वर्ष सुरू होते",
+  "Each run counts what the runs before it paid since then, so a yearly limit is reached exactly.": "प्रत्येक पगारात तेव्हापासून आधी दिलेला पगार मोजला जातो, त्यामुळे वार्षिक मर्यादा अचूक गाठली जाते.",
+  "Where does the tax you can't claim go?": "क्लेम न करता येणारा कर कुठे जातो?",
+  "It is added to the stock, asset or expense that was bought.": "तो विकत घेतलेल्या स्टॉक, मालमत्ता किंवा खर्चात जोडला जातो.",
+  "With the cost": "खर्चासोबत",
+  "To its own account": "स्वतःच्या खात्यात",
+  "Assets taken on without cash (lease, loan or owner)": "रोख न देता घेतलेल्या मालमत्ता (लीज, कर्ज किंवा मालक)",
+  "To a new value": "नवीन मूल्यावर",
+  "New value *": "नवीन मूल्य *",
+  "Value now": "आताचे मूल्य",
+  "New value": "नवीन मूल्य",
+  "Salaries that already have it keep the old value. To change them, tick the employees and press Change salary.": "ज्या पगारांमध्ये हे आधीच आहे त्यांचे जुने मूल्य तसेच राहते. बदलण्यासाठी कर्मचारी निवडा आणि पगार बदला दाबा."
  },
  "accounts": {
   "13th month and retirement pay expense": "13 वा महिना आणि निवृत्ती वेतन खर्च",
@@ -6057,7 +6071,15 @@
   "Basic salary": "मूळ वेतन",
   "WHT": "WHT",
   "Monthly": "मासिक",
-  "Default series": "डीफॉल्ट"
+  "Default series": "डीफॉल्ट",
+  "Vehicles": "मोटार वाहने",
+  "Accumulated amortization": "संचित अमॉर्टायझेशन",
+  "Amortization": "अमॉर्टायझेशन",
+  "Unrealized gain/(loss) on investments": "गुंतवणुकीवर प्रत्यक्ष न झालेला फायदा/(तोटा)",
+  "Royalties and license fees on production": "उत्पादनावर रॉयल्टी आणि लायसन्स फी",
+  "Property taxes": "मालमत्ता कर / नगरपालिका चार्जेस",
+  "Licenses and permits": "लायसन्स आणि परवाने",
+  "Vehicle expenses": "मोटार वाहन खर्च"
  },
  "messages": {
   "A band's percent is between 0 and 100, and its amount can't be negative.": "स्लॅबचे टक्के 0 ते 100 मध्ये असतात, आणि त्याची रक्कम वजा असू शकत नाही.",
@@ -6608,7 +6630,8 @@
   "The opening balance is already reconciled.": "ओपनिंग बॅलन्सची जुळवणी आधीच झाली आहे.",
   "The parts come to {1}%, but the tax is {2}%.": "भागांची बेरीज {1}% होते, पण टॅक्स {2}% आहे.",
   "The parts inside your state come to {1}%, but the tax is {2}%.": "तुमच्या राज्यातील भागांची बेरीज {1}% होते, पण टॅक्स {2}% आहे.",
-  "The parts of this tax are not equal, so it can't change its rate. Add a new tax for the new rate.": "या टॅक्सचे भाग समान नाहीत, म्हणून त्याचा रेट बदलता येत नाही. नवीन रेटसाठी नवीन टॅक्स जोडा.",
+  "Enter the rate of each part from {1}.": "{1} पासून प्रत्येक भागाचा दर भरा.",
+  "The parts come to {1}% from {2}, but the tax is {3}%.": "{2} पासून भागांची बेरीज {1}% होते, पण कर {3}% आहे.",
   "The parts of {1} come to {2}.": "{1} च्या भागांची बेरीज {2} होते.",
   "The parts outside your state come to {1}%, but the tax is {2}%.": "तुमच्या राज्याबाहेरील भागांची बेरीज {1}% होते, पण टॅक्स {2}% आहे.",
   "The password of the email account is not on this computer. Enter it in Settings, under Email.": "ईमेल अकाउंटचा पासवर्ड या कॉम्प्युटरवर नाही. सेटिंग्समध्ये, ईमेल खाली टाका.",
@@ -6945,6 +6968,8 @@
   "{1}: {2} needs a real expiry date.": "{1}: {2} ला खरी एक्सपायरी तारीख लागते.",
   "{1}: {2} of it is already paid, so it can't be less than that.": "{1}: त्यातील {2} आधीच दिले आहे, म्हणून ते त्यापेक्षा कमी असू शकत नाही.",
   "“{1}” is not an email address.": "“{1}” हा ईमेल पत्ता नाही.",
-  "Line {1}: a minus amount (a deduction) doesn't work on a transfer or on an account in another currency.": "ओळ {1}: उणे रक्कम (कपात) ट्रान्सफरमध्ये किंवा दुसऱ्या चलनातील खात्यावर चालत नाही."
+  "Line {1}: a minus amount (a deduction) doesn't work on a transfer or on an account in another currency.": "ओळ {1}: उणे रक्कम (कपात) ट्रान्सफरमध्ये किंवा दुसऱ्या चलनातील खात्यावर चालत नाही.",
+  "The month the year begins in is from 1 to 12.": "वर्ष सुरू होणारा महिना 1 ते 12 असतो.",
+  "Enter the new value.": "नवीन मूल्य टाका."
  }
 }

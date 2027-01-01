@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "id": "US",
-  "version": 3,
-  "lastReviewed": "2026-12-30",
+  "version": 4,
+  "lastReviewed": "2027-01-01",
   "label": "United States",
   "description": "No taxes are added, because sales tax depends on the state and city: add yours under Masters → Taxes.",
   "settings": {
@@ -93,7 +93,17 @@
     }
   },
   "accountRenames": {
-    "2340": "Sales tax payable"
+    "1160": "Vehicles",
+    "1195": "Accumulated depreciation - Vehicles",
+    "1215": "Accumulated amortization - Software",
+    "2340": "Sales tax payable",
+    "4250": "Unrealized gain/(loss) on investments",
+    "5240": "Royalties and license fees on production",
+    "6250": "Property taxes",
+    "6360": "Licenses and permits",
+    "6390": "Vehicle expenses",
+    "6725": "Depreciation - Vehicles",
+    "6735": "Amortization - Software"
   },
   "accounts": [],
   "taxRates": [],
@@ -187,7 +197,7 @@
   ],
   "payroll": {
     "ratesFrom": "January 2027",
-    "note": "Federal and state income tax depend on each person's Form W-4 and state, so enter them in the run. Federal and state unemployment tax are not included. The yearly limit of Social Security is shared over the pay periods of the year.",
+    "note": "Federal and state income tax depend on each person's Form W-4 and state, so enter them in the run. Each employer has its own rate of state unemployment tax, and some states have more, such as paid family leave: add those yourself. Yearly limits count what was paid since January in these books.",
     "components": [
       {
         "id": "basic",
@@ -221,7 +231,7 @@
         "calculation": "bands",
         "rules": {
           "base": "gross",
-          "per": "year",
+          "per": "toDate",
           "bands": [
             {
               "from": 0,
@@ -243,7 +253,7 @@
         "calculation": "bands",
         "rules": {
           "base": "gross",
-          "per": "year",
+          "per": "toDate",
           "bands": [
             {
               "from": 0,
@@ -266,7 +276,7 @@
         "calculation": "bands",
         "rules": {
           "base": "gross",
-          "per": "year",
+          "per": "toDate",
           "bands": [
             {
               "from": 0,
@@ -299,6 +309,29 @@
         "expenseAccount": "Employer payroll taxes",
         "payableAccount": "Federal payroll taxes payable",
         "about": "1.45% of wages."
+      },
+      {
+        "id": "us-futa",
+        "name": "Federal unemployment tax (FUTA)",
+        "kind": "employer_contribution",
+        "calculation": "bands",
+        "rules": {
+          "base": "gross",
+          "per": "toDate",
+          "bands": [
+            {
+              "from": 0,
+              "percent": 0.6
+            },
+            {
+              "from": 7000,
+              "percent": 0
+            }
+          ]
+        },
+        "expenseAccount": "Employer payroll taxes",
+        "payableAccount": "Federal payroll taxes payable",
+        "about": "0.6% of each person's first 7,000 a year, where the state has no credit reduction."
       }
     ],
     "leaveTypes": [

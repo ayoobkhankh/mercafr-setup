@@ -5072,7 +5072,21 @@
   "Tax is due on payment": "ಟ್ಯಾಕ್ಸ್ ಪಾವತಿಯಾದಾಗ ಕೊಡಬೇಕು",
   "VAT (IVA) 16% standard, 8% in the border regions, 0% and exempt. IVA is due when it is collected and claimed when it is paid. CFDI e-invoicing and tax withheld are not included.": "VAT (IVA) ಸಾಮಾನ್ಯ 16%, ಗಡಿ ಪ್ರದೇಶಗಳಲ್ಲಿ 8%, 0% ಮತ್ತು ವಿನಾಯಿತಿ. IVA ಹಣ ಬಂದಾಗ ಕೊಡಬೇಕು, ಪಾವತಿಸಿದಾಗ ಕ್ಲೇಮ್ ಆಗುತ್ತದೆ. CFDI ಇ-ಇನ್‌ವಾಯ್ಸ್ ಮತ್ತು ಹಿಡಿದಿಟ್ಟ ಟ್ಯಾಕ್ಸ್ ಇದರಲ್ಲಿ ಇಲ್ಲ.",
   "{document} (paid)": "{document} (ಪಾವತಿಯಾಗಿದೆ)",
-  "Another tax on this line": "ಈ ಸಾಲಿನಲ್ಲಿ ಇನ್ನೊಂದು ತೆರಿಗೆ"
+  "Another tax on this line": "ಈ ಸಾಲಿನಲ್ಲಿ ಇನ್ನೊಂದು ತೆರಿಗೆ",
+  "For tips collected for staff, choose the account they are owed from.": "ಸಿಬ್ಬಂದಿಗಾಗಿ ಸಂಗ್ರಹಿಸಿದ ಟಿಪ್ಸ್‌ಗೆ, ಅದು ಕೊಡಬೇಕಾಗಿರುವ ಖಾತೆಯನ್ನು ಆಯ್ಕೆಮಾಡಿ.",
+  "The year so far": "ಈ ವರ್ಷ ಇಲ್ಲಿಯವರೆಗೆ",
+  "The year begins in": "ವರ್ಷ ಆರಂಭವಾಗುವುದು",
+  "Each run counts what the runs before it paid since then, so a yearly limit is reached exactly.": "ಪ್ರತಿ ವೇತನದಲ್ಲಿ ಅಂದಿನಿಂದ ಹಿಂದೆ ಪಾವತಿಸಿದ್ದನ್ನು ಎಣಿಸಲಾಗುತ್ತದೆ, ಆದ್ದರಿಂದ ವಾರ್ಷಿಕ ಮಿತಿ ನಿಖರವಾಗಿ ತಲುಪುತ್ತದೆ.",
+  "Where does the tax you can't claim go?": "ಕ್ಲೈಮ್ ಮಾಡಲಾಗದ ತೆರಿಗೆ ಎಲ್ಲಿಗೆ ಹೋಗುತ್ತದೆ?",
+  "It is added to the stock, asset or expense that was bought.": "ಖರೀದಿಸಿದ ಸ್ಟಾಕ್, ಆಸ್ತಿ ಅಥವಾ ವೆಚ್ಚಕ್ಕೆ ಸೇರುತ್ತದೆ.",
+  "With the cost": "ವೆಚ್ಚದೊಂದಿಗೆ",
+  "To its own account": "ಅದರದೇ ಖಾತೆಗೆ",
+  "Assets taken on without cash (lease, loan or owner)": "ನಗದಿಲ್ಲದೆ ಪಡೆದ ಆಸ್ತಿಗಳು (ಲೀಸ್, ಸಾಲ ಅಥವಾ ಮಾಲೀಕ)",
+  "To a new value": "ಹೊಸ ಮೌಲ್ಯಕ್ಕೆ",
+  "New value *": "ಹೊಸ ಮೌಲ್ಯ *",
+  "Value now": "ಈಗಿನ ಮೌಲ್ಯ",
+  "New value": "ಹೊಸ ಮೌಲ್ಯ",
+  "Salaries that already have it keep the old value. To change them, tick the employees and press Change salary.": "ಇದು ಈಗಾಗಲೇ ಇರುವ ಸಂಬಳಗಳಲ್ಲಿ ಹಳೆಯ ಮೌಲ್ಯವೇ ಉಳಿಯುತ್ತದೆ. ಬದಲಿಸಲು ಉದ್ಯೋಗಿಗಳನ್ನು ಆರಿಸಿ ಸಂಬಳ ಬದಲಿಸಿ ಒತ್ತಿ."
  },
  "accounts": {
   "13th month and retirement pay expense": "13ನೇ ತಿಂಗಳು ಮತ್ತು ನಿವೃತ್ತಿ ಸಂಬಳದ ಖರ್ಚು",
@@ -6057,7 +6071,15 @@
   "Basic salary": "ಮೂಲ ವೇತನ",
   "WHT": "WHT",
   "Monthly": "ತಿಂಗಳಿಗೊಮ್ಮೆ",
-  "Default series": "ಡೀಫಾಲ್ಟ್"
+  "Default series": "ಡೀಫಾಲ್ಟ್",
+  "Vehicles": "ಮೋಟಾರ್ ವಾಹನಗಳು",
+  "Accumulated amortization": "ಸಂಚಿತ ಅಮಾರ್ಟೈಸೇಷನ್",
+  "Amortization": "ಅಮಾರ್ಟೈಸೇಷನ್",
+  "Unrealized gain/(loss) on investments": "ಹೂಡಿಕೆಯ ಕೈಗೆ ಬಾರದ ಲಾಭ/(ನಷ್ಟ)",
+  "Royalties and license fees on production": "ಉತ್ಪಾದನೆ ಮೇಲೆ ರಾಯಲ್ಟಿ ಮತ್ತು ಲೈಸೆನ್ಸ್ ಫೀಸ್",
+  "Property taxes": "ಪ್ರಾಪರ್ಟಿ ದರ / ಪುರಸಭೆ ಚಾರ್ಜ್",
+  "Licenses and permits": "ಲೈಸೆನ್ಸ್ ಮತ್ತು ಪರ್ಮಿಟ್‌ಗಳು",
+  "Vehicle expenses": "ಮೋಟಾರ್ ವಾಹನ ಖರ್ಚು"
  },
  "messages": {
   "A band's percent is between 0 and 100, and its amount can't be negative.": "ಸ್ಲ್ಯಾಬ್‌ನ ಶೇಕಡಾ 0 ರಿಂದ 100 ರೊಳಗೆ ಇರಬೇಕು, ಮೊತ್ತ ಮೈನಸ್ ಆಗಲಾಗದು.",
@@ -6608,7 +6630,8 @@
   "The opening balance is already reconciled.": "ಓಪನಿಂಗ್ ಬ್ಯಾಲೆನ್ಸ್ ಈಗಾಗಲೇ ರೀಕನ್ಸೈಲ್ ಆಗಿದೆ.",
   "The parts come to {1}%, but the tax is {2}%.": "ಭಾಗಗಳ ಒಟ್ಟು {1}%, ಆದರೆ ಟ್ಯಾಕ್ಸ್ {2}%.",
   "The parts inside your state come to {1}%, but the tax is {2}%.": "ನಿಮ್ಮ ರಾಜ್ಯದೊಳಗಿನ ಭಾಗಗಳ ಒಟ್ಟು {1}%, ಆದರೆ ಟ್ಯಾಕ್ಸ್ {2}%.",
-  "The parts of this tax are not equal, so it can't change its rate. Add a new tax for the new rate.": "ಈ ಟ್ಯಾಕ್ಸ್‌ನ ಭಾಗಗಳು ಸಮವಾಗಿಲ್ಲ, ಆದ್ದರಿಂದ ಅದರ ರೇಟ್ ಬದಲಾಗಲಾಗದು. ಹೊಸ ರೇಟ್‌ಗೆ ಹೊಸ ಟ್ಯಾಕ್ಸ್ ಸೇರಿಸಿ.",
+  "Enter the rate of each part from {1}.": "{1} ರಿಂದ ಪ್ರತಿ ಭಾಗದ ದರವನ್ನು ನಮೂದಿಸಿ.",
+  "The parts come to {1}% from {2}, but the tax is {3}%.": "{2} ರಿಂದ ಭಾಗಗಳ ಮೊತ್ತ {1}%, ಆದರೆ ತೆರಿಗೆ {3}%.",
   "The parts of {1} come to {2}.": "{1}ನ ಭಾಗಗಳ ಒಟ್ಟು {2}.",
   "The parts outside your state come to {1}%, but the tax is {2}%.": "ನಿಮ್ಮ ರಾಜ್ಯದ ಹೊರಗಿನ ಭಾಗಗಳ ಒಟ್ಟು {1}%, ಆದರೆ ಟ್ಯಾಕ್ಸ್ {2}%.",
   "The password of the email account is not on this computer. Enter it in Settings, under Email.": "ಇಮೇಲ್ ಅಕೌಂಟ್‌ನ ಪಾಸ್‌ವರ್ಡ್ ಈ ಕಂಪ್ಯೂಟರ್‌ನಲ್ಲಿಲ್ಲ. ಸೆಟ್ಟಿಂಗ್ಸ್‌ನಲ್ಲಿ ಇಮೇಲ್ ಅಡಿಯಲ್ಲಿ ಹಾಕಿ.",
@@ -6945,6 +6968,8 @@
   "{1}: {2} needs a real expiry date.": "{1}: {2}ಗೆ ನಿಜವಾದ ಎಕ್ಸ್‌ಪೈರಿ ದಿನಾಂಕ ಬೇಕು.",
   "{1}: {2} of it is already paid, so it can't be less than that.": "{1}: ಅದರ {2} ಈಗಾಗಲೇ ಕೊಡಲಾಗಿದೆ, ಆದ್ದರಿಂದ ಅದಕ್ಕಿಂತ ಕಡಿಮೆ ಇರಲಾಗದು.",
   "“{1}” is not an email address.": "“{1}” ಇಮೇಲ್ ವಿಳಾಸ ಅಲ್ಲ.",
-  "Line {1}: a minus amount (a deduction) doesn't work on a transfer or on an account in another currency.": "ಸಾಲು {1}: ಮೈನಸ್ ಮೊತ್ತ (ಕಡಿತ) ವರ್ಗಾವಣೆಯಲ್ಲಿ ಅಥವಾ ಬೇರೆ ಕರೆನ್ಸಿಯ ಖಾತೆಯಲ್ಲಿ ಕೆಲಸ ಮಾಡುವುದಿಲ್ಲ."
+  "Line {1}: a minus amount (a deduction) doesn't work on a transfer or on an account in another currency.": "ಸಾಲು {1}: ಮೈನಸ್ ಮೊತ್ತ (ಕಡಿತ) ವರ್ಗಾವಣೆಯಲ್ಲಿ ಅಥವಾ ಬೇರೆ ಕರೆನ್ಸಿಯ ಖಾತೆಯಲ್ಲಿ ಕೆಲಸ ಮಾಡುವುದಿಲ್ಲ.",
+  "The month the year begins in is from 1 to 12.": "ವರ್ಷ ಆರಂಭವಾಗುವ ತಿಂಗಳು 1 ರಿಂದ 12.",
+  "Enter the new value.": "ಹೊಸ ಮೌಲ್ಯವನ್ನು ನಮೂದಿಸಿ."
  }
 }

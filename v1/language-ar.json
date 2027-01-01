@@ -5072,7 +5072,21 @@
   "Tax is due on payment": "الضريبة تُستحق عند الدفع",
   "VAT (IVA) 16% standard, 8% in the border regions, 0% and exempt. IVA is due when it is collected and claimed when it is paid. CFDI e-invoicing and tax withheld are not included.": "ضريبة VAT (IVA) 16% الأساسية، و8% في المناطق الحدودية، و0% والمعفاة. تُستحق IVA عند تحصيلها وتُسترد عند دفعها. الفوترة الإلكترونية CFDI والضريبة المقتطعة غير مشمولتين.",
   "{document} (paid)": "{document} (مدفوعة)",
-  "Another tax on this line": "ضريبة أخرى على هذا السطر"
+  "Another tax on this line": "ضريبة أخرى على هذا السطر",
+  "For tips collected for staff, choose the account they are owed from.": "للإكراميات المحصّلة للموظفين، اختر الحساب المستحقة منه.",
+  "The year so far": "السنة حتى الآن",
+  "The year begins in": "تبدأ السنة في",
+  "Each run counts what the runs before it paid since then, so a yearly limit is reached exactly.": "يحتسب كل مسير ما دفعته المسيرات السابقة منذ ذلك الحين، فيُبلغ الحد السنوي بدقة.",
+  "Where does the tax you can't claim go?": "أين تذهب الضريبة غير القابلة للاسترداد؟",
+  "It is added to the stock, asset or expense that was bought.": "تُضاف إلى المخزون أو الأصل أو المصروف الذي تم شراؤه.",
+  "With the cost": "مع التكلفة",
+  "To its own account": "إلى حساب خاص بها",
+  "Assets taken on without cash (lease, loan or owner)": "أصول تم الحصول عليها دون نقد (إيجار أو قرض أو مالك)",
+  "To a new value": "إلى قيمة جديدة",
+  "New value *": "القيمة الجديدة *",
+  "Value now": "القيمة الآن",
+  "New value": "القيمة الجديدة",
+  "Salaries that already have it keep the old value. To change them, tick the employees and press Change salary.": "الرواتب التي تحتوي عليه بالفعل تحتفظ بالقيمة القديمة. لتغييرها، حدد الموظفين واضغط تغيير الراتب."
  },
  "accounts": {
   "13th month and retirement pay expense": "مصروف الشهر الثالث عشر ومكافأة التقاعد",
@@ -6057,7 +6071,15 @@
   "Basic salary": "الراتب الأساسي",
   "WHT": "WHT",
   "Monthly": "شهري",
-  "Default series": "الافتراضي"
+  "Default series": "الافتراضي",
+  "Vehicles": "المركبات",
+  "Accumulated amortization": "مجمع الإطفاء",
+  "Amortization": "الإطفاء",
+  "Unrealized gain/(loss) on investments": "ربح/(خسارة) غير محققة من الاستثمارات",
+  "Royalties and license fees on production": "إتاوات ورسوم تراخيص الإنتاج",
+  "Property taxes": "رسوم العقارات / الرسوم البلدية",
+  "Licenses and permits": "الرخص والتصاريح",
+  "Vehicle expenses": "مصروفات المركبات"
  },
  "messages": {
   "A band's percent is between 0 and 100, and its amount can't be negative.": "نسبة الشريحة بين 0 و100، ولا يمكن أن يكون مبلغها سالبًا.",
@@ -6608,7 +6630,8 @@
   "The opening balance is already reconciled.": "تمت مطابقة الرصيد الافتتاحي بالفعل.",
   "The parts come to {1}%, but the tax is {2}%.": "مجموع الأجزاء {1}%، لكن الضريبة {2}%.",
   "The parts inside your state come to {1}%, but the tax is {2}%.": "مجموع الأجزاء داخل ولايتك {1}%، لكن الضريبة {2}%.",
-  "The parts of this tax are not equal, so it can't change its rate. Add a new tax for the new rate.": "أجزاء هذه الضريبة غير متساوية، لذا لا يمكن تغيير نسبتها. أضف ضريبة جديدة للنسبة الجديدة.",
+  "Enter the rate of each part from {1}.": "أدخل نسبة كل جزء ابتداءً من {1}.",
+  "The parts come to {1}% from {2}, but the tax is {3}%.": "مجموع الأجزاء {1}% ابتداءً من {2}، لكن الضريبة {3}%.",
   "The parts of {1} come to {2}.": "مجموع أجزاء {1} هو {2}.",
   "The parts outside your state come to {1}%, but the tax is {2}%.": "مجموع الأجزاء خارج ولايتك {1}%، لكن الضريبة {2}%.",
   "The password of the email account is not on this computer. Enter it in Settings, under Email.": "كلمة مرور حساب البريد ليست على هذا الحاسوب. أدخلها في الإعدادات، ضمن البريد الإلكتروني.",
@@ -6945,6 +6968,8 @@
   "{1}: {2} needs a real expiry date.": "{1}: يحتاج {2} إلى تاريخ انتهاء صحيح.",
   "{1}: {2} of it is already paid, so it can't be less than that.": "{1}: دُفع منه {2} بالفعل، لذا لا يمكن أن يقل عن ذلك.",
   "“{1}” is not an email address.": "«{1}» ليس عنوان بريد إلكتروني.",
-  "Line {1}: a minus amount (a deduction) doesn't work on a transfer or on an account in another currency.": "السطر {1}: المبلغ السالب (استقطاع) لا يعمل في التحويل ولا في حساب بعملة أخرى."
+  "Line {1}: a minus amount (a deduction) doesn't work on a transfer or on an account in another currency.": "السطر {1}: المبلغ السالب (استقطاع) لا يعمل في التحويل ولا في حساب بعملة أخرى.",
+  "The month the year begins in is from 1 to 12.": "شهر بداية السنة من 1 إلى 12.",
+  "Enter the new value.": "أدخل القيمة الجديدة."
  }
 }

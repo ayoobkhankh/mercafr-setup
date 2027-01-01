@@ -5072,7 +5072,21 @@
   "Tax is due on payment": "La taxe est due au paiement",
   "VAT (IVA) 16% standard, 8% in the border regions, 0% and exempt. IVA is due when it is collected and claimed when it is paid. CFDI e-invoicing and tax withheld are not included.": "TVA (IVA) 16 % (taux normal), 8 % dans les régions frontalières, 0 % et exonéré. L'IVA est due à l'encaissement et déduite au paiement. La facture électronique CFDI et les retenues ne sont pas incluses.",
   "{document} (paid)": "{document} (payé)",
-  "Another tax on this line": "Autre taxe sur cette ligne"
+  "Another tax on this line": "Autre taxe sur cette ligne",
+  "For tips collected for staff, choose the account they are owed from.": "Pour les pourboires encaissés pour le personnel, choisissez le compte où ils sont dus.",
+  "The year so far": "L'année jusqu'ici",
+  "The year begins in": "L'année commence en",
+  "Each run counts what the runs before it paid since then, so a yearly limit is reached exactly.": "Chaque paie compte ce que les précédentes ont versé depuis, pour atteindre exactement un plafond annuel.",
+  "Where does the tax you can't claim go?": "Où va la taxe non récupérable ?",
+  "It is added to the stock, asset or expense that was bought.": "Elle s'ajoute au stock, à l'immobilisation ou à la charge achetés.",
+  "With the cost": "Avec le coût",
+  "To its own account": "Sur son propre compte",
+  "Assets taken on without cash (lease, loan or owner)": "Immobilisations acquises sans trésorerie (location, emprunt ou propriétaire)",
+  "To a new value": "À une nouvelle valeur",
+  "New value *": "Nouvelle valeur *",
+  "Value now": "Valeur actuelle",
+  "New value": "Nouvelle valeur",
+  "Salaries that already have it keep the old value. To change them, tick the employees and press Change salary.": "Les salaires qui l'ont déjà gardent l'ancienne valeur. Pour les modifier, cochez les employés et cliquez sur Changer le salaire."
  },
  "accounts": {
   "13th month and retirement pay expense": "Charge de 13e mois et de retraite",
@@ -6057,7 +6071,15 @@
   "Basic salary": "Salaire de base",
   "WHT": "RAS",
   "Monthly": "Mensuel",
-  "Default series": "Par défaut"
+  "Default series": "Par défaut",
+  "Vehicles": "Véhicules",
+  "Accumulated amortization": "Amortissements cumulés des incorporels",
+  "Amortization": "Amortissement des incorporels",
+  "Unrealized gain/(loss) on investments": "Gain/(perte) latent sur placements",
+  "Royalties and license fees on production": "Redevances et droits de licence sur la production",
+  "Property taxes": "Taxes foncières / redevances municipales",
+  "Licenses and permits": "Licences et permis",
+  "Vehicle expenses": "Frais de véhicules"
  },
  "messages": {
   "A band's percent is between 0 and 100, and its amount can't be negative.": "Le pourcentage d'une tranche est compris entre 0 et 100, et son montant ne peut pas être négatif.",
@@ -6608,7 +6630,8 @@
   "The opening balance is already reconciled.": "Le solde d'ouverture est déjà lettré.",
   "The parts come to {1}%, but the tax is {2}%.": "Les parties font {1} %, mais la taxe est de {2} %.",
   "The parts inside your state come to {1}%, but the tax is {2}%.": "Les parties dans votre État font {1} %, mais la taxe est de {2} %.",
-  "The parts of this tax are not equal, so it can't change its rate. Add a new tax for the new rate.": "Les parties de cette taxe ne sont pas égales : son taux ne peut pas changer. Ajoutez une nouvelle taxe pour le nouveau taux.",
+  "Enter the rate of each part from {1}.": "Saisissez le taux de chaque partie à partir du {1}.",
+  "The parts come to {1}% from {2}, but the tax is {3}%.": "Les parties font {1} % à partir du {2}, mais la taxe est de {3} %.",
   "The parts of {1} come to {2}.": "Les parties de {1} font {2}.",
   "The parts outside your state come to {1}%, but the tax is {2}%.": "Les parties hors de votre État font {1} %, mais la taxe est de {2} %.",
   "The password of the email account is not on this computer. Enter it in Settings, under Email.": "Le mot de passe du compte e-mail n'est pas sur cet ordinateur. Saisissez-le dans Paramètres, sous E-mail.",
@@ -6945,6 +6968,8 @@
   "{1}: {2} needs a real expiry date.": "{1} : {2} demande une vraie date de péremption.",
   "{1}: {2} of it is already paid, so it can't be less than that.": "{1} : {2} est déjà payé, le montant ne peut pas être inférieur.",
   "“{1}” is not an email address.": "« {1} » n'est pas une adresse e-mail.",
-  "Line {1}: a minus amount (a deduction) doesn't work on a transfer or on an account in another currency.": "Ligne {1} : un montant négatif (une retenue) n'est pas possible sur un virement ni sur un compte dans une autre devise."
+  "Line {1}: a minus amount (a deduction) doesn't work on a transfer or on an account in another currency.": "Ligne {1} : un montant négatif (une retenue) n'est pas possible sur un virement ni sur un compte dans une autre devise.",
+  "The month the year begins in is from 1 to 12.": "Le mois où l'année commence va de 1 à 12.",
+  "Enter the new value.": "Saisissez la nouvelle valeur."
  }
 }

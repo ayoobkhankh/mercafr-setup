@@ -5072,7 +5072,21 @@
   "Tax is due on payment": "Vergi ödemeyle doğar",
   "VAT (IVA) 16% standard, 8% in the border regions, 0% and exempt. IVA is due when it is collected and claimed when it is paid. CFDI e-invoicing and tax withheld are not included.": "KDV (IVA) standart %16, sınır bölgelerinde %8, %0 ve istisna. IVA tahsil edilince borç olur, ödenince indirilir. CFDI e-fatura ve kesilen vergiler dahil değildir.",
   "{document} (paid)": "{document} (ödendi)",
-  "Another tax on this line": "Bu satıra başka vergi"
+  "Another tax on this line": "Bu satıra başka vergi",
+  "For tips collected for staff, choose the account they are owed from.": "Personel için toplanan bahşişlerde, borçlu olunan hesabı seçin.",
+  "The year so far": "Yıl başından bugüne",
+  "The year begins in": "Yılın başladığı ay",
+  "Each run counts what the runs before it paid since then, so a yearly limit is reached exactly.": "Her bordro, o zamandan beri öncekilerin ödediğini de sayar; böylece yıllık sınıra tam olarak ulaşılır.",
+  "Where does the tax you can't claim go?": "İndirilemeyen vergi nereye gider?",
+  "It is added to the stock, asset or expense that was bought.": "Satın alınan stoka, varlığa veya gidere eklenir.",
+  "With the cost": "Maliyetle birlikte",
+  "To its own account": "Kendi hesabına",
+  "Assets taken on without cash (lease, loan or owner)": "Nakit kullanılmadan alınan varlıklar (kiralama, kredi veya sahip)",
+  "To a new value": "Yeni bir değere",
+  "New value *": "Yeni değer *",
+  "Value now": "Şimdiki değer",
+  "New value": "Yeni değer",
+  "Salaries that already have it keep the old value. To change them, tick the employees and press Change salary.": "Bunu zaten içeren maaşlar eski değeri korur. Değiştirmek için çalışanları işaretleyip Maaşı değiştir düğmesine basın."
  },
  "accounts": {
   "13th month and retirement pay expense": "13. maaş ve emeklilik ödemesi gideri",
@@ -6057,7 +6071,15 @@
   "Basic salary": "Temel ücret",
   "WHT": "STP",
   "Monthly": "Aylık",
-  "Default series": "Varsayılan"
+  "Default series": "Varsayılan",
+  "Vehicles": "Taşıtlar",
+  "Accumulated amortization": "Birikmiş itfa",
+  "Amortization": "İtfa",
+  "Unrealized gain/(loss) on investments": "Yatırımlarda gerçekleşmemiş kâr/(zarar)",
+  "Royalties and license fees on production": "Üretimde royalti ve lisans ücretleri",
+  "Property taxes": "Emlak vergisi / belediye harçları",
+  "Licenses and permits": "Lisans ve ruhsatlar",
+  "Vehicle expenses": "Araç giderleri"
  },
  "messages": {
   "A band's percent is between 0 and 100, and its amount can't be negative.": "Bir dilimin yüzdesi 0 ile 100 arasındadır ve tutarı eksi olamaz.",
@@ -6608,7 +6630,8 @@
   "The opening balance is already reconciled.": "Açılış bakiyesi zaten eşleştirilmiş.",
   "The parts come to {1}%, but the tax is {2}%.": "Bölümlerin toplamı %{1}, ama vergi %{2}.",
   "The parts inside your state come to {1}%, but the tax is {2}%.": "Kendi ilinizdeki bölümlerin toplamı %{1}, ama vergi %{2}.",
-  "The parts of this tax are not equal, so it can't change its rate. Add a new tax for the new rate.": "Bu verginin bölümleri eşit değil, oranı değişemez. Yeni oran için yeni bir vergi ekleyin.",
+  "Enter the rate of each part from {1}.": "{1} tarihinden itibaren her bölümün oranını girin.",
+  "The parts come to {1}% from {2}, but the tax is {3}%.": "Bölümler {2} tarihinden itibaren %{1} ediyor, ama vergi %{3}.",
   "The parts of {1} come to {2}.": "{1} bölümlerinin toplamı {2}.",
   "The parts outside your state come to {1}%, but the tax is {2}%.": "İl dışındaki bölümlerin toplamı %{1}, ama vergi %{2}.",
   "The password of the email account is not on this computer. Enter it in Settings, under Email.": "E-posta hesabının şifresi bu bilgisayarda yok. Ayarlar'da E-posta altında girin.",
@@ -6945,6 +6968,8 @@
   "{1}: {2} needs a real expiry date.": "{1}: {2} için geçerli bir son kullanma tarihi gerekli.",
   "{1}: {2} of it is already paid, so it can't be less than that.": "{1}: {2} zaten ödendi; bundan az olamaz.",
   "“{1}” is not an email address.": "“{1}” bir e-posta adresi değil.",
-  "Line {1}: a minus amount (a deduction) doesn't work on a transfer or on an account in another currency.": "Satır {1}: eksi tutar (kesinti) transferde veya başka para birimindeki bir hesapta kullanılamaz."
+  "Line {1}: a minus amount (a deduction) doesn't work on a transfer or on an account in another currency.": "Satır {1}: eksi tutar (kesinti) transferde veya başka para birimindeki bir hesapta kullanılamaz.",
+  "The month the year begins in is from 1 to 12.": "Yılın başladığı ay 1 ile 12 arasındadır.",
+  "Enter the new value.": "Yeni değeri girin."
  }
 }
