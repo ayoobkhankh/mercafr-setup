@@ -5098,7 +5098,7 @@
   "From joining": "İşe girişten itibaren",
   "This business has no users yet. Choose a username and password for its admin.": "Bu işletmenin henüz kullanıcısı yok. Yöneticisi için bir kullanıcı adı ve şifre seçin.",
   "Credits|the makers of what the app is built with": "Emeği geçenler",
-  "Mercafr Accounting is built with these. Thank you to the people who make them.": "Mercafr Accounting bunlarla geliştirildi. Bunları yapan herkese teşekkür ederiz."
+  "We used the technologies and services below to build this application. Thank you to their developers for making them available to the community.": "Bu uygulamayı geliştirirken aşağıdaki teknolojileri ve hizmetleri kullandık. Bunları topluluğun kullanımına sunan geliştiricilere teşekkür ederiz."
  },
  "accounts": {
   "13th month and retirement pay expense": "13. maaş ve emeklilik ödemesi gideri",

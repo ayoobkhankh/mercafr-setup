@@ -5098,7 +5098,7 @@
   "From joining": "ตั้งแต่เริ่มงาน",
   "This business has no users yet. Choose a username and password for its admin.": "ธุรกิจนี้ยังไม่มีผู้ใช้ เลือกชื่อผู้ใช้และรหัสผ่านสำหรับผู้ดูแล",
   "Credits|the makers of what the app is built with": "ขอขอบคุณ",
-  "Mercafr Accounting is built with these. Thank you to the people who make them.": "Mercafr Accounting สร้างขึ้นด้วยสิ่งเหล่านี้ ขอขอบคุณทุกคนที่สร้างสิ่งเหล่านี้"
+  "We used the technologies and services below to build this application. Thank you to their developers for making them available to the community.": "เราใช้เทคโนโลยีและบริการด้านล่างในการสร้างแอปนี้ ขอขอบคุณนักพัฒนาที่เปิดให้ชุมชนได้ใช้งาน"
  },
  "accounts": {
   "13th month and retirement pay expense": "ค่าใช้จ่ายเงินเดือนที่ 13 และเงินเกษียณ",
